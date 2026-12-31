@@ -31,6 +31,11 @@ FIXED = {  # by hand, on top of what the scripts say
 
 TAGS = {"farbeyond-studio__heart-of-sin": ["music", "loop", "epic", "dark", "fantasy"]}  # its page has none
 
+KIND = {  # where the page's own category says something else
+    "canvas-coven__ground-materials-free-asset": "Textures and skies", "canvas-coven__horror-textures-by-canvas-coven": "Textures and skies", "voxelcorelab__watercolor-terrain-textures": "Textures and skies",
+    "ansimuz__cyberpunk-street-environment": "Tilesets and backgrounds", "0x72__microfantasy": "Characters and items", "mattwalkden__free-robot-warfare-pack": "Characters and items",
+    **dict.fromkeys(("foozlecc__void-fleet-pack-1", "foozlecc__void-fleet-pack-2", "foozlecc__void-fleet-pack-3"), "Characters and items"),
+}
 ABOUT = {  # for a page whose own line says nothing, or next to it
     "bakudas__generic-run-n-gun": "A run and gun soldier with enemies, subway and outdoor tiles, and backgrounds, in 16-bit pixel art.",
     "blendervoyage__psx-style-low-poly-modular-graveyard": "Graveyard pieces in PS1 style: walls, gates, tombs, a coffin and tools.",
@@ -56,9 +61,9 @@ def pack(job):
     there = {f.stem.lower() for f in to.rglob("*.glb")}; same = "the same model as an FBX (glb is there, with its pictures inside)"
     for f in [f for f in to.rglob("*.fbx") if f.stem.lower() in there]:
         f.unlink(); left[same] = left.get(same, 0) + 1
-    for d in [d for d in to.iterdir() if d.is_dir() and d.name.lower() == "fbx"]:
-        if any(d.rglob("*.*")): d.rename(to / "models")  # they are glb now
-        else: shutil.rmtree(d)
+    for d in [d for d in to.rglob("*") if d.is_dir() and d.name.lower() == "fbx"]:  # they are glb now
+        if any(d.iterdir()): d.rename(d.parent / "models")
+        else: d.rmdir()
     if glbs := list(to.rglob("*.glb")):
         within = inside(glbs); why = "a picture that is inside the models already"
         for f in [f for f in to.rglob("*") if f.suffix.lower() in (".png", ".jpg") and pixels(f.read_bytes()) in within]: f.unlink(); left[why] = left.get(why, 0) + 1
@@ -72,7 +77,7 @@ def pack(job):
         if data in seen.values(): continue
         while base in seen: base = "other " + base
         seen[base] = data; notes.mkdir(exist_ok=True); (notes / base).write_bytes(data)
-    d = {"title": row["title"].strip(), "maker": ASKED.get(name, row["maker"].strip()), "page": row["url"], "license": "CC0" if row["cc"] == "CC0" else "CC-BY 4.0", "kind": row["kind"], "about": ABOUT.get(name, row["text"].strip()),
+    d = {"title": row["title"].strip(), "maker": ASKED.get(name, row["maker"].strip()), "page": row["url"], "license": "CC0" if row["cc"] == "CC0" else "CC-BY 4.0", "kind": KIND.get(name, row["kind"]), "about": ABOUT.get(name, row["text"].strip()),
          "tags": [t.lower() for t in row["tags"] if t != "no-ai"] or TAGS[name], "ai": row["ai"], "changes": changes}
     (to / "pack.json").write_text(json.dumps(d, indent=2, ensure_ascii=False) + "\n", "utf-8", newline="\n")
 
