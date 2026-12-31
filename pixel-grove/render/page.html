@@ -1,0 +1,9 @@
+<!doctype html><iframe id=f sandbox="allow-scripts" src="frame.html"></iframe><script>
+const f = document.getElementById("f");
+onmessage = async e => { if (e.source !== f.contentWindow) return;
+  const { file, sprites } = e.data;
+  for (let i = 0; i < sprites.length; i++) { const { png, ...about } = sprites[i]; await fetch("/put?file=" + encodeURIComponent(file) + "&i=" + i + "&about=" + encodeURIComponent(JSON.stringify(about)), { method: "POST", body: png || "" }); }
+  next(); };
+async function next() { const r = await fetch("/next"), file = r.headers.get("x-file"); if (!file) return void (document.title = "done"); f.contentWindow.postMessage({ file, code: await r.text() }, "*"); }
+f.onload = next;
+</script>

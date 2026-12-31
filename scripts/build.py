@@ -67,11 +67,12 @@ if __name__ == "__main__":
     (ROOT / "catalog.json").write_text('{"packs":[\n' + ",\n".join(json.dumps(p, separators=(",", ":"), ensure_ascii=False) for p in packs) + "\n]}\n", "utf-8", newline="\n")
     def esc(s): return s.replace("|", "\\|")
     def home(p): return "/".join(p["page"].split("/")[:3 if ".itch.io" in p["page"] else 4])
-    lines = ["# Credits", "", f"{len(packs)} packs by {len({home(p) for p in packs})} makers, and the textures of one more. Each of them put their work out for everyone to use. Thank you.", "",
+    lines = ["# Credits", "", f"{len(packs)} packs by {len({home(p) for p in packs})} makers, plus the textures of one more and the pixel sprites of another. Each of them put their work out for everyone to use. Thank you.", "",
              "- **CC0**: no credit needed.", "- **CC-BY 4.0**: name the maker in your game. The line to copy is in the pack's LICENSE.txt.", "",
              "Your work, and you want it out, or your name written another way? Write to alan@rare-works.com.", "", "| Pack | Maker | License | Files |", "|---|---|---|---|"]
     t = json.loads((ROOT / "textures" / "textures.json").read_text("utf-8")); every = t["textures"].values()
-    lines += [f"| [{len(every)} textures]({t['page']}) | [{t['maker']}]({t['support']}) | [{t['license']}]({URL[t['license']]}) | [look](textures/looks) |"]
+    lines += [f"| [{len(every)} textures]({t['page']}) | [{t['maker']}]({t['support']}) | [{t['license']}]({URL[t['license']]}) | [look](textures/looks) |",
+              f"| [29,999 pixel sprites (AI-made)](https://goemon-labs.github.io/pixel-grove/) | [Goemon](https://github.com/goemon-labs) | [CC0]({URL['CC0']}) | [open](pixel-grove) |"]
     lines += [f"| [{esc(p['title'])}]({p['page']}) | [{esc(p['maker'].split(', http')[0])}]({home(p)}) | [{p['license']}]({URL[p['license']]}) | [open](packs/{p['id']}) |" for p in sorted(packs, key=lambda p: p["title"].lower())]
     (ROOT / "CREDITS.md").write_text("\n".join(lines) + "\n", "utf-8", newline="\n")
     lines = ["# What was changed", "", "The makers' own files are on their pages. These copies are cleaned up for use in a game. What was done to each pack:", ""]

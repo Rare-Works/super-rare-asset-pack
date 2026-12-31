@@ -1,6 +1,6 @@
 # super-rare-asset-pack
 
-Free game art, cleaned up and ready to drop into a game: 87 packs by 68 makers, with 916 models, over 3,300 pictures and over 700 sounds, plus 572 photo textures by [cgbookcase](https://www.cgbookcase.com/textures). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
+Free game art, cleaned up and ready to drop into a game: 87 packs by 68 makers, with 916 models, over 3,300 pictures and over 700 sounds, plus 572 photo textures by [cgbookcase](https://www.cgbookcase.com/textures) and 30,000 animated pixel sprites by [Pixel Grove](https://github.com/goemon-labs/pixel-grove). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
 
 ![One piece each from 60 of the packs: characters, monsters, houses, trees, cars, food, icons, tiles and textures.](docs/cover.jpg)
 
@@ -11,11 +11,13 @@ The art was made by the people in [CREDITS.md](CREDITS.md), not by us. They gave
 
 **A texture:** look through the [small pictures](textures/looks), then take the zip with the same name in [2K](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/cgbookcase-2k) or [1K](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/cgbookcase-1k). More about them [below](#the-textures).
 
+**A pixel sprite:** find it in [the maker's own catalog](https://goemon-labs.github.io/pixel-grove/), then open [pixel-grove/sheets](pixel-grove/sheets), the folder of the style, and the file with its name. More about them [below](#the-pixel-sprites).
+
 **One file:** open the pack's folder in [packs](packs) and download it.
 
 **Let your AI agent do it:** this repo is made to be read by [game-assets](https://github.com/Rare-Works/game-assets), our free tool that lets Claude, Codex, Cursor and others search game art, show it to you and put it in your game with the credits written down.
 
-**In your own program:** [catalog.json](catalog.json) lists every pack and file, with triangles, size and animations of models, pixels of pictures, and seconds of sounds. [textures.json](textures/textures.json) does the same for the textures.
+**In your own program:** [catalog.json](catalog.json) lists every pack and file, with triangles, size and animations of models, pixels of pictures, and seconds of sounds. [textures.json](textures/textures.json) does the same for the textures, and [list.json](pixel-grove/list.json) for the pixel sprites.
 
 ## The textures
 572 materials from photos: walls, floors, wood, stone, metal, cloth, bark, roads, leaves and stains. All of them are by Dorian Zgraggen of [cgbookcase.com](https://www.cgbookcase.com/textures), who gave them away under CC0. Like them? [Support cgbookcase on Patreon](https://www.patreon.com/cgbookcase).
@@ -25,6 +27,11 @@ Each zip holds plain `.png` files that say what they are: `brick-wall-01_color.p
 **Watch out for:** the normal maps are the OpenGL kind (green points up), as Godot, Unity, Blender and three.js want them. In Unreal, turn on *Flip Green Channel*. We turned most of them ourselves, by measuring each one against its height map; thirteen are so flat that it can't be measured, and we treated those like the rest.
 
 cgbookcase.com has bigger ones, up to 8K for some. `galvanized-steel-02` is only 1K, also there. Two of its textures aren't here: `green-leaf-01` came with only one of its maps, and `maple-leaf-01` was never finished. Eight more can't be downloaded there at the moment; we look for them every week.
+
+## The pixel sprites
+6,000 subjects, each in 5 styles: characters, monsters, animals, items, buildings, vehicles, effects and icons. All of them move. They are by [Goemon](https://github.com/goemon-labs), who gave them away under CC0 as code that draws them. We drew that code into plain `.png` sheets, so a game can load them. [How they are laid out, and how they were made](pixel-grove/README.md).
+
+**They are made with AI.** Their maker says so, so say it too where a store asks.
 
 ## What you may do with it
 | License | Use it, change it, sell your game | Credit |
@@ -38,7 +45,7 @@ Each pack has its own license. It is in the pack's `LICENSE.txt`, with the credi
 - **Every maker is named and linked**, also when the license doesn't ask for it.
 - **Every change is written down**, pack by pack, in [CHANGES.md](CHANGES.md).
 - **Nothing is hidden.** The scripts that cleaned the packs are in [scripts](scripts), and the check every pack has to pass is [one file](scripts/check.py).
-- **AI is said out loud.** Each `pack.json` says whether AI was used, in the maker's own words. The makers of the first 87 packs all state that no generative AI was used. We go by what they say; we can't look over their shoulder.
+- **AI is said out loud.** Each `pack.json` says whether AI was used, in the maker's own words. The makers of the first 87 packs all state that no generative AI was used. The pixel sprites of Pixel Grove are made with AI, and their maker says so. We go by what they say; we can't look over their shoulder.
 - **Out means out.** Your work, and you don't want it here? Write to alan@rare-works.com or [open an issue](https://github.com/Rare-Works/super-rare-asset-pack/issues/new?template=remove.yml), and we take it out. You don't have to say why.
 
 ## What it isn't

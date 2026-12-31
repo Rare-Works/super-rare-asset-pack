@@ -1,6 +1,6 @@
 # Credits
 
-87 packs by 68 makers, and the textures of one more. Each of them put their work out for everyone to use. Thank you.
+87 packs by 68 makers, plus the textures of one more and the pixel sprites of another. Each of them put their work out for everyone to use. Thank you.
 
 - **CC0**: no credit needed.
 - **CC-BY 4.0**: name the maker in your game. The line to copy is in the pack's LICENSE.txt.
@@ -10,6 +10,7 @@ Your work, and you want it out, or your name written another way? Write to alan@
 | Pack | Maker | License | Files |
 |---|---|---|---|
 | [572 textures](https://www.cgbookcase.com/textures) | [Dorian Zgraggen, cgbookcase.com](https://www.patreon.com/cgbookcase) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [look](textures/looks) |
+| [29,999 pixel sprites (AI-made)](https://goemon-labs.github.io/pixel-grove/) | [Goemon](https://github.com/goemon-labs) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [open](pixel-grove) |
 | [100 Free Pixel Art Foods!](https://alexkovacsart.itch.io/free-pixel-art-foods) | [alexkovacsart](https://alexkovacsart.itch.io) | [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [open](packs/alexkovacsart__free-pixel-art-foods) |
 | [100 Survival Horror Sound FX Wavs](https://retrovandal.itch.io/100-survival-horror-sound-fx-wavs) | [RetroVandal (formerly Psionic Games)](https://retrovandal.itch.io) | [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [open](packs/retrovandal__100-survival-horror-sound-fx-wavs) |
 | [16x16 miniworld +](https://octoshrimpy.itch.io/miniworld-plus) | [octoshrimpy](https://octoshrimpy.itch.io) | [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [open](packs/octoshrimpy__miniworld-plus) |

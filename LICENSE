@@ -14,6 +14,10 @@ THE TEXTURES, in textures/ and in the releases that start with cgbookcase
     All by Dorian Zgraggen of cgbookcase.com, CC0 1.0.    LICENSES/CC0-1.0.txt
     What we changed is written in textures/textures.json and in CHANGES.md.
 
+THE PIXEL SPRITES, in pixel-grove/
+    All by Goemon (Pixel Grove), CC0 1.0.                 LICENSES/CC0-1.0.txt
+    We drew the maker's code into .png files; pixel-grove/README.md says how.
+
 EVERYTHING ELSE: the scripts, the catalog and the texts written by RareWorks
     MIT License.                                          LICENSES/MIT.txt
 

@@ -1,0 +1,30 @@
+<!doctype html><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval'">
+<script>
+// Runs one batch of drawing code. This frame has an origin of its own and may load and send nothing.
+const LONGEST = 240, WIDEST = 12;
+const same = (a, b) => { for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) return false; return true; };
+async function sprite(make) {
+  const name = (make.toString().match(/return\s+([A-Za-z_$][\w$]*)\s*;?\s*\}?\s*$/) || [])[1] || "", draw = make(), all = [];
+  let w = 0, h = 0;
+  for (let f = 0; f < LONGEST; f++) {
+    const c = draw(f); if (!f) { w = c.width; h = c.height; } else if (c.width !== w || c.height !== h) throw Error("changes size");
+    all.push(new Uint32Array(c.getContext("2d").getImageData(0, 0, w, h).data.buffer.slice(0)));
+  }
+  // The shortest run of frames that repeats all the way through what was drawn.
+  let period = 0;
+  for (let p = 1; p <= LONGEST / 2 && !period; p++) { let ok = true; for (let i = 0; ok && i + p < LONGEST; i++) ok = same(all[i], all[i + p]); if (ok) period = p; }
+  const n = period || 48, cols = Math.min(n, WIDEST), out = document.createElement("canvas");
+  out.width = cols * w; out.height = Math.ceil(n / cols) * h;
+  const ctx = out.getContext("2d");
+  for (let f = 0; f < n; f++) ctx.putImageData(new ImageData(new Uint8ClampedArray(all[f].buffer), w, h), f % cols * w, (f / cols | 0) * h);
+  const png = await new Promise(r => out.toBlob(r, "image/png"));
+  return { name, w, h, n, loops: !!period, png: await png.arrayBuffer() };
+}
+onmessage = async e => {
+  let makers; window.pixelBatch = (key, list) => { makers = list; };
+  const sprites = [];
+  try { (0, eval)(e.data.code); for (const m of makers) try { sprites.push(await sprite(m)); } catch (x) { sprites.push({ error: String(x) }); } }
+  catch (x) { sprites.push({ error: "batch: " + x }); }
+  parent.postMessage({ file: e.data.file, sprites }, "*");
+};
+</script>
