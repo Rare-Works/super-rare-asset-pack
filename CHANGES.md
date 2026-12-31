@@ -382,6 +382,7 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - The maps have plain names, and grey ones are saved as grey. (572 of 572)
 - The normal map was turned: its green pointed down. (535 of 572)
+- Saved again by a browser on the way here: the same picture, but not the maker's own file. (24 of 572)
 - Left out: the metallic map, which was all black. (16 of 572)
 - A see-through map was added, made of the height map: without it the marking can't lie on a road. (6 of 572)
 - A see-through layer was taken off the color map: only a few stray pixels were see-through. (5 of 572)

@@ -21,7 +21,7 @@ def row(args):
     grey = len(made["maps"]) == 1 and color.mode != "RGBA" and np.ptp(np.asarray(color.convert("RGB").resize((64, 64)), np.int16), axis=2).max() < 4
     use = "cutout" if "opacity" in made["maps"] or color.mode == "RGBA" else "overlay" if grey else "single" if slug.startswith(SINGLE) else "surface"
     d = {"title": slug.replace("-", " ").capitalize(), "page": f"https://www.cgbookcase.com/textures/{slug}", "use": use, "maps": made["maps"], "pixels": made["pixels"]}
-    d["changes"] = made["said"]
+    d["changes"] = made["said"] + (["Saved again by a browser on the way here: the same picture, but not the maker's own file."] if made["maps"] == ["color"] else [])
     for size in ("1k", "2k"):
         data = (out / size / f"{slug}.zip").read_bytes(); d[size] = {"bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}
     return slug, d

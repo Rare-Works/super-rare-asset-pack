@@ -24,7 +24,7 @@ Each zip holds plain `.png` files that say what they are: `brick-wall-01_color.p
 
 **Watch out for:** the normal maps are the OpenGL kind (green points up), as Godot, Unity, Blender and three.js want them. In Unreal, turn on *Flip Green Channel*. We turned most of them ourselves, by measuring each one against its height map; thirteen are so flat that it can't be measured, and we treated those like the rest.
 
-cgbookcase.com has bigger ones, up to 8K for some. Two of its textures aren't here: `green-leaf-01` came with only one of its maps, and `maple-leaf-01` was never finished. Eight more can't be downloaded there at the moment; we look for them every week.
+cgbookcase.com has bigger ones, up to 8K for some. `galvanized-steel-02` is only 1K, also there. Two of its textures aren't here: `green-leaf-01` came with only one of its maps, and `maple-leaf-01` was never finished. Eight more can't be downloaded there at the moment; we look for them every week.
 
 ## What you may do with it
 | License | Use it, change it, sell your game | Credit |
