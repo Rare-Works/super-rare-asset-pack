@@ -51,6 +51,8 @@ def glb(data):
             bad.append(f"material \"{m.get('name', '')}\" is wholly see-through, so the model is invisible in a game")
     if any("mixamo.com" in a.get("name", "").lower() for a in doc.get("animations", [])):
         bad.append("has clips from Mixamo, and Adobe doesn't allow sharing those as files")
+    if odd := [a.get("name", "") for a in doc.get("animations", []) if re.search(r"\||^Take 0|^$|Action$", a.get("name", "")) and "mixamo" not in a.get("name", "").lower()]:
+        bad.append(f"has a clip called \"{odd[0]}\"; give each clip the name of its move, like walk or attack")
     if unknown := set(doc.get("extensionsRequired", [])) - {"KHR_texture_transform", "KHR_materials_unlit", "KHR_mesh_quantization"}:
         bad.append(f"needs {', '.join(sorted(unknown))}, which many engines can't read; export without compression")
     for i, image in enumerate(doc.get("images", [])):

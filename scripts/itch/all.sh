@@ -9,3 +9,4 @@ for i in 0 1 2 3; do "$BLENDER" -b --factory-startup --disable-autoexec -P scrip
 "$BLENDER" -b --factory-startup --disable-autoexec -P scripts/itch/extras.py >/dev/null 2>&1
 uv run --quiet --with numpy python -I -X utf8 scripts/itch/people.py
 uv run --quiet --with pillow python -I -X utf8 scripts/itch/leaves.py
+python -I -X utf8 scripts/itch/clips.py

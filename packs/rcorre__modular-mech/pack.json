@@ -12,6 +12,7 @@
   ],
   "ai": "No generative AI",
   "changes": [
+    "The names of its clips were made shorter: RunForward-loop.",
     "7 models were turned into glb files with their pictures inside.",
     "Left out: 1 x the same model as an FBX (glb is there, with its pictures inside).",
     "Left out: 1 x a picture that is inside the models already."

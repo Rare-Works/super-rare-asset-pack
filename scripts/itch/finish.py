@@ -20,8 +20,10 @@ ASKED = {  # what the maker's own text asks to be called, or whose work is in it
 }
 FIXED = {  # by hand, on top of what the scripts say
     "ahmedamirdev__amir-low-poly-modular-characters": ["Its animation clips are left out (they come from Mixamo, which doesn't allow sharing them as files).", "Seven dressed characters were put together from the kit's parts.", "Hats and tools are tied to the skeleton the way the body parts are."],
-    "samgrady__mech-low-poly-model-in-pixel-art": ["Its FBX files are in an old format; they were turned into glb, one for each animation."],
-    "mreliptik__office-low-poly-pack": ["The files of the desktop computer and the mouse pad were empty; both were taken from the maker's scene with everything in it."],
+    "samgrady__mech-low-poly-model-in-pixel-art": ["Its FBX files are in an old format; they were turned into glb, one for each animation, and each clip is named after its move."],
+    "retrovandal__spider-low-poly-animated": ["Its animation had come apart into one clip for each leg; it is one clip again, with all of its moves one after the other."],
+    "rcorre__modular-mech": ["The names of its clips were made shorter: RunForward-loop."],
+    "mreliptik__office-low-poly-pack": ["The files of the desktop computer and the mouse pad were empty; both were taken from the maker's scene with everything in it.", "The clip of the microphone got a name."],
     "hauntedgato__lo-fi-burger-menu-tray-asset-pack": ["Each file hid a spare bun in a second scene; it is gone.", "The file with the sauces was empty; they were taken from the maker's scene with everything in it."],
     "finalbossblues__openrtp-tiles": ["The pink background is see-through now."],
     "k0rveen__lowpoly-environment-pack": ["Its materials said wholly see-through, so nothing showed in a game; they are solid now."],

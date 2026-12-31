@@ -18,6 +18,7 @@
   ],
   "ai": "No generative AI",
   "changes": [
+    "Its animation had come apart into one clip for each leg; it is one clip again, with all of its moves one after the other.",
     "1 models were turned into glb files with their pictures inside.",
     "Left out: 1 x a game engine can't open it (the drawing program's own file).",
     "Left out: 198 x leftover of a program (Unity, Ableton, Paint.NET and so on).",

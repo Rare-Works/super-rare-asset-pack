@@ -8,7 +8,7 @@ https://creativecommons.org/licenses/by/4.0/
 Credit line for your game: Mech low poly model in pixel art by SamGrady, https://samgrady.itch.io/mech-low-poly-model-in-pixel-art, CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 Changed for this copy:
-- Its FBX files are in an old format; they were turned into glb, one for each animation.
+- Its FBX files are in an old format; they were turned into glb, one for each animation, and each clip is named after its move.
 - Left out: 1 x everything in one scene; its pieces are there one by one.
 - Left out: 1 x a picture that is inside the models already.
 

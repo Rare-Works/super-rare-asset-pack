@@ -277,6 +277,7 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## Office low poly pack
 
 - The files of the desktop computer and the mouse pad were empty; both were taken from the maker's scene with everything in it.
+- The clip of the microphone got a name.
 - Left out: 1 x everything in one scene; its pieces are there one by one.
 - Left out: 3 x advert, banner, preview or screenshot.
 
@@ -307,12 +308,14 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 ## Modular Mech
 
+- The names of its clips were made shorter: RunForward-loop.
 - 7 models were turned into glb files with their pictures inside.
 - Left out: 1 x the same model as an FBX (glb is there, with its pictures inside).
 - Left out: 1 x a picture that is inside the models already.
 
 ## Spider - Low Poly - Animated
 
+- Its animation had come apart into one clip for each leg; it is one clip again, with all of its moves one after the other.
 - 1 models were turned into glb files with their pictures inside.
 - Left out: 1 x a game engine can't open it (the drawing program's own file).
 - Left out: 198 x leftover of a program (Unity, Ableton, Paint.NET and so on).
@@ -335,7 +338,7 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 ## Mech low poly model in pixel art
 
-- Its FBX files are in an old format; they were turned into glb, one for each animation.
+- Its FBX files are in an old format; they were turned into glb, one for each animation, and each clip is named after its move.
 - Left out: 1 x everything in one scene; its pieces are there one by one.
 - Left out: 1 x a picture that is inside the models already.
 

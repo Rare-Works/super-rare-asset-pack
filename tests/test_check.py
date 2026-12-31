@@ -36,7 +36,7 @@ class Check(unittest.TestCase):
 
     def test_models_that_do_not_work(self):
         for doc, why in [({"scenes": [{"nodes": [0]}, {}]}, "2 scenes"), ({"nodes": [{}]}, "shows nothing"), ({"images": [{"uri": "wood.png"}]}, "needs other files"),
-                         ({"materials": [{"pbrMetallicRoughness": {"baseColorFactor": [1, 1, 1, 0]}}]}, "invisible"), ({"animations": [{"name": "mixamo.com"}]}, "Mixamo"),
+                         ({"materials": [{"pbrMetallicRoughness": {"baseColorFactor": [1, 1, 1, 0]}}]}, "invisible"), ({"animations": [{"name": "mixamo.com"}]}, "Mixamo"), ({"animations": [{"name": "Armature|Take 001"}]}, "name of its move"),
                          ({"extensionsRequired": ["KHR_draco_mesh_compression"]}, "without compression")]:
             with self.subTest(why): self.assertIn(why, self.found({"barrel.glb": glb(**doc)})[0])
         self.assertIn("not a whole", self.found({"barrel.glb": glb()[:-4]})[0])
