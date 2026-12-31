@@ -1,13 +1,13 @@
 # super-rare-asset-pack
 
-Free game art, cleaned up and ready to drop into a game: 90 packs by 71 makers, with 1,244 models, over 3,600 pictures and over 900 sounds. Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
+Free game art, cleaned up and ready to drop into a game: 90 packs by 71 makers, with 1,244 models, over 3,600 pictures and over 700 sounds. Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
 
 ![One piece each from 64 of the packs: characters, monsters, houses, trees, cars, food, icons, tiles and textures.](docs/cover.jpg)
 
 The art was made by the people in [CREDITS.md](CREDITS.md), not by us. They gave it away on their own pages. We checked each license, took out what a game can't use, repaired what was broken, and wrote down [what we changed](CHANGES.md).
 
 ## Get the art
-**One pack:** find it in [CREDITS.md](CREDITS.md), and take its zip from the [latest release](https://github.com/Rare-Works/super-rare-asset-pack/releases/latest). The zip has the name of the pack's folder.
+**One pack:** find it in [CREDITS.md](CREDITS.md), and take its zip from [the release](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.0.0). The zip has the name of the pack's folder.
 
 **One file:** open the pack's folder in [packs](packs) and download it.
 

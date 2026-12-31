@@ -27,6 +27,7 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 2 x a game engine can't open it (the drawing program's own file).
 - Left out: 3 x advert, banner, preview or screenshot.
 - Left out: 1 x the same sound in another format (wav or ogg is there).
+- Left out: 1 x the same sound in a second format (wav stays, and ogg for whole songs).
 
 ## Dunjo Tileset & Sprites
 
@@ -74,6 +75,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: 1 x left by a Mac or Windows.
 
+## Free Natural UI SFX Pack
+
+- Left out: 22 x the same sound in a second format (wav stays, and ogg for whole songs).
+
 ## 50 Menu Interface SFX
 
 - Left out: 50 x leftover of a program (Unity, Ableton, Paint.NET and so on).
@@ -88,6 +93,7 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: 1 x left by a Mac or Windows.
 - Left out: 52 x the same sound in another format (wav or ogg is there).
+- Left out: 52 x the same sound in a second format (wav stays, and ogg for whole songs).
 
 ## PSX Derelict Furniture
 
@@ -124,10 +130,12 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## Free VN Fem Voice Pack
 
 - Left out: 126 x the same sound in another format (wav or ogg is there).
+- Left out: 126 x the same sound in a second format (wav stays, and ogg for whole songs).
 
 ## FREE Music: Heart Of Sin | DARK & EPIC Soundtrack
 
 - Left out: 1 x advert, banner, preview or screenshot.
+- Left out: 1 x the same sound in a second format (wav stays, and ogg for whole songs).
 
 ## Dark Dragon - Royalty Free CCA Chiptune Music For Games
 
@@ -236,6 +244,7 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## Free Stylized Sprite VFX
 
 - Frames that were called "screenshot (2).png" and so on have a number as their name.
+- 238 files that were only called 1, 2, 3 are named after their folder.
 - Left out: 4 x an older version of the same thing.
 
 ## Forest Model Pack
@@ -305,6 +314,7 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## Fresh Water Tiles and Music
 
 - Left out: 1 x the same sound in another format (wav or ogg is there).
+- Left out: 1 x the same sound in a second format (wav stays, and ogg for whole songs).
 
 ## Modular Mech
 

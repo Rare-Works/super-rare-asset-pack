@@ -7,5 +7,8 @@ https://creativecommons.org/publicdomain/zero/1.0/
 
 No credit needed. If you want to thank the maker: Free Natural UI SFX Pack by Cici Fyre, https://cicifyre.itch.io/free-natural-sfx-pack, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
 
+Changed for this copy:
+- Left out: 22 x the same sound in a second format (wav stays, and ogg for whole songs).
+
 This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
 Your work, and you want it out? Write to alan@rare-works.com.

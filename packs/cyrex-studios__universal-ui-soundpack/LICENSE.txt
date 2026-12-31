@@ -10,6 +10,7 @@ Credit line for your game: Universal UI/Menu Soundpack by Nathan Gibson (Cyrex S
 Changed for this copy:
 - Left out: 1 x left by a Mac or Windows.
 - Left out: 52 x the same sound in another format (wav or ogg is there).
+- Left out: 52 x the same sound in a second format (wav stays, and ogg for whole songs).
 
 This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
 Your work, and you want it out? Write to alan@rare-works.com.

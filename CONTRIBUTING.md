@@ -55,7 +55,7 @@ People and agents search with plain words, and read the names of your files and 
 |---|---|
 | `wooden-barrel-broken.png` | `brl_02_fin.png` |
 | `golem-stone.glb` | `golemstone.glb` |
-| `knight/walk-down-1.png` | `new folder/2.png` |
+| `knight/knight-walk-down-1.png` | `new folder/2.png` |
 | `button-red.png` | `untitled.png`, `Layer 3 copy.png` |
 
 Animations need names too: `walk`, `attack`, `die`, not `Armature|Take 001`.
@@ -66,12 +66,12 @@ Animations need names too: `walk`, `attack`, `die`, not `Armature|Take 001`.
 | Models | `.glb`, one thing in each file | One file that every engine reads. `.fbx` and `.obj` lose their pictures on the way |
 | Pictures | `.png`, `.jpg` or `.webp`; `.svg` for icons | |
 | Sprite sheets | `.png`, and if you have it the frame list as `.json` with the same name | |
-| Sounds | `.wav` or `.ogg`, one sound in each file | `.mp3` only if you have nothing else |
+| Sounds | `.wav` for short sounds, `.ogg` for whole songs; one sound in each file | `.mp3` only if you have nothing else |
 | Fonts | `.ttf` or `.otf` | |
 
 **Leave out:**
 - **Working files:** `.blend`, `.max`, `.c4d`, `.psd`, `.aseprite`, `.kra`, `.flp`, `.als` and the like. Keep them on your own page if you want to share them.
-- **The same thing twice:** a model as `.glb` and `.fbx`, a sound as `.wav` and `.mp3`, a picture that is inside the model already, the old version beside the new one, or a scene with everything in it next to the pieces.
+- **The same thing twice:** a model as `.glb` and `.fbx`, a sound as `.wav` and `.ogg`, a picture that is inside the model already, the old version beside the new one, or a scene with everything in it next to the pieces.
 - **Leftovers:** `.DS_Store`, `__MACOSX`, `Thumbs.db`, `desktop.ini`, `.meta`, `.import`, Unity, Godot and Unreal projects.
 - **Things that show off the pack:** previews, banners, screenshots, mockups, ads, thank-you notes, links to your shop. They belong on your page, and we link to it. Notes about the art itself go in a folder called `from the maker`.
 - **Archives and programs:** no `.zip`, `.rar`, `.exe`, scripts or web links.

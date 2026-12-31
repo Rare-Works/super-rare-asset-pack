@@ -20,6 +20,7 @@
   "ai": "No generative AI",
   "changes": [
     "Frames that were called \"screenshot (2).png\" and so on have a number as their name.",
+    "238 files that were only called 1, 2, 3 are named after their folder.",
     "Left out: 4 x an older version of the same thing."
   ]
 }

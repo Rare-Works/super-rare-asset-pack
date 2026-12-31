@@ -31,7 +31,7 @@ class Check(unittest.TestCase):
 
     def test_files_that_do_not_belong(self):
         for f, why in {"barrel.blend": "working file", "barrel.fbx": "as one .glb", "all.zip": "unpack", "a.png.meta": "game engine", "run.exe": "programs", "preview.png": "own page", "Previews/a.png": "own page",
-                       "untitled 2.png": "name that says", "__MACOSX/a.png": "left behind", ".DS_Store": "left behind", "readme.txt": "from the maker"}.items():
+                       "untitled 2.png": "name that says", "walk/2.png": "name that says", "__MACOSX/a.png": "left behind", ".DS_Store": "left behind", "readme.txt": "from the maker"}.items():
             with self.subTest(f): self.assertIn(why, self.found({"barrel.glb": glb(), f: Image.new("RGB", (4, 4)) if f.endswith(".png") else b"x"})[0])
 
     def test_models_that_do_not_work(self):
@@ -42,10 +42,10 @@ class Check(unittest.TestCase):
         self.assertIn("not a whole", self.found({"barrel.glb": glb()[:-4]})[0])
 
     def test_pictures_and_sounds(self):
-        self.assertIn("see-through", self.found({"a.png": Image.new("RGBA", (4, 4))})[0])
-        self.assertIn("can't be opened", self.found({"a.png": b"no picture"})[0])
+        self.assertIn("see-through", self.found({"axe.png": Image.new("RGBA", (4, 4))})[0])
+        self.assertIn("can't be opened", self.found({"axe.png": b"no picture"})[0])
         self.assertIn("not a real .wav", self.found({"a.wav": b"no sound"})[0])
-        self.assertIn("already", self.found({"a.ogg": b"OggS", "a.mp3": b"ID3"})[0])
+        self.assertIn("two formats", self.found({"ogg/click.ogg": b"OggS", "mp3/click.mp3": b"ID3"})[0])
 
     def test_what_it_says_about_itself(self):
         for about, why in [({"license": "CC BY-NC 4.0"}, "license"), ({"about": "Nice!"}, "15 to 300"), ({"tags": ["Barrel"]}, "small letters"), ({"page": "me.itch.io"}, "https"), ({"ai": ""}, "ai is missing"), ({"kind": "Stuff"}, "kind")]:

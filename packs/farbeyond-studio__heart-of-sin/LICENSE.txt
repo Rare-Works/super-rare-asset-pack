@@ -9,6 +9,7 @@ Credit line for your game: FREE Music: Heart Of Sin | DARK & EPIC Soundtrack by 
 
 Changed for this copy:
 - Left out: 1 x advert, banner, preview or screenshot.
+- Left out: 1 x the same sound in a second format (wav stays, and ogg for whole songs).
 
 This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
 Your work, and you want it out? Write to alan@rare-works.com.

@@ -69,6 +69,13 @@ def pack(job):
     if glbs := list(to.rglob("*.glb")):
         within = inside(glbs); why = "a picture that is inside the models already"
         for f in [f for f in to.rglob("*") if f.suffix.lower() in (".png", ".jpg") and pixels(f.read_bytes()) in within]: f.unlink(); left[why] = left.get(why, 0) + 1
+    ogg = {f.stem.lower(): f for f in to.rglob("*.ogg")}; why = "the same sound in a second format (wav stays, and ogg for whole songs)"
+    for wav in list(to.rglob("*.wav")):
+        if twin := ogg.get(wav.stem.lower()):
+            (wav if wav.stat().st_size > 5 * 2**20 else twin).unlink(); left[why] = left.get(why, 0) + 1
+    if numbers := [f for f in to.rglob("*") if f.is_file() and re.fullmatch(r"\d+", f.stem) and f.parent != to]:  # "Heal/2/1.png" says nothing on its own
+        for f in numbers: f.rename(f.with_name("-".join([*f.relative_to(to).parent.parts, f.stem]).lower().replace(" ", "-") + f.suffix))
+        changes.append(f"{len(numbers)} files that were only called 1, 2, 3 are named after their folder.")
     for d in sorted((d for d in to.rglob("*") if d.is_dir()), reverse=True):
         if not any(d.iterdir()): d.rmdir()
     if models: changes.append(f"{models} models were turned into glb files with their pictures inside.")

@@ -9,6 +9,7 @@ Credit line for your game: Free Stylized Sprite VFX by Kalponic Studio, https://
 
 Changed for this copy:
 - Frames that were called "screenshot (2).png" and so on have a number as their name.
+- 238 files that were only called 1, 2, 3 are named after their folder.
 - Left out: 4 x an older version of the same thing.
 
 This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.

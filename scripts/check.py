@@ -25,7 +25,7 @@ WHY_NOT = {  # what people send most, and what to do about it
 }
 JUNK = re.compile(r"^(__MACOSX|\.DS_Store|\._.*|thumbs\.db|desktop\.ini|\.git.*|\.vscode|\.idea|node_modules|Library|Temp)$", re.I)
 SHOWS_OFF = re.compile(r"^_?(previews?|thumbnails?|banner|cover([ _-]?art)?|mock-?ups?|promo.*|screenshots?.*|social.*|adverts?|itch.*)$", re.I)
-NO_NAME = re.compile(r"^(untitled|new|image|copy|test|asdf|final|export|new project)[ _\-()\d]*$", re.I)
+NO_NAME = re.compile(r"^(untitled|new|image|copy|test|asdf|final|export|new project|\d+)[ _\-()\d]*$", re.I)
 NOT_FREE = re.compile(r"(?<!and )(?<!or )non-?commercial|\bBY-(NC|SA|ND)|share-?alike|no derivatives|personal use only|(may|must|can|do) ?no?'?t (be )?(re-?distribut|re-?s(ell|old)|re-?upload|shared?\b)|not allowed to (share|re)", re.I)
 MB = 1_000_000
 
@@ -145,8 +145,10 @@ def check(pack):
         fix += [f"{name}: {b}" for b in bad]
         art[name] = (ext, hashlib.sha256(data).digest())
     if not art: fix.append("there is no art in it")
-    good = {n.rsplit(".", 1)[0] for n, (e, _) in art.items() if e in (".wav", ".ogg")}
-    fix += [f"{n}: the same sound is there as .wav or .ogg already" for n, (e, _) in art.items() if e == ".mp3" and n.rsplit(".", 1)[0] in good]
+    sounds = {}
+    for n, (e, _) in art.items():
+        if e in (".wav", ".ogg", ".mp3"): sounds.setdefault(Path(n).stem.lower(), {})[e] = n
+    fix += [f"{' and '.join(s.values())}: the same sound in two formats; keep the .wav, or for whole songs the .ogg" for s in sounds.values() if len(s) > 1]
     pictures = {n.rsplit(".", 1)[0] for n, (e, _) in art.items() if e in (".png", ".webp", ".svg")}
     if stray := [n for n, (e, _) in art.items() if e == ".json" and n.rsplit(".", 1)[0] not in pictures and not re.search(r"font|gram", n, re.I)]: look.append(f"{len(stray)} .json files have no picture of the same name ({stray[0]})")
     if not fix and (models := [pack / n for n, (e, _) in art.items() if e == ".glb"]):

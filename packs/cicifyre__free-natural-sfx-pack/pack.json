@@ -10,5 +10,7 @@
     "user-interface"
   ],
   "ai": "No generative AI",
-  "changes": []
+  "changes": [
+    "Left out: 22 x the same sound in a second format (wav stays, and ogg for whole songs)."
+  ]
 }
