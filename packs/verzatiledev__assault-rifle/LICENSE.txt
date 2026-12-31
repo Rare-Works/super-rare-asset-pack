@@ -8,7 +8,7 @@ https://creativecommons.org/publicdomain/zero/1.0/
 No credit needed. If you want to thank the maker: Assault Rifle Mark1 (CC0) by VerzatileDev, https://verzatiledev.itch.io/assault-rifle, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
 
 Changed for this copy:
-- 1 models were turned into glb files with their pictures inside.
+- The model was turned into a glb file with its pictures inside.
 - Left out: 1 x advert, banner, preview or screenshot.
 - Left out: 1 x the same model as an FBX (glb is there, with its pictures inside).
 - Left out: 3 x a picture that is inside the models already.

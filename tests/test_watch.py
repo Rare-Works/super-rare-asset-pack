@@ -1,0 +1,45 @@
+"""What the check for updated packs reads from a page, and what it calls a change."""
+import sys, unittest
+from pathlib import Path
+from unittest import mock
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+import watch  # noqa: E402
+
+PAGE = """<body data-host="itch.io" data-page_name="view_game"><div class="formatted_description user_formatted"><p>Two cats.</p><p>{words}</p></div>
+<div class="more_information_toggle"></div><table><tbody><tr><td>Asset license</td><td><a href="x">{license}</a></td></tr><tr><td>Content</td><td><a href="y">No generative AI was used</a></td></tr></tbody></table>
+<div class="upload"><div class="upload_name"><strong class="name" title="Cats.zip">Cats.zip</strong> <span class="file_size"><span>{size}</span></span></div></div></body>"""
+
+
+def page(words="Have fun &amp; play.", license="CC0", size="72 kB"):
+    text = PAGE.format(words=words, license=license, size=size)
+    with mock.patch("urllib.request.urlopen") as get:
+        get.return_value.__enter__.return_value.read.return_value = text.encode()
+        return watch.read("https://me.itch.io/cats")
+
+
+class Watch(unittest.TestCase):
+    def test_reads_the_page(self):
+        self.assertEqual(page(), {"files": {"Cats.zip": "72 kB"}, "license": "CC0", "ai": "No generative AI was used", "terms": []})
+
+    def test_nothing_new(self):
+        self.assertEqual(watch.differs(page(), page(words="Other words.")), [])
+
+    def test_a_changed_file_license_and_terms(self):
+        found = "\n".join(watch.differs(page(), page("This can't be resold.", "All rights reserved", "90 kB")))
+        self.assertIn("file changed: Cats.zip, 72 kB is now 90 kB", found)
+        self.assertIn('LICENSE changed: "CC0" is now "All rights reserved"', found)
+        self.assertIn("NEW TERMS: \"This can't be resold\"", found)
+
+    def test_a_new_file_and_a_page_that_is_gone(self):
+        old = page(); new = old | {"files": {"Cats 2.zip": "80 kB"}}
+        self.assertEqual(watch.differs(old, new), ["new file: Cats 2.zip (80 kB)", "file taken away: Cats.zip"])
+        self.assertEqual(watch.differs(old, {"gone": "the page is gone (404)"}), ["the page is gone (404)"])
+
+    def test_another_page_is_not_taken_for_a_pack(self):
+        with mock.patch("urllib.request.urlopen") as get, self.assertRaises(ValueError):
+            get.return_value.__enter__.return_value.read.return_value = b"<body>Are you a robot?</body>"
+            watch.read("https://me.itch.io/cats")
+
+
+if __name__ == "__main__": unittest.main()

@@ -241,12 +241,6 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - 31 models were turned into glb files with their pictures inside.
 - Left out: 31 x the same model as an FBX (glb is there, with its pictures inside).
 
-## Free Stylized Sprite VFX
-
-- Frames that were called "screenshot (2).png" and so on have a number as their name.
-- 238 files that were only called 1, 2, 3 are named after their folder.
-- Left out: 4 x an older version of the same thing.
-
 ## Forest Model Pack
 
 - 20 models were turned into glb files with their pictures inside.
@@ -326,7 +320,7 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## Spider - Low Poly - Animated
 
 - Its animation had come apart into one clip for each leg; it is one clip again, with all of its moves one after the other.
-- 1 models were turned into glb files with their pictures inside.
+- The model was turned into a glb file with its pictures inside.
 - Left out: 1 x a game engine can't open it (the drawing program's own file).
 - Left out: 198 x leftover of a program (Unity, Ableton, Paint.NET and so on).
 - Left out: 1 x the same model in another format (glb is there).
@@ -375,7 +369,7 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 ## Assault Rifle Mark1 (CC0)
 
-- 1 models were turned into glb files with their pictures inside.
+- The model was turned into a glb file with its pictures inside.
 - Left out: 1 x advert, banner, preview or screenshot.
 - Left out: 1 x the same model as an FBX (glb is there, with its pictures inside).
 - Left out: 3 x a picture that is inside the models already.
@@ -383,10 +377,3 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## Hand-Painted Seamless Terrain Textures – Watercolor Grass, Stone, Dirt & Water (16 PNGs)
 
 - Left out: 17 x left by a Mac or Windows.
-
-## Lowpoly stylized fantasy enviroment pack
-
-- 328 models were turned into glb files with their pictures inside.
-- Left out: 5 x an older version of the same thing.
-- Left out: 4 x the same model in another format (glb is there).
-- Left out: 10 x a picture that is inside the models already.

@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parent.parent.parent
 WORK, CLEAN = ROOT / "work", ROOT / "clean"
 part, of = map(int, sys.argv[sys.argv.index("--") + 1:][:2])
 models = json.load(open(ROOT / "models.json", encoding="utf-8"))
-SPLIT = r"wizp__|modular-graveyard/|wiring/Pipes\.|wiring/Switch\.|shacks/Concrete Ramps\.|modular-mech/.*Weapons"
+SPLIT = r"modular-graveyard/|wiring/Pipes\.|wiring/Switch\.|shacks/Concrete Ramps\.|modular-mech/.*Weapons"
 OLD = ("samgrady__", "ahmedamirdev__")  # done by extras.py
 
 def pictures(pack):
@@ -25,7 +25,6 @@ def texture_for(pack, src, material, image, pics, path=""):
         n = src.stem.lower()
         return pics.get("dcecup_standard_color.png" if "cup" in n else "dice_red_color.png" if n == "dice_red" else f"{n}.png")
     if pack.startswith("retrovandal"): return pics["spider1_color.jpg"]
-    if pack.startswith("wizp"): return next((p for p in src.parent.glob("*.png") if p.name.lower() == {"arena": "colorpalette2.png", "atlas": "colorpalette.png", "villa": "colorpalette3.png"}.get(material[:5].lower(), "")), None)
     near = sorted(p for p in src.parent.glob("*.png"))
     if len(near) == 1: return near[0]
     same = [p for p in near if p.stem.lower() == src.stem.lower()]
@@ -91,7 +90,7 @@ for m, split in jobs[part::of]:
                 if pack.startswith("kkryy__forest") and texs and (body := next((n for n in mat.node_tree.nodes if n.type == "BSDF_PRINCIPLED"), None)):
                     tex = next((n for n in texs if any(k.to_socket.name == "Base Color" for k in n.outputs["Color"].links)), texs[0])
                     mat.node_tree.links.new(tex.outputs["Alpha"], body.inputs["Alpha"])  # its own holes, without the half see-through the FBX adds
-                if not texs and all(o.data.uv_layers for o in meshes) and pack.startswith(("devilsworkshop", "retrovandal", "wizp", "kkryy__retro")):
+                if not texs and all(o.data.uv_layers for o in meshes) and pack.startswith(("devilsworkshop", "retrovandal", "kkryy__retro")):
                     p = texture_for(pack, src, mat.name, "", pics)
                     if p and put(mat, p): row["textures"] = row.get("textures", 0) + 1
                     else: row.setdefault("lost", []).append(mat.name)
@@ -114,7 +113,7 @@ for m, split in jobs[part::of]:
                     lo, hi = bounds(group)
                     world = top.matrix_world.copy(); top.parent = None
                     top.matrix_world = Matrix.Translation((-(lo[0] + hi[0]) / 2, -(lo[1] + hi[1]) / 2, -lo[2])) @ world
-                    folder = clean.parent if pack.startswith("wizp") or "Weapons" in src.stem or len(Path(m["to"]).parts) > 1 else clean.parent / clean.stem
+                    folder = clean.parent if "Weapons" in src.stem or len(Path(m["to"]).parts) > 1 else clean.parent / clean.stem
                     export(folder / f"{n}.glb", group, False); row["made"] += 1
                 for old in (clean, clean.with_suffix(".fbx")):
                     if old.exists(): old.unlink()

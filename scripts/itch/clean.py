@@ -6,10 +6,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 WORK, CLEAN = ROOT / "work", ROOT / "clean"
-OUT = {  # the page says CC0 or CC-BY, but the text inside the pack says something else
+OUT = {  # the page has CC0 or CC-BY as its license, but the maker's own words, there or inside the pack, say something else
     "ragnapixel__pixel-piano": "the text inside says it may not be shared again",
     "linxuelian__charres-xxwx-murongyi": "the text inside two of its packs says not to share it from other sites",
     "bakudas__generic-dungeon-pack": "made by someone else, and the text inside doesn't allow passing its license on",
+    "kalponic-studio__free-stylized-sprite-vfx": "the text on its page says it may not be sold on, original or modified",
+    "wizp__lowpoly-stylized-fantasy-enviroment-pack": "the text on its page says it can't be resold",
+    "kevins-moms-house__four-seasons-platformer-tileset": "adapted from tiles by RottingPixels, who allows using and changing them but gave them no license to pass on",
     "rapidpunches__megamarinepack": "the text inside says CC BY-SA, a license we don't take",
 }
 WHY = [  # the first rule that fits
@@ -18,7 +21,7 @@ WHY = [  # the first rule that fits
     ("advert, banner, preview or screenshot", r"Looking-for-more\.pdf|/_?Previews?/|Assets/.*preview\.png|city skyline/preview|Icons_display\.png|blacknwhite_example|dunjo_cover|_a84ad7cc|Example_\d\.png|Thank you\.gif|Witchcraft_spr_sheets.*\.gif|mockup|Main Screenshot|Scene Screenshot"
         r"|Cover Art\.jpg|Ships Preview|(^|/)Banner\.png|/Page Assets/|Preview[ _]\d\.png|_preview\.jpg|HowExport|Listing_image|/Render\.png|Thumbnail\.png|/RENDER/|Pet Cats Pack/preview\.png|all-assets-preview|suggestedSettings|AmbientJazz\.jpg|Medieval Assets.*Example|\.url$|Thank You for Purchasing|game-demos/|/eg/|Medieval Assets\.png|arms_uv\.png"),
     ("logos of other companies, or a sheet with a logo on it that is there without", r"Social Buttons|socials_\d|Banjo_tiles\.png"),
-    ("an older version of the same thing", r"/Old Versions/|n0ssyndrome[^/]*/.*/Old/|Dizzy\.zip|Heal\.zip|Green Portal\.zip|Portals v2\.zip|FantasyStylizedPack/[^/]+\.rar"),
+    ("an older version of the same thing", r"/Old Versions/|n0ssyndrome[^/]*/.*/Old/"),
     ("everything in one scene; its pieces are there one by one", r"All bushes/All[^/]*\.(glb|fbx)|all_objects\.glb|demoscene\.fbx|Medieval_Voxel_Assets_Example|gems2\.blend|low-poly-people\.blend|lo-fi_assets_2_full_tray/|all_in_one|scene_pack|Blend/Asset\.blend|mesh_full\.fbx"),
     ("a game engine can't open it (the drawing program's own file)", r"\.(psd|ase|aseprite|pdn|c4d|exr)$"),
     ("an animated picture of what is there as a sheet or frames", r"\.gif$"),

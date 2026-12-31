@@ -1,6 +1,6 @@
 # Credits
 
-90 packs by 71 makers. Each of them put their work out for everyone to use. Thank you.
+87 packs by 68 makers. Each of them put their work out for everyone to use. Thank you.
 
 - **CC0**: no credit needed.
 - **CC-BY 4.0**: name the maker in your game. The line to copy is in the pack's LICENSE.txt.
@@ -30,7 +30,6 @@ Your work, and you want it out, or your name written another way? Write to alan@
 | [EVil Wizard 2](https://luizmelo.itch.io/evil-wizard-2) | [LuizMelo](https://luizmelo.itch.io) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [open](packs/luizmelo__evil-wizard-2) |
 | [Fantasy Sound Effects](https://ivyism.itch.io/fantasy-pack) | [ivyism](https://ivyism.itch.io) | [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [open](packs/ivyism__fantasy-pack) |
 | [Forest Model Pack](https://kkryy.itch.io/forestmodelpack) | [Kkryy](https://kkryy.itch.io) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [open](packs/kkryy__forestmodelpack) |
-| [fourSeasonsPlatformer_ [tileset]](https://kevins-moms-house.itch.io/four-seasons-platformer-tileset) | [Kevin's Mom's House](https://kevins-moms-house.itch.io) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [open](packs/kevins-moms-house__four-seasons-platformer-tileset) |
 | [FREE - "Pixel Patterns" - 16x16 + 32x32 Pixel-Art Patterns](https://gimicko.itch.io/pixel-patterns) | [GiMiCkO](https://gimicko.itch.io) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [open](packs/gimicko__pixel-patterns) |
 | [Free 16x16 Assorted RPG Icons](https://merchant-shade.itch.io/16x16-mixed-rpg-icons) | [Kurt Gabriel Sotelo](https://merchant-shade.itch.io) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [open](packs/merchant-shade__16x16-mixed-rpg-icons) |
 | [Free 16x16 Puny Character Sprites](https://merchant-shade.itch.io/16x16-puny-characters) | [Kurt Gabriel Sotelo](https://merchant-shade.itch.io) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [open](packs/merchant-shade__16x16-puny-characters) |
@@ -42,7 +41,6 @@ Your work, and you want it out, or your name written another way? Write to alan@
 | [Free Pixel Food!](https://henrysoftware.itch.io/pixel-food) | [Henry Software](https://henrysoftware.itch.io) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [open](packs/henrysoftware__pixel-food) |
 | [Free Pixel foods](https://ghostpixxells.itch.io/pixelfood) | [ghostpixxells](https://ghostpixxells.itch.io) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [open](packs/ghostpixxells__pixelfood) |
 | [Free Robot Warfare Pack](https://mattwalkden.itch.io/free-robot-warfare-pack) | [MattWalkden](https://mattwalkden.itch.io) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [open](packs/mattwalkden__free-robot-warfare-pack) |
-| [Free Stylized Sprite VFX](https://kalponic-studio.itch.io/free-stylized-sprite-vfx) | [Kalponic Studio](https://kalponic-studio.itch.io) | [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [open](packs/kalponic-studio__free-stylized-sprite-vfx) |
 | [Free VN Fem Voice Pack](https://eliseastoria.itch.io/vn-fem-voice-pack) | [Elise Astoria](https://eliseastoria.itch.io) | [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [open](packs/eliseastoria__vn-fem-voice-pack) |
 | [Fresh Water Tiles and Music](https://rapidpunches.itch.io/freshwater) | [RAPIDPUNCHES](https://rapidpunches.itch.io) | [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [open](packs/rapidpunches__freshwater) |
 | [Generic RUN n' GUN pack](https://bakudas.itch.io/generic-run-n-gun) | [Vaca Roxa](https://bakudas.itch.io) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [open](packs/bakudas__generic-run-n-gun) |
@@ -59,7 +57,6 @@ Your work, and you want it out, or your name written another way? Write to alan@
 | [Low Poly People](https://davidjalbert.itch.io/low-poly-people) | [David Jalbert](https://davidjalbert.itch.io) | [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [open](packs/davidjalbert__low-poly-people) |
 | [Low Poly RPG Bundle (Gold, Gems etc.) Part 1](https://gualtierisgg.itch.io/low-poly-mini-rpg-bundle-gold-gems-etc) | [GualtierisGG](https://gualtierisgg.itch.io) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [open](packs/gualtierisgg__low-poly-mini-rpg-bundle-gold-gems-etc) |
 | [LowPoly Environment Pack](https://k0rveen.itch.io/lowpoly-environment-pack) | [k0rveen](https://k0rveen.itch.io) | [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [open](packs/k0rveen__lowpoly-environment-pack) |
-| [Lowpoly stylized fantasy enviroment pack](https://wizp.itch.io/lowpoly-stylized-fantasy-enviroment-pack) | [WizP](https://wizp.itch.io) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [open](packs/wizp__lowpoly-stylized-fantasy-enviroment-pack) |
 | [Mech low poly model in pixel art](https://samgrady.itch.io/mech-low-poly-model-in-pixel-art) | [SamGrady](https://samgrady.itch.io) | [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [open](packs/samgrady__mech-low-poly-model-in-pixel-art) |
 | [Medieval Item Pack](https://joszs.itch.io/medieval-item-pack) | [Joszs](https://joszs.itch.io) | [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [open](packs/joszs__medieval-item-pack) |
 | [Medieval Voxel Assets](https://felixstrefter.itch.io/medieval-voxel-assets) | [Felix Strefter](https://felixstrefter.itch.io) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [open](packs/felixstrefter__medieval-voxel-assets) |

@@ -48,6 +48,7 @@ def build(folder):
     line = f"{d['title']} by {d['maker']}, {d['page']}, {lic} ({URL[lic]})"
     text = [d["title"], f"by {d['maker']}", d["page"], "", f"License: {FULL[lic]}", URL[lic], "",
             f"Credit line for your game: {line}" if lic != "CC0" else f"No credit needed. If you want to thank the maker: {line}", ""]
+    if d.get("asks"): text += [f"The maker asks (a wish, not a rule of the license): {d['asks']}", ""]
     if d.get("changes"): text += ["Changed for this copy:", *("- " + c for c in d["changes"]), ""]
     text += ["This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.", "Your work, and you want it out? Write to alan@rare-works.com."]
     (folder / "LICENSE.txt").write_text("\n".join(text) + "\n", "utf-8", newline="\n")

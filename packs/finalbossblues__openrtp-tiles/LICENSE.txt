@@ -7,6 +7,8 @@ https://creativecommons.org/publicdomain/zero/1.0/
 
 No credit needed. If you want to thank the maker: Open RPG Fantasy Tilesets by finalbossblues, https://finalbossblues.itch.io/openrtp-tiles, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
 
+The maker asks (a wish, not a rule of the license): Want to share these files? A link to the maker's page would be appreciated.
+
 Changed for this copy:
 - The pink background is see-through now.
 

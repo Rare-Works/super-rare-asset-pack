@@ -1,8 +1,8 @@
 # super-rare-asset-pack
 
-Free game art, cleaned up and ready to drop into a game: 90 packs by 71 makers, with 1,244 models, over 3,600 pictures and over 700 sounds. Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
+Free game art, cleaned up and ready to drop into a game: 87 packs by 68 makers, with 916 models, over 3,300 pictures and over 700 sounds. Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
 
-![One piece each from 64 of the packs: characters, monsters, houses, trees, cars, food, icons, tiles and textures.](docs/cover.jpg)
+![One piece each from 60 of the packs: characters, monsters, houses, trees, cars, food, icons, tiles and textures.](docs/cover.jpg)
 
 The art was made by the people in [CREDITS.md](CREDITS.md), not by us. They gave it away on their own pages. We checked each license, took out what a game can't use, repaired what was broken, and wrote down [what we changed](CHANGES.md).
 
@@ -27,16 +27,16 @@ Each pack has its own license. It is in the pack's `LICENSE.txt`, with the credi
 - **Every maker is named and linked**, also when the license doesn't ask for it.
 - **Every change is written down**, pack by pack, in [CHANGES.md](CHANGES.md).
 - **Nothing is hidden.** The scripts that cleaned the packs are in [scripts](scripts), and the check every pack has to pass is [one file](scripts/check.py).
-- **AI is said out loud.** Each `pack.json` says whether AI was used, in the maker's own words. The makers of the first 90 packs all state that no generative AI was used. We go by what they say; we can't look over their shoulder.
+- **AI is said out loud.** Each `pack.json` says whether AI was used, in the maker's own words. The makers of the first 87 packs all state that no generative AI was used. We go by what they say; we can't look over their shoulder.
 - **Out means out.** Your work, and you don't want it here? Write to alan@rare-works.com or [open an issue](https://github.com/Rare-Works/super-rare-asset-pack/issues/new?template=remove.yml), and we take it out. You don't have to say why.
 
 ## What it isn't
 - Not one style. These are packs by many people, and they don't all match. Packs by the same maker do best together.
-- Not the newest version for ever. A maker may have added to a pack since. Each pack links to its own page: look there, and tip the makers whose work you use.
-- Not proof against mistakes. We read the page of every pack and the texts inside it, and left packs out where the two didn't agree. Found one we got wrong? [Tell us](https://github.com/Rare-Works/super-rare-asset-pack/issues/new?template=broken.yml).
+- Not always the newest version. A maker may add to a pack after we took it. We look at every pack's own page once a week ([this is the check](scripts/watch.py)), but a person goes through what changed, so a new version can take a while. Each pack links to its page: look there, and tip the makers whose work you use.
+- Not proof against mistakes. We read the page of every pack and the texts inside it, and leave a pack out when the maker's words don't agree with its license. On the first day we had to take out three that way. Found one we got wrong? [Tell us](https://github.com/Rare-Works/super-rare-asset-pack/issues/new?template=broken.yml).
 
 ## Add your own art
-Yes, please. You keep your rights, your name goes on it, and it is found by everyone who uses the tool.
+Rather keep it in your own GitHub repo? Then it can be [a source of its own](https://github.com/Rare-Works/game-assets/blob/main/docs/artists.md) in game-assets. Want it in here? Yes, please. You keep your rights, your name goes on it, and it is found by everyone who uses the tool.
 
 - **The easy way:** [send us the link](https://github.com/Rare-Works/super-rare-asset-pack/issues/new?template=pack.yml). No code, no Git.
 - **The quick way:** a pull request with your pack in a folder of its own. [CONTRIBUTING.md](CONTRIBUTING.md) has the rules and a check you can run yourself.

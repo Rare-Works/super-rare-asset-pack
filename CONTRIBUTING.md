@@ -2,7 +2,7 @@
 
 Thanks for helping. There are three ways: [send a link to your art](https://github.com/Rare-Works/super-rare-asset-pack/issues/new?template=pack.yml), open a pull request with a pack, or [report a file that is broken](https://github.com/Rare-Works/super-rare-asset-pack/issues/new?template=broken.yml).
 
-These rules aren't there to be strict. Most of them come from what we ran into while cleaning the first 90 packs: models that were invisible in a game, empty files, a spare hamburger bun hidden in ten files, and hundreds of files that no game can load.
+These rules aren't there to be strict. Most of them come from what we ran into while cleaning the first packs: models that were invisible in a game, empty files, a spare hamburger bun hidden in ten files, and hundreds of files that no game can load.
 
 ## 1. It has to be yours to give
 - **You made it**, or everyone who did agrees. Don't send someone else's pack, also not when it is CC0: ask them to send it, or send us the link and we'll look at their page.
@@ -46,6 +46,7 @@ The folder is called `yourname__name-of-the-pack`: small letters, digits and das
 | `kind` | `3D models`, `Characters and items`, `Tilesets and backgrounds`, `Icons and interface`, `Textures and skies`, `Effects`, `Music`, `Sounds and voices` or `Fonts` |
 | `about` | One or two sentences, 15 to 300 characters: **what is in it, how many, which style.** "24 low poly trees, rocks and logs" is found. "My best pack yet!!" isn't |
 | `tags` | Up to 20 words people would type, in small letters: the style, the view (`top-down`, `side-scroller`), the size (`16x16`), the things in it |
+| `asks` | Not needed. A wish your license doesn't demand: `Please don't use these voices to train AI.` It goes into the pack's LICENSE.txt |
 | `ai` | `No generative AI`, or what AI was used for: `Textures made with AI`, `Sounds made with AI` |
 
 ## 4. Names decide whether it is found
@@ -119,6 +120,6 @@ We may fix small things: a wrong name, a missing picture, a leftover file. We wr
 2. Look at the art: every model, a good part of the pictures, some of the sounds. Read the texts in `from the maker`.
 3. After the merge: `uv run --with game-assets python -X utf8 scripts/build.py`. It writes the `LICENSE.txt` files, the catalog, the credits and the zips. Commit, and put the zips in a new release.
 
-[scripts/itch](scripts/itch) holds what cleaned the first 90 packs from itch.io. You don't need it for a new pack.
+[scripts/itch](scripts/itch) holds what cleaned the first 87 packs from itch.io. You don't need it for a new pack.
 
 Be kind to each other: [the code of conduct](CODE_OF_CONDUCT.md) is short.

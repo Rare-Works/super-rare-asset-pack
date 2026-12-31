@@ -28,9 +28,12 @@ FIXED = {  # by hand, on top of what the scripts say
     "finalbossblues__openrtp-tiles": ["The pink background is see-through now."],
     "k0rveen__lowpoly-environment-pack": ["Its materials said wholly see-through, so nothing showed in a game; they are solid now."],
     "runemarkstudio__poly-desert": ["Its material said wholly see-through, so nothing showed in a game; it is solid now."],
-    "kalponic-studio__free-stylized-sprite-vfx": ["Frames that were called \"screenshot (2).png\" and so on have a number as their name."],
 }
 
+ASKS = {  # a wish of the maker that the license doesn't demand
+    "eliseastoria__vn-fem-voice-pack": "Please don't use these voices to train AI.",
+    "finalbossblues__openrtp-tiles": "Want to share these files? A link to the maker's page would be appreciated.",
+}
 TAGS = {"farbeyond-studio__heart-of-sin": ["music", "loop", "epic", "dark", "fantasy"]}  # its page has none
 
 KIND = {  # where the page's own category says something else
@@ -51,7 +54,6 @@ ABOUT = {  # for a page whose own line says nothing, or next to it
     "paperhatlizard__cryos-mini-gui": "A small pixel art interface: windows, buttons, bars, icons, and buttons of game controllers.",
     "timbeek__casual-soundfx-pack": "Short sounds for casual games: buttons, wins, coins and pops.",
     "verzatiledev__assault-rifle": "One low poly assault rifle with its textures inside.",
-    "wizp__lowpoly-stylized-fantasy-enviroment-pack": "328 stylized low poly models: an Asian village, a cemetery, a farm, rocks, trees and plants.",
 }
 
 def pack(job):
@@ -78,7 +80,7 @@ def pack(job):
         changes.append(f"{len(numbers)} files that were only called 1, 2, 3 are named after their folder.")
     for d in sorted((d for d in to.rglob("*") if d.is_dir()), reverse=True):
         if not any(d.iterdir()): d.rmdir()
-    if models: changes.append(f"{models} models were turned into glb files with their pictures inside.")
+    if models: changes.append(f"{models} models were turned into glb files with their pictures inside." if models > 1 else "The model was turned into a glb file with its pictures inside.")
     changes += [f"Left out: {n} x {why}." for why, n in left.items()]
     notes, seen = to / "from the maker", {}
     for p in papers:
@@ -87,7 +89,7 @@ def pack(job):
         while base in seen: base = "other " + base
         seen[base] = data; notes.mkdir(exist_ok=True); (notes / base).write_bytes(data)
     d = {"title": row["title"].strip(), "maker": ASKED.get(name, row["maker"].strip()), "page": row["url"], "license": "CC0" if row["cc"] == "CC0" else "CC-BY 4.0", "kind": KIND.get(name, row["kind"]), "about": ABOUT.get(name, row["text"].strip()),
-         "tags": [t.lower() for t in row["tags"] if t != "no-ai"] or TAGS[name], "ai": row["ai"], "changes": changes}
+         "tags": [t.lower() for t in row["tags"] if t != "no-ai"] or TAGS[name], "ai": row["ai"], "changes": changes} | ({"asks": ASKS[name]} if name in ASKS else {})
     (to / "pack.json").write_text(json.dumps(d, indent=2, ensure_ascii=False) + "\n", "utf-8", newline="\n")
 
 if __name__ == "__main__":
