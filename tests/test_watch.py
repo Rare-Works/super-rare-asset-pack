@@ -36,6 +36,15 @@ class Watch(unittest.TestCase):
         self.assertEqual(watch.differs(old, new), ["new file: Cats 2.zip (80 kB)", "file taken away: Cats.zip"])
         self.assertEqual(watch.differs(old, {"gone": "the page is gone (404)"}), ["the page is gone (404)"])
 
+    def test_textures(self):
+        ours = watch.json.loads((watch.ROOT / "textures" / "textures.json").read_text("utf-8")); names = [*ours["textures"], *ours["left_out"]]
+        def says(names, words):
+            with mock.patch("urllib.request.urlopen") as get:
+                get.return_value.__enter__.return_value.read.return_value = "".join([f'<a href="/textures/{n}">x</a>' for n in names] + [f"<p>{words}</p>"]).encode()
+                return watch.textures()
+        self.assertEqual(says(names, ours["said"]), [])
+        self.assertEqual(says([*names[1:], "lava-01"], "All rights reserved"), ["new texture: lava-01", f"texture taken away: {names[0]}", "LICENSE changed: the page no longer says what it said"])
+
     def test_another_page_is_not_taken_for_a_pack(self):
         with mock.patch("urllib.request.urlopen") as get, self.assertRaises(ValueError):
             get.return_value.__enter__.return_value.read.return_value = b"<body>Are you a robot?</body>"

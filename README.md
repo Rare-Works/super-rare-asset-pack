@@ -1,6 +1,6 @@
 # super-rare-asset-pack
 
-Free game art, cleaned up and ready to drop into a game: 87 packs by 68 makers, with 916 models, over 3,300 pictures and over 700 sounds. Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
+Free game art, cleaned up and ready to drop into a game: 87 packs by 68 makers, with 916 models, over 3,300 pictures and over 700 sounds, plus 572 photo textures by [cgbookcase](https://www.cgbookcase.com/textures). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
 
 ![One piece each from 60 of the packs: characters, monsters, houses, trees, cars, food, icons, tiles and textures.](docs/cover.jpg)
 
@@ -9,11 +9,22 @@ The art was made by the people in [CREDITS.md](CREDITS.md), not by us. They gave
 ## Get the art
 **One pack:** find it in [CREDITS.md](CREDITS.md), and take its zip from [the release](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.0.0). The zip has the name of the pack's folder.
 
+**A texture:** look through the [small pictures](textures/looks), then take the zip with the same name in [2K](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/cgbookcase-2k) or [1K](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/cgbookcase-1k). More about them [below](#the-textures).
+
 **One file:** open the pack's folder in [packs](packs) and download it.
 
 **Let your AI agent do it:** this repo is made to be read by [game-assets](https://github.com/Rare-Works/game-assets), our free tool that lets Claude, Codex, Cursor and others search game art, show it to you and put it in your game with the credits written down.
 
-**In your own program:** [catalog.json](catalog.json) lists every pack and file, with triangles, size and animations of models, pixels of pictures, and seconds of sounds.
+**In your own program:** [catalog.json](catalog.json) lists every pack and file, with triangles, size and animations of models, pixels of pictures, and seconds of sounds. [textures.json](textures/textures.json) does the same for the textures.
+
+## The textures
+572 materials from photos: walls, floors, wood, stone, metal, cloth, bark, roads, leaves and stains. All of them are by Dorian Zgraggen of [cgbookcase.com](https://www.cgbookcase.com/textures), who gave them away under CC0. Like them? [Support cgbookcase on Patreon](https://www.patreon.com/cgbookcase).
+
+Each zip holds plain `.png` files that say what they are: `brick-wall-01_color.png`, `_normal`, `_roughness`, `_ao`, `_height`, and `_metallic` or `_opacity` where there is one. Leaves have a back side too (`_back_color` and so on), and some patterns come in more colors (`_color_b`, `_color_c`).
+
+**Watch out for:** the normal maps are the OpenGL kind (green points up), as Godot, Unity, Blender and three.js want them. In Unreal, turn on *Flip Green Channel*. We turned most of them ourselves, by measuring each one against its height map; thirteen are so flat that it can't be measured, and we treated those like the rest.
+
+cgbookcase.com has bigger ones, up to 8K for some. Two of its textures aren't here: `green-leaf-01` came with only one of its maps, and `maple-leaf-01` was never finished. Eight more can't be downloaded there at the moment; we look for them every week.
 
 ## What you may do with it
 | License | Use it, change it, sell your game | Credit |

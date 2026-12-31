@@ -39,6 +39,17 @@ def differs(old, new):
     return out + [f"NEW TERMS: \"{line}\"" for line in new["terms"] if line not in old["terms"]]
 
 
+def textures():
+    """The same for the textures: the list on their page, and its line about the license."""
+    ours = json.loads((ROOT / "textures" / "textures.json").read_text("utf-8")); had = {**ours["textures"], **ours["left_out"]}
+    with urllib.request.urlopen(urllib.request.Request(ours["page"], headers={"User-Agent": NAME}), timeout=60) as r:
+        page = r.read().decode("utf-8", "replace")
+    there = set(re.findall(r'href="/textures/([\w-]+)"', page))
+    if not there: raise ValueError("this is not the list of textures")
+    out = [f"new texture: {s}" for s in sorted(there - set(had))] + [f"texture taken away: {s}" for s in sorted(set(had) - there)]
+    return out + ([] if "".join(ours["said"].split()) in "".join(plain(page).split()) else ["LICENSE changed: the page no longer says what it said"])
+
+
 def main():
     file = ROOT / "watch.json"; keep = "--seen" in sys.argv; asked = [a for a in sys.argv[1:] if not a.startswith("--")]
     known = json.loads(file.read_text("utf-8")) if file.exists() else {}
@@ -58,6 +69,10 @@ def main():
         elif name not in known and not keep:
             print(f"NOT SEEN BEFORE {name}: run --seen {name}")
         if keep: known[name] = now
+    if not asked:
+        try:
+            if changes := textures(): news += 1; print("the textures", *(f"  {c}" for c in changes), sep="\n")
+        except (OSError, ValueError) as e: failed += 1; print(f"COULD NOT READ the textures: {e}")
     if keep: file.write_text(json.dumps(known, indent=1, ensure_ascii=False, sort_keys=True) + "\n", "utf-8", newline="\n")
     print(f"{len(asked or packs)} packs, {news} changed, {failed} could not be read.")
     sys.exit(1 if failed else 0)

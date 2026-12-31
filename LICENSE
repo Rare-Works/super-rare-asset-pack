@@ -10,6 +10,10 @@ THE ART, in packs/
     What we changed is written in each pack's LICENSE.txt and in CHANGES.md.
     We claim no rights over those changes.
 
+THE TEXTURES, in textures/ and in the releases that start with cgbookcase
+    All by Dorian Zgraggen of cgbookcase.com, CC0 1.0.    LICENSES/CC0-1.0.txt
+    What we changed is written in textures/textures.json and in CHANGES.md.
+
 EVERYTHING ELSE: the scripts, the catalog and the texts written by RareWorks
     MIT License.                                          LICENSES/MIT.txt
 
