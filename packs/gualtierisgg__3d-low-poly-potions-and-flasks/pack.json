@@ -1,0 +1,28 @@
+{
+  "title": "3D Low Poly Potions and Flasks (3 Color variations)",
+  "maker": "GualtierisGG",
+  "page": "https://gualtierisgg.itch.io/3d-low-poly-potions-and-flasks",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "Red, Green and Blue Low Poly Flasks ready to be used in all kinds of projects!",
+  "tags": [
+    "3d",
+    "3d-assets",
+    "blender",
+    "flasks",
+    "low-poly",
+    "lowpoly-flaks",
+    "lowpoly-postions",
+    "potions",
+    "unity",
+    "unreal-engine"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "93 models were turned into glb files with their pictures inside.",
+    "Left out: 2 x advert, banner, preview or screenshot.",
+    "Left out: 279 x the same model in another format (glb is there).",
+    "Left out: 93 x the same model as an FBX (glb is there, with its pictures inside).",
+    "Left out: 1 x a picture that is inside the models already."
+  ]
+}

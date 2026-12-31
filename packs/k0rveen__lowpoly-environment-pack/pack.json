@@ -1,0 +1,26 @@
+{
+  "title": "LowPoly Environment Pack",
+  "maker": "k0rveen",
+  "page": "https://k0rveen.itch.io/lowpoly-environment-pack",
+  "license": "CC-BY 4.0",
+  "kind": "3D models",
+  "about": "Included are 31 lowpoly meshes. PC & mobile friendly.",
+  "tags": [
+    "3d",
+    "asset",
+    "bush",
+    "environment",
+    "grass",
+    "low-poly",
+    "pack",
+    "rock",
+    "tree",
+    "unitypackage"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Its materials said wholly see-through, so nothing showed in a game; they are solid now.",
+    "31 models were turned into glb files with their pictures inside.",
+    "Left out: 31 x the same model as an FBX (glb is there, with its pictures inside)."
+  ]
+}

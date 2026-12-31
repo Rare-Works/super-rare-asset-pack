@@ -1,0 +1,15 @@
+3D Retro Plumbing, Wiring & Machinery
+by chilly_durango
+https://chilly-durango.itch.io/3d-retro-plumbing-wiring
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: 3D Retro Plumbing, Wiring & Machinery by chilly_durango, https://chilly-durango.itch.io/3d-retro-plumbing-wiring, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- 14 models were turned into glb files with their pictures inside.
+- Left out: 8 x a picture that is inside the models already.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

@@ -1,0 +1,25 @@
+{
+  "title": "Dungeon Asset Pack",
+  "maker": "styloo",
+  "page": "https://styloo.itch.io/dungeon-asset-pack",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "some dungeon items asset pack",
+  "tags": [
+    "3d",
+    "3d-platformer",
+    "dungeon",
+    "dungeon-crawler",
+    "godot",
+    "low-poly",
+    "traps",
+    "unity",
+    "unreal-engine"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "73 models were turned into glb files with their pictures inside.",
+    "Left out: 1 x everything in one scene; its pieces are there one by one.",
+    "Left out: 73 x the same model as an FBX (glb is there, with its pictures inside)."
+  ]
+}

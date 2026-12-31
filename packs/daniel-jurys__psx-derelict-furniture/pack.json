@@ -1,0 +1,26 @@
+{
+  "title": "PSX Derelict Furniture",
+  "maker": "Daniel Jurys",
+  "page": "https://daniel-jurys.itch.io/psx-derelict-furniture",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "Old/Decrepit Furnishings",
+  "tags": [
+    "3d",
+    "asset-pack",
+    "dark",
+    "furniture",
+    "horror",
+    "low-poly",
+    "psx",
+    "retro",
+    "textures"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Left out: 6 x leftover of a program (Unity, Ableton, Paint.NET and so on).",
+    "Left out: 6 x the same model in another format (glb is there).",
+    "Left out: 6 x the same model as an FBX (glb is there, with its pictures inside).",
+    "Left out: 6 x a picture that is inside the models already."
+  ]
+}

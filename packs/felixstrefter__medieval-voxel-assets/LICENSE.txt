@@ -1,0 +1,16 @@
+Medieval Voxel Assets
+by Felix Strefter
+https://felixstrefter.itch.io/medieval-voxel-assets
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Medieval Voxel Assets by Felix Strefter, https://felixstrefter.itch.io/medieval-voxel-assets, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Left out: 4 x advert, banner, preview or screenshot.
+- Left out: 104 x the same model in another format (glb is there).
+- Left out: 52 x a picture that is inside the models already.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

@@ -1,0 +1,18 @@
+{
+  "title": "Free 16x16 Puny World Tileset",
+  "maker": "Kurt Gabriel Sotelo",
+  "page": "https://merchant-shade.itch.io/16x16-puny-world",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "16x16 base overworld tileset",
+  "tags": [
+    "16x16",
+    "pixel-art",
+    "tilemap",
+    "tileset"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Left out: 6 x leftover of a program (Unity, Ableton, Paint.NET and so on)."
+  ]
+}

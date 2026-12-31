@@ -1,0 +1,19 @@
+{
+  "title": "Modular Mech",
+  "maker": "Ryan",
+  "page": "https://rcorre.itch.io/modular-mech",
+  "license": "CC-BY 4.0",
+  "kind": "3D models",
+  "about": "Rigged, animated low-poly mech with multiple attachments",
+  "tags": [
+    "3d",
+    "low-poly",
+    "mechs"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "7 models were turned into glb files with their pictures inside.",
+    "Left out: 1 x the same model as an FBX (glb is there, with its pictures inside).",
+    "Left out: 1 x a picture that is inside the models already."
+  ]
+}

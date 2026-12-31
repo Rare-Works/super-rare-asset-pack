@@ -1,0 +1,24 @@
+{
+  "title": "Pet Cats Pack",
+  "maker": "LuizMelo",
+  "page": "https://luizmelo.itch.io/pet-cat-pack",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "Six cats seen from the side that walk, run, sit, sleep, lick, stretch and meow.",
+  "tags": [
+    "2d",
+    "animals",
+    "animation",
+    "cats",
+    "cute",
+    "kitten",
+    "pixel-art",
+    "side-scroller",
+    "sprites",
+    "virtual-pet"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Left out: 1 x advert, banner, preview or screenshot."
+  ]
+}

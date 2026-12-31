@@ -1,0 +1,16 @@
+{
+  "title": "Open RPG Fantasy Tilesets",
+  "maker": "finalbossblues",
+  "page": "https://finalbossblues.itch.io/openrtp-tiles",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "A collection of pixel tiles inspired by classic RPG Maker.",
+  "tags": [
+    "pixel-art",
+    "rpgmaker"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "The pink background is see-through now."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Ground materials (Free asset)",
+  "maker": "Canvas Coven",
+  "page": "https://canvas-coven.itch.io/ground-materials-free-asset",
+  "license": "CC-BY 4.0",
+  "kind": "3D models",
+  "about": "Textures in PS1 style",
+  "tags": [
+    "2d",
+    "3d",
+    "64x64",
+    "asset-pack",
+    "horror",
+    "pixel-art",
+    "psp",
+    "psx",
+    "textures"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Left out: 1 x a game engine can't open it (the drawing program's own file)."
+  ]
+}

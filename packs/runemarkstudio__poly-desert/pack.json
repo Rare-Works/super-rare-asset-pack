@@ -1,0 +1,25 @@
+{
+  "title": "Poly Desert [FREE]",
+  "maker": "runemarkstudio",
+  "page": "https://runemarkstudio.itch.io/poly-desert",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "Low-poly desert environment and props",
+  "tags": [
+    "3d",
+    "atmospheric",
+    "blender",
+    "cartoon",
+    "low-poly",
+    "nature"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Its material said wholly see-through, so nothing showed in a game; it is solid now.",
+    "12 models were turned into glb files with their pictures inside.",
+    "Left out: 1 x leftover of a program (Unity, Ableton, Paint.NET and so on).",
+    "Left out: 24 x the same model in another format (glb is there).",
+    "Left out: 12 x the same model as an FBX (glb is there, with its pictures inside).",
+    "Left out: 1 x a picture that is inside the models already."
+  ]
+}

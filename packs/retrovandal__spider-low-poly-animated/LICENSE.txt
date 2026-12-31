@@ -1,0 +1,19 @@
+Spider - Low Poly - Animated
+by RetroVandal (formerly Psionic Games)
+https://retrovandal.itch.io/spider-low-poly-animated
+
+License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Credit line for your game: Spider - Low Poly - Animated by RetroVandal (formerly Psionic Games), https://retrovandal.itch.io/spider-low-poly-animated, CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+Changed for this copy:
+- 1 models were turned into glb files with their pictures inside.
+- Left out: 1 x a game engine can't open it (the drawing program's own file).
+- Left out: 198 x leftover of a program (Unity, Ableton, Paint.NET and so on).
+- Left out: 1 x the same model in another format (glb is there).
+- Left out: 1 x the same model as an FBX (glb is there, with its pictures inside).
+- Left out: 2 x a picture that is inside the models already.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

@@ -1,0 +1,21 @@
+{
+  "title": "PSX Style Low Poly Submarine",
+  "maker": "BlenderVoyage",
+  "page": "https://blendervoyage.itch.io/psxstylelowpolysubmarine",
+  "license": "CC-BY 4.0",
+  "kind": "3D models",
+  "about": "A submarine in PS1 style, inside and outside.",
+  "tags": [
+    "3d",
+    "asset-pack",
+    "blender",
+    "low-poly",
+    "psx",
+    "retro"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Left out: 1 x the same model as an FBX (glb is there, with its pictures inside).",
+    "Left out: 5 x a picture that is inside the models already."
+  ]
+}

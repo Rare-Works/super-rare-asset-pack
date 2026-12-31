@@ -1,0 +1,28 @@
+name: Take my work out
+description: Your work is here and you want it out, or your name written another way
+title: "Take out: "
+body:
+  - type: markdown
+    attributes:
+      value: "You don't have to say why. Don't want to write in public? Mail alan@rare-works.com."
+  - type: input
+    id: pack
+    attributes:
+      label: Which pack?
+      description: Its name, or a link to it.
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Your page
+      description: So we can see that it is yours. We may ask you to put a word on it.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What should happen?
+      placeholder: Take it out, or credit me as ...
+    validations:
+      required: true

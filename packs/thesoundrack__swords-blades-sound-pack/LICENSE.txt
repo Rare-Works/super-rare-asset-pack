@@ -1,0 +1,14 @@
+Swords & Blades Sound Pack
+by Leonardo Calvo
+https://thesoundrack.itch.io/swords-blades-sound-pack
+
+License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Credit line for your game: Swords & Blades Sound Pack by Leonardo Calvo, https://thesoundrack.itch.io/swords-blades-sound-pack, CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+Changed for this copy:
+- Left out: 1 x a manual, not art.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

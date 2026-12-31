@@ -1,0 +1,24 @@
+{
+  "title": "Medieval Voxel Assets",
+  "maker": "Felix Strefter",
+  "page": "https://felixstrefter.itch.io/medieval-voxel-assets",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "Medieval voxel models: houses, walls, flags, banners, market and farm things.",
+  "tags": [
+    "3d",
+    "asset-pack",
+    "godot",
+    "low-poly",
+    "medieval",
+    "unity",
+    "unreal-engine",
+    "voxel"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Left out: 4 x advert, banner, preview or screenshot.",
+    "Left out: 104 x the same model in another format (glb is there).",
+    "Left out: 52 x a picture that is inside the models already."
+  ]
+}

@@ -1,0 +1,9 @@
+# the makers' own files and the steps between them and packs/
+/original/
+/work/
+/clean/
+/dist/
+/left-out.json
+/papers.json
+/models*.json
+__pycache__/

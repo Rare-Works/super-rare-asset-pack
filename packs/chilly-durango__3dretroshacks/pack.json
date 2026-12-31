@@ -1,0 +1,23 @@
+{
+  "title": "3D Retro Shacks Shanties Sheds & Gantries",
+  "maker": "chilly_durango",
+  "page": "https://chilly-durango.itch.io/3dretroshacks",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "PSX/N64-style industrial environment",
+  "tags": [
+    "3d",
+    "blender",
+    "cc0",
+    "low-poly",
+    "psx",
+    "retro",
+    "unity"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "16 models were turned into glb files with their pictures inside.",
+    "Left out: 2 x advert, banner, preview or screenshot.",
+    "Left out: 9 x a picture that is inside the models already."
+  ]
+}

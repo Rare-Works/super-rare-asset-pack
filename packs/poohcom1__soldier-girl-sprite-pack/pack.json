@@ -1,0 +1,21 @@
+{
+  "title": "Pixel-Art Soldier Girl Sprite pack",
+  "maker": "poohcom1",
+  "page": "https://poohcom1.itch.io/soldier-girl-sprite-pack",
+  "license": "CC-BY 4.0",
+  "kind": "Characters and items",
+  "about": "Sprite pack of a Metal Slug inspired character.",
+  "tags": [
+    "2d",
+    "aseprite",
+    "metal-slug",
+    "pixel-art",
+    "retro",
+    "sprites"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Left out: 21 x a game engine can't open it (the drawing program's own file).",
+    "Left out: 5 x an animated picture of what is there as a sheet or frames."
+  ]
+}

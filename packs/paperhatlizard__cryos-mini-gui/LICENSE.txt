@@ -1,0 +1,14 @@
+Cryo's Mini GUI
+by PaperHatLizard
+https://paperhatlizard.itch.io/cryos-mini-gui
+
+License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Credit line for your game: Cryo's Mini GUI by PaperHatLizard, https://paperhatlizard.itch.io/cryos-mini-gui, CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+Changed for this copy:
+- Left out: 4 x logos of other companies, or a sheet with a logo on it that is there without.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

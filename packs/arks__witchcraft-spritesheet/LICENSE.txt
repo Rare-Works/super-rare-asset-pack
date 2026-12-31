@@ -1,0 +1,16 @@
+Witchcraft Sprites [old]
+by Arks💢
+https://arks.itch.io/witchcraft-spritesheet
+
+License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Credit line for your game: Witchcraft Sprites [old] by Arks💢, https://arks.itch.io/witchcraft-spritesheet, CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+Changed for this copy:
+- Left out: 5 x an animated picture of what is there as a sheet or frames.
+- Left out: 4 x advert, banner, preview or screenshot.
+- Left out: 3 x a game engine can't open it (the drawing program's own file).
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

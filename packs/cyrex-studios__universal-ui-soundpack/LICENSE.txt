@@ -1,0 +1,15 @@
+Universal UI/Menu Soundpack
+by Nathan Gibson (Cyrex Studios), https://nathangibson.myportfolio.com
+https://cyrex-studios.itch.io/universal-ui-soundpack
+
+License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Credit line for your game: Universal UI/Menu Soundpack by Nathan Gibson (Cyrex Studios), https://nathangibson.myportfolio.com, https://cyrex-studios.itch.io/universal-ui-soundpack, CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+Changed for this copy:
+- Left out: 1 x left by a Mac or Windows.
+- Left out: 52 x the same sound in another format (wav or ogg is there).
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

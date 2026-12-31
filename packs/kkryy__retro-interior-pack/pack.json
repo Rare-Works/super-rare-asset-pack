@@ -1,0 +1,28 @@
+{
+  "title": "Retro Model Pack  Interior",
+  "maker": "Kkryy",
+  "page": "https://kkryy.itch.io/retro-interior-pack",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "Asset includes 15 retro/psx style models",
+  "tags": [
+    "3d",
+    "asset-pack",
+    "blender",
+    "godot",
+    "horror",
+    "low-poly",
+    "models",
+    "psx",
+    "retro",
+    "unity"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "15 models were turned into glb files with their pictures inside.",
+    "Left out: 2 x advert, banner, preview or screenshot.",
+    "Left out: 15 x the same model in another format (glb is there).",
+    "Left out: 15 x the same model as an FBX (glb is there, with its pictures inside).",
+    "Left out: 16 x a picture that is inside the models already."
+  ]
+}

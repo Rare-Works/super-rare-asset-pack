@@ -1,0 +1,24 @@
+{
+  "title": "FREE - \"Pixel Patterns\" - 16x16 + 32x32 Pixel-Art Patterns",
+  "maker": "GiMiCkO",
+  "page": "https://gimicko.itch.io/pixel-patterns",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "A free 16x16 + 32x32 pixel-art seamless pattern tileset",
+  "tags": [
+    "16x16",
+    "2d",
+    "32x32",
+    "aseprite",
+    "asset-pack",
+    "pattern",
+    "pixel-art",
+    "royalty-free",
+    "tileset"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Left out: 2 x a game engine can't open it (the drawing program's own file).",
+    "Left out: 6 x advert, banner, preview or screenshot."
+  ]
+}

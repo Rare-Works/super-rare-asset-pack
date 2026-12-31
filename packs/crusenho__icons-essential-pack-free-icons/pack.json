@@ -1,0 +1,24 @@
+{
+  "title": "Icons Essential Pack [80 FREE ICONS]",
+  "maker": "Crusenho",
+  "page": "https://crusenho.itch.io/icons-essential-pack-free-icons",
+  "license": "CC-BY 4.0",
+  "kind": "Icons and interface",
+  "about": "Free starter icons pack for games.",
+  "tags": [
+    "16x16",
+    "aseprite",
+    "asset-pack",
+    "free",
+    "gui",
+    "icons",
+    "royalty-free",
+    "symbol",
+    "user-interface"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Left out: 1 x a game engine can't open it (the drawing program's own file).",
+    "Left out: 1 x advert, banner, preview or screenshot."
+  ]
+}

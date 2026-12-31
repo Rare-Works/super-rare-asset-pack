@@ -1,0 +1,25 @@
+{
+  "title": "Dunjo Tileset & Sprites",
+  "maker": "Arks💢",
+  "page": "https://arks.itch.io/dungeon-platform-tileset",
+  "license": "CC-BY 4.0",
+  "kind": "Tilesets and backgrounds",
+  "about": "A simple 12x12 retro dungeon tileset with sprites.",
+  "tags": [
+    "2d",
+    "8-bit",
+    "animation",
+    "characters",
+    "pixel-art",
+    "retro",
+    "side-scroller",
+    "sprites",
+    "tileset"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Left out: 1 x an animated picture of what is there as a sheet or frames.",
+    "Left out: 5 x advert, banner, preview or screenshot.",
+    "Left out: 1 x logos of other companies, or a sheet with a logo on it that is there without."
+  ]
+}

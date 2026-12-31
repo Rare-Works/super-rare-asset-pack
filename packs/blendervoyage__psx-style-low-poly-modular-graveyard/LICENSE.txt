@@ -1,0 +1,15 @@
+PSX Style Modular Low Poly Graveyard
+by BlenderVoyage
+https://blendervoyage.itch.io/psx-style-low-poly-modular-graveyard
+
+License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Credit line for your game: PSX Style Modular Low Poly Graveyard by BlenderVoyage, https://blendervoyage.itch.io/psx-style-low-poly-modular-graveyard, CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+Changed for this copy:
+- 27 models were turned into glb files with their pictures inside.
+- Left out: 11 x a picture that is inside the models already.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

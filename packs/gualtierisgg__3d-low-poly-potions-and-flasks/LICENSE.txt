@@ -1,0 +1,18 @@
+3D Low Poly Potions and Flasks (3 Color variations)
+by GualtierisGG
+https://gualtierisgg.itch.io/3d-low-poly-potions-and-flasks
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: 3D Low Poly Potions and Flasks (3 Color variations) by GualtierisGG, https://gualtierisgg.itch.io/3d-low-poly-potions-and-flasks, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- 93 models were turned into glb files with their pictures inside.
+- Left out: 2 x advert, banner, preview or screenshot.
+- Left out: 279 x the same model in another format (glb is there).
+- Left out: 93 x the same model as an FBX (glb is there, with its pictures inside).
+- Left out: 1 x a picture that is inside the models already.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

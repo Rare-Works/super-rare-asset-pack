@@ -1,0 +1,14 @@
+Ground materials (Free asset)
+by Canvas Coven
+https://canvas-coven.itch.io/ground-materials-free-asset
+
+License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Credit line for your game: Ground materials (Free asset) by Canvas Coven, https://canvas-coven.itch.io/ground-materials-free-asset, CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+Changed for this copy:
+- Left out: 1 x a game engine can't open it (the drawing program's own file).
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

@@ -1,0 +1,28 @@
+{
+  "title": "Spider - Low Poly - Animated",
+  "maker": "RetroVandal (formerly Psionic Games)",
+  "page": "https://retrovandal.itch.io/spider-low-poly-animated",
+  "license": "CC-BY 4.0",
+  "kind": "3D models",
+  "about": "creepy crawlie spider ewww!",
+  "tags": [
+    "animated",
+    "creatures",
+    "creepy",
+    "enemies",
+    "fbx",
+    "insect",
+    "low-poly",
+    "spider",
+    "unity"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "1 models were turned into glb files with their pictures inside.",
+    "Left out: 1 x a game engine can't open it (the drawing program's own file).",
+    "Left out: 198 x leftover of a program (Unity, Ableton, Paint.NET and so on).",
+    "Left out: 1 x the same model in another format (glb is there).",
+    "Left out: 1 x the same model as an FBX (glb is there, with its pictures inside).",
+    "Left out: 2 x a picture that is inside the models already."
+  ]
+}

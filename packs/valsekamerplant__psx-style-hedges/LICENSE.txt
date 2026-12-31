@@ -1,0 +1,15 @@
+PSX style modular hedges
+by valsekamerplant
+https://valsekamerplant.itch.io/psx-style-hedges
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: PSX style modular hedges by valsekamerplant, https://valsekamerplant.itch.io/psx-style-hedges, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Left out: 262 x the same model as an FBX (glb is there, with its pictures inside).
+- Left out: 6 x a picture that is inside the models already.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

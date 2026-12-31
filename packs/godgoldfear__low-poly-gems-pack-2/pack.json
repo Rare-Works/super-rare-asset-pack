@@ -1,0 +1,25 @@
+{
+  "title": "Low Poly gems pack 2",
+  "maker": "godgoldfear",
+  "page": "https://godgoldfear.itch.io/low-poly-gems-pack-2",
+  "license": "CC-BY 4.0",
+  "kind": "3D models",
+  "about": "A pack of 12 low-poly gems",
+  "tags": [
+    "3d",
+    "blender",
+    "fbx",
+    "gems",
+    "low-poly",
+    "shadergraph",
+    "unity"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "12 models were turned into glb files with their pictures inside.",
+    "Left out: 1 x everything in one scene; its pieces are there one by one.",
+    "Left out: 4 x leftover of a program (Unity, Ableton, Paint.NET and so on).",
+    "Left out: 12 x the same model as an FBX (glb is there, with its pictures inside).",
+    "Left out: 1 x a picture that is inside the models already."
+  ]
+}

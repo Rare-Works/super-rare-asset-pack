@@ -1,0 +1,21 @@
+{
+  "title": "Void - Fleet Pack 3 - Nautolan",
+  "maker": "Foozle",
+  "page": "https://foozlecc.itch.io/void-fleet-pack-3",
+  "license": "CC0",
+  "kind": "Effects",
+  "about": "Epic animated 8 space ship pack with effects. - Works well with all the Void assets!",
+  "tags": [
+    "2d",
+    "animation",
+    "pixel-art",
+    "space",
+    "spaceship",
+    "sprites"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Left out: 45 x advert, banner, preview or screenshot.",
+    "Left out: 43 x a game engine can't open it (the drawing program's own file)."
+  ]
+}

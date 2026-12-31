@@ -1,0 +1,24 @@
+{
+  "title": "Universal UI/Menu Soundpack",
+  "maker": "Nathan Gibson (Cyrex Studios), https://nathangibson.myportfolio.com",
+  "page": "https://cyrex-studios.itch.io/universal-ui-soundpack",
+  "license": "CC-BY 4.0",
+  "kind": "Sounds and voices",
+  "about": "Multi-genre user interface sounds for all game types",
+  "tags": [
+    "buttons",
+    "game",
+    "menu",
+    "minimalist",
+    "modern",
+    "retro",
+    "sound-effects",
+    "sounds",
+    "user-interface"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Left out: 1 x left by a Mac or Windows.",
+    "Left out: 52 x the same sound in another format (wav or ogg is there)."
+  ]
+}

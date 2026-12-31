@@ -1,0 +1,26 @@
+{
+  "title": "Typeface: Dicier",
+  "maker": "Speak the Sky",
+  "page": "https://speakthesky.itch.io/typeface-dicier",
+  "license": "CC-BY 4.0",
+  "kind": "Fonts",
+  "about": "accessible and customisable dice fonts",
+  "tags": [
+    "dice",
+    "fonts",
+    "icons",
+    "otf",
+    "playing-cards",
+    "royalty-free",
+    "tarot",
+    "typeface",
+    "woff",
+    "woff2"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Left out: 24 x left by a Mac or Windows.",
+    "Left out: 2 x a manual, not art.",
+    "Left out: 30 x the same font for one office program or for web pages."
+  ]
+}

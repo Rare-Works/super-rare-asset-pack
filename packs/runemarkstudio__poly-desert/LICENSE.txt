@@ -1,0 +1,19 @@
+Poly Desert [FREE]
+by runemarkstudio
+https://runemarkstudio.itch.io/poly-desert
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Poly Desert [FREE] by runemarkstudio, https://runemarkstudio.itch.io/poly-desert, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Its material said wholly see-through, so nothing showed in a game; it is solid now.
+- 12 models were turned into glb files with their pictures inside.
+- Left out: 1 x leftover of a program (Unity, Ableton, Paint.NET and so on).
+- Left out: 24 x the same model in another format (glb is there).
+- Left out: 12 x the same model as an FBX (glb is there, with its pictures inside).
+- Left out: 1 x a picture that is inside the models already.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

@@ -1,0 +1,15 @@
+Serene Village - revamped - RPG Tileset [16x16]
+by LimeZu
+https://limezu.itch.io/serenevillagerevamped
+
+License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Credit line for your game: Serene Village - revamped - RPG Tileset [16x16] by LimeZu, https://limezu.itch.io/serenevillagerevamped, CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+Changed for this copy:
+- Left out: 9 x an animated picture of what is there as a sheet or frames.
+- Left out: 1 x leftover of a program (Unity, Ableton, Paint.NET and so on).
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

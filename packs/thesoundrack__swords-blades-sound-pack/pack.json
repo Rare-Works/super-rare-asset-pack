@@ -1,0 +1,19 @@
+{
+  "title": "Swords & Blades Sound Pack",
+  "maker": "Leonardo Calvo",
+  "page": "https://thesoundrack.itch.io/swords-blades-sound-pack",
+  "license": "CC-BY 4.0",
+  "kind": "Sounds and voices",
+  "about": "weapon sound effect pack",
+  "tags": [
+    "ludum-dare-57",
+    "royalty-free",
+    "sound-effects",
+    "swords",
+    "weapons"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Left out: 1 x a manual, not art."
+  ]
+}

@@ -1,0 +1,15 @@
+Low Poly Construction Pack
+by Anker's Assets
+https://ankersassets.itch.io/low-poly-construction-pack
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Low Poly Construction Pack by Anker's Assets, https://ankersassets.itch.io/low-poly-construction-pack, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- 81 models were turned into glb files with their pictures inside.
+- Left out: 81 x the same model as an FBX (glb is there, with its pictures inside).
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

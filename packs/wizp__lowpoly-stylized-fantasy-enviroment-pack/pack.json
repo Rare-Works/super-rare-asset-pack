@@ -1,0 +1,23 @@
+{
+  "title": "Lowpoly stylized fantasy enviroment pack",
+  "maker": "WizP",
+  "page": "https://wizp.itch.io/lowpoly-stylized-fantasy-enviroment-pack",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "328 stylized low poly models: an Asian village, a cemetery, a farm, rocks, trees and plants.",
+  "tags": [
+    "3d",
+    "fantasy",
+    "godot",
+    "low-poly",
+    "stylized",
+    "top-down"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "328 models were turned into glb files with their pictures inside.",
+    "Left out: 5 x an older version of the same thing.",
+    "Left out: 4 x the same model in another format (glb is there).",
+    "Left out: 10 x a picture that is inside the models already."
+  ]
+}

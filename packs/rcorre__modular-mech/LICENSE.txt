@@ -1,0 +1,16 @@
+Modular Mech
+by Ryan
+https://rcorre.itch.io/modular-mech
+
+License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Credit line for your game: Modular Mech by Ryan, https://rcorre.itch.io/modular-mech, CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+Changed for this copy:
+- 7 models were turned into glb files with their pictures inside.
+- Left out: 1 x the same model as an FBX (glb is there, with its pictures inside).
+- Left out: 1 x a picture that is inside the models already.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

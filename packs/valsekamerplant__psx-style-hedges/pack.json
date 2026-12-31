@@ -1,0 +1,24 @@
+{
+  "title": "PSX style modular hedges",
+  "maker": "valsekamerplant",
+  "page": "https://valsekamerplant.itch.io/psx-style-hedges",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "160+ hedge pieces to make yourself the coolest hedge maze or garden wall off you can think of.",
+  "tags": [
+    "3d",
+    "asset-pack",
+    "blender",
+    "fbx",
+    "low-poly",
+    "modular",
+    "ps1",
+    "psx",
+    "retro"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Left out: 262 x the same model as an FBX (glb is there, with its pictures inside).",
+    "Left out: 6 x a picture that is inside the models already."
+  ]
+}

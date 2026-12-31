@@ -1,0 +1,27 @@
+{
+  "title": "LO-FI Burger Menu Tray Asset Pack",
+  "maker": "hauntedgato",
+  "page": "https://hauntedgato.itch.io/lo-fi-burger-menu-tray-asset-pack",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "game ready psx styled asset pack",
+  "tags": [
+    "3d",
+    "asset-pack",
+    "blender",
+    "cc0",
+    "godot",
+    "low-poly",
+    "psx",
+    "retro",
+    "unity"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Each file hid a spare bun in a second scene; it is gone.",
+    "The file with the sauces was empty; they were taken from the maker's scene with everything in it.",
+    "Left out: 12 x everything in one scene; its pieces are there one by one.",
+    "Left out: 1 x leftover of a program (Unity, Ableton, Paint.NET and so on).",
+    "Left out: 10 x the same model as an FBX (glb is there, with its pictures inside)."
+  ]
+}

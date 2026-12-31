@@ -1,0 +1,19 @@
+{
+  "title": "Wizard Pack",
+  "maker": "LuizMelo",
+  "page": "https://luizmelo.itch.io/wizard-pack",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "A wizard seen from the side, with idle, run, jump, attack, hit and death animations.",
+  "tags": [
+    "2d",
+    "character-customization",
+    "fantasy",
+    "medieval",
+    "pixel-art",
+    "sprites",
+    "wizards"
+  ],
+  "ai": "No generative AI",
+  "changes": []
+}

@@ -1,0 +1,18 @@
+Low Poly gems pack 2
+by godgoldfear
+https://godgoldfear.itch.io/low-poly-gems-pack-2
+
+License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Credit line for your game: Low Poly gems pack 2 by godgoldfear, https://godgoldfear.itch.io/low-poly-gems-pack-2, CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+Changed for this copy:
+- 12 models were turned into glb files with their pictures inside.
+- Left out: 1 x everything in one scene; its pieces are there one by one.
+- Left out: 4 x leftover of a program (Unity, Ableton, Paint.NET and so on).
+- Left out: 12 x the same model as an FBX (glb is there, with its pictures inside).
+- Left out: 1 x a picture that is inside the models already.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

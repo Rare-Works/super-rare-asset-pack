@@ -1,0 +1,26 @@
+{
+  "title": "LO-FI Computer Desk Asset Pack",
+  "maker": "hauntedgato",
+  "page": "https://hauntedgato.itch.io/lo-fi-computer-desk-asset-pack",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "game ready psx styled asset pack (handdrawn textures)",
+  "tags": [
+    "3d",
+    "asset-pack",
+    "blender",
+    "cc0",
+    "godot",
+    "low-poly",
+    "psx",
+    "retro",
+    "unity"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Left out: 22 x everything in one scene; its pieces are there one by one.",
+    "Left out: 2 x leftover of a program (Unity, Ableton, Paint.NET and so on).",
+    "Left out: 2 x advert, banner, preview or screenshot.",
+    "Left out: 13 x the same model as an FBX (glb is there, with its pictures inside)."
+  ]
+}

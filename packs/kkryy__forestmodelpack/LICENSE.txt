@@ -1,0 +1,17 @@
+Forest Model Pack
+by Kkryy
+https://kkryy.itch.io/forestmodelpack
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Forest Model Pack by Kkryy, https://kkryy.itch.io/forestmodelpack, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- 20 models were turned into glb files with their pictures inside.
+- Left out: 1 x everything in one scene; its pieces are there one by one.
+- Left out: 20 x the same model as an FBX (glb is there, with its pictures inside).
+- Left out: 26 x a picture that is inside the models already.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

@@ -1,0 +1,14 @@
+µFantasy Tileset
+by 0x72
+https://0x72.itch.io/microfantasy
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: µFantasy Tileset by 0x72, https://0x72.itch.io/microfantasy, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Left out: 62 x an animated picture of what is there as a sheet or frames.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

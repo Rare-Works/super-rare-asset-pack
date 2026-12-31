@@ -1,0 +1,25 @@
+{
+  "title": "Free Stylized Sprite VFX",
+  "maker": "Kalponic Studio",
+  "page": "https://kalponic-studio.itch.io/free-stylized-sprite-vfx",
+  "license": "CC-BY 4.0",
+  "kind": "Effects",
+  "about": "\"Download free flipbook VFX like smoke, torch, and more, compatible with any game engine for your stylized projects.\"",
+  "tags": [
+    "2d",
+    "anime",
+    "effects",
+    "godot",
+    "hand-drawn",
+    "sprites",
+    "stylized",
+    "unity",
+    "vector",
+    "vfx"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Frames that were called \"screenshot (2).png\" and so on have a number as their name.",
+    "Left out: 4 x an older version of the same thing."
+  ]
+}

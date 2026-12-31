@@ -1,0 +1,22 @@
+name: Something is wrong
+description: A file is broken, looks wrong, or has the wrong license or maker
+title: "Wrong: "
+body:
+  - type: input
+    id: file
+    attributes:
+      label: Which pack or file?
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong with it?
+      description: A picture helps. For a license or a maker, please add the link that shows it.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where did you open it?
+      placeholder: Godot 4.8, Unity 6, Blender, a browser

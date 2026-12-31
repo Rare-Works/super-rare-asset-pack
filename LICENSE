@@ -1,0 +1,19 @@
+This repo has no single license, because the art in it was made by many people,
+and only its maker can say what may be done with it.
+
+THE ART, in packs/
+    Each pack has its own license: CC0 1.0 or CC-BY 4.0. It is stated in the
+    pack's LICENSE.txt and pack.json, and for all packs in CREDITS.md.
+    - CC0 1.0:    use it for anything, no credit needed.  LICENSES/CC0-1.0.txt
+    - CC-BY 4.0:  use it for anything, name the maker.    LICENSES/CC-BY-4.0.txt
+    The zips in the releases hold the same files under the same licenses.
+    What we changed is written in each pack's LICENSE.txt and in CHANGES.md.
+    We claim no rights over those changes.
+
+EVERYTHING ELSE: the scripts, the catalog and the texts written by RareWorks
+    MIT License.                                          LICENSES/MIT.txt
+
+The names of the makers are theirs. That their work is here doesn't mean that
+they know us or back this project.
+
+Your work, and you want it out? Write to alan@rare-works.com.

@@ -1,0 +1,24 @@
+{
+  "title": "Blood Demons",
+  "maker": "Burrito",
+  "page": "https://immortal-burrito.itch.io/blood-demons",
+  "license": "CC-BY 4.0",
+  "kind": "Characters and items",
+  "about": "Demon swordsman, mage and commander. 1 Free",
+  "tags": [
+    "2d",
+    "aseprite",
+    "asset-pack",
+    "characters",
+    "dark-fantasy",
+    "monsters",
+    "pixel-art",
+    "side-scroller",
+    "top-down"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Left out: 4 x advert, banner, preview or screenshot.",
+    "Left out: 1 x a game engine can't open it (the drawing program's own file)."
+  ]
+}

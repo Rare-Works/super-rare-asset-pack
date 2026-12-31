@@ -1,0 +1,15 @@
+Icons Essential Pack [80 FREE ICONS]
+by Crusenho
+https://crusenho.itch.io/icons-essential-pack-free-icons
+
+License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Credit line for your game: Icons Essential Pack [80 FREE ICONS] by Crusenho, https://crusenho.itch.io/icons-essential-pack-free-icons, CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+Changed for this copy:
+- Left out: 1 x a game engine can't open it (the drawing program's own file).
+- Left out: 1 x advert, banner, preview or screenshot.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

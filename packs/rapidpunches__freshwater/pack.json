@@ -1,0 +1,22 @@
+{
+  "title": "Fresh Water Tiles and Music",
+  "maker": "RAPIDPUNCHES",
+  "page": "https://rapidpunches.itch.io/freshwater",
+  "license": "CC-BY 4.0",
+  "kind": "Music",
+  "about": "Five 8bit water tiles and 10 music loops!",
+  "tags": [
+    "8-bit",
+    "chiptune",
+    "loop",
+    "music",
+    "ocean",
+    "pixel-art",
+    "tileset",
+    "water"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Left out: 1 x the same sound in another format (wav or ogg is there)."
+  ]
+}

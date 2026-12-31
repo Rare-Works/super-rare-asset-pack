@@ -1,0 +1,24 @@
+{
+  "title": "Synth Cities Environment",
+  "maker": "ansimuz",
+  "page": "https://ansimuz.itch.io/cyberpunk-street-environment",
+  "license": "CC0",
+  "kind": "Music",
+  "about": "Pixel Art and Music Assets",
+  "tags": [
+    "16-bit",
+    "2d",
+    "backgrounds",
+    "cyberpunk",
+    "parallax",
+    "pixel-art",
+    "science-fiction"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Left out: 42 x left by a Mac or Windows.",
+    "Left out: 2 x a game engine can't open it (the drawing program's own file).",
+    "Left out: 3 x advert, banner, preview or screenshot.",
+    "Left out: 1 x the same sound in another format (wav or ogg is there)."
+  ]
+}

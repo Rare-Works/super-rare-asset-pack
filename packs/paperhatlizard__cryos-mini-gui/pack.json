@@ -1,0 +1,19 @@
+{
+  "title": "Cryo's Mini GUI",
+  "maker": "PaperHatLizard",
+  "page": "https://paperhatlizard.itch.io/cryos-mini-gui",
+  "license": "CC-BY 4.0",
+  "kind": "Icons and interface",
+  "about": "A small pixel art interface: windows, buttons, bars, icons, and buttons of game controllers.",
+  "tags": [
+    "2d",
+    "gui",
+    "hud",
+    "pixel-art",
+    "user-interface"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Left out: 4 x logos of other companies, or a sheet with a logo on it that is there without."
+  ]
+}

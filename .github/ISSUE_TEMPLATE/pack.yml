@@ -1,0 +1,62 @@
+name: Add my art
+description: You make game art and want it in here. No code needed
+title: "Pack: "
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for sharing your work! [The rules](https://github.com/Rare-Works/super-rare-asset-pack/blob/main/CONTRIBUTING.md) say what a game can use. Not everything in order yet? Send it anyway, and we'll say what is missing."
+  - type: input
+    id: link
+    attributes:
+      label: Where is it?
+      description: Your own page, where the license can be seen.
+      placeholder: https://you.itch.io/forest-props
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: The name to credit
+      description: As it should stand in a game's credits. It is public.
+    validations:
+      required: true
+  - type: dropdown
+    id: license
+    attributes:
+      label: License
+      options:
+        - CC0 (free for everything, no credit needed)
+        - CC-BY 4.0 (free for everything, with credit)
+        - Not sure yet
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: What is in it?
+      description: What, how many, which style. The words people would type to find it.
+      placeholder: 24 low poly trees, rocks, logs and mushrooms for a forest
+    validations:
+      required: true
+  - type: dropdown
+    id: ai
+    attributes:
+      label: Was AI used to make the art?
+      description: Both are welcome. We write it down, because some stores ask for it.
+      options:
+        - "No"
+        - "Yes"
+        - Partly (say how below)
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?
+  - type: checkboxes
+    id: mine
+    attributes:
+      label: Is it yours to share?
+      options:
+        - label: I made this art, or everyone who made it agrees. Nothing in it comes from a known game, film or brand, from Mixamo, or from anything else that can't be passed on.
+          required: true

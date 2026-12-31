@@ -1,0 +1,28 @@
+{
+  "title": "Low Poly RPG Bundle (Gold, Gems etc.) Part 1",
+  "maker": "GualtierisGG",
+  "page": "https://gualtierisgg.itch.io/low-poly-mini-rpg-bundle-gold-gems-etc",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "Mini RPG Bundle, the fist of many parts to come.",
+  "tags": [
+    "3d",
+    "3d-assets",
+    "blender",
+    "gems",
+    "gold",
+    "low-poly",
+    "low-poly-gems",
+    "lowpoly-rpg",
+    "unity",
+    "unreal-engine"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "86 models were turned into glb files with their pictures inside.",
+    "Left out: 2 x advert, banner, preview or screenshot.",
+    "Left out: 86 x the same model in another format (glb is there).",
+    "Left out: 86 x the same model as an FBX (glb is there, with its pictures inside).",
+    "Left out: 1 x a picture that is inside the models already."
+  ]
+}

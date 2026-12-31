@@ -1,0 +1,14 @@
+Quake-like Sci-Fi 64x64 Texture Pack
+by Level Eleven Games
+https://level-eleven-games.itch.io/quake-like-texture-pack
+
+License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Credit line for your game: Quake-like Sci-Fi 64x64 Texture Pack by Level Eleven Games, https://level-eleven-games.itch.io/quake-like-texture-pack, CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+Changed for this copy:
+- Left out: 3 x advert, banner, preview or screenshot.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

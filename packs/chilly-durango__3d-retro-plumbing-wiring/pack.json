@@ -1,0 +1,20 @@
+{
+  "title": "3D Retro Plumbing, Wiring & Machinery",
+  "maker": "chilly_durango",
+  "page": "https://chilly-durango.itch.io/3d-retro-plumbing-wiring",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "PSX-style plumbing and wiring for puzzles",
+  "tags": [
+    "3d",
+    "cc0",
+    "low-poly",
+    "psx",
+    "retro"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "14 models were turned into glb files with their pictures inside.",
+    "Left out: 8 x a picture that is inside the models already."
+  ]
+}

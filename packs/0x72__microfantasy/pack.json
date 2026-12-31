@@ -1,0 +1,24 @@
+{
+  "title": "µFantasy Tileset",
+  "maker": "0x72",
+  "page": "https://0x72.itch.io/microfantasy",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "A free complete fantasy pixel art tileset",
+  "tags": [
+    "2d",
+    "8-bit",
+    "fantasy",
+    "isometric",
+    "pixel-art",
+    "puzzle-platformer",
+    "retro",
+    "roguelike",
+    "tilemap",
+    "top-down"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Left out: 62 x an animated picture of what is there as a sheet or frames."
+  ]
+}

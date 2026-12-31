@@ -1,0 +1,18 @@
+HoverCars
+by Papptimus
+https://papptimus.itch.io/hovercars
+
+License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Credit line for your game: HoverCars by Papptimus, https://papptimus.itch.io/hovercars, CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+Changed for this copy:
+- 12 models were turned into glb files with their pictures inside.
+- Left out: 2 x advert, banner, preview or screenshot.
+- Left out: 36 x the same model in another format (glb is there).
+- Left out: 12 x the same model as an FBX (glb is there, with its pictures inside).
+- Left out: 45 x a picture that is inside the models already.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

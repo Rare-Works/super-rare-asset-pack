@@ -1,0 +1,24 @@
+{
+  "title": "monogram",
+  "maker": "datagoblin",
+  "page": "https://datagoblin.itch.io/monogram",
+  "license": "CC0",
+  "kind": "Fonts",
+  "about": "elegant monospace pixel font",
+  "tags": [
+    "8-bit",
+    "asset-pack",
+    "assets",
+    "fonts",
+    "pico-8",
+    "pixel-art",
+    "pixel-font",
+    "retro",
+    "ttf",
+    "user-interface"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Left out: 2 x leftover of a program (Unity, Ableton, Paint.NET and so on)."
+  ]
+}

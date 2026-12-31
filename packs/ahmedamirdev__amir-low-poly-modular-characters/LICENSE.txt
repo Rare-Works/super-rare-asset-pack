@@ -1,0 +1,16 @@
+Amir - Low Poly Modular Characters
+by Amir
+https://ahmedamirdev.itch.io/amir-low-poly-modular-characters
+
+License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Credit line for your game: Amir - Low Poly Modular Characters by Amir, https://ahmedamirdev.itch.io/amir-low-poly-modular-characters, CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+Changed for this copy:
+- Its animation clips are left out (they come from Mixamo, which doesn't allow sharing them as files).
+- Seven dressed characters were put together from the kit's parts.
+- Hats and tools are tied to the skeleton the way the body parts are.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

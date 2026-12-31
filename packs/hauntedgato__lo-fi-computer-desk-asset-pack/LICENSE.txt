@@ -1,0 +1,17 @@
+LO-FI Computer Desk Asset Pack
+by hauntedgato
+https://hauntedgato.itch.io/lo-fi-computer-desk-asset-pack
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: LO-FI Computer Desk Asset Pack by hauntedgato, https://hauntedgato.itch.io/lo-fi-computer-desk-asset-pack, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Left out: 22 x everything in one scene; its pieces are there one by one.
+- Left out: 2 x leftover of a program (Unity, Ableton, Paint.NET and so on).
+- Left out: 2 x advert, banner, preview or screenshot.
+- Left out: 13 x the same model as an FBX (glb is there, with its pictures inside).
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

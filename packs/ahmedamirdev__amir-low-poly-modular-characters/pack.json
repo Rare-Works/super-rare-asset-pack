@@ -1,0 +1,25 @@
+{
+  "title": "Amir - Low Poly Modular Characters",
+  "maker": "Amir",
+  "page": "https://ahmedamirdev.itch.io/amir-low-poly-modular-characters",
+  "license": "CC-BY 4.0",
+  "kind": "3D models",
+  "about": "Build infinite heroes across eras — mix, match, and evolve your world.",
+  "tags": [
+    "3d-character",
+    "character-pack",
+    "cyberpunk",
+    "game-assets",
+    "low-poly",
+    "medieval",
+    "modern",
+    "modular",
+    "stylized"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Its animation clips are left out (they come from Mixamo, which doesn't allow sharing them as files).",
+    "Seven dressed characters were put together from the kit's parts.",
+    "Hats and tools are tied to the skeleton the way the body parts are."
+  ]
+}

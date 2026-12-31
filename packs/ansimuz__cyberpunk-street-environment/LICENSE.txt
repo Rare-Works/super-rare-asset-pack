@@ -1,0 +1,17 @@
+Synth Cities Environment
+by ansimuz
+https://ansimuz.itch.io/cyberpunk-street-environment
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Synth Cities Environment by ansimuz, https://ansimuz.itch.io/cyberpunk-street-environment, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Left out: 42 x left by a Mac or Windows.
+- Left out: 2 x a game engine can't open it (the drawing program's own file).
+- Left out: 3 x advert, banner, preview or screenshot.
+- Left out: 1 x the same sound in another format (wav or ogg is there).
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

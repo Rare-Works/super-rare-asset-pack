@@ -1,0 +1,24 @@
+{
+  "title": "Serene Village - revamped - RPG Tileset [16x16]",
+  "maker": "LimeZu",
+  "page": "https://limezu.itch.io/serenevillagerevamped",
+  "license": "CC-BY 4.0",
+  "kind": "Tilesets and backgrounds",
+  "about": "Free top-down asset for your rpg-adventure game",
+  "tags": [
+    "16-bit",
+    "2d",
+    "action-rpg",
+    "gamemaker",
+    "pixel-art",
+    "retro",
+    "rpgmaker",
+    "tileset",
+    "top-down"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Left out: 9 x an animated picture of what is there as a sheet or frames.",
+    "Left out: 1 x leftover of a program (Unity, Ableton, Paint.NET and so on)."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Free Pixel Food!",
+  "maker": "Henry Software",
+  "page": "https://henrysoftware.itch.io/pixel-food",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "64 16x16 food icons.",
+  "tags": [
+    "2d",
+    "consumables",
+    "food",
+    "icons",
+    "pixel-art",
+    "sprites",
+    "spritesheet"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Left out: 88 x leftover of a program (Unity, Ableton, Paint.NET and so on)."
+  ]
+}

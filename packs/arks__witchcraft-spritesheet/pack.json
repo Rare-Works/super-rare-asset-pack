@@ -1,0 +1,24 @@
+{
+  "title": "Witchcraft Sprites [old]",
+  "maker": "Arks💢",
+  "page": "https://arks.itch.io/witchcraft-spritesheet",
+  "license": "CC-BY 4.0",
+  "kind": "Characters and items",
+  "about": "A simple sprite-sheet with the most vital animations for any simple platformer.",
+  "tags": [
+    "16-bit",
+    "2d",
+    "8-bit",
+    "animation",
+    "characters",
+    "fantasy",
+    "pixel-art",
+    "sprites"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Left out: 5 x an animated picture of what is there as a sheet or frames.",
+    "Left out: 4 x advert, banner, preview or screenshot.",
+    "Left out: 3 x a game engine can't open it (the drawing program's own file)."
+  ]
+}

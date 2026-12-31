@@ -1,0 +1,25 @@
+{
+  "title": "Forest Model Pack",
+  "maker": "Kkryy",
+  "page": "https://kkryy.itch.io/forestmodelpack",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "Assets include retro/psx-style models",
+  "tags": [
+    "3d",
+    "asset-pack",
+    "blender",
+    "forest",
+    "godot",
+    "psx",
+    "retro",
+    "unity"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "20 models were turned into glb files with their pictures inside.",
+    "Left out: 1 x everything in one scene; its pieces are there one by one.",
+    "Left out: 20 x the same model as an FBX (glb is there, with its pictures inside).",
+    "Left out: 26 x a picture that is inside the models already."
+  ]
+}

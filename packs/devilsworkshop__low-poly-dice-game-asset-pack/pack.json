@@ -1,0 +1,26 @@
+{
+  "title": "Low Poly Dice Pack",
+  "maker": "Devil’s Workshop",
+  "page": "https://devilsworkshop.itch.io/low-poly-dice-game-asset-pack",
+  "license": "CC-BY 4.0",
+  "kind": "3D models",
+  "about": "Free 3D Game Assets for Commercial, and Non-Commercial Use.",
+  "tags": [
+    "3d",
+    "ar",
+    "casino",
+    "dice",
+    "isometric",
+    "luck",
+    "rolling",
+    "turn-based",
+    "virtual-reality"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "10 models were turned into glb files with their pictures inside.",
+    "Left out: 20 x the same model in another format (glb is there).",
+    "Left out: 10 x the same model as an FBX (glb is there, with its pictures inside).",
+    "Left out: 12 x a picture that is inside the models already."
+  ]
+}

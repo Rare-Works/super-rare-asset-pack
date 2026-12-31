@@ -1,0 +1,14 @@
+Free 16x16 Puny World Tileset
+by Kurt Gabriel Sotelo
+https://merchant-shade.itch.io/16x16-puny-world
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Free 16x16 Puny World Tileset by Kurt Gabriel Sotelo, https://merchant-shade.itch.io/16x16-puny-world, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Left out: 6 x leftover of a program (Unity, Ableton, Paint.NET and so on).
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

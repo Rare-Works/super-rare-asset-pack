@@ -1,0 +1,18 @@
+{
+  "title": "EVil Wizard 2",
+  "maker": "LuizMelo",
+  "page": "https://luizmelo.itch.io/evil-wizard-2",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "An evil wizard seen from the side, with idle, run, jump, attack, hit and death animations.",
+  "tags": [
+    "2d",
+    "character-customization",
+    "pixel-art",
+    "side-scroller",
+    "sprites",
+    "template"
+  ],
+  "ai": "No generative AI",
+  "changes": []
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Low Poly Construction Pack",
+  "maker": "Anker's Assets",
+  "page": "https://ankersassets.itch.io/low-poly-construction-pack",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "80 Game ready assets made in blender",
+  "tags": [
+    "3d",
+    "atmospheric",
+    "blender",
+    "colorful",
+    "cute",
+    "game-design",
+    "game-engine",
+    "low-poly",
+    "minimalist",
+    "unreal-engine"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "81 models were turned into glb files with their pictures inside.",
+    "Left out: 81 x the same model as an FBX (glb is there, with its pictures inside)."
+  ]
+}
