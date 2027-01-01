@@ -4,7 +4,7 @@
   "page": "https://github.com/psy88620/game-assets",
   "license": "CC0",
   "kind": "Effects",
-  "about": "73 small moving effects of 32 pixels: slashes, explosions, fireballs, lightning, ice, healing, magic circles, arrows and bolts in flight, signs over a sleeping or poisoned hero, red warnings on the ground before a boss strikes, dust, rain, snow and fog.",
+  "about": "73 small moving effects, most of them 32 pixels (bits of weather 16, warnings on the ground up to 64): slashes, explosions, fireballs, lightning, ice, healing, magic circles, arrows and bolts in flight, signs over a sleeping hero, red warnings before a boss strikes, dust, rain and fog.",
   "tags": [
     "2d",
     "pixel-art",

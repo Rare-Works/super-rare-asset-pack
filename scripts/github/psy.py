@@ -71,5 +71,5 @@ for name, (where, title, kind, ai, _, about, tags, changes) in PACKS.items():
         seen[h] = to; t = out / to; assert not t.exists(), (to, p); t.parent.mkdir(parents=True, exist_ok=True); t.write_bytes(data)
     print(name, len(twice), "the same", twice[:12])
     notes(files, z, out, REPO)
-    if about is None: n = len([d for d in out.iterdir() if d.is_dir()]) - 1; about = f"{n} small moving effects of 32 pixels: slashes, explosions, fireballs, lightning, ice, healing, magic circles, arrows and bolts in flight, signs over a sleeping or poisoned hero, red warnings on the ground before a boss strikes, dust, rain, snow and fog."
+    if about is None: n = len([d for d in out.iterdir() if d.is_dir()]) - 1; about = f"{n} small moving effects, most of them 32 pixels (bits of weather 16, warnings on the ground up to 64): slashes, explosions, fireballs, lightning, ice, healing, magic circles, arrows and bolts in flight, signs over a sleeping hero, red warnings before a boss strikes, dust, rain and fog."
     card(out, title=title, maker="psy88620", page="https://github.com/" + REPO, license="CC0", kind=kind, about=about, tags=(STYLE if kind != "Sounds and voices" else []) + tags, asks=FREE, ai=ai, changes=changes + ([SAME] if kind != "Sounds and voices" else []) + [NAMES])
