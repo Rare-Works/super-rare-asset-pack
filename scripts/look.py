@@ -10,7 +10,8 @@ def render(out, files):
     from mathutils import Vector
     for i, f in enumerate(files):
         bpy.ops.wm.read_factory_settings(use_empty=True); s = bpy.context.scene; bpy.ops.import_scene.gltf(filepath=f)
-        points = [o.matrix_world @ Vector(c) for o in s.objects if o.type == "MESH" for c in o.bound_box]
+        extra = {o for c in bpy.data.collections if c.name.startswith("glTF_not_exported") for o in c.objects}; now = bpy.context.evaluated_depsgraph_get()  # the ball Blender shows for bones, and the pose as it stands
+        points = [(e := o.evaluated_get(now)).matrix_world @ v.co for o in s.objects if o.type == "MESH" and o not in extra for v in o.evaluated_get(now).data.vertices]
         lo, hi = (Vector(map(f, zip(*points))) for f in (min, max)); middle, r = (lo + hi) / 2, (hi - lo).length / 2
         s.world = bpy.data.worlds.new("sky"); s.world.use_nodes = True
         sky = next(n for n in s.world.node_tree.nodes if n.type == "BACKGROUND"); sky.inputs[0].default_value = (.75, .8, .9, 1); sky.inputs[1].default_value = .8
