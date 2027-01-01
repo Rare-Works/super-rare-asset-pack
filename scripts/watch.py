@@ -70,11 +70,18 @@ def nachat(url):
     return {"files": files, "license": "a license file is gone" if "" in texts else "CC0 1.0" if all("CC0 1.0" in t for t in texts) else "no longer CC0 1.0", "ai": "", "terms": sorted({x for t in texts for x in said(t)})}
 
 
+def incompetech(url):
+    """Kevin MacLeod's list of his songs, with a license for each. New songs are no news, so only the licenses count."""
+    licenses = {p["license"] for p in json.loads(page_at(url.rsplit("/", 1)[0] + "/pieces.json"))}
+    return {"files": {}, "license": ", ".join(sorted(licenses)), "ai": "", "terms": []}
+
+
 def read(url):
     """What the page says that matters to us. {"gone": why} when it isn't there."""
     if url.startswith("https://github.com/"): return github([url])
     if url.startswith("https://huggingface.co/datasets/"): return huggingface(url)
     if url.startswith("https://cda-social.github.io/aquarium/"): return nachat(url)
+    if url.startswith("https://incompetech.com/music/"): return incompetech(url)
     store = url.startswith("https://store.godotengine.org/asset/")
     if store: url = url.replace("/asset/", "/api/v1/assets/")  # the store's own way for programs
     try:

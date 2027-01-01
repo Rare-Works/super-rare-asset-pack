@@ -155,6 +155,12 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Saved as .ogg: 525 MB of .wav for noise is a lot for a game.
 - Numbered with two digits, so they sort well.
 
+## Bryan Teoh's FreePD Songs
+
+- The sound is the site's own, unchanged. Covers and old tags inside the files are gone, and each file says its title and maker.
+- songs.json gives the length, style and mood of each song, from the site's own list.
+- Songs whose maker asks for credit on their own site are not in this pack.
+
 ## Ground materials (Free asset)
 
 - Left out: 1 x a game engine can't open it (the drawing program's own file).
@@ -400,6 +406,12 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## RPG townsfolk pack
 
 - Left out: 2 x advert, banner, preview or screenshot.
+
+## Music by Eight Makers
+
+- The sound is the site's own, unchanged. Covers and old tags inside the files are gone, and each file says its title and maker.
+- songs.json gives the length, style and mood of each song, from the site's own list.
+- Songs whose maker asks for credit on their own site are not in this pack.
 
 ## Adventurer Girl
 
@@ -776,6 +788,23 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The colors were a picture beside the models; now it is inside each .glb.
 - The skid sound is by Landeplage, also CC0, as the maker's readme says.
 - Left out: the Godot project with its code, its font, the title pictures and the screenshot. They are in the maker's repo.
+
+## Kevin MacLeod's FreePD Songs
+
+- The sound is the site's own, unchanged. Covers and old tags inside the files are gone, and each file says its title and maker.
+- songs.json gives the length, style and mood of each song, from the site's own list.
+- Songs whose maker asks for credit on their own site are not in this pack.
+
+## Hour-Long Calm Music
+
+- The .mp3 files of 135 MB each are .ogg now and much smaller.
+- songs.json gives the length, style and mood of each song, from the site's own list.
+
+## Kevin MacLeod's Ragtime, Taverns and Titans
+
+- The sound is the site's own, unchanged. Covers and old tags inside the files are gone, and each file says its title and maker.
+- songs.json gives the length, style and mood of each song, from the site's own list.
+- The maker's whole Dance of the Tuba Plum Fairy. On FreePD it stopped in the middle.
 
 ## Realistic Props
 
@@ -1248,6 +1277,16 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: 12 sounds the maker took from Kenney.
 - The maker's pages are in Korean; the names were English already. Underscores became dashes.
+
+## Looping Game Music
+
+- The songs are unchanged. They are sorted into folders by mood, and the numbers in the file names are gone.
+- songs.json gives the length, speed and key of each song, and where its loop starts and ends, in seconds. RPG Maker reads the loop from the file itself.
+
+## More Looping Game Music, with Credit
+
+- The songs are unchanged. They are sorted into folders by mood, and the numbers in the file names are gone.
+- songs.json gives the length, speed and key of each song, and where its loop starts and ends, in seconds. RPG Maker reads the loop from the file itself.
 
 ## Animated Cute Fish
 

@@ -1,0 +1,31 @@
+{
+  "title": "Bryan Teoh's FreePD Songs",
+  "maker": "Bryan Teoh",
+  "page": "https://huggingface.co/datasets/Youmiel/FreePD-Data",
+  "license": "CC0",
+  "kind": "Music",
+  "about": "37 songs from the site FreePD, which closed in 2025: battle and hero music, heists, mystery, funk, folk, mall music from the 1980s, waltzes and silly tunes.",
+  "tags": [
+    "music",
+    "battle",
+    "epic",
+    "funk",
+    "folk",
+    "jazz",
+    "comedy",
+    "mystery",
+    "western",
+    "heist",
+    "calm",
+    "synthwave",
+    "adventure"
+  ],
+  "ai": "The maker doesn't mention AI; the songs are from a site that began long before AI music makers",
+  "asks": "Credit isn't needed.",
+  "changes": [
+    "The sound is the site's own, unchanged. Covers and old tags inside the files are gone, and each file says its title and maker.",
+    "songs.json gives the length, style and mood of each song, from the site's own list.",
+    "Songs whose maker asks for credit on their own site are not in this pack."
+  ],
+  "home": "https://web.archive.org/web/20251208231549/https://freepd.com/"
+}

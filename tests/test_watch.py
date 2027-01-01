@@ -52,6 +52,11 @@ class Watch(unittest.TestCase):
         with mock.patch("watch.page_at", side_effect=[kit, "CC0 1.0 Universal", ""]):
             self.assertEqual(watch.read("https://cda-social.github.io/aquarium/models-gallery.html")["license"], "a license file is gone")
 
+    def test_reads_incompetech(self):
+        by = "https://creativecommons.org/licenses/by/4.0/"; songs = lambda *l: __import__("json").dumps([{"title": "A", "license": x} for x in l])
+        for answer, license in ((songs(by, by), by), (songs(by, "ask me"), f"ask me, {by}")):
+            with mock.patch("watch.page_at", return_value=answer): self.assertEqual(watch.read("https://incompetech.com/music/royalty-free/music.html")["license"], license)
+
     def test_a_missing_page(self):
         gone = urllib.error.HTTPError("https://a.com/README.md", 404, "Not Found", {}, None)
         with mock.patch("urllib.request.urlopen", side_effect=gone):

@@ -100,6 +100,8 @@ if __name__ == "__main__":
     def esc(s): return s.replace("|", "\\|")
     def home(p):
         x = p["page"].split("/")
+        if p.get("home"): return p["home"]
+        if "huggingface.co/datasets/" in p["page"]: return f"https://huggingface.co/{x[4]}"
         return f"https://store.godotengine.org/publisher/{x[4]}/" if "store.godotengine.org" in p["page"] else "/".join(x[:3 if ".itch.io" in p["page"] else 4])
     def many(p): return any("by" in f for f in p["files"].values())
     def where(p):

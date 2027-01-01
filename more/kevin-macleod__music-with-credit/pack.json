@@ -1,0 +1,32 @@
+{
+  "title": "Kevin MacLeod's Ragtime, Taverns and Titans",
+  "maker": "Kevin MacLeod",
+  "page": "https://incompetech.com/music/royalty-free/music.html",
+  "license": "CC-BY 4.0",
+  "kind": "Music",
+  "about": "32 songs by the composer of Incompetech: ragtime, tavern music, battles and titans, waltzes for witches and circus folk, calm synths, a tarantella and bluegrass. These need a line of credit.",
+  "tags": [
+    "music",
+    "ragtime",
+    "medieval",
+    "tavern",
+    "epic",
+    "battle",
+    "circus",
+    "comedy",
+    "calm",
+    "ambient",
+    "bluegrass",
+    "jazz",
+    "fantasy"
+  ],
+  "ai": "The maker doesn't mention AI; the songs are from a site that began long before AI music makers",
+  "asks": "Credit is needed. songs.json has the line for each song.",
+  "changes": [
+    "The sound is the site's own, unchanged. Covers and old tags inside the files are gone, and each file says its title and maker.",
+    "songs.json gives the length, style and mood of each song, from the site's own list.",
+    "The maker's whole Dance of the Tuba Plum Fairy. On FreePD it stopped in the middle."
+  ],
+  "home": "https://incompetech.com/",
+  "credit": "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, http://creativecommons.org/licenses/by/4.0/"
+}

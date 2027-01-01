@@ -1,0 +1,35 @@
+{
+  "title": "More Looping Game Music, with Credit",
+  "maker": "Purple Maple",
+  "page": "https://huggingface.co/datasets/AI-Purple-maple/purplemaple-anime-game-bgm",
+  "license": "CC-BY 4.0",
+  "kind": "Music",
+  "about": "20 pieces of anime game music that loop without a gap, two for each of ten moods from battle and boss to town, chiptune and title screen. Each comes whole, with its intro, and as the loop alone. Needs a line of credit.",
+  "tags": [
+    "music",
+    "loop",
+    "battle",
+    "boss",
+    "jrpg",
+    "anime",
+    "mecha",
+    "cyberpunk",
+    "japanese",
+    "town",
+    "visual novel",
+    "chiptune",
+    "8-bit",
+    "mystery",
+    "menu",
+    "emotional",
+    "piano",
+    "title screen"
+  ],
+  "ai": "Made with AI: the maker's site says the music was generated with the AI model ACE-Step 1.5, then mastered and made to loop by Purple Maple",
+  "asks": "Credit is needed: use the line above.",
+  "changes": [
+    "The songs are unchanged. They are sorted into folders by mood, and the numbers in the file names are gone.",
+    "songs.json gives the length, speed and key of each song, and where its loop starts and ends, in seconds. RPG Maker reads the loop from the file itself."
+  ],
+  "credit": "Music by AI王紫楓 (Purple Maple) — https://bgm.ai-purplemaple.com"
+}
