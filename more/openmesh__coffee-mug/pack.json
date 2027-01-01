@@ -1,0 +1,21 @@
+{
+  "title": "Coffee Mug",
+  "maker": "OpenMesh",
+  "page": "https://store.godotengine.org/asset/openmesh/coffee-mug/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "A low-poly coffee mug at real-world size.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "mug",
+    "cup",
+    "coffee",
+    "kitchen",
+    "props"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Left out: the Blender file."
+  ]
+}

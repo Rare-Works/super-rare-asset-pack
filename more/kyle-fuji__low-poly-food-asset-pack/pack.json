@@ -1,0 +1,25 @@
+{
+  "title": "Low Poly Food Asset Pack",
+  "maker": "Kyle Fuji",
+  "page": "https://store.godotengine.org/asset/kyle-fuji/low-poly-food-asset-pack/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "Low-poly food: fruit, vegetables, burger, fries, pizza, hot dog, ice cream, soda cans, sushi, steak, eggs, plus plates and bowls.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "food",
+    "fruit",
+    "vegetables",
+    "sushi",
+    "pizza",
+    "burger",
+    "kitchen",
+    "props"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Every model is one .glb with its pictures inside. Before, it was in Godot scenes, models and materials that only fit together in Godot.",
+    "Left out: loose parts that are in the finished models already."
+  ]
+}

@@ -1,0 +1,15 @@
+Frequency Static Sound Effects
+by Bret Bernhoft
+https://store.godotengine.org/asset/bret-bernhoft/frequency-static-sound-effects/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Frequency Static Sound Effects by Bret Bernhoft, https://store.godotengine.org/asset/bret-bernhoft/frequency-static-sound-effects/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Saved as .ogg: 525 MB of .wav for noise is a lot for a game.
+- Numbered with two digits, so they sort well.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

@@ -1,0 +1,23 @@
+{
+  "title": "Low Poly Kitchen Knife Pack",
+  "maker": "VVaytoyek",
+  "page": "https://store.godotengine.org/asset/vvaytoyek/low-poly-kitchen-s-knife-pack-free/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "17 low-poly kitchen knives: chef's, bread, steak, paring, boning, ham, melon and butcher knives, and Chinese cleavers.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "knife",
+    "kitchen",
+    "cooking",
+    "weapon",
+    "tools",
+    "props"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Turned from .fbx into .glb, one thing in each file, at a likely real size.",
+    "Left out: pictures of the UV layouts, which only help when painting."
+  ]
+}

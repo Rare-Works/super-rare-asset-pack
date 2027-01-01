@@ -1,0 +1,24 @@
+{
+  "title": "Human Skeleton",
+  "maker": "Salt Lake Manor",
+  "page": "https://store.godotengine.org/asset/salt-lake-manor/human-skeleton/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "A human skeleton, whole and in 55 single parts: skull, jaw, teeth, spine, rib cage, pelvis and the bones of an arm, a hand, a leg and a foot.",
+  "tags": [
+    "3d",
+    "skeleton",
+    "bones",
+    "skull",
+    "anatomy",
+    "medical",
+    "halloween",
+    "modular"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Turned from .fbx into .glb, once whole and once in parts.",
+    "The maker's pictures weren't in the download, so it has one plain bone color.",
+    "The parts have the names of the bones; most were called Plane before."
+  ]
+}

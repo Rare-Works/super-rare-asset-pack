@@ -1,0 +1,28 @@
+{
+  "title": "Mechanized Magic: Ultimate UI Pack",
+  "maker": "Dumivid",
+  "page": "https://store.godotengine.org/asset/dumivid/mechanized-magic-ultimate-ui-pack/",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "A big interface kit: buttons, frames, bars and sliders, icons in flat, raised and 3D looks, cat emojis with many moods, and status effects like bleed, frost and poison.",
+  "tags": [
+    "2d",
+    "vector",
+    "ui",
+    "hud",
+    "buttons",
+    "icons",
+    "emoji",
+    "cat",
+    "status effects",
+    "frames",
+    "slider",
+    "health bar"
+  ],
+  "asks": "A link or credit is appreciated.",
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "The numbered pictures have names now that say what they show.",
+    "Left out: the 64 px copies of the same pictures."
+  ]
+}

@@ -1,0 +1,17 @@
+Old-fashioned Sewing Machine
+by VVaytoyek
+https://store.godotengine.org/asset/vvaytoyek/old-fashioned-sewing-machine/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Old-fashioned Sewing Machine by VVaytoyek, https://store.godotengine.org/asset/vvaytoyek/old-fashioned-sewing-machine/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Turned from .fbx into one .glb, at a likely real size.
+- The names are in English now; they were in Chinese.
+- Left out: a second copy of the cover, beside the machine.
+- Left out: pictures of the UV layouts, which only help when painting.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

@@ -1,0 +1,24 @@
+{
+  "title": "Old-fashioned Sewing Machine",
+  "maker": "VVaytoyek",
+  "page": "https://store.godotengine.org/asset/vvaytoyek/old-fashioned-sewing-machine/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "An old treadle sewing machine on its wood and iron table; pedal, wheel, belt, needle, drawers and covers are parts of their own.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "sewing machine",
+    "vintage",
+    "retro",
+    "furniture",
+    "tailor"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Turned from .fbx into one .glb, at a likely real size.",
+    "The names are in English now; they were in Chinese.",
+    "Left out: a second copy of the cover, beside the machine.",
+    "Left out: pictures of the UV layouts, which only help when painting."
+  ]
+}

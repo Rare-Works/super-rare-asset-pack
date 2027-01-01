@@ -1,0 +1,26 @@
+{
+  "title": "Chinese Classical Garden Wall",
+  "maker": "VVaytoyek",
+  "page": "https://store.godotengine.org/asset/vvaytoyek/chinese-classical-garden-wall/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "White garden walls with dark roof tiles, as in classical Chinese gardens: straight pieces, corners, ends, open and lattice windows, square gates and round moon gates, in four heights.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "chinese",
+    "asian",
+    "garden",
+    "wall",
+    "gate",
+    "moon gate",
+    "modular",
+    "architecture"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Turned from .fbx into .glb, one thing in each file, at a likely real size.",
+    "The names are in English now; they were in Chinese.",
+    "Left out: pictures of the UV layouts, which only help when painting."
+  ]
+}

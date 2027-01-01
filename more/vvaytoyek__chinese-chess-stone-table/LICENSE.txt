@@ -1,0 +1,17 @@
+Chinese Chess Stone Table
+by VVaytoyek
+https://store.godotengine.org/asset/vvaytoyek/chinese-chess-stone-table/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Chinese Chess Stone Table by VVaytoyek, https://store.godotengine.org/asset/vvaytoyek/chinese-chess-stone-table/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Turned from .fbx into .glb, one thing in each file, at a likely real size.
+- The names are in English now; they were in Chinese.
+- The 4096 px pictures are 2048 px on the table and 512 px on the pieces.
+- Left out: pictures of the UV layouts, which only help when painting.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

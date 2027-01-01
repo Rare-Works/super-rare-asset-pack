@@ -1,0 +1,24 @@
+{
+  "title": "Old-fashioned Wood Cabinet",
+  "maker": "VVaytoyek",
+  "page": "https://store.godotengine.org/asset/vvaytoyek/old-fashioned-wood-cabinet/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "Two wooden cabinets as in homes of the 1980s and 1990s, one of them with glass doors and brass handles that are parts of their own.",
+  "tags": [
+    "3d",
+    "furniture",
+    "cabinet",
+    "wood",
+    "retro",
+    "vintage",
+    "house",
+    "cupboard"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Turned from .fbx into .glb, one thing in each file, at a likely real size.",
+    "The names are in English now; they were in Chinese.",
+    "Left out: pictures of the UV layouts, which only help when painting."
+  ]
+}

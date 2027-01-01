@@ -1,0 +1,22 @@
+{
+  "title": "Rocks Pack",
+  "maker": "Shimon ayalon",
+  "page": "https://store.godotengine.org/asset/shimon-ayalon/rocks-pack/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "Three realistic gray rocks.",
+  "tags": [
+    "3d",
+    "realistic",
+    "pbr",
+    "rocks",
+    "stone",
+    "boulder",
+    "nature"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "The 4096 px pictures inside are 2048 px now: from 148 MB for a rock to a few.",
+    "Left out: a file with all three rocks at once."
+  ]
+}

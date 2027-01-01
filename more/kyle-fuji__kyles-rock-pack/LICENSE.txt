@@ -1,0 +1,16 @@
+Kyle’s Rock Pack
+by Kyle Fuji
+https://store.godotengine.org/asset/kyle-fuji/kyles-rock-pack/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Kyle’s Rock Pack by Kyle Fuji, https://store.godotengine.org/asset/kyle-fuji/kyles-rock-pack/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Every model is one .glb with its pictures inside. Before, it was in Godot scenes, models and materials that only fit together in Godot.
+- Each rock was there four times, once for each corner of the same picture. It is there once now, with only the corner it uses.
+- The four surfaces of each picture are textures of their own.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

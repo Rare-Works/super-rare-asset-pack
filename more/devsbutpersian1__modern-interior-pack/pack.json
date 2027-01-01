@@ -1,0 +1,28 @@
+{
+  "title": "Modern Interior Pack",
+  "maker": "devsbutpersian1",
+  "page": "https://store.godotengine.org/asset/devsbutpersian1/modern-interior-pack/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "A modern living room in 19 models: sofa, curved chair, coffee table, side table, TV and stand, lamps, vases, book, clock, and walls, floor, ceiling, door and windows to build it with.",
+  "tags": [
+    "3d",
+    "realistic",
+    "pbr",
+    "interior",
+    "furniture",
+    "living room",
+    "sofa",
+    "tv",
+    "lamp",
+    "house",
+    "modern",
+    "window"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "The pictures inside are 1024 px at most: the sofa went from 104 MB to about one.",
+    "The windows' glass is plain see-through, which every engine can show.",
+    "Two names were put right: ceiling_lamp and curved_chair."
+  ]
+}

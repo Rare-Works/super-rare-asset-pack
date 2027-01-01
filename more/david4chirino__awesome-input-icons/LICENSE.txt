@@ -1,0 +1,15 @@
+Awesome Input Icons
+by DaviD4C
+https://store.godotengine.org/asset/david4chirino/awesome-input-icons/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Awesome Input Icons by DaviD4C, https://store.godotengine.org/asset/david4chirino/awesome-input-icons/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Left out: the Godot plugin around the pictures.
+- The number keys are called key_0 to key_9; a file called only 0 says nothing.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

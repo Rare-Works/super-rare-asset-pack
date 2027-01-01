@@ -1,0 +1,15 @@
+Rocks Pack
+by Shimon ayalon
+https://store.godotengine.org/asset/shimon-ayalon/rocks-pack/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Rocks Pack by Shimon ayalon, https://store.godotengine.org/asset/shimon-ayalon/rocks-pack/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- The 4096 px pictures inside are 2048 px now: from 148 MB for a rock to a few.
+- Left out: a file with all three rocks at once.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

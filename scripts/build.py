@@ -1,6 +1,7 @@
 """Makes everything that is written from the packs: LICENSE.txt in each of them, catalog.json, CREDITS.md, CHANGES.md, and one zip for each pack in dist/.
-Run after a pack was added or changed: uv run --with game-assets python -X utf8 scripts/build.py"""
-import hashlib, json, struct, wave, zipfile
+Run after a pack in packs/ was added or changed: uv run --with game-assets python -X utf8 scripts/build.py
+For packs whose files go only into a release, because the repo is full: ... scripts/build.py --release v1.1.0 clean/<pack> ...  Their description and license go into more/."""
+import hashlib, json, shutil, struct, sys, wave, zipfile
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -9,7 +10,8 @@ from PIL import Image
 
 Image.MAX_IMAGE_PIXELS = None
 ROOT = Path(__file__).resolve().parent.parent
-PACKS, DIST = ROOT / "packs", ROOT / "dist"
+PACKS, MORE, DIST = ROOT / "packs", ROOT / "more", ROOT / "dist"
+RELEASE = "https://github.com/Rare-Works/super-rare-asset-pack/releases/download"
 URL = {"CC0": "https://creativecommons.org/publicdomain/zero/1.0/", "CC-BY 4.0": "https://creativecommons.org/licenses/by/4.0/"}
 FULL = {"CC0": "Creative Commons Zero v1.0 Universal (CC0)", "CC-BY 4.0": "Creative Commons Attribution 4.0 International (CC-BY 4.0)"}
 
@@ -43,7 +45,7 @@ def about(f):
     elif e in (".wav", ".ogg") and (s := seconds(f)): d["seconds"] = round(s, 2)
     return d
 
-def build(folder):
+def build(folder, release="v1.0.0"):
     d = json.loads((folder / "pack.json").read_text("utf-8")); name, lic = folder.name, d["license"]
     line = f"{d['title']} by {d['maker']}, {d['page']}, {lic} ({URL[lic]})"
     text = [d["title"], f"by {d['maker']}", d["page"], "", f"License: {FULL[lic]}", URL[lic], "",
@@ -57,23 +59,36 @@ def build(folder):
     with zipfile.ZipFile(out, "w") as z:
         for path, f in files.items(): z.writestr(zipfile.ZipInfo(path, (2027, 1, 1, 0, 0, 0)), f.read_bytes(), zipfile.ZIP_DEFLATED, 9)
     with zipfile.ZipFile(out) as z: assert z.testzip() is None
-    return {"id": name} | d | {"zip": out.name, "bytes": out.stat().st_size, "sha256": hashlib.sha256(out.read_bytes()).hexdigest(),
+    return {"id": name} | d | {"zip": out.name, "url": f"{RELEASE}/{release}/{out.name}", "bytes": out.stat().st_size, "sha256": hashlib.sha256(out.read_bytes()).hexdigest(),
                                "files": {p: about(f) for p, f in files.items() if p not in ("pack.json", "LICENSE.txt") and not p.startswith("from the maker/")}}
 
 if __name__ == "__main__":
-    DIST.mkdir(exist_ok=True)
-    for f in DIST.glob("*.zip"): f.unlink()
-    with ProcessPoolExecutor(6) as x: packs = list(x.map(build, sorted(p for p in PACKS.iterdir() if p.is_dir())))
-    (ROOT / "catalog.json").write_text('{"packs":[\n' + ",\n".join(json.dumps(p, separators=(",", ":"), ensure_ascii=False) for p in packs) + "\n]}\n", "utf-8", newline="\n")
+    DIST.mkdir(exist_ok=True); catalog = ROOT / "catalog.json"; known = {p["id"]: p for p in json.loads(catalog.read_text("utf-8"))["packs"]}
+    here = {p.name for p in PACKS.iterdir() if p.is_dir()}; known = {k: v for k, v in known.items() if k in here or (MORE / k / "pack.json").exists()}
+    if "--release" in sys.argv:
+        release, *folders = sys.argv[sys.argv.index("--release") + 1:]; folders = [Path(f).resolve() for f in folders]; assert not here & {f.name for f in folders}
+        with ProcessPoolExecutor(6) as x: made = list(x.map(build, folders, [release] * len(folders)))
+        for f in folders:
+            (MORE / f.name).mkdir(parents=True, exist_ok=True)
+            for n in ("pack.json", "LICENSE.txt"): shutil.copyfile(f / n, MORE / f.name / n)
+    else:
+        with ProcessPoolExecutor(6) as x: made = list(x.map(build, sorted(PACKS / n for n in here)))
+    packs = sorted((known | {p["id"]: p for p in made}).values(), key=lambda p: p["id"])
+    catalog.write_text('{"packs":[\n' + ",\n".join(json.dumps(p, separators=(",", ":"), ensure_ascii=False) for p in packs) + "\n]}\n", "utf-8", newline="\n")
     def esc(s): return s.replace("|", "\\|")
-    def home(p): return "/".join(p["page"].split("/")[:3 if ".itch.io" in p["page"] else 4])
+    def home(p):
+        x = p["page"].split("/")
+        return f"https://store.godotengine.org/publisher/{x[4]}/" if "store.godotengine.org" in p["page"] else "/".join(x[:3 if ".itch.io" in p["page"] else 4])
+    def where(p):
+        if p["id"] in here: return f"[open](packs/{p['id']})"
+        return f"[zip]({p['url']})" + (f", [look](more/{p['id']}/look.jpg)" if (MORE / p["id"] / "look.jpg").exists() else "")
     lines = ["# Credits", "", f"{len(packs)} packs by {len({home(p) for p in packs})} makers, plus the textures of one more and the pixel sprites of another. Each of them put their work out for everyone to use. Thank you.", "",
              "- **CC0**: no credit needed.", "- **CC-BY 4.0**: name the maker in your game. The line to copy is in the pack's LICENSE.txt.", "",
              "Your work, and you want it out, or your name written another way? Write to alan@rare-works.com.", "", "| Pack | Maker | License | Files |", "|---|---|---|---|"]
     t = json.loads((ROOT / "textures" / "textures.json").read_text("utf-8")); every = t["textures"].values()
     lines += [f"| [{len(every)} textures]({t['page']}) | [{t['maker']}]({t['support']}) | [{t['license']}]({URL[t['license']]}) | [look](textures/looks) |",
               f"| [29,999 pixel sprites (AI-made)](https://goemon-labs.github.io/pixel-grove/) | [Goemon](https://github.com/goemon-labs) | [CC0]({URL['CC0']}) | [open](pixel-grove) |"]
-    lines += [f"| [{esc(p['title'])}]({p['page']}) | [{esc(p['maker'].split(', http')[0])}]({home(p)}) | [{p['license']}]({URL[p['license']]}) | [open](packs/{p['id']}) |" for p in sorted(packs, key=lambda p: p["title"].lower())]
+    lines += [f"| [{esc(p['title'])}]({p['page']}) | [{esc(p['maker'].split(', http')[0])}]({home(p)}) | [{p['license']}]({URL[p['license']]}) | {where(p)} |" for p in sorted(packs, key=lambda p: p["title"].lower())]
     (ROOT / "CREDITS.md").write_text("\n".join(lines) + "\n", "utf-8", newline="\n")
     lines = ["# What was changed", "", "The makers' own files are on their pages. These copies are cleaned up for use in a game. What was done to each pack:", ""]
     for p in packs:

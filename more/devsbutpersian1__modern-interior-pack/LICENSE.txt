@@ -1,0 +1,16 @@
+Modern Interior Pack
+by devsbutpersian1
+https://store.godotengine.org/asset/devsbutpersian1/modern-interior-pack/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Modern Interior Pack by devsbutpersian1, https://store.godotengine.org/asset/devsbutpersian1/modern-interior-pack/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- The pictures inside are 1024 px at most: the sofa went from 104 MB to about one.
+- The windows' glass is plain see-through, which every engine can show.
+- Two names were put right: ceiling_lamp and curved_chair.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

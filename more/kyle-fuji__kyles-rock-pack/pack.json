@@ -1,0 +1,26 @@
+{
+  "title": "Kyle’s Rock Pack",
+  "maker": "Kyle Fuji",
+  "page": "https://store.godotengine.org/asset/kyle-fuji/kyles-rock-pack/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "17 low-poly rocks and boulders in 9 surfaces each: arid, mossy, sandstone and snowy, 153 models, plus the 36 rock surfaces as textures with normal and roughness.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "rocks",
+    "boulder",
+    "stone",
+    "nature",
+    "desert",
+    "snow",
+    "moss",
+    "environment"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Every model is one .glb with its pictures inside. Before, it was in Godot scenes, models and materials that only fit together in Godot.",
+    "Each rock was there four times, once for each corner of the same picture. It is there once now, with only the corner it uses.",
+    "The four surfaces of each picture are textures of their own."
+  ]
+}

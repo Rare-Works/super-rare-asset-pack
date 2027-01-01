@@ -118,8 +118,9 @@ We may fix small things: a wrong name, a missing picture, a leftover file. We wr
 ## For whoever merges
 1. Look at the maker's page. Is the license there the same as in `pack.json`? Is it really their account?
 2. Look at the art: every model, a good part of the pictures, some of the sounds. Read the texts in `from the maker`.
-3. After the merge: `uv run --with game-assets python -X utf8 scripts/build.py`. It writes the `LICENSE.txt` files, the catalog, the credits and the zips. Commit, and put the zips in a new release.
+3. After the merge: `uv run --with game-assets python -X utf8 scripts/build.py`. It writes the `LICENSE.txt` files, the catalog, the credits and the zips. Commit, and put the zip in a new release.
+4. Many or big packs? The repo is nearly as big as GitHub wants it to be. Keep their files out of it: put the packs in `clean/`, draw their picture with `scripts/look.py`, and run `scripts/build.py --release <new tag> clean/<pack> ...`. Only the description, the license and the picture go into [more](more), and the art goes into the release.
 
-[scripts/itch](scripts/itch) holds what cleaned the first 87 packs from itch.io. You don't need it for a new pack.
+[scripts/itch](scripts/itch) holds what cleaned the first 87 packs from itch.io, and [scripts/godot](scripts/godot) what turned 43 packs of Godot's Asset Store into plain files: first `blend.py` in Blender, then `clean.py`. You don't need them for a new pack.
 
 Be kind to each other: [the code of conduct](CODE_OF_CONDUCT.md) is short.

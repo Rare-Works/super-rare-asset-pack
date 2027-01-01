@@ -1,0 +1,17 @@
+Mechanized Magic: Ultimate UI Pack
+by Dumivid
+https://store.godotengine.org/asset/dumivid/mechanized-magic-ultimate-ui-pack/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Mechanized Magic: Ultimate UI Pack by Dumivid, https://store.godotengine.org/asset/dumivid/mechanized-magic-ultimate-ui-pack/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): A link or credit is appreciated.
+
+Changed for this copy:
+- The numbered pictures have names now that say what they show.
+- Left out: the 64 px copies of the same pictures.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

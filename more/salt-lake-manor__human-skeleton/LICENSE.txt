@@ -1,0 +1,16 @@
+Human Skeleton
+by Salt Lake Manor
+https://store.godotengine.org/asset/salt-lake-manor/human-skeleton/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Human Skeleton by Salt Lake Manor, https://store.godotengine.org/asset/salt-lake-manor/human-skeleton/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Turned from .fbx into .glb, once whole and once in parts.
+- The maker's pictures weren't in the download, so it has one plain bone color.
+- The parts have the names of the bones; most were called Plane before.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

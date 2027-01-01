@@ -1,0 +1,24 @@
+{
+  "title": "Chinese Four-corner Pavilion",
+  "maker": "VVaytoyek",
+  "page": "https://store.godotengine.org/asset/vvaytoyek/chinese-four-corner-pavilion-free/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "A traditional Chinese pavilion with four columns, benches and a tiled roof, built up out of 70 named beams, rafters and tiles like a real one.",
+  "tags": [
+    "3d",
+    "chinese",
+    "asian",
+    "pavilion",
+    "garden",
+    "building",
+    "architecture",
+    "temple"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Turned from .fbx into one .glb, at a likely real size.",
+    "The names are in English now; they were in Chinese.",
+    "Left out: pictures of the UV layouts, which only help when painting."
+  ]
+}

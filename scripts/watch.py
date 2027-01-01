@@ -1,4 +1,4 @@
-"""Did a maker change a pack since we took it? Reads each pack's own page and compares it with what the page said then (watch.json): the files and their sizes,
+"""Did a maker change a pack since we took it? Reads each pack's own page and compares it with what the page said then (watch.json): the files and their sizes (in Godot's store: the version),
 the license, the word on AI, and every line about what is allowed. It only looks: a person decides, gets the new files and writes down what changed.
 
 python scripts/watch.py               says what is new
@@ -15,19 +15,28 @@ def plain(text):
     return re.sub(r"[ \t]+", " ", html.unescape(re.sub(r"<[^>]+>", "", re.sub(r"<br ?/?>|</(?:p|li|h\d|div)>", "\n", text)))).strip()
 
 
+def said(text):
+    return sorted({m[0].strip()[:200] for m in TERMS.finditer(plain(re.sub(r"<iframe.*?</iframe>", "", text, flags=re.S)))})
+
+
 def read(url):
     """What the page says that matters to us. {"gone": why} when it isn't there."""
+    store = url.startswith("https://store.godotengine.org/asset/")
+    if store: url = url.replace("/asset/", "/api/v1/assets/")  # the store's own way for programs
     try:
         with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": NAME}), timeout=30) as r:
             page = r.read().decode("utf-8", "replace")
     except urllib.error.HTTPError as e:
         if e.code in (404, 410): return {"gone": f"the page is gone ({e.code})"}
         raise
+    if store:
+        a = json.loads(page)
+        return {"files": {"last change": a["last_updated"][:10]}, "license": a["license_type"], "ai": f"{'AI' if a['uses_ai'] else 'no AI'} {a['uses_ai_reason'] or ''}".strip(), "terms": said(a["body_html"])}
     if 'data-page_name="view_game"' not in page: raise ValueError("this is not a pack's page")
     rows = {plain(k): plain(v) for k, v in re.findall(r"<tr><td>(.*?)</td><td>(.*?)</td></tr>", page, re.S)}
     files = {plain(n): plain(s) for n, s in re.findall(r'class="upload_name"><strong[^>]*>(.*?)</strong>.*?class="file_size"[^>]*>(.*?</span>)', page, re.S)}
     words = re.search(r'class="formatted_description[^>]*>(.*?)<div class="(?:more_information|below_screenshots|buy_row|uploads|row_text)', page, re.S)
-    return {"files": files, "license": rows.get("Asset license", ""), "ai": rows.get("Content", ""), "terms": sorted({m[0].strip()[:200] for m in TERMS.finditer(plain(re.sub(r"<iframe.*?</iframe>", "", words[1], flags=re.S)))}) if words else []}
+    return {"files": files, "license": rows.get("Asset license", ""), "ai": rows.get("Content", ""), "terms": said(words[1]) if words else []}
 
 
 def differs(old, new):
@@ -53,11 +62,11 @@ def textures():
 def main():
     file = ROOT / "watch.json"; keep = "--seen" in sys.argv; asked = [a for a in sys.argv[1:] if not a.startswith("--")]
     known = json.loads(file.read_text("utf-8")) if file.exists() else {}
-    packs = {f.parent.name: json.loads(f.read_text("utf-8")) for f in sorted((ROOT / "packs").glob("*/pack.json"))}
+    packs = {f.parent.name: json.loads(f.read_text("utf-8")) for f in [*sorted((ROOT / "packs").glob("*/pack.json")), *sorted((ROOT / "more").glob("*/pack.json"))]}
     if unknown := set(asked) - set(packs): raise SystemExit(f"no such pack: {', '.join(unknown)}")
     known = {k: v for k, v in known.items() if k in packs}; news = failed = 0
     for name, pack in packs.items():
-        if asked and name not in asked or ".itch.io/" not in pack["page"]: continue
+        if asked and name not in asked or not (".itch.io/" in pack["page"] or "store.godotengine.org/" in pack["page"]): continue
         try:
             now = read(pack["page"])
         except (OSError, ValueError) as e:

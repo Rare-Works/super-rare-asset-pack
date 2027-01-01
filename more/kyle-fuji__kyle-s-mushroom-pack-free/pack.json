@@ -1,0 +1,25 @@
+{
+  "title": "Kyle's Mushroom Pack",
+  "maker": "Kyle Fuji",
+  "page": "https://store.godotengine.org/asset/kyle-fuji/kyle-s-mushroom-pack-free/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "126 low-poly mushrooms of 12 real kinds: fly agaric, bolete, morel, chanterelle, oyster, shiitake, reishi, lion's mane and more, upright, leaning or growing out of a side, plus mycelium blocks and textures.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "mushroom",
+    "nature",
+    "forest",
+    "fungi",
+    "plants",
+    "food",
+    "props"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Every model is one .glb with its pictures inside. Before, it was in Godot scenes, models and materials that only fit together in Godot.",
+    "The mycelium planes are flat textures now.",
+    "Left out: the demo scenes."
+  ]
+}

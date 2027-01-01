@@ -1,0 +1,15 @@
+Ability Icon
+by VVaytoyek
+https://store.godotengine.org/asset/vvaytoyek/abilityicon-free/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Ability Icon by VVaytoyek, https://store.godotengine.org/asset/vvaytoyek/abilityicon-free/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- The names are in English now; they were in Chinese.
+- Left out: the same icons at 256 and 1024 px. These are 512 px.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

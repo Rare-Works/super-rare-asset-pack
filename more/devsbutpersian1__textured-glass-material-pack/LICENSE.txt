@@ -1,0 +1,15 @@
+Textured Glass Normal Maps
+by devsbutpersian1
+https://store.godotengine.org/asset/devsbutpersian1/textured-glass-material-pack/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Textured Glass Normal Maps by devsbutpersian1, https://store.godotengine.org/asset/devsbutpersian1/textured-glass-material-pack/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Left out: the Godot materials that use the pictures.
+- Two names were put right: arcs and blurry.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

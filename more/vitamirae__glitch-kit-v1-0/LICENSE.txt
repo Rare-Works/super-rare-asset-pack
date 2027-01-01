@@ -1,0 +1,15 @@
+Glitch Kit
+by Vita Mirae
+https://store.godotengine.org/asset/vitamirae/glitch-kit-v1-0/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Glitch Kit by Vita Mirae, https://store.godotengine.org/asset/vitamirae/glitch-kit-v1-0/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Names without the # sign, which breaks web addresses.
+- Left out: the cover picture.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

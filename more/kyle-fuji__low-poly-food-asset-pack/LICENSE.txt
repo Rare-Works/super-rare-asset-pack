@@ -1,0 +1,15 @@
+Low Poly Food Asset Pack
+by Kyle Fuji
+https://store.godotengine.org/asset/kyle-fuji/low-poly-food-asset-pack/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Low Poly Food Asset Pack by Kyle Fuji, https://store.godotengine.org/asset/kyle-fuji/low-poly-food-asset-pack/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Every model is one .glb with its pictures inside. Before, it was in Godot scenes, models and materials that only fit together in Godot.
+- Left out: loose parts that are in the finished models already.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

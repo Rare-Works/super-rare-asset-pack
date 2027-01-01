@@ -1,0 +1,14 @@
+Acoustic Guitar
+by devsbutpersian1
+https://store.godotengine.org/asset/devsbutpersian1/acoustic-guitar-fully-animatable/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Acoustic Guitar by devsbutpersian1, https://store.godotengine.org/asset/devsbutpersian1/acoustic-guitar-fully-animatable/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- The 4096 px pictures inside are 2048 px now, so the file is far lighter.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

@@ -1,0 +1,22 @@
+{
+  "title": "Acoustic Guitar",
+  "maker": "devsbutpersian1",
+  "page": "https://store.godotengine.org/asset/devsbutpersian1/acoustic-guitar-fully-animatable/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "A realistic acoustic guitar made for playing: every string bends by its own blend shapes, and the tuning pegs and posts turn.",
+  "tags": [
+    "3d",
+    "realistic",
+    "pbr",
+    "guitar",
+    "music",
+    "instrument",
+    "blend shapes",
+    "props"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "The 4096 px pictures inside are 2048 px now, so the file is far lighter."
+  ]
+}

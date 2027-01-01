@@ -1,0 +1,14 @@
+Infinite Runner Starter Pack
+by NextIndie Studio
+https://store.godotengine.org/asset/nextindie-studio/infinite-runner-starter-pack-godot-runner/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Infinite Runner Starter Pack by NextIndie Studio, https://store.godotengine.org/asset/nextindie-studio/infinite-runner-starter-pack-godot-runner/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Left out: a font by someone else, the maker's preview picture, and the player, which is Godot's own mascot.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

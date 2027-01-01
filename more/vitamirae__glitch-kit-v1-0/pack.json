@@ -1,0 +1,23 @@
+{
+  "title": "Glitch Kit",
+  "maker": "Vita Mirae",
+  "page": "https://store.godotengine.org/asset/vitamirae/glitch-kit-v1-0/",
+  "license": "CC0",
+  "kind": "Sounds and voices",
+  "about": "300 short digital glitch sounds of 50 to 3000 milliseconds, for hacking, broken screens, robots, typing and menus.",
+  "tags": [
+    "sound",
+    "sfx",
+    "glitch",
+    "digital",
+    "ui sounds",
+    "sci-fi",
+    "robot",
+    "computer"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Names without the # sign, which breaks web addresses.",
+    "Left out: the cover picture."
+  ]
+}

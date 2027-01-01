@@ -1,0 +1,15 @@
+Low Poly Kitchen Knife Pack
+by VVaytoyek
+https://store.godotengine.org/asset/vvaytoyek/low-poly-kitchen-s-knife-pack-free/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Low Poly Kitchen Knife Pack by VVaytoyek, https://store.godotengine.org/asset/vvaytoyek/low-poly-kitchen-s-knife-pack-free/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Turned from .fbx into .glb, one thing in each file, at a likely real size.
+- Left out: pictures of the UV layouts, which only help when painting.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

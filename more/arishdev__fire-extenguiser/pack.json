@@ -1,0 +1,22 @@
+{
+  "title": "Fire Extinguisher",
+  "maker": "ArishDev",
+  "page": "https://store.godotengine.org/asset/arishdev/fire-extenguiser/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "A realistic red fire extinguisher with hose, handle and gauge as parts of their own.",
+  "tags": [
+    "3d",
+    "realistic",
+    "pbr",
+    "fire extinguisher",
+    "safety",
+    "office",
+    "props"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "The pictures inside are saved as .jpg, so the file is lighter.",
+    "Left out: the Blender and .fbx files, and the same pictures as loose files."
+  ]
+}

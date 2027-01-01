@@ -1,0 +1,26 @@
+{
+  "title": "Chinese Chess Stone Table",
+  "maker": "VVaytoyek",
+  "page": "https://store.godotengine.org/asset/vvaytoyek/chinese-chess-stone-table/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "A stone table for Chinese chess (xiangqi) with stools and all 14 kinds of pieces, in a light, a dark and a plain set, ready with all pieces on it or one by one.",
+  "tags": [
+    "3d",
+    "realistic",
+    "chinese chess",
+    "xiangqi",
+    "board game",
+    "table",
+    "stone",
+    "park",
+    "props"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Turned from .fbx into .glb, one thing in each file, at a likely real size.",
+    "The names are in English now; they were in Chinese.",
+    "The 4096 px pictures are 2048 px on the table and 512 px on the pieces.",
+    "Left out: pictures of the UV layouts, which only help when painting."
+  ]
+}

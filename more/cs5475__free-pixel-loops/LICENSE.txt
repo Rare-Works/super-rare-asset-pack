@@ -1,0 +1,14 @@
+Free Pixel Loops
+by cs5475
+https://store.godotengine.org/asset/cs5475/free-pixel-loops/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Free Pixel Loops by cs5475, https://store.godotengine.org/asset/cs5475/free-pixel-loops/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Left out: Godot's own files.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

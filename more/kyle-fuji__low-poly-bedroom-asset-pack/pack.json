@@ -1,0 +1,26 @@
+{
+  "title": "Low Poly Bedroom Asset Pack",
+  "maker": "Kyle Fuji",
+  "page": "https://store.godotengine.org/asset/kyle-fuji/low-poly-bedroom-asset-pack/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "Low-poly bedroom furniture: a bed, night tables, dressers with drawers that are parts of their own, and floor, table and wall lamps.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "bedroom",
+    "furniture",
+    "bed",
+    "dresser",
+    "lamp",
+    "interior",
+    "house"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Every model is one .glb with its pictures inside. Before, it was in Godot scenes, models and materials that only fit together in Godot.",
+    "The colors that Godot mixed while the game runs are drawn into the pictures.",
+    "The drawers were pulled out; they are closed now, and still parts of their own to slide open.",
+    "Left out: the demo scenes and the lamps' bulbs and poles as loose parts."
+  ]
+}

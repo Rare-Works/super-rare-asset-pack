@@ -1,0 +1,24 @@
+{
+  "title": "Universal Animation Library",
+  "maker": "Quaternius",
+  "page": "https://store.godotengine.org/asset/quaternius/universal-animation-library/",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "A plain human figure with a set of ready moves for any human-shaped character: idle, walk, run, jump, crouch, roll, sit, swim, sword, pistol, punch, hit, death and more.",
+  "tags": [
+    "3d",
+    "animation",
+    "humanoid",
+    "rig",
+    "character",
+    "walk",
+    "run",
+    "jump",
+    "combat",
+    "retargeting"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Left out: the same moves for Unity and Unreal, and the preview and setup pictures."
+  ]
+}

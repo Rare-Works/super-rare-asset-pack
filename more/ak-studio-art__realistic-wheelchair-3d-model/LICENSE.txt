@@ -1,0 +1,15 @@
+Realistic Wheelchair
+by AK STUDIO ART
+https://store.godotengine.org/asset/ak-studio-art/realistic-wheelchair-3d-model/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Realistic Wheelchair by AK STUDIO ART, https://store.godotengine.org/asset/ak-studio-art/realistic-wheelchair-3d-model/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Put together from three .obj parts, a Godot scene and a material into one .glb with its pictures inside.
+- Left out: Godot's own files.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

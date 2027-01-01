@@ -22,6 +22,13 @@ class Watch(unittest.TestCase):
     def test_reads_the_page(self):
         self.assertEqual(page(), {"files": {"Cats.zip": "72 kB"}, "license": "CC0", "ai": "No generative AI was used", "terms": []})
 
+    def test_reads_godots_store(self):
+        text = '{"last_updated": "2026-08-06T12:24:12", "license_type": "CC0 1.0 Universal", "uses_ai": false, "uses_ai_reason": "", "body_html": "<h2>License</h2><p>No credit required.</p><p>Two cats.</p>"}'
+        with mock.patch("urllib.request.urlopen") as get:
+            get.return_value.__enter__.return_value.read.return_value = text.encode()
+            self.assertEqual(watch.read("https://store.godotengine.org/asset/me/cats/"), {"files": {"last change": "2026-08-06"}, "license": "CC0 1.0 Universal", "ai": "no AI", "terms": ["License", "No credit required"]})
+            self.assertEqual(get.call_args[0][0].full_url, "https://store.godotengine.org/api/v1/assets/me/cats/")
+
     def test_nothing_new(self):
         self.assertEqual(watch.differs(page(), page(words="Other words.")), [])
 

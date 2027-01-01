@@ -1,0 +1,24 @@
+{
+  "title": "Free Pixel Loops",
+  "maker": "cs5475",
+  "page": "https://store.godotengine.org/asset/cs5475/free-pixel-loops/",
+  "license": "CC0",
+  "kind": "Effects",
+  "about": "20 looping pixel effects as sprite sheets: fires, smoke columns and magic auras in fire, frost, arcane, gold and toxic colors, 32 to 64 px. A .json beside each says where the frames are.",
+  "tags": [
+    "2d",
+    "pixel-art",
+    "vfx",
+    "fire",
+    "flame",
+    "smoke",
+    "aura",
+    "magic",
+    "sprite sheet",
+    "loop"
+  ],
+  "ai": "The maker says: \"The effects are drawn by procedural code that was written with help from AI. No image-generation AI made the pictures.\"",
+  "changes": [
+    "Left out: Godot's own files."
+  ]
+}

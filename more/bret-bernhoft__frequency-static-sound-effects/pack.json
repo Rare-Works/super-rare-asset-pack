@@ -1,0 +1,23 @@
+{
+  "title": "Frequency Static Sound Effects",
+  "maker": "Bret Bernhoft",
+  "page": "https://store.godotengine.org/asset/bret-bernhoft/frequency-static-sound-effects/",
+  "license": "CC0",
+  "kind": "Sounds and voices",
+  "about": "13 long recordings of radio static: hiss, crackle and buzz between stations, for radios, broken TVs and ghost hunts.",
+  "tags": [
+    "sound",
+    "static",
+    "noise",
+    "radio",
+    "horror",
+    "paranormal",
+    "ambience",
+    "tv"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Saved as .ogg: 525 MB of .wav for noise is a lot for a game.",
+    "Numbered with two digits, so they sort well."
+  ]
+}

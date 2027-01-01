@@ -1,0 +1,26 @@
+{
+  "title": "Ability Icon",
+  "maker": "VVaytoyek",
+  "page": "https://store.godotengine.org/asset/vvaytoyek/abilityicon-free/",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "120 upgrade icons for a shooter or roguelike, in white, silver, gold and rainbow: element bullets, boots and boosts, shields, life steal, scope, homing and piercing bullets, plus the three elements.",
+  "tags": [
+    "2d",
+    "icons",
+    "ability",
+    "skill",
+    "upgrade",
+    "roguelike",
+    "shooter",
+    "element",
+    "fire",
+    "water",
+    "lightning"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "The names are in English now; they were in Chinese.",
+    "Left out: the same icons at 256 and 1024 px. These are 512 px."
+  ]
+}

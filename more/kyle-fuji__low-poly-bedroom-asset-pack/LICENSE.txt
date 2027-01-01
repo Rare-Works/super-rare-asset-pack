@@ -1,0 +1,17 @@
+Low Poly Bedroom Asset Pack
+by Kyle Fuji
+https://store.godotengine.org/asset/kyle-fuji/low-poly-bedroom-asset-pack/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Low Poly Bedroom Asset Pack by Kyle Fuji, https://store.godotengine.org/asset/kyle-fuji/low-poly-bedroom-asset-pack/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Every model is one .glb with its pictures inside. Before, it was in Godot scenes, models and materials that only fit together in Godot.
+- The colors that Godot mixed while the game runs are drawn into the pictures.
+- The drawers were pulled out; they are closed now, and still parts of their own to slide open.
+- Left out: the demo scenes and the lamps' bulbs and poles as loose parts.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

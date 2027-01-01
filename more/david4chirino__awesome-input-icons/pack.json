@@ -1,0 +1,25 @@
+{
+  "title": "Awesome Input Icons",
+  "maker": "DaviD4C",
+  "page": "https://store.godotengine.org/asset/david4chirino/awesome-input-icons/",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "Input hints as .svg: every key of a keyboard, mouse buttons and movements, and a gamepad's buttons, sticks and touchpad.",
+  "tags": [
+    "2d",
+    "vector",
+    "svg",
+    "input",
+    "keyboard",
+    "mouse",
+    "gamepad",
+    "controller",
+    "ui",
+    "icons"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Left out: the Godot plugin around the pictures.",
+    "The number keys are called key_0 to key_9; a file called only 0 says nothing."
+  ]
+}

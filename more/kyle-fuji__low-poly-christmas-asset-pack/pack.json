@@ -1,0 +1,28 @@
+{
+  "title": "Low Poly Christmas Asset Pack",
+  "maker": "Kyle Fuji",
+  "page": "https://store.godotengine.org/asset/kyle-fuji/low-poly-christmas-asset-pack/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "Low-poly Christmas: trees with and without snow and ornaments, wrapped presents in many colors, candles and candle holders, wreaths, candy canes, a snowman, a ribbon and a sign.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "christmas",
+    "winter",
+    "tree",
+    "present",
+    "gift",
+    "candle",
+    "snowman",
+    "wreath",
+    "holiday"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Every model is one .glb with its pictures inside. Before, it was in Godot scenes, models and materials that only fit together in Godot.",
+    "The colors that Godot mixed while the game runs are drawn into the pictures.",
+    "Left out: loose parts that are in the finished models already.",
+    "Left out: two presents that were there twice."
+  ]
+}

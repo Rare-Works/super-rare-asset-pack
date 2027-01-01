@@ -1,0 +1,25 @@
+{
+  "title": "Metroidvania Forge Assets",
+  "maker": "Michael Games",
+  "page": "https://store.godotengine.org/asset/michael-games/metroidvania-forge-assets/",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "What a 2D metroidvania needs: a pixel hero, forest tileset, slimes, doors, switches, save point, breakable props, ability pickups, effects, sounds, music and editor icons.",
+  "tags": [
+    "2d",
+    "pixel-art",
+    "metroidvania",
+    "platformer",
+    "hero",
+    "slime",
+    "tileset",
+    "forest",
+    "sound",
+    "music"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Sorted by kind: sprites, icons, sounds and music. Before, they were sorted by the chapters of the maker's course.",
+    "Left out: a font by someone else, the logo and a working file."
+  ]
+}

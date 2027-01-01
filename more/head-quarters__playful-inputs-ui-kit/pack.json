@@ -1,0 +1,28 @@
+{
+  "title": "Playful Inputs UI Kit",
+  "maker": "Head Quarters",
+  "page": "https://store.godotengine.org/asset/head-quarters/playful-inputs-ui-kit/",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "Input hints in a playful look, dark and light: keyboard and mouse, PlayStation, Xbox, Switch and Steam Deck buttons, joystick moves and touchpads, as .svg and 256 px .png.",
+  "tags": [
+    "2d",
+    "icons",
+    "input",
+    "keyboard",
+    "mouse",
+    "gamepad",
+    "controller",
+    "joystick",
+    "touchpad",
+    "svg",
+    "ui",
+    "steam deck"
+  ],
+  "asks": "Credit 'AmauryH', 'Head Quarters' or 'amauryh.itch.io': much appreciated, not mandatory.",
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Left out: the same pictures at 32, 64, 128 and 512 px, and the overview pictures.",
+    "Names without the size at the end, and accents spelled out (a-grave), so every system can read them."
+  ]
+}

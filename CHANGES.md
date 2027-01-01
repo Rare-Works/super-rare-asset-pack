@@ -12,6 +12,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Seven dressed characters were put together from the kit's parts.
 - Hats and tools are tied to the skeleton the way the body parts are.
 
+## Realistic Wheelchair
+
+- Put together from three .obj parts, a Godot scene and a material into one .glb with its pictures inside.
+- Left out: Godot's own files.
+
 ## 100 Free Pixel Art Foods!
 
 - Left out: 1 x advert, banner, preview or screenshot.
@@ -28,6 +33,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 3 x advert, banner, preview or screenshot.
 - Left out: 1 x the same sound in another format (wav or ogg is there).
 - Left out: 1 x the same sound in a second format (wav stays, and ogg for whole songs).
+
+## Fire Extinguisher
+
+- The pictures inside are saved as .jpg, so the file is lighter.
+- Left out: the Blender and .fbx files, and the same pictures as loose files.
 
 ## Dunjo Tileset & Sprites
 
@@ -55,6 +65,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: 1 x the same model as an FBX (glb is there, with its pictures inside).
 - Left out: 5 x a picture that is inside the models already.
+
+## Frequency Static Sound Effects
+
+- Saved as .ogg: 525 MB of .wav for noise is a lot for a game.
+- Numbered with two digits, so they sort well.
 
 ## Ground materials (Free asset)
 
@@ -89,6 +104,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 1 x a game engine can't open it (the drawing program's own file).
 - Left out: 1 x advert, banner, preview or screenshot.
 
+## Free Pixel Loops
+
+- Left out: Godot's own files.
+
 ## Universal UI/Menu Soundpack
 
 - Left out: 1 x left by a Mac or Windows.
@@ -106,6 +125,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: 2 x leftover of a program (Unity, Ableton, Paint.NET and so on).
 
+## Awesome Input Icons
+
+- Left out: the Godot plugin around the pictures.
+- The number keys are called key_0 to key_9; a file called only 0 says nothing.
+
 ## Low Poly People
 
 - Left out: 1 x everything in one scene; its pieces are there one by one.
@@ -120,12 +144,37 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 10 x the same model as an FBX (glb is there, with its pictures inside).
 - Left out: 12 x a picture that is inside the models already.
 
+## Acoustic Guitar
+
+- The 4096 px pictures inside are 2048 px now, so the file is far lighter.
+
+## Modern Interior Pack
+
+- The pictures inside are 1024 px at most: the sofa went from 104 MB to about one.
+- The windows' glass is plain see-through, which every engine can show.
+- Two names were put right: ceiling_lamp and curved_chair.
+
+## Textured Glass Normal Maps
+
+- Left out: the Godot materials that use the pictures.
+- Two names were put right: arcs and blurry.
+
 ## PSX First Person Arms
 
 - Left out: 4 x an older version of the same thing.
 - Left out: 1 x the same model in another format (glb is there).
 - Left out: 1 x the same model as an FBX (glb is there, with its pictures inside).
 - Left out: 1 x a picture that is inside the models already.
+
+## Mechanized Magic: 2D Vector Cards Pack
+
+- The numbered pictures have names now that say what they show.
+- Left out: the examples, the how-to pictures, the Photoshop file and the pictures the maker had made by AI for the examples.
+
+## Mechanized Magic: Ultimate UI Pack
+
+- The numbered pictures have names now that say what they show.
+- Left out: the 64 px copies of the same pictures.
 
 ## Free VN Fem Voice Pack
 
@@ -173,6 +222,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## RPG townsfolk pack
 
 - Left out: 2 x advert, banner, preview or screenshot.
+
+## Polyhedral Dice
+
+- Turned from .gltf with loose pictures into one .glb each.
+- Left out: the loose pictures that are inside the models now.
 
 ## FREE - "Pixel Patterns" - 16x16 + 32x32 Pixel-Art Patterns
 
@@ -222,6 +276,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 2 x advert, banner, preview or screenshot.
 - Left out: 13 x the same model as an FBX (glb is there, with its pictures inside).
 
+## Playful Inputs UI Kit
+
+- Left out: the same pictures at 32, 64, 128 and 512 px, and the overview pictures.
+- Names without the size at the end, and accents spelled out (a-grave), so every system can read them.
+
 ## Free Pixel Food!
 
 - Left out: 88 x leftover of a program (Unity, Ableton, Paint.NET and so on).
@@ -256,6 +315,37 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 15 x the same model as an FBX (glb is there, with its pictures inside).
 - Left out: 16 x a picture that is inside the models already.
 
+## Kyle's Mushroom Pack
+
+- Every model is one .glb with its pictures inside. Before, it was in Godot scenes, models and materials that only fit together in Godot.
+- The mycelium planes are flat textures now.
+- Left out: the demo scenes.
+
+## Kyle’s Rock Pack
+
+- Every model is one .glb with its pictures inside. Before, it was in Godot scenes, models and materials that only fit together in Godot.
+- Each rock was there four times, once for each corner of the same picture. It is there once now, with only the corner it uses.
+- The four surfaces of each picture are textures of their own.
+
+## Low Poly Bedroom Asset Pack
+
+- Every model is one .glb with its pictures inside. Before, it was in Godot scenes, models and materials that only fit together in Godot.
+- The colors that Godot mixed while the game runs are drawn into the pictures.
+- The drawers were pulled out; they are closed now, and still parts of their own to slide open.
+- Left out: the demo scenes and the lamps' bulbs and poles as loose parts.
+
+## Low Poly Christmas Asset Pack
+
+- Every model is one .glb with its pictures inside. Before, it was in Godot scenes, models and materials that only fit together in Godot.
+- The colors that Godot mixed while the game runs are drawn into the pictures.
+- Left out: loose parts that are in the finished models already.
+- Left out: two presents that were there twice.
+
+## Low Poly Food Asset Pack
+
+- Every model is one .glb with its pictures inside. Before, it was in Godot scenes, models and materials that only fit together in Godot.
+- Left out: loose parts that are in the finished models already.
+
 ## Quake-like Sci-Fi 64x64 Texture Pack
 
 - Left out: 3 x advert, banner, preview or screenshot.
@@ -277,6 +367,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: 6 x leftover of a program (Unity, Ableton, Paint.NET and so on).
 
+## Metroidvania Forge Assets
+
+- Sorted by kind: sprites, icons, sounds and music. Before, they were sorted by the chapters of the maker's course.
+- Left out: a font by someone else, the logo and a working file.
+
 ## Office low poly pack
 
 - The files of the desktop computer and the mouse pad were empty; both were taken from the maker's scene with everything in it.
@@ -287,6 +382,24 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## RPG Voice Pack
 
 - Left out: 19 x an older version of the same thing.
+
+## Small Sound Kit
+
+- Saved as 16-bit .wav at 48 kHz at most, which is what games play. Sounds of over 20 seconds are .ogg.
+- The short codes in the names are written out.
+
+## Infinite Runner Starter Pack
+
+- Left out: a font by someone else, the maker's preview picture, and the player, which is Godot's own mascot.
+
+## Coffee Mug
+
+- Left out: the Blender file.
+
+## Clean Icon Pack
+
+- Four names were put right: cart, question, lightning and leaf.
+- Left out: the overview picture.
 
 ## Cryo's Mini GUI
 
@@ -304,6 +417,37 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: 21 x a game engine can't open it (the drawing program's own file).
 - Left out: 5 x an animated picture of what is there as a sheet or frames.
+
+## Fantasy Props MegaKit
+
+- Turned from .gltf with loose pictures into one .glb each, with the pictures inside at 1024 px.
+- The full-size pictures are in the folder textures, for whoever wants them sharper.
+- Left out: the same models as .fbx and .obj, and the preview pictures.
+
+## Medieval Village MegaKit
+
+- Turned from .gltf with loose pictures into one .glb each, with the pictures inside at 1024 px.
+- The full-size pictures are in the folder textures, for whoever wants them sharper.
+- Left out: the same models as .fbx and .obj, and the preview pictures.
+- Roof_RoundTiles_8x14 had gray wood, because it looked at the wrong picture coordinates. It has its wood now.
+
+## Modular Sci-Fi MegaKit
+
+- Turned from .gltf with loose pictures into one .glb each, with the pictures inside at 1024 px.
+- The full-size pictures are in the folder textures, for whoever wants them sharper.
+- Left out: the same models as .fbx and .obj, and the preview pictures.
+- Decal_Line_90 asked for a file of another name, so it couldn't be opened. It works now.
+- The glass in the windows was solid white. You can see through it now.
+
+## Stylized Nature MegaKit
+
+- Turned from .gltf with loose pictures into one .glb each, with the pictures inside at 1024 px.
+- The full-size pictures are in the folder textures, for whoever wants them sharper.
+- Left out: the same models as .fbx and .obj, and the preview pictures.
+
+## Universal Animation Library
+
+- Left out: the same moves for Unity and Unreal, and the preview and setup pictures.
 
 ## Fresh Water Tiles and Music
 
@@ -340,11 +484,22 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: 1 x advert, banner, preview or screenshot.
 
+## Human Skeleton
+
+- Turned from .fbx into .glb, once whole and once in parts.
+- The maker's pictures weren't in the download, so it has one plain bone color.
+- The parts have the names of the bones; most were called Plane before.
+
 ## Mech low poly model in pixel art
 
 - Its FBX files are in an old format; they were turned into glb, one for each animation, and each clip is named after its move.
 - Left out: 1 x everything in one scene; its pieces are there one by one.
 - Left out: 1 x a picture that is inside the models already.
+
+## Rocks Pack
+
+- The 4096 px pictures inside are 2048 px now: from 148 MB for a rock to a few.
+- Left out: a file with all three rocks at once.
 
 ## Typeface: Dicier
 
@@ -362,6 +517,12 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: 1 x a manual, not art.
 
+## PBR Arming Sword
+
+- The file had 17 scenes, 16 of them empty; it has one now.
+- The 4096 px pictures inside are 2048 px now.
+- Left out: the same pictures as loose files.
+
 ## PSX style modular hedges
 
 - Left out: 262 x the same model as an FBX (glb is there, with its pictures inside).
@@ -374,9 +535,76 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 1 x the same model as an FBX (glb is there, with its pictures inside).
 - Left out: 3 x a picture that is inside the models already.
 
+## Retro Lines
+
+- Left out: the same three sheets on a colored background.
+
+## Glitch Kit
+
+- Names without the # sign, which breaks web addresses.
+- Left out: the cover picture.
+
 ## Hand-Painted Seamless Terrain Textures – Watercolor Grass, Stone, Dirt & Water (16 PNGs)
 
 - Left out: 17 x left by a Mac or Windows.
+
+## Ability Icon
+
+- The names are in English now; they were in Chinese.
+- Left out: the same icons at 256 and 1024 px. These are 512 px.
+
+## Chinese Chess Stone Table
+
+- Turned from .fbx into .glb, one thing in each file, at a likely real size.
+- The names are in English now; they were in Chinese.
+- The 4096 px pictures are 2048 px on the table and 512 px on the pieces.
+- Left out: pictures of the UV layouts, which only help when painting.
+
+## Chinese Classical Garden Wall
+
+- Turned from .fbx into .glb, one thing in each file, at a likely real size.
+- The names are in English now; they were in Chinese.
+- Left out: pictures of the UV layouts, which only help when painting.
+
+## Chinese Fantasy Sword Pack1
+
+- Turned from .fbx into .glb, one thing in each file, at a likely real size.
+- The names are in English now; they were in Chinese.
+
+## Chinese Four-corner Pavilion
+
+- Turned from .fbx into one .glb, at a likely real size.
+- The names are in English now; they were in Chinese.
+- Left out: pictures of the UV layouts, which only help when painting.
+
+## Chinese Sword Pack 1
+
+- Turned from .fbx into .glb, one thing in each file, at a likely real size.
+- The names are in English now; they were in Chinese.
+- Left out: pictures of the UV layouts, which only help when painting.
+
+## Egg
+
+- Turned from .fbx into .glb, one thing in each file, at a likely real size.
+- The names are in English now; they were in Chinese.
+
+## Low Poly Kitchen Knife Pack
+
+- Turned from .fbx into .glb, one thing in each file, at a likely real size.
+- Left out: pictures of the UV layouts, which only help when painting.
+
+## Old-fashioned Sewing Machine
+
+- Turned from .fbx into one .glb, at a likely real size.
+- The names are in English now; they were in Chinese.
+- Left out: a second copy of the cover, beside the machine.
+- Left out: pictures of the UV layouts, which only help when painting.
+
+## Old-fashioned Wood Cabinet
+
+- Turned from .fbx into .glb, one thing in each file, at a likely real size.
+- The names are in English now; they were in Chinese.
+- Left out: pictures of the UV layouts, which only help when painting.
 
 ## The textures of cgbookcase
 

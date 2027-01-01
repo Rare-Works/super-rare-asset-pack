@@ -1,0 +1,848 @@
+{
+ "ak-studio-art__realistic-wheelchair-3d-model": {
+  "kind": "3D models",
+  "about": "A realistic hospital wheelchair with a steel frame, dark seat and two big wheels that are parts of their own, so they can turn.",
+  "tags": [
+   "3d",
+   "realistic",
+   "pbr",
+   "wheelchair",
+   "medical",
+   "hospital",
+   "chair",
+   "props"
+  ],
+  "changes": [
+   "Put together from three .obj parts, a Godot scene and a material into one .glb with its pictures inside.",
+   "Left out: Godot's own files."
+  ],
+  "title": "Realistic Wheelchair"
+ },
+ "arishdev__fire-extenguiser": {
+  "kind": "3D models",
+  "about": "A realistic red fire extinguisher with hose, handle and gauge as parts of their own.",
+  "tags": [
+   "3d",
+   "realistic",
+   "pbr",
+   "fire extinguisher",
+   "safety",
+   "office",
+   "props"
+  ],
+  "changes": [
+   "The pictures inside are saved as .jpg, so the file is lighter.",
+   "Left out: the Blender and .fbx files, and the same pictures as loose files."
+  ],
+  "title": "Fire Extinguisher"
+ },
+ "bret-bernhoft__frequency-static-sound-effects": {
+  "kind": "Sounds and voices",
+  "about": "13 long recordings of radio static: hiss, crackle and buzz between stations, for radios, broken TVs and ghost hunts.",
+  "tags": [
+   "sound",
+   "static",
+   "noise",
+   "radio",
+   "horror",
+   "paranormal",
+   "ambience",
+   "tv"
+  ],
+  "changes": [
+   "Saved as .ogg: 525 MB of .wav for noise is a lot for a game.",
+   "Numbered with two digits, so they sort well."
+  ]
+ },
+ "cs5475__free-pixel-loops": {
+  "kind": "Effects",
+  "about": "20 looping pixel effects as sprite sheets: fires, smoke columns and magic auras in fire, frost, arcane, gold and toxic colors, 32 to 64 px. A .json beside each says where the frames are.",
+  "tags": [
+   "2d",
+   "pixel-art",
+   "vfx",
+   "fire",
+   "flame",
+   "smoke",
+   "aura",
+   "magic",
+   "sprite sheet",
+   "loop"
+  ],
+  "changes": [
+   "Left out: Godot's own files."
+  ],
+  "ai": "The maker says: \"The effects are drawn by procedural code that was written with help from AI. No image-generation AI made the pictures.\""
+ },
+ "david4chirino__awesome-input-icons": {
+  "kind": "Icons and interface",
+  "about": "Input hints as .svg: every key of a keyboard, mouse buttons and movements, and a gamepad's buttons, sticks and touchpad.",
+  "tags": [
+   "2d",
+   "vector",
+   "svg",
+   "input",
+   "keyboard",
+   "mouse",
+   "gamepad",
+   "controller",
+   "ui",
+   "icons"
+  ],
+  "changes": [
+   "Left out: the Godot plugin around the pictures.",
+   "The number keys are called key_0 to key_9; a file called only 0 says nothing."
+  ]
+ },
+ "devsbutpersian1__acoustic-guitar-fully-animatable": {
+  "kind": "3D models",
+  "about": "A realistic acoustic guitar made for playing: every string bends by its own blend shapes, and the tuning pegs and posts turn.",
+  "tags": [
+   "3d",
+   "realistic",
+   "pbr",
+   "guitar",
+   "music",
+   "instrument",
+   "blend shapes",
+   "props"
+  ],
+  "changes": [
+   "The 4096 px pictures inside are 2048 px now, so the file is far lighter."
+  ],
+  "title": "Acoustic Guitar"
+ },
+ "devsbutpersian1__modern-interior-pack": {
+  "kind": "3D models",
+  "about": "A modern living room in 19 models: sofa, curved chair, coffee table, side table, TV and stand, lamps, vases, book, clock, and walls, floor, ceiling, door and windows to build it with.",
+  "tags": [
+   "3d",
+   "realistic",
+   "pbr",
+   "interior",
+   "furniture",
+   "living room",
+   "sofa",
+   "tv",
+   "lamp",
+   "house",
+   "modern",
+   "window"
+  ],
+  "changes": [
+   "The pictures inside are 1024 px at most: the sofa went from 104 MB to about one.",
+   "The windows' glass is plain see-through, which every engine can show.",
+   "Two names were put right: ceiling_lamp and curved_chair."
+  ]
+ },
+ "devsbutpersian1__textured-glass-material-pack": {
+  "kind": "Textures and skies",
+  "about": "5 normal maps for patterned glass, 2048 px: arcs, blurry, cubes, lines and cells. Put one on a see-through material for bathroom windows or old doors.",
+  "tags": [
+   "textures",
+   "normal map",
+   "glass",
+   "window",
+   "pattern",
+   "transparent"
+  ],
+  "changes": [
+   "Left out: the Godot materials that use the pictures.",
+   "Two names were put right: arcs and blurry."
+  ],
+  "title": "Textured Glass Normal Maps"
+ },
+ "dumivid__mechanized-magic-2d-vector-cards-pack": {
+  "kind": "Icons and interface",
+  "about": "Parts for a card game: card backs with emblems and gems, minion cards with frame, ribbons and glass, booster packs, rarity gems, and the loose frames, corners and sides to build your own.",
+  "tags": [
+   "2d",
+   "vector",
+   "cards",
+   "card game",
+   "ccg",
+   "ui",
+   "frame",
+   "gem",
+   "emblem",
+   "fantasy"
+  ],
+  "changes": [
+   "The numbered pictures have names now that say what they show.",
+   "Left out: the examples, the how-to pictures, the Photoshop file and the pictures the maker had made by AI for the examples."
+  ],
+  "asks": "A link or credit is appreciated."
+ },
+ "dumivid__mechanized-magic-ultimate-ui-pack": {
+  "kind": "Icons and interface",
+  "about": "A big interface kit: buttons, frames, bars and sliders, icons in flat, raised and 3D looks, cat emojis with many moods, and status effects like bleed, frost and poison.",
+  "tags": [
+   "2d",
+   "vector",
+   "ui",
+   "hud",
+   "buttons",
+   "icons",
+   "emoji",
+   "cat",
+   "status effects",
+   "frames",
+   "slider",
+   "health bar"
+  ],
+  "changes": [
+   "The numbered pictures have names now that say what they show.",
+   "Left out: the 64 px copies of the same pictures."
+  ],
+  "asks": "A link or credit is appreciated."
+ },
+ "gary__polyhedraldice": {
+  "kind": "3D models",
+  "about": "The seven dice of a tabletop role-playing game in black with gold numbers: D4, D6, D8, D10, percentile, D12 and D20.",
+  "tags": [
+   "3d",
+   "pbr",
+   "dice",
+   "tabletop",
+   "trpg",
+   "board game",
+   "d20",
+   "gold",
+   "props"
+  ],
+  "changes": [
+   "Turned from .gltf with loose pictures into one .glb each.",
+   "Left out: the loose pictures that are inside the models now."
+  ],
+  "title": "Polyhedral Dice"
+ },
+ "head-quarters__playful-inputs-ui-kit": {
+  "kind": "Icons and interface",
+  "about": "Input hints in a playful look, dark and light: keyboard and mouse, PlayStation, Xbox, Switch and Steam Deck buttons, joystick moves and touchpads, as .svg and 256 px .png.",
+  "tags": [
+   "2d",
+   "icons",
+   "input",
+   "keyboard",
+   "mouse",
+   "gamepad",
+   "controller",
+   "joystick",
+   "touchpad",
+   "svg",
+   "ui",
+   "steam deck"
+  ],
+  "changes": [
+   "Left out: the same pictures at 32, 64, 128 and 512 px, and the overview pictures.",
+   "Names without the size at the end, and accents spelled out (a-grave), so every system can read them."
+  ],
+  "ai": "Made without AI, says the maker",
+  "asks": "Credit 'AmauryH', 'Head Quarters' or 'amauryh.itch.io': much appreciated, not mandatory."
+ },
+ "kyle-fuji__kyle-s-mushroom-pack-free": {
+  "kind": "3D models",
+  "about": "126 low-poly mushrooms of 12 real kinds: fly agaric, bolete, morel, chanterelle, oyster, shiitake, reishi, lion's mane and more, upright, leaning or growing out of a side, plus mycelium blocks and textures.",
+  "tags": [
+   "3d",
+   "low-poly",
+   "mushroom",
+   "nature",
+   "forest",
+   "fungi",
+   "plants",
+   "food",
+   "props"
+  ],
+  "changes": [
+   "Every model is one .glb with its pictures inside. Before, it was in Godot scenes, models and materials that only fit together in Godot.",
+   "The mycelium planes are flat textures now.",
+   "Left out: the demo scenes."
+  ],
+  "title": "Kyle's Mushroom Pack"
+ },
+ "kyle-fuji__kyles-rock-pack": {
+  "kind": "3D models",
+  "about": "17 low-poly rocks and boulders in 9 surfaces each: arid, mossy, sandstone and snowy, 153 models, plus the 36 rock surfaces as textures with normal and roughness.",
+  "tags": [
+   "3d",
+   "low-poly",
+   "rocks",
+   "boulder",
+   "stone",
+   "nature",
+   "desert",
+   "snow",
+   "moss",
+   "environment"
+  ],
+  "changes": [
+   "Every model is one .glb with its pictures inside. Before, it was in Godot scenes, models and materials that only fit together in Godot.",
+   "Each rock was there four times, once for each corner of the same picture. It is there once now, with only the corner it uses.",
+   "The four surfaces of each picture are textures of their own."
+  ]
+ },
+ "kyle-fuji__low-poly-bedroom-asset-pack": {
+  "kind": "3D models",
+  "about": "Low-poly bedroom furniture: a bed, night tables, dressers with drawers that are parts of their own, and floor, table and wall lamps.",
+  "tags": [
+   "3d",
+   "low-poly",
+   "bedroom",
+   "furniture",
+   "bed",
+   "dresser",
+   "lamp",
+   "interior",
+   "house"
+  ],
+  "changes": [
+   "Every model is one .glb with its pictures inside. Before, it was in Godot scenes, models and materials that only fit together in Godot.",
+   "The colors that Godot mixed while the game runs are drawn into the pictures.",
+   "The drawers were pulled out; they are closed now, and still parts of their own to slide open.",
+   "Left out: the demo scenes and the lamps' bulbs and poles as loose parts."
+  ]
+ },
+ "kyle-fuji__low-poly-christmas-asset-pack": {
+  "kind": "3D models",
+  "about": "Low-poly Christmas: trees with and without snow and ornaments, wrapped presents in many colors, candles and candle holders, wreaths, candy canes, a snowman, a ribbon and a sign.",
+  "tags": [
+   "3d",
+   "low-poly",
+   "christmas",
+   "winter",
+   "tree",
+   "present",
+   "gift",
+   "candle",
+   "snowman",
+   "wreath",
+   "holiday"
+  ],
+  "changes": [
+   "Every model is one .glb with its pictures inside. Before, it was in Godot scenes, models and materials that only fit together in Godot.",
+   "The colors that Godot mixed while the game runs are drawn into the pictures.",
+   "Left out: loose parts that are in the finished models already.",
+   "Left out: two presents that were there twice."
+  ]
+ },
+ "kyle-fuji__low-poly-food-asset-pack": {
+  "kind": "3D models",
+  "about": "Low-poly food: fruit, vegetables, burger, fries, pizza, hot dog, ice cream, soda cans, sushi, steak, eggs, plus plates and bowls.",
+  "tags": [
+   "3d",
+   "low-poly",
+   "food",
+   "fruit",
+   "vegetables",
+   "sushi",
+   "pizza",
+   "burger",
+   "kitchen",
+   "props"
+  ],
+  "changes": [
+   "Every model is one .glb with its pictures inside. Before, it was in Godot scenes, models and materials that only fit together in Godot.",
+   "Left out: loose parts that are in the finished models already."
+  ]
+ },
+ "michael-games__metroidvania-forge-assets": {
+  "kind": "Characters and items",
+  "about": "What a 2D metroidvania needs: a pixel hero, forest tileset, slimes, doors, switches, save point, breakable props, ability pickups, effects, sounds, music and editor icons.",
+  "tags": [
+   "2d",
+   "pixel-art",
+   "metroidvania",
+   "platformer",
+   "hero",
+   "slime",
+   "tileset",
+   "forest",
+   "sound",
+   "music"
+  ],
+  "changes": [
+   "Sorted by kind: sprites, icons, sounds and music. Before, they were sorted by the chapters of the maker's course.",
+   "Left out: a font by someone else, the logo and a working file."
+  ],
+  "title": "Metroidvania Forge Assets"
+ },
+ "natalia-oleinikova__small-sound-kit": {
+  "kind": "Sounds and voices",
+  "about": "119 recorded sounds: rain, forest, cave and wind, clothes rustling, doors, chests and drawers, footsteps on five grounds, fire, ice, water and electric magic, and dark, gory hits.",
+  "tags": [
+   "sound",
+   "sfx",
+   "ambience",
+   "footsteps",
+   "doors",
+   "magic",
+   "horror",
+   "rain",
+   "foley"
+  ],
+  "changes": [
+   "Saved as 16-bit .wav at 48 kHz at most, which is what games play. Sounds of over 20 seconds are .ogg.",
+   "The short codes in the names are written out."
+  ]
+ },
+ "nextindie-studio__infinite-runner-starter-pack-godot-runner": {
+  "kind": "Tilesets and backgrounds",
+  "about": "Small pixel set for an endless runner: tiles, three layers of a blue city for a scrolling background, two kinds of enemies, thorns, a coffee cup to collect and a restart button.",
+  "tags": [
+   "2d",
+   "pixel-art",
+   "runner",
+   "platformer",
+   "tileset",
+   "background",
+   "parallax",
+   "enemies"
+  ],
+  "changes": [
+   "Left out: a font by someone else, the maker's preview picture, and the player, which is Godot's own mascot."
+  ],
+  "title": "Infinite Runner Starter Pack"
+ },
+ "openmesh__coffee-mug": {
+  "kind": "3D models",
+  "about": "A low-poly coffee mug at real-world size.",
+  "tags": [
+   "3d",
+   "low-poly",
+   "mug",
+   "cup",
+   "coffee",
+   "kitchen",
+   "props"
+  ],
+  "changes": [
+   "Left out: the Blender file."
+  ]
+ },
+ "othesenhista__clean-icon-pack": {
+  "kind": "Icons and interface",
+  "about": "70 clean, plain icons at 1024 px for menus and items: arrows, bell, bomb, cart, clock, crown, diamond, dice, fire, heart, lock, potion, shield, trophy and more.",
+  "tags": [
+   "2d",
+   "icons",
+   "ui",
+   "menu",
+   "items",
+   "arrows",
+   "simple"
+  ],
+  "changes": [
+   "Four names were put right: cart, question, lightning and leaf.",
+   "Left out: the overview picture."
+  ]
+ },
+ "quaternius__fantasy-props-megakit": {
+  "kind": "3D models",
+  "about": "94 stylized props for a medieval world: chests, barrels, crates, potions, books, candles, weapons on racks, an anvil, market stalls, tables, beds and more.",
+  "tags": [
+   "3d",
+   "stylized",
+   "fantasy",
+   "medieval",
+   "props",
+   "furniture",
+   "weapons",
+   "chest",
+   "potion",
+   "tavern",
+   "blacksmith",
+   "market"
+  ],
+  "changes": [
+   "Turned from .gltf with loose pictures into one .glb each, with the pictures inside at 1024 px.",
+   "The full-size pictures are in the folder textures, for whoever wants them sharper.",
+   "Left out: the same models as .fbx and .obj, and the preview pictures."
+  ]
+ },
+ "quaternius__medieval-village-megakit": {
+  "kind": "3D models",
+  "about": "176 stylized pieces that snap together to houses of a medieval town: walls in plaster, brick and wood, doors, windows, roofs, stairs, balconies, floors and vines.",
+  "tags": [
+   "3d",
+   "stylized",
+   "modular",
+   "medieval",
+   "fantasy",
+   "village",
+   "town",
+   "house",
+   "building",
+   "roof",
+   "wall",
+   "door"
+  ],
+  "changes": [
+   "Turned from .gltf with loose pictures into one .glb each, with the pictures inside at 1024 px.",
+   "The full-size pictures are in the folder textures, for whoever wants them sharper.",
+   "Left out: the same models as .fbx and .obj, and the preview pictures.",
+   "Roof_RoundTiles_8x14 had gray wood, because it looked at the wrong picture coordinates. It has its wood now."
+  ]
+ },
+ "quaternius__modular-sci-fi-megakit": {
+  "kind": "3D models",
+  "about": "190 stylized pieces for the inside of a spaceship or base: walls, platforms, columns, doors, cables, decals, computers, crates and other props, and a few aliens.",
+  "tags": [
+   "3d",
+   "stylized",
+   "modular",
+   "sci-fi",
+   "spaceship",
+   "space station",
+   "corridor",
+   "door",
+   "alien",
+   "props",
+   "interior"
+  ],
+  "changes": [
+   "Turned from .gltf with loose pictures into one .glb each, with the pictures inside at 1024 px.",
+   "The full-size pictures are in the folder textures, for whoever wants them sharper.",
+   "Left out: the same models as .fbx and .obj, and the preview pictures.",
+   "Decal_Line_90 asked for a file of another name, so it couldn't be opened. It works now.",
+   "The glass in the windows was solid white. You can see through it now."
+  ],
+  "title": "Modular Sci-Fi MegaKit"
+ },
+ "quaternius__stylized-nature-megakit": {
+  "kind": "3D models",
+  "about": "68 stylized plants and rocks with a soft, painted look: leafy, pine, dead and twisted trees, bushes, ferns, flowers, grass, clover, mushrooms, pebbles and stepping stones.",
+  "tags": [
+   "3d",
+   "stylized",
+   "nature",
+   "trees",
+   "forest",
+   "flowers",
+   "grass",
+   "rocks",
+   "plants",
+   "bush",
+   "mushroom"
+  ],
+  "changes": [
+   "Turned from .gltf with loose pictures into one .glb each, with the pictures inside at 1024 px.",
+   "The full-size pictures are in the folder textures, for whoever wants them sharper.",
+   "Left out: the same models as .fbx and .obj, and the preview pictures."
+  ]
+ },
+ "quaternius__universal-animation-library": {
+  "kind": "Characters and items",
+  "about": "A plain human figure with a set of ready moves for any human-shaped character: idle, walk, run, jump, crouch, roll, sit, swim, sword, pistol, punch, hit, death and more.",
+  "tags": [
+   "3d",
+   "animation",
+   "humanoid",
+   "rig",
+   "character",
+   "walk",
+   "run",
+   "jump",
+   "combat",
+   "retargeting"
+  ],
+  "changes": [
+   "Left out: the same moves for Unity and Unreal, and the preview and setup pictures."
+  ],
+  "title": "Universal Animation Library"
+ },
+ "salt-lake-manor__human-skeleton": {
+  "kind": "3D models",
+  "about": "A human skeleton, whole and in 55 single parts: skull, jaw, teeth, spine, rib cage, pelvis and the bones of an arm, a hand, a leg and a foot.",
+  "tags": [
+   "3d",
+   "skeleton",
+   "bones",
+   "skull",
+   "anatomy",
+   "medical",
+   "halloween",
+   "modular"
+  ],
+  "changes": [
+   "Turned from .fbx into .glb, once whole and once in parts.",
+   "The maker's pictures weren't in the download, so it has one plain bone color.",
+   "The parts have the names of the bones; most were called Plane before."
+  ]
+ },
+ "shimon-ayalon__rocks-pack": {
+  "kind": "3D models",
+  "about": "Three realistic gray rocks.",
+  "tags": [
+   "3d",
+   "realistic",
+   "pbr",
+   "rocks",
+   "stone",
+   "boulder",
+   "nature"
+  ],
+  "changes": [
+   "The 4096 px pictures inside are 2048 px now: from 148 MB for a rock to a few.",
+   "Left out: a file with all three rocks at once."
+  ]
+ },
+ "snoblin__top-down-prototype-character": {
+  "kind": "Characters and items",
+  "about": "A simple pixel figure for a game seen from above, in white, blue and red, that idles, walks and attacks in four directions, with its shadow.",
+  "tags": [
+   "2d",
+   "pixel-art",
+   "top-down",
+   "character",
+   "prototype",
+   "sprite sheet",
+   "animated"
+  ],
+  "changes": []
+ },
+ "vairek__pbr-arming-sword": {
+  "kind": "3D models",
+  "about": "A realistic medieval one-handed sword with a leather grip.",
+  "tags": [
+   "3d",
+   "realistic",
+   "pbr",
+   "sword",
+   "weapon",
+   "medieval",
+   "knight"
+  ],
+  "changes": [
+   "The file had 17 scenes, 16 of them empty; it has one now.",
+   "The 4096 px pictures inside are 2048 px now.",
+   "Left out: the same pictures as loose files."
+  ]
+ },
+ "vexed__retro-lines": {
+  "kind": "Tilesets and backgrounds",
+  "about": "A 16x16 pixel platformer set drawn in thin colored lines: a hero in two sizes that walks, jumps, swims and attacks, a sheet full of enemies, and tiles for many places.",
+  "tags": [
+   "2d",
+   "pixel-art",
+   "16x16",
+   "platformer",
+   "tileset",
+   "enemies",
+   "hero",
+   "retro"
+  ],
+  "changes": [
+   "Left out: the same three sheets on a colored background."
+  ],
+  "asks": "Credit is greatly appreciated."
+ },
+ "vitamirae__glitch-kit-v1-0": {
+  "kind": "Sounds and voices",
+  "about": "300 short digital glitch sounds of 50 to 3000 milliseconds, for hacking, broken screens, robots, typing and menus.",
+  "tags": [
+   "sound",
+   "sfx",
+   "glitch",
+   "digital",
+   "ui sounds",
+   "sci-fi",
+   "robot",
+   "computer"
+  ],
+  "changes": [
+   "Names without the # sign, which breaks web addresses.",
+   "Left out: the cover picture."
+  ],
+  "title": "Glitch Kit"
+ },
+ "vvaytoyek__abilityicon-free": {
+  "kind": "Icons and interface",
+  "about": "120 upgrade icons for a shooter or roguelike, in white, silver, gold and rainbow: element bullets, boots and boosts, shields, life steal, scope, homing and piercing bullets, plus the three elements.",
+  "tags": [
+   "2d",
+   "icons",
+   "ability",
+   "skill",
+   "upgrade",
+   "roguelike",
+   "shooter",
+   "element",
+   "fire",
+   "water",
+   "lightning"
+  ],
+  "changes": [
+   "The names are in English now; they were in Chinese.",
+   "Left out: the same icons at 256 and 1024 px. These are 512 px."
+  ],
+  "title": "Ability Icon"
+ },
+ "vvaytoyek__chinese-chess-stone-table": {
+  "kind": "3D models",
+  "about": "A stone table for Chinese chess (xiangqi) with stools and all 14 kinds of pieces, in a light, a dark and a plain set, ready with all pieces on it or one by one.",
+  "tags": [
+   "3d",
+   "realistic",
+   "chinese chess",
+   "xiangqi",
+   "board game",
+   "table",
+   "stone",
+   "park",
+   "props"
+  ],
+  "changes": [
+   "Turned from .fbx into .glb, one thing in each file, at a likely real size.",
+   "The names are in English now; they were in Chinese.",
+   "The 4096 px pictures are 2048 px on the table and 512 px on the pieces.",
+   "Left out: pictures of the UV layouts, which only help when painting."
+  ]
+ },
+ "vvaytoyek__chinese-classical-garden-wall": {
+  "kind": "3D models",
+  "about": "White garden walls with dark roof tiles, as in classical Chinese gardens: straight pieces, corners, ends, open and lattice windows, square gates and round moon gates, in four heights.",
+  "tags": [
+   "3d",
+   "low-poly",
+   "chinese",
+   "asian",
+   "garden",
+   "wall",
+   "gate",
+   "moon gate",
+   "modular",
+   "architecture"
+  ],
+  "changes": [
+   "Turned from .fbx into .glb, one thing in each file, at a likely real size.",
+   "The names are in English now; they were in Chinese.",
+   "Left out: pictures of the UV layouts, which only help when painting."
+  ]
+ },
+ "vvaytoyek__chinese-fantasy-sword-pack1-free": {
+  "kind": "3D models",
+  "about": "4 long Chinese fantasy swords: peach wood, moon gazing, sun soul and moon soul.",
+  "tags": [
+   "3d",
+   "sword",
+   "weapon",
+   "chinese",
+   "asian",
+   "fantasy",
+   "wuxia"
+  ],
+  "changes": [
+   "Turned from .fbx into .glb, one thing in each file, at a likely real size.",
+   "The names are in English now; they were in Chinese."
+  ]
+ },
+ "vvaytoyek__chinese-four-corner-pavilion-free": {
+  "kind": "3D models",
+  "about": "A traditional Chinese pavilion with four columns, benches and a tiled roof, built up out of 70 named beams, rafters and tiles like a real one.",
+  "tags": [
+   "3d",
+   "chinese",
+   "asian",
+   "pavilion",
+   "garden",
+   "building",
+   "architecture",
+   "temple"
+  ],
+  "changes": [
+   "Turned from .fbx into one .glb, at a likely real size.",
+   "The names are in English now; they were in Chinese.",
+   "Left out: pictures of the UV layouts, which only help when painting."
+  ]
+ },
+ "vvaytoyek__chinese-sword-pack-1-free": {
+  "kind": "3D models",
+  "about": "7 low-poly Chinese swords, one of them plain wood.",
+  "tags": [
+   "3d",
+   "low-poly",
+   "sword",
+   "weapon",
+   "chinese",
+   "asian"
+  ],
+  "changes": [
+   "Turned from .fbx into .glb, one thing in each file, at a likely real size.",
+   "The names are in English now; they were in Chinese.",
+   "Left out: pictures of the UV layouts, which only help when painting."
+  ]
+ },
+ "vvaytoyek__egg-free": {
+  "kind": "3D models",
+  "about": "A brown chicken egg.",
+  "tags": [
+   "3d",
+   "egg",
+   "food",
+   "kitchen",
+   "farm"
+  ],
+  "changes": [
+   "Turned from .fbx into .glb, one thing in each file, at a likely real size.",
+   "The names are in English now; they were in Chinese."
+  ]
+ },
+ "vvaytoyek__low-poly-kitchen-s-knife-pack-free": {
+  "kind": "3D models",
+  "about": "17 low-poly kitchen knives: chef's, bread, steak, paring, boning, ham, melon and butcher knives, and Chinese cleavers.",
+  "tags": [
+   "3d",
+   "low-poly",
+   "knife",
+   "kitchen",
+   "cooking",
+   "weapon",
+   "tools",
+   "props"
+  ],
+  "changes": [
+   "Turned from .fbx into .glb, one thing in each file, at a likely real size.",
+   "Left out: pictures of the UV layouts, which only help when painting."
+  ],
+  "title": "Low Poly Kitchen Knife Pack"
+ },
+ "vvaytoyek__old-fashioned-sewing-machine": {
+  "kind": "3D models",
+  "about": "An old treadle sewing machine on its wood and iron table; pedal, wheel, belt, needle, drawers and covers are parts of their own.",
+  "tags": [
+   "3d",
+   "low-poly",
+   "sewing machine",
+   "vintage",
+   "retro",
+   "furniture",
+   "tailor"
+  ],
+  "changes": [
+   "Turned from .fbx into one .glb, at a likely real size.",
+   "The names are in English now; they were in Chinese.",
+   "Left out: a second copy of the cover, beside the machine.",
+   "Left out: pictures of the UV layouts, which only help when painting."
+  ]
+ },
+ "vvaytoyek__old-fashioned-wood-cabinet": {
+  "kind": "3D models",
+  "about": "Two wooden cabinets as in homes of the 1980s and 1990s, one of them with glass doors and brass handles that are parts of their own.",
+  "tags": [
+   "3d",
+   "furniture",
+   "cabinet",
+   "wood",
+   "retro",
+   "vintage",
+   "house",
+   "cupboard"
+  ],
+  "changes": [
+   "Turned from .fbx into .glb, one thing in each file, at a likely real size.",
+   "The names are in English now; they were in Chinese.",
+   "Left out: pictures of the UV layouts, which only help when painting."
+  ]
+ }
+}

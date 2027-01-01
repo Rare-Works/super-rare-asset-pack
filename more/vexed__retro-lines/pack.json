@@ -1,0 +1,23 @@
+{
+  "title": "Retro Lines",
+  "maker": "VEXED",
+  "page": "https://store.godotengine.org/asset/vexed/retro-lines/",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "A 16x16 pixel platformer set drawn in thin colored lines: a hero in two sizes that walks, jumps, swims and attacks, a sheet full of enemies, and tiles for many places.",
+  "tags": [
+    "2d",
+    "pixel-art",
+    "16x16",
+    "platformer",
+    "tileset",
+    "enemies",
+    "hero",
+    "retro"
+  ],
+  "asks": "Credit is greatly appreciated.",
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Left out: the same three sheets on a colored background."
+  ]
+}

@@ -1,0 +1,15 @@
+Fire Extinguisher
+by ArishDev
+https://store.godotengine.org/asset/arishdev/fire-extenguiser/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Fire Extinguisher by ArishDev, https://store.godotengine.org/asset/arishdev/fire-extenguiser/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- The pictures inside are saved as .jpg, so the file is lighter.
+- Left out: the Blender and .fbx files, and the same pictures as loose files.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

@@ -1,0 +1,15 @@
+Polyhedral Dice
+by Gary
+https://store.godotengine.org/asset/gary/polyhedraldice/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Polyhedral Dice by Gary, https://store.godotengine.org/asset/gary/polyhedraldice/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Turned from .gltf with loose pictures into one .glb each.
+- Left out: the loose pictures that are inside the models now.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

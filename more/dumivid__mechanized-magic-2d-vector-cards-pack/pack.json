@@ -1,0 +1,26 @@
+{
+  "title": "Mechanized Magic: 2D Vector Cards Pack",
+  "maker": "Dumivid",
+  "page": "https://store.godotengine.org/asset/dumivid/mechanized-magic-2d-vector-cards-pack/",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "Parts for a card game: card backs with emblems and gems, minion cards with frame, ribbons and glass, booster packs, rarity gems, and the loose frames, corners and sides to build your own.",
+  "tags": [
+    "2d",
+    "vector",
+    "cards",
+    "card game",
+    "ccg",
+    "ui",
+    "frame",
+    "gem",
+    "emblem",
+    "fantasy"
+  ],
+  "asks": "A link or credit is appreciated.",
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "The numbered pictures have names now that say what they show.",
+    "Left out: the examples, the how-to pictures, the Photoshop file and the pictures the maker had made by AI for the examples."
+  ]
+}

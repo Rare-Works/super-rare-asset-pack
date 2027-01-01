@@ -1,0 +1,23 @@
+{
+  "title": "PBR Arming Sword",
+  "maker": "Vairek",
+  "page": "https://store.godotengine.org/asset/vairek/pbr-arming-sword/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "A realistic medieval one-handed sword with a leather grip.",
+  "tags": [
+    "3d",
+    "realistic",
+    "pbr",
+    "sword",
+    "weapon",
+    "medieval",
+    "knight"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "The file had 17 scenes, 16 of them empty; it has one now.",
+    "The 4096 px pictures inside are 2048 px now.",
+    "Left out: the same pictures as loose files."
+  ]
+}

@@ -1,0 +1,15 @@
+Small Sound Kit
+by Sound Work 12
+https://store.godotengine.org/asset/natalia-oleinikova/small-sound-kit/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Small Sound Kit by Sound Work 12, https://store.godotengine.org/asset/natalia-oleinikova/small-sound-kit/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Saved as 16-bit .wav at 48 kHz at most, which is what games play. Sounds of over 20 seconds are .ogg.
+- The short codes in the names are written out.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

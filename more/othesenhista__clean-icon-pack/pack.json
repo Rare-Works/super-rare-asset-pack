@@ -1,0 +1,22 @@
+{
+  "title": "Clean Icon Pack",
+  "maker": "oThesenhista",
+  "page": "https://store.godotengine.org/asset/othesenhista/clean-icon-pack/",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "70 clean, plain icons at 1024 px for menus and items: arrows, bell, bomb, cart, clock, crown, diamond, dice, fire, heart, lock, potion, shield, trophy and more.",
+  "tags": [
+    "2d",
+    "icons",
+    "ui",
+    "menu",
+    "items",
+    "arrows",
+    "simple"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Four names were put right: cart, question, lightning and leaf.",
+    "Left out: the overview picture."
+  ]
+}

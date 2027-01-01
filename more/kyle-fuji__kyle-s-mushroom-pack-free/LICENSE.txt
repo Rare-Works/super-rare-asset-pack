@@ -1,0 +1,16 @@
+Kyle's Mushroom Pack
+by Kyle Fuji
+https://store.godotengine.org/asset/kyle-fuji/kyle-s-mushroom-pack-free/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Kyle's Mushroom Pack by Kyle Fuji, https://store.godotengine.org/asset/kyle-fuji/kyle-s-mushroom-pack-free/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Every model is one .glb with its pictures inside. Before, it was in Godot scenes, models and materials that only fit together in Godot.
+- The mycelium planes are flat textures now.
+- Left out: the demo scenes.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

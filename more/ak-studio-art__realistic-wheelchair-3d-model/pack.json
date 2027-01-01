@@ -1,0 +1,23 @@
+{
+  "title": "Realistic Wheelchair",
+  "maker": "AK STUDIO ART",
+  "page": "https://store.godotengine.org/asset/ak-studio-art/realistic-wheelchair-3d-model/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "A realistic hospital wheelchair with a steel frame, dark seat and two big wheels that are parts of their own, so they can turn.",
+  "tags": [
+    "3d",
+    "realistic",
+    "pbr",
+    "wheelchair",
+    "medical",
+    "hospital",
+    "chair",
+    "props"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Put together from three .obj parts, a Godot scene and a material into one .glb with its pictures inside.",
+    "Left out: Godot's own files."
+  ]
+}

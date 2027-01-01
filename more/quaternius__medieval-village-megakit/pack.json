@@ -1,0 +1,29 @@
+{
+  "title": "Medieval Village MegaKit",
+  "maker": "Quaternius",
+  "page": "https://store.godotengine.org/asset/quaternius/medieval-village-megakit/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "176 stylized pieces that snap together to houses of a medieval town: walls in plaster, brick and wood, doors, windows, roofs, stairs, balconies, floors and vines.",
+  "tags": [
+    "3d",
+    "stylized",
+    "modular",
+    "medieval",
+    "fantasy",
+    "village",
+    "town",
+    "house",
+    "building",
+    "roof",
+    "wall",
+    "door"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Turned from .gltf with loose pictures into one .glb each, with the pictures inside at 1024 px.",
+    "The full-size pictures are in the folder textures, for whoever wants them sharper.",
+    "Left out: the same models as .fbx and .obj, and the preview pictures.",
+    "Roof_RoundTiles_8x14 had gray wood, because it looked at the wrong picture coordinates. It has its wood now."
+  ]
+}

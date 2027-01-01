@@ -1,0 +1,21 @@
+{
+  "title": "Textured Glass Normal Maps",
+  "maker": "devsbutpersian1",
+  "page": "https://store.godotengine.org/asset/devsbutpersian1/textured-glass-material-pack/",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "5 normal maps for patterned glass, 2048 px: arcs, blurry, cubes, lines and cells. Put one on a see-through material for bathroom windows or old doors.",
+  "tags": [
+    "textures",
+    "normal map",
+    "glass",
+    "window",
+    "pattern",
+    "transparent"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Left out: the Godot materials that use the pictures.",
+    "Two names were put right: arcs and blurry."
+  ]
+}

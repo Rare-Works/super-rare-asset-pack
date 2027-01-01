@@ -1,0 +1,19 @@
+{
+  "title": "Top-Down Prototype Character",
+  "maker": "Snoblin",
+  "page": "https://store.godotengine.org/asset/snoblin/top-down-prototype-character/",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "A simple pixel figure for a game seen from above, in white, blue and red, that idles, walks and attacks in four directions, with its shadow.",
+  "tags": [
+    "2d",
+    "pixel-art",
+    "top-down",
+    "character",
+    "prototype",
+    "sprite sheet",
+    "animated"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": []
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Chinese Fantasy Sword Pack1",
+  "maker": "VVaytoyek",
+  "page": "https://store.godotengine.org/asset/vvaytoyek/chinese-fantasy-sword-pack1-free/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "4 long Chinese fantasy swords: peach wood, moon gazing, sun soul and moon soul.",
+  "tags": [
+    "3d",
+    "sword",
+    "weapon",
+    "chinese",
+    "asian",
+    "fantasy",
+    "wuxia"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Turned from .fbx into .glb, one thing in each file, at a likely real size.",
+    "The names are in English now; they were in Chinese."
+  ]
+}

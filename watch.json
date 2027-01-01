@@ -26,6 +26,16 @@
    "✅ Commercial license"
   ]
  },
+ "ak-studio-art__realistic-wheelchair-3d-model": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-08-03"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": [
+   "Can be used in commercial and non-commercial projects under the included license"
+  ]
+ },
  "alexkovacsart__free-pixel-art-foods": {
   "ai": "No generative AI was used",
   "files": {
@@ -55,6 +65,14 @@
    "cyberpunk-street-files.zip": "15 MB"
   },
   "license": "Creative Commons Zero v1.0 Universal",
+  "terms": []
+ },
+ "arishdev__fire-extenguiser": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-10-31"
+  },
+  "license": "CC0 1.0 Universal",
   "terms": []
  },
  "arks__dungeon-platform-tileset": {
@@ -110,6 +128,16 @@
    "Free for personal and commercial use",
    "Just credit me, that is all",
    "Licensing : Creative Commons - CC BY 4"
+  ]
+ },
+ "bret-bernhoft__frequency-static-sound-effects": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-11-24"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": [
+   "Every file is released into the public domain under CC0, so you can use, modify and redistribute them freely in personal and commercial projects without attribution"
   ]
  },
  "canvas-coven__ground-materials-free-asset": {
@@ -209,6 +237,17 @@
    "org/licenses/by/4"
   ]
  },
+ "cs5475__free-pixel-loops": {
+  "ai": "AI The effects are drawn by procedural code that was written with help from AI. No image-generation AI made the pictures.",
+  "files": {
+   "last change": "2026-12-20"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": [
+   "The pack is CC0, so you can use it in anything, commercial included, with no credit needed",
+   "Those aren't CC0: use them in any game, commercial included, but don't resell or share the files"
+  ]
+ },
  "cyrex-studios__universal-ui-soundpack": {
   "ai": "No generative AI was used",
   "files": {
@@ -255,6 +294,14 @@
   "license": "Creative Commons Zero v1.0 Universal",
   "terms": []
  },
+ "david4chirino__awesome-input-icons": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-06-08"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": []
+ },
  "davidjalbert__low-poly-people": {
   "ai": "No generative AI was used",
   "files": {
@@ -272,6 +319,30 @@
   "license": "Creative Commons Attribution v4.0 International",
   "terms": []
  },
+ "devsbutpersian1__acoustic-guitar-fully-animatable": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-07-27"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": []
+ },
+ "devsbutpersian1__modern-interior-pack": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-11-06"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": []
+ },
+ "devsbutpersian1__textured-glass-material-pack": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-06-27"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": []
+ },
  "drillimpact__psx-first-person-arms-free": {
   "ai": "No generative AI was used",
   "files": {
@@ -280,6 +351,30 @@
   "license": "Creative Commons Zero v1.0 Universal",
   "terms": [
    "License:"
+  ]
+ },
+ "dumivid__mechanized-magic-2d-vector-cards-pack": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-06-09"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": [
+   "No attribution required",
+   "Use it in commercial projects, modify it, redistribute it",
+   "🎁 License: CC0 (Public Domain)"
+  ]
+ },
+ "dumivid__mechanized-magic-ultimate-ui-pack": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-06-09"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": [
+   "No attribution required",
+   "Use it in commercial projects, modify it, redistribute it",
+   "🎁 License: CC0 (Public Domain)"
   ]
  },
  "eliseastoria__vn-fem-voice-pack": {
@@ -398,6 +493,18 @@
   "terms": [
    "License:",
    "You may use this pack on both commercial AND non-commercial projects, just remember to add a link to my itch page and/or X/Instagram if possible"
+  ]
+ },
+ "gary__polyhedraldice": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-08-06"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": [
+   "Commercial use is allowed",
+   "License",
+   "No credit required"
   ]
  },
  "ghostpixxells__pixelfood": {
@@ -560,6 +667,16 @@
    "These assets are free to use in any project, commercial or non-commercial and have been released under the CC0/Public Domain license"
   ]
  },
+ "head-quarters__playful-inputs-ui-kit": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-12-09"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": [
+   "100% Human-made, no AI involved at any point"
+  ]
+ },
  "henrysoftware__pixel-food": {
   "ai": "No generative AI was used",
   "files": {
@@ -638,6 +755,51 @@
   },
   "license": "Creative Commons Zero v1.0 Universal",
   "terms": []
+ },
+ "kyle-fuji__kyle-s-mushroom-pack-free": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-06-08"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": []
+ },
+ "kyle-fuji__kyles-rock-pack": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-06-07"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": [
+   "0 license",
+   "Number of Unique Meshes: 612 prefabs, 68 models, based on 17 unique rocks and a plane"
+  ]
+ },
+ "kyle-fuji__low-poly-bedroom-asset-pack": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-06-05"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": []
+ },
+ "kyle-fuji__low-poly-christmas-asset-pack": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-05-28"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": []
+ },
+ "kyle-fuji__low-poly-food-asset-pack": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-06-09"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": [
+   "0 license"
+  ]
  },
  "level-eleven-games__dark-fantasy-townhouse-64x64-texture-pack": {
   "ai": "No generative AI was used",
@@ -786,6 +948,14 @@
    "You are allowed to create Variations/DLCs of this asset pack and even sell it as your own :) (Dm me on Discord so I can advertise your games/asset packs)"
   ]
  },
+ "michael-games__metroidvania-forge-assets": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-06-03"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": []
+ },
  "mreliptik__office-low-poly-pack": {
   "ai": "No generative AI was used",
   "files": {
@@ -812,6 +982,22 @@
    "This work is openly licensed via CC BY 4"
   ]
  },
+ "natalia-oleinikova__small-sound-kit": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-05-29"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": []
+ },
+ "nextindie-studio__infinite-runner-starter-pack-godot-runner": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-05-30"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": []
+ },
  "octoshrimpy__miniworld-plus": {
   "ai": "No generative AI was used",
   "files": {
@@ -824,6 +1010,24 @@
    "📋 License: CCO (no restrictions whatsoever 😃)",
    "🤙 Credit appreciated, but not required"
   ]
+ },
+ "openmesh__coffee-mug": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-12-07"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": [
+   "You can use it in any project, including commercial ones, without giving credit"
+  ]
+ },
+ "othesenhista__clean-icon-pack": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-07-27"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": []
  },
  "paperhatlizard__cryos-mini-gui": {
   "ai": "No generative AI was used",
@@ -868,6 +1072,61 @@
   "license": "Creative Commons Attribution v4.0 International",
   "terms": [
    "You are free to use the assets for commercial projects, but please credit me if you decided to download for free"
+  ]
+ },
+ "quaternius__fantasy-props-megakit": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-06-09"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": [
+   "(CC0 License)",
+   "Free to use in personal, educational and commercial projects"
+  ]
+ },
+ "quaternius__medieval-village-megakit": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-06-10"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": [
+   "(CC0 License)",
+   "Free to use in personal, educational and commercial projects"
+  ]
+ },
+ "quaternius__modular-sci-fi-megakit": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-06-07"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": [
+   "(CC0 License)",
+   "Free to use in personal, educational and commercial projects"
+  ]
+ },
+ "quaternius__stylized-nature-megakit": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-06-09"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": [
+   "(CC0 License)",
+   "Free to use in personal, educational and commercial projects"
+  ]
+ },
+ "quaternius__universal-animation-library": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-06-10"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": [
+   "(CC0 License)",
+   "Free to use in personal, educational and commercial projects"
   ]
  },
  "rapidpunches__freshwater": {
@@ -927,6 +1186,14 @@
    "Just credit, that's all"
   ]
  },
+ "salt-lake-manor__human-skeleton": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-06-08"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": []
+ },
  "samgrady__mech-low-poly-model-in-pixel-art": {
   "ai": "No generative AI was used",
   "files": {
@@ -949,6 +1216,22 @@
    "Many of these icons were based on designs over at game-icons",
    "You can use and edit these icons for commercial games and projects"
   ]
+ },
+ "shimon-ayalon__rocks-pack": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-09-25"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": []
+ },
+ "snoblin__top-down-prototype-character": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-10-04"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": []
  },
  "speakthesky__typeface-dicier": {
   "ai": "No generative AI was used",
@@ -995,6 +1278,17 @@
   "license": "Creative Commons Attribution v4.0 International",
   "terms": []
  },
+ "vairek__pbr-arming-sword": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-06-08"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": [
+   "Attribution: Optional, but appreciated",
+   "License: CC0 free to use in both commercial and non commercial projects"
+  ]
+ },
  "valsekamerplant__psx-style-hedges": {
   "ai": "No generative AI was used",
   "files": {
@@ -1018,6 +1312,25 @@
    "CC0 - Public domain, use the asset as you need crediting is not required no nothing just enjoy"
   ]
  },
+ "vexed__retro-lines": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-06-07"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": [
+   "Credit is greatly appreciated",
+   "Feel free to use these in commercial projects, and to modify the tiles as you wish"
+  ]
+ },
+ "vitamirae__glitch-kit-v1-0": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-10-02"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": []
+ },
  "voxelcorelab__watercolor-terrain-textures": {
   "ai": "No generative AI was used",
   "files": {
@@ -1030,6 +1343,102 @@
    "No attribution required, but if you'd like to credit me, just mention: Jonas Voland",
    "You can use, modify, and share the textures freely – even for commercial projects",
    "🧾 License:"
+  ]
+ },
+ "vvaytoyek__abilityicon-free": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-06-08"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": [
+   "-CC0 license"
+  ]
+ },
+ "vvaytoyek__chinese-chess-stone-table": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-06-03"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": []
+ },
+ "vvaytoyek__chinese-classical-garden-wall": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-06-02"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": []
+ },
+ "vvaytoyek__chinese-fantasy-sword-pack1-free": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-05-28"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": [
+   "-CC0 license"
+  ]
+ },
+ "vvaytoyek__chinese-four-corner-pavilion-free": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-05-28"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": [
+   "-CC0 license"
+  ]
+ },
+ "vvaytoyek__chinese-sword-pack-1-free": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-06-02"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": [
+   "-CC0 license"
+  ]
+ },
+ "vvaytoyek__egg-free": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-05-28"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": [
+   "-CC0 license"
+  ]
+ },
+ "vvaytoyek__low-poly-kitchen-s-knife-pack-free": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-06-09"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": [
+   "-CC0 license"
+  ]
+ },
+ "vvaytoyek__old-fashioned-sewing-machine": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-07-31"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": [
+   "CC0 license"
+  ]
+ },
+ "vvaytoyek__old-fashioned-wood-cabinet": {
+  "ai": "no AI",
+  "files": {
+   "last change": "2026-12-13"
+  },
+  "license": "CC0 1.0 Universal",
+  "terms": [
+   "CC0 license"
   ]
  }
 }

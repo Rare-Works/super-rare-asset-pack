@@ -1,0 +1,15 @@
+Metroidvania Forge Assets
+by Michael Games
+https://store.godotengine.org/asset/michael-games/metroidvania-forge-assets/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Metroidvania Forge Assets by Michael Games, https://store.godotengine.org/asset/michael-games/metroidvania-forge-assets/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Sorted by kind: sprites, icons, sounds and music. Before, they were sorted by the chapters of the maker's course.
+- Left out: a font by someone else, the logo and a working file.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

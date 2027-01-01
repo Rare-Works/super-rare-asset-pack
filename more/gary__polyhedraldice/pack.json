@@ -1,0 +1,24 @@
+{
+  "title": "Polyhedral Dice",
+  "maker": "Gary",
+  "page": "https://store.godotengine.org/asset/gary/polyhedraldice/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "The seven dice of a tabletop role-playing game in black with gold numbers: D4, D6, D8, D10, percentile, D12 and D20.",
+  "tags": [
+    "3d",
+    "pbr",
+    "dice",
+    "tabletop",
+    "trpg",
+    "board game",
+    "d20",
+    "gold",
+    "props"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Turned from .gltf with loose pictures into one .glb each.",
+    "Left out: the loose pictures that are inside the models now."
+  ]
+}

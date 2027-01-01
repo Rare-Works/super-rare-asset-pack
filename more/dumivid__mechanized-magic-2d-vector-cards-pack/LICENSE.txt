@@ -1,0 +1,17 @@
+Mechanized Magic: 2D Vector Cards Pack
+by Dumivid
+https://store.godotengine.org/asset/dumivid/mechanized-magic-2d-vector-cards-pack/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Mechanized Magic: 2D Vector Cards Pack by Dumivid, https://store.godotengine.org/asset/dumivid/mechanized-magic-2d-vector-cards-pack/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): A link or credit is appreciated.
+
+Changed for this copy:
+- The numbered pictures have names now that say what they show.
+- Left out: the examples, the how-to pictures, the Photoshop file and the pictures the maker had made by AI for the examples.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

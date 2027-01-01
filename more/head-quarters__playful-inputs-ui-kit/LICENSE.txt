@@ -1,0 +1,17 @@
+Playful Inputs UI Kit
+by Head Quarters
+https://store.godotengine.org/asset/head-quarters/playful-inputs-ui-kit/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Playful Inputs UI Kit by Head Quarters, https://store.godotengine.org/asset/head-quarters/playful-inputs-ui-kit/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit 'AmauryH', 'Head Quarters' or 'amauryh.itch.io': much appreciated, not mandatory.
+
+Changed for this copy:
+- Left out: the same pictures at 32, 64, 128 and 512 px, and the overview pictures.
+- Names without the size at the end, and accents spelled out (a-grave), so every system can read them.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

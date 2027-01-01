@@ -1,0 +1,20 @@
+{
+  "title": "Egg",
+  "maker": "VVaytoyek",
+  "page": "https://store.godotengine.org/asset/vvaytoyek/egg-free/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "A brown chicken egg.",
+  "tags": [
+    "3d",
+    "egg",
+    "food",
+    "kitchen",
+    "farm"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Turned from .fbx into .glb, one thing in each file, at a likely real size.",
+    "The names are in English now; they were in Chinese."
+  ]
+}

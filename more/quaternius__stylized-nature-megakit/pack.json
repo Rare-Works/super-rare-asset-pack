@@ -1,0 +1,27 @@
+{
+  "title": "Stylized Nature MegaKit",
+  "maker": "Quaternius",
+  "page": "https://store.godotengine.org/asset/quaternius/stylized-nature-megakit/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "68 stylized plants and rocks with a soft, painted look: leafy, pine, dead and twisted trees, bushes, ferns, flowers, grass, clover, mushrooms, pebbles and stepping stones.",
+  "tags": [
+    "3d",
+    "stylized",
+    "nature",
+    "trees",
+    "forest",
+    "flowers",
+    "grass",
+    "rocks",
+    "plants",
+    "bush",
+    "mushroom"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Turned from .gltf with loose pictures into one .glb each, with the pictures inside at 1024 px.",
+    "The full-size pictures are in the folder textures, for whoever wants them sharper.",
+    "Left out: the same models as .fbx and .obj, and the preview pictures."
+  ]
+}

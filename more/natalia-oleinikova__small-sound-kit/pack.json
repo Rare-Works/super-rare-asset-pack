@@ -1,0 +1,24 @@
+{
+  "title": "Small Sound Kit",
+  "maker": "Sound Work 12",
+  "page": "https://store.godotengine.org/asset/natalia-oleinikova/small-sound-kit/",
+  "license": "CC0",
+  "kind": "Sounds and voices",
+  "about": "119 recorded sounds: rain, forest, cave and wind, clothes rustling, doors, chests and drawers, footsteps on five grounds, fire, ice, water and electric magic, and dark, gory hits.",
+  "tags": [
+    "sound",
+    "sfx",
+    "ambience",
+    "footsteps",
+    "doors",
+    "magic",
+    "horror",
+    "rain",
+    "foley"
+  ],
+  "ai": "Made without AI, says the maker",
+  "changes": [
+    "Saved as 16-bit .wav at 48 kHz at most, which is what games play. Sounds of over 20 seconds are .ogg.",
+    "The short codes in the names are written out."
+  ]
+}
