@@ -1,0 +1,38 @@
+{
+  "title": "Pirate Nation Treasure and Things",
+  "maker": "Proof of Play",
+  "page": "https://github.com/proofofplay/piratenation-art",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "289 things to find, carry and make: 64 treasure chests, gems, keys, maps, trophies, sea tools such as a compass, a spyglass and a sextant, weapons, cannons, rum, blueprints, and wood, ore, cloth and ropes for crafting.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "voxel",
+    "stylized",
+    "items",
+    "props",
+    "loot",
+    "chest",
+    "treasure",
+    "gems",
+    "keys",
+    "map",
+    "weapons",
+    "tools",
+    "cannon",
+    "crafting",
+    "resources",
+    "icons",
+    "pirate"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "Some of them float around the middle in place of standing on the ground, ready to spin as a pickup.",
+    "All of it has one size now: 16 of the maker's blocks are 1 meter, so that people, ships and houses fit together as they did in the game.",
+    "The files had names such as deco_4x6x4_magebuoy or just model; now each says what it is, and moves are called idle, attack, walk and so on.",
+    "Out went repeats, older versions that the maker had set aside, and everything with the logo of the game, of its tokens or of another brand.",
+    "Each model is one small .glb file; the maker's .gltf files were about four times as big."
+  ]
+}

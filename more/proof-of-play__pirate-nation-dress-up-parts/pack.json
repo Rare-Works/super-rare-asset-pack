@@ -1,0 +1,37 @@
+{
+  "title": "Pirate Nation Dress-Up Parts",
+  "maker": "Proof of Play",
+  "page": "https://github.com/proofofplay/piratenation-art",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "Parts to put your own blocky pirate together: 66 hats, 78 tops, 29 heads of hair, 23 pairs of glasses, 20 faces, 18 beards, 22 bottoms, 16 pairs of shoes, wings and 11 bodies, with 11 finished pirates that move to start from.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "voxel",
+    "stylized",
+    "characters",
+    "customization",
+    "avatar",
+    "hats",
+    "hair",
+    "beard",
+    "clothes",
+    "glasses",
+    "shoes",
+    "faces",
+    "pirate",
+    "modular"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "They faced sideways; now they face forward, like everything else.",
+    "Each part stands at the middle of the ground, as the maker had it: a game puts the hat on the head itself.",
+    "The maker had only numbers for the parts, so they still have numbers; the folders say what they are.",
+    "All of it has one size now: 16 of the maker's blocks are 1 meter, so that people, ships and houses fit together as they did in the game.",
+    "The files had names such as deco_4x6x4_magebuoy or just model; now each says what it is, and moves are called idle, attack, walk and so on.",
+    "Out went repeats, older versions that the maker had set aside, and everything with the logo of the game, of its tokens or of another brand.",
+    "Each model is one small .glb file; the maker's .gltf files were about four times as big."
+  ]
+}

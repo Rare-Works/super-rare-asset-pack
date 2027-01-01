@@ -1,0 +1,38 @@
+{
+  "title": "Pirate Nation People",
+  "maker": "Proof of Play",
+  "page": "https://github.com/proofofplay/piratenation-art",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "46 blocky pirates and people in costumes, such as a navy captain, a ghost, a ninja, a knight, an astronaut, a skeleton and a hot dog. Nearly all have the same 31 moves: walking, running, jumping, fighting, chopping, waving, swimming and five dances.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "voxel",
+    "stylized",
+    "characters",
+    "people",
+    "pirate",
+    "captain",
+    "costume",
+    "skeleton",
+    "ghost",
+    "ninja",
+    "knight",
+    "samurai",
+    "animated",
+    "rigged",
+    "walk",
+    "dance"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "They faced sideways; now they face forward, like everything else.",
+    "The move called arms out is the pose they were built in.",
+    "All of it has one size now: 16 of the maker's blocks are 1 meter, so that people, ships and houses fit together as they did in the game.",
+    "The files had names such as deco_4x6x4_magebuoy or just model; now each says what it is, and moves are called idle, attack, walk and so on.",
+    "Out went repeats, older versions that the maker had set aside, and everything with the logo of the game, of its tokens or of another brand.",
+    "Each model is one small .glb file; the maker's .gltf files were about four times as big."
+  ]
+}

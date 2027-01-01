@@ -1,0 +1,40 @@
+{
+  "title": "Pirate Nation Sea Monsters and Animals",
+  "maker": "Proof of Play",
+  "page": "https://github.com/proofofplay/piratenation-art",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "25 kinds of sea monsters, such as an anglerfish, a harpy, a giant squid, a wyvern and a living wave, most in six or seven colors for the elements, and nearly all idle, attack and get hit. With seven giant bosses, among them a kraken, and 12 animals.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "voxel",
+    "stylized",
+    "monsters",
+    "creatures",
+    "enemies",
+    "boss",
+    "animals",
+    "sea",
+    "fish",
+    "shark",
+    "whale",
+    "kraken",
+    "dragon",
+    "cat",
+    "dog",
+    "animated",
+    "elements",
+    "fantasy"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "They looked backward; now they face forward.",
+    "Height zero is the surface of the water for what swims.",
+    "All of it has one size now: 16 of the maker's blocks are 1 meter, so that people, ships and houses fit together as they did in the game.",
+    "The files had names such as deco_4x6x4_magebuoy or just model; now each says what it is, and moves are called idle, attack, walk and so on.",
+    "Out went repeats, older versions that the maker had set aside, and everything with the logo of the game, of its tokens or of another brand.",
+    "Each model is one small .glb file; the maker's .gltf files were about four times as big."
+  ]
+}

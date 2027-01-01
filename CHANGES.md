@@ -849,6 +849,58 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: four masks from well-known films, nine weapons from other makers' games, and a bottle that looks like a brand's.
 
+## Pirate Nation Dress-Up Parts
+
+- They faced sideways; now they face forward, like everything else.
+- Each part stands at the middle of the ground, as the maker had it: a game puts the hat on the head itself.
+- The maker had only numbers for the parts, so they still have numbers; the folders say what they are.
+- All of it has one size now: 16 of the maker's blocks are 1 meter, so that people, ships and houses fit together as they did in the game.
+- The files had names such as deco_4x6x4_magebuoy or just model; now each says what it is, and moves are called idle, attack, walk and so on.
+- Out went repeats, older versions that the maker had set aside, and everything with the logo of the game, of its tokens or of another brand.
+- Each model is one small .glb file; the maker's .gltf files were about four times as big.
+
+## Pirate Nation Island
+
+- All of it has one size now: 16 of the maker's blocks are 1 meter, so that people, ships and houses fit together as they did in the game.
+- The files had names such as deco_4x6x4_magebuoy or just model; now each says what it is, and moves are called idle, attack, walk and so on.
+- Out went repeats, older versions that the maker had set aside, and everything with the logo of the game, of its tokens or of another brand.
+- Each model is one small .glb file; the maker's .gltf files were about four times as big.
+
+## Pirate Nation People
+
+- They faced sideways; now they face forward, like everything else.
+- The move called arms out is the pose they were built in.
+- All of it has one size now: 16 of the maker's blocks are 1 meter, so that people, ships and houses fit together as they did in the game.
+- The files had names such as deco_4x6x4_magebuoy or just model; now each says what it is, and moves are called idle, attack, walk and so on.
+- Out went repeats, older versions that the maker had set aside, and everything with the logo of the game, of its tokens or of another brand.
+- Each model is one small .glb file; the maker's .gltf files were about four times as big.
+
+## Pirate Nation Sea Monsters and Animals
+
+- They looked backward; now they face forward.
+- Height zero is the surface of the water for what swims.
+- All of it has one size now: 16 of the maker's blocks are 1 meter, so that people, ships and houses fit together as they did in the game.
+- The files had names such as deco_4x6x4_magebuoy or just model; now each says what it is, and moves are called idle, attack, walk and so on.
+- Out went repeats, older versions that the maker had set aside, and everything with the logo of the game, of its tokens or of another brand.
+- Each model is one small .glb file; the maker's .gltf files were about four times as big.
+
+## Pirate Nation Ships
+
+- They looked backward; now the bow points forward.
+- Height zero is the surface of the water.
+- All of it has one size now: 16 of the maker's blocks are 1 meter, so that people, ships and houses fit together as they did in the game.
+- The files had names such as deco_4x6x4_magebuoy or just model; now each says what it is, and moves are called idle, attack, walk and so on.
+- Out went repeats, older versions that the maker had set aside, and everything with the logo of the game, of its tokens or of another brand.
+- Each model is one small .glb file; the maker's .gltf files were about four times as big.
+
+## Pirate Nation Treasure and Things
+
+- Some of them float around the middle in place of standing on the ground, ready to spin as a pickup.
+- All of it has one size now: 16 of the maker's blocks are 1 meter, so that people, ships and houses fit together as they did in the game.
+- The files had names such as deco_4x6x4_magebuoy or just model; now each says what it is, and moves are called idle, attack, walk and so on.
+- Out went repeats, older versions that the maker had set aside, and everything with the logo of the game, of its tokens or of another brand.
+- Each model is one small .glb file; the maker's .gltf files were about four times as big.
+
 ## Pixel Fantasy Characters
 
 - Every character has one folder with all its frames. Each frame is its own picture.
