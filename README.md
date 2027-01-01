@@ -1,6 +1,6 @@
 # super-rare-asset-pack
 
-Free game art, cleaned up and ready to drop into a game: 470 packs by about 303 makers, with 15,765 models, over 36,000 pictures and icons, 9,700 songs and sounds and 120 fonts, plus 572 photo textures by [cgbookcase](https://www.cgbookcase.com/textures) and 30,000 animated pixel sprites by [Pixel Grove](https://github.com/goemon-labs/pixel-grove). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
+Free game art, cleaned up and ready to drop into a game: 470 packs by about 303 makers, with 15,765 models, over 36,000 pictures and icons, 9,700 songs and sounds and 120 fonts, plus 580 photo textures by [cgbookcase](https://www.cgbookcase.com/textures) and 30,000 animated pixel sprites by [Pixel Grove](https://github.com/goemon-labs/pixel-grove). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
 
 ![One piece each from 60 of the packs: characters, monsters, houses, trees, cars, food, icons, tiles and textures.](docs/cover.jpg)
 
@@ -66,13 +66,13 @@ We found the 618 pieces in the six packs of v1.2.0 through [Spritefetch](https:/
 **In your own program:** [catalog.json](catalog.json) lists every pack and file, with the link to its zip, triangles, size and animations of models, pixels of pictures, and seconds of sounds. [textures.json](textures/textures.json) does the same for the textures, and [list.json](pixel-grove/list.json) for the pixel sprites.
 
 ## The textures
-572 materials from photos: walls, floors, wood, stone, metal, cloth, bark, roads, leaves and stains. All of them are by Dorian Zgraggen of [cgbookcase.com](https://www.cgbookcase.com/textures), who gave them away under CC0. Like them? [Support cgbookcase on Patreon](https://www.patreon.com/cgbookcase).
+580 materials from photos: walls, floors, wood, stone, metal, cloth, bark, roads, leaves and stains. All of them are by Dorian Zgraggen of [cgbookcase.com](https://www.cgbookcase.com/textures), who gave them away under CC0. Like them? [Support cgbookcase on Patreon](https://www.patreon.com/cgbookcase).
 
 Each zip holds plain `.png` files that say what they are: `brick-wall-01_color.png`, `_normal`, `_roughness`, `_ao`, `_height`, and `_metallic` or `_opacity` where there is one. Leaves have a back side too (`_back_color` and so on), and some patterns come in more colors (`_color_b`, `_color_c`).
 
 **Watch out for:** the normal maps are the OpenGL kind (green points up), as Godot, Unity, Blender and three.js want them. In Unreal, turn on *Flip Green Channel*. We turned most of them ourselves, by measuring each one against its height map; thirteen are so flat that it can't be measured, and we treated those like the rest.
 
-cgbookcase.com has bigger ones, up to 8K for some. `galvanized-steel-02` is only 1K, also there. Two of its textures aren't here: `green-leaf-01` came with only one of its maps, and `maple-leaf-01` was never finished. Eight more can't be downloaded there at the moment; we look for them every week.
+cgbookcase.com has bigger ones, up to 8K for some. `galvanized-steel-02` is only 1K, also there. Two of its textures aren't here: `green-leaf-01` came with only one of its maps, and `maple-leaf-01` was never finished.
 
 ## The pixel sprites
 6,000 subjects, each in 5 styles: characters, monsters, animals, items, buildings, vehicles, effects and icons. All of them move. They are by [Goemon](https://github.com/goemon-labs), who gave them away under CC0 as code that draws them. We drew that code into plain `.png` sheets, so a game can load them. [How they are laid out, and how they were made](pixel-grove/README.md).

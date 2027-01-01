@@ -7,7 +7,6 @@ import numpy as np
 from PIL import Image
 from clean import OUT
 
-GONE = ["3d-cube-tiles-01", "3d-cube-tiles-02", "fabric-10-large", "fabric-10-medium", "fabric-10-small", "ground-dirt-01", "net-curtain-01-large", "net-curtain-01-small"]  # their download links are broken
 HERE = Path(__file__).resolve().parents[2] / "textures"
 
 
@@ -28,15 +27,16 @@ def row(args):
 
 
 if __name__ == "__main__":
-    out = Path(sys.argv[1]); made = json.loads((out / "made.json").read_text("utf-8"))
+    out = Path(sys.argv[1]); made = {s: m for s, m in json.loads((out / "made.json").read_text("utf-8")).items() if (out / "1k" / f"{s}.zip").exists()}
     with ProcessPoolExecutor(6) as x: rows = dict(sorted(x.map(row, [(str(out), s, m) for s, m in made.items()], chunksize=8)))
     theirs = {t["title"].lower().replace(" ", "-"): t for t in json.loads(json.loads(re.search(r'data-url="/api/textures">(.*?)</script>', Path(sys.argv[2]).read_text("utf-8"), re.S)[1])["body"])}
     rows = {s: {"title": theirs[s]["title"], "tags": theirs[s]["tags"]} | d for s, d in rows.items()}  # the maker's own words
+    had = json.loads((HERE / "textures.json").read_text("utf-8"))["textures"] if (HERE / "textures.json").exists() else {}; new = list(rows); rows = dict(sorted((had | rows).items()))  # what is on the releases already stays
     (HERE / "looks").mkdir(parents=True, exist_ok=True)
-    for s in rows: shutil.copyfile(out / "looks" / f"{s}.jpg", HERE / "looks" / f"{s}.jpg")
+    for s in new: shutil.copyfile(out / "looks" / f"{s}.jpg", HERE / "looks" / f"{s}.jpg")
     about = {"maker": "Dorian Zgraggen, cgbookcase.com", "page": "https://www.cgbookcase.com/textures", "support": "https://www.patreon.com/cgbookcase", "license": "CC0",
              "said": "The textures are published under the CC0 1.0 license, which means means you can use them for free without giving credit.", "read": "2026-12-31",
-             "left_out": OUT | dict.fromkeys(GONE, "its download link is broken"),
+             "left_out": OUT,
              "zip": "https://github.com/Rare-Works/super-rare-asset-pack/releases/download/cgbookcase-{size}/{id}.zip"}
     lines = ",\n".join(f"{json.dumps(s)}:{json.dumps(d, ensure_ascii=False, separators=(',', ':'))}" for s, d in rows.items())
     (HERE / "textures.json").write_text(json.dumps(about, ensure_ascii=False, indent=1)[:-2] + ',\n "textures": {\n' + lines + "\n}}\n", "utf-8", newline="\n"); print(len(rows))
