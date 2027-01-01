@@ -1,0 +1,42 @@
+{
+  "title": "RoboCasa Small Kitchen Machines",
+  "maker": "RoboCasa",
+  "page": "https://huggingface.co/datasets/codepawl/robocasa365-glb",
+  "home": "https://robocasa.ai/",
+  "license": "CC-BY 4.0",
+  "kind": "3D models",
+  "about": "312 models in real size: 50 coffee machines, 50 microwaves, 50 toasters, 50 toaster ovens, 25 stand mixers, 25 blenders and their jugs, 25 electric kettles and 12 scales. On 275 of them the doors, lids, levers, knobs and buttons move, each with its own clip.",
+  "tags": [
+    "kitchen",
+    "microwave",
+    "toaster",
+    "toaster oven",
+    "coffee machine",
+    "espresso machine",
+    "mixer",
+    "stand mixer",
+    "blender",
+    "kettle",
+    "scale",
+    "appliance",
+    "buttons",
+    "knobs",
+    "animated",
+    "interior",
+    "house",
+    "realistic",
+    "cooking",
+    "cafe"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "credit": "RoboCasa Small Kitchen Machines (part of RoboCasa365) by the RoboCasa team (UT Austin) and Lightwheel, CC-BY 4.0, https://github.com/robocasa/robocasa, .glb by CodePawl",
+  "asks": "Credit is needed: use the line above.",
+  "changes": [
+    "Each model is one mesh with one part for each material, instead of a tree of up to 60 nodes for robots. The pictures are .jpg, so the files are about 40% smaller.",
+    "275 models move. There was one clip that turned all doors, knobs and buttons at the same time. Now every part has its own clip, such as \"open door\" or \"press button 1\": play it backwards to close. Each part is a node at its own hinge, so you can also turn it in code.",
+    "Blue and green see-through boxes are gone. They showed robots where the water goes and where the beater reaches.",
+    "One coffee machine had the name of a real company on its dial. That is painted over.",
+    "Two electric kettles, two toasters and four coffee machines were about twice as big as real ones. They have a normal size now.",
+    "One blender jug came without its glass: it is the jug from the blender of the same set now."
+  ]
+}

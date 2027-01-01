@@ -1,0 +1,40 @@
+{
+  "title": "RoboCasa Kitchen Tools and Tableware",
+  "maker": "RoboCasa",
+  "page": "https://huggingface.co/datasets/codepawl/robocasa365-glb",
+  "home": "https://robocasa.ai/",
+  "license": "CC-BY 4.0",
+  "kind": "3D models",
+  "about": "507 models in real size: pots, kettles, trays, strainers, graters, knife blocks, tongs, whisks and spoons, racks and pots with utensils, glasses, pitchers, placemats, baskets, shelves, food containers, dish racks, soap, and 40 plants and vases with flowers.",
+  "tags": [
+    "kitchen",
+    "pot",
+    "pan",
+    "knife",
+    "spoon",
+    "whisk",
+    "grater",
+    "tongs",
+    "basket",
+    "shelf",
+    "glass",
+    "pitcher",
+    "tray",
+    "plant",
+    "flowers",
+    "vase",
+    "dish rack",
+    "soap",
+    "realistic",
+    "cooking"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "credit": "RoboCasa Kitchen Tools and Tableware (part of RoboCasa365) by the RoboCasa team (UT Austin) and Lightwheel, CC-BY 4.0, https://github.com/robocasa/robocasa, .glb by CodePawl",
+  "asks": "Credit is needed: use the line above.",
+  "changes": [
+    "Each model is one mesh with one part for each material, instead of a tree of up to 60 nodes for robots. The pictures are .jpg, so the files are about 40% smaller.",
+    "Drinks in pitchers and cleaner in spray bottles looked grey behind four layers of glass. The glass is thinner and the liquid is solid now.",
+    "Three pots with utensils were too big, they have a normal size now.",
+    "One knife block had half a name of a company on it. That is painted over."
+  ]
+}

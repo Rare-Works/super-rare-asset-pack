@@ -2046,6 +2046,43 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 1 x the same model as an FBX (glb is there, with its pictures inside).
 - Left out: 2 x a picture that is inside the models already.
 
+## RoboCasa Kitchen Appliances
+
+- Each model is one mesh with one part for each material, instead of a tree of up to 60 nodes for robots. The pictures are .jpg, so the files are about 40% smaller.
+- 225 models move. There was one clip that turned all doors, knobs and buttons at the same time. Now every part has its own clip, such as "open door" or "press button 1": play it backwards to close. Each part is a node at its own hinge, so you can also turn it in code.
+- One fridge had the name of a real company on its display. That is painted over.
+- One range hood was almost 3 meters wide, it has a normal size now.
+
+## RoboCasa Cabinet Doors, Windows and Bar Stools
+
+- Each model is one mesh with one part for each material, instead of a tree of up to 60 nodes for robots. The pictures are .jpg, so the files are about 40% smaller.
+- The light switch and the power outlet were one meter tall. They are 11 cm now.
+
+## RoboCasa Food and Groceries
+
+- Each model is one mesh with one part for each material, instead of a tree of up to 60 nodes for robots. The pictures are .jpg, so the files are about 40% smaller.
+- Eight packages are left out, because their labels look like those of a real company or carry an official seal. Names and slogans on six others are painted over.
+- One slice of tomato was 5 meters wide, it is 8 cm now. One ice cube was made of metal, it looks like ice now.
+- Honey, juice, oil and spices looked grey behind four layers of glass. The glass is thinner and the liquids are solid now, so you see both the glass and the color.
+- Names say what is in the bowl or jar.
+- Left as it is: a few labels have garbled words on them, the way AI makes them. The maker doesn't say if they used AI.
+
+## RoboCasa Small Kitchen Machines
+
+- Each model is one mesh with one part for each material, instead of a tree of up to 60 nodes for robots. The pictures are .jpg, so the files are about 40% smaller.
+- 275 models move. There was one clip that turned all doors, knobs and buttons at the same time. Now every part has its own clip, such as "open door" or "press button 1": play it backwards to close. Each part is a node at its own hinge, so you can also turn it in code.
+- Blue and green see-through boxes are gone. They showed robots where the water goes and where the beater reaches.
+- One coffee machine had the name of a real company on its dial. That is painted over.
+- Two electric kettles, two toasters and four coffee machines were about twice as big as real ones. They have a normal size now.
+- One blender jug came without its glass: it is the jug from the blender of the same set now.
+
+## RoboCasa Kitchen Tools and Tableware
+
+- Each model is one mesh with one part for each material, instead of a tree of up to 60 nodes for robots. The pictures are .jpg, so the files are about 40% smaller.
+- Drinks in pitchers and cleaner in spray bottles looked grey behind four layers of glass. The glass is thinner and the liquid is solid now.
+- Three pots with utensils were too big, they have a normal size now.
+- One knife block had half a name of a company on it. That is painted over.
+
 ## German Road Signs
 
 - The files were called by their number, like 274-50; now each says what the sign means, like speed limit 50. The list sign numbers.txt has both.

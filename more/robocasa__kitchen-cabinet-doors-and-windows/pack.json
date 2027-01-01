@@ -1,0 +1,38 @@
+{
+  "title": "RoboCasa Cabinet Doors, Windows and Bar Stools",
+  "maker": "RoboCasa",
+  "page": "https://huggingface.co/datasets/codepawl/robocasa365-glb",
+  "home": "https://robocasa.ai/",
+  "license": "CC-BY 4.0",
+  "kind": "3D models",
+  "about": "178 models in real size to build a kitchen with: 51 cabinet doors, 51 handles and knobs, 50 windows, some with blinds, 24 bar stools, a light switch and a power outlet.",
+  "tags": [
+    "kitchen",
+    "cabinet",
+    "cabinet door",
+    "cupboard",
+    "door handle",
+    "handle",
+    "knob",
+    "window",
+    "blinds",
+    "light switch",
+    "power outlet",
+    "bar stool",
+    "stool",
+    "chair",
+    "furniture",
+    "interior",
+    "house",
+    "realistic",
+    "building",
+    "wood"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "credit": "RoboCasa Cabinet Doors, Windows and Bar Stools (part of RoboCasa365) by the RoboCasa team (UT Austin) and Lightwheel, CC-BY 4.0, https://github.com/robocasa/robocasa, .glb by CodePawl",
+  "asks": "Credit is needed: use the line above.",
+  "changes": [
+    "Each model is one mesh with one part for each material, instead of a tree of up to 60 nodes for robots. The pictures are .jpg, so the files are about 40% smaller.",
+    "The light switch and the power outlet were one meter tall. They are 11 cm now."
+  ]
+}

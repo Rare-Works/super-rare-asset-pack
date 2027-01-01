@@ -7420,6 +7420,91 @@
   "license": "Creative Commons Attribution v4.0 International",
   "terms": []
  },
+ "robocasa__kitchen-appliances": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc-by-4.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: UT Austin RoboCasa365 (https://github",
+   "Licence: CC-BY-4",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc-by-4",
+   "license_link: https://creativecommons",
+   "org/licenses/by/4"
+  ]
+ },
+ "robocasa__kitchen-cabinet-doors-and-windows": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc-by-4.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: UT Austin RoboCasa365 (https://github",
+   "Licence: CC-BY-4",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc-by-4",
+   "license_link: https://creativecommons",
+   "org/licenses/by/4"
+  ]
+ },
+ "robocasa__kitchen-food": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc-by-4.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: UT Austin RoboCasa365 (https://github",
+   "Licence: CC-BY-4",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc-by-4",
+   "license_link: https://creativecommons",
+   "org/licenses/by/4"
+  ]
+ },
+ "robocasa__kitchen-machines": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc-by-4.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: UT Austin RoboCasa365 (https://github",
+   "Licence: CC-BY-4",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc-by-4",
+   "license_link: https://creativecommons",
+   "org/licenses/by/4"
+  ]
+ },
+ "robocasa__kitchen-tools-and-tableware": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc-by-4.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: UT Austin RoboCasa365 (https://github",
+   "Licence: CC-BY-4",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc-by-4",
+   "license_link: https://creativecommons",
+   "org/licenses/by/4"
+  ]
+ },
  "rostock__german-road-signs": {
   "ai": "",
   "files": {
