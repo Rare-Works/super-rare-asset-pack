@@ -1,0 +1,19 @@
+Pixel Food and Drinks
+by Angais
+https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Pixel Food and Drinks by Angais, https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- One sprite for each subject, out of 1.4 million by Angais. CodePawl picked them.
+- The sprites are unchanged: 16x16 pixels, see-through around them.
+- The 3D models are new. Each one is its sprite, two pixels thick, like an item you hold in a block game: 1/16 unit per pixel, standing on the ground, with about 150 triangles.
+- Sorted into 13 packs by what they are, and named after what they show.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.
