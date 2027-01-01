@@ -261,6 +261,24 @@
   "license": "Creative Commons Attribution v4.0 International",
   "terms": []
  },
+ "aswf__chess-set": {
+  "ai": "",
+  "files": {
+   "KhronosGroup/glTF-Sample-Assets, last change": "2026-12-31"
+  },
+  "license": "none named",
+  "terms": [
+   ") provided by Kenney under CC0 licenses, including [30+ pirate themed models](https://kenney",
+   "* Assets without licenses or licenses that were not suitable for use in this collection were removed",
+   "A summary of the model license is shown in each display, but see the `README",
+   "All lists include the model name, screen shot, link to display the model in Sample Viewer, a short description, and the license/credits for the model",
+   "Credit:",
+   "It allows searching for assets based on keywords and filtering the asset list based on tags",
+   "Licensed as CC-BY-4",
+   "md` in each model's directory for detailed license information",
+   "org/licenses/by/4"
+  ]
+ },
  "austin-gabriel__playing-cards": {
   "ai": "",
   "files": {
@@ -737,6 +755,24 @@
    "Attribution is required though so please include \"Elise Astoria\" in your credits",
    "Commercial use friendly, feel free to use these in any project you feel they would be useful for",
    "Just don't use it for like AI training please because that's rude"
+  ]
+ },
+ "eric-chadwick__realistic-furniture": {
+  "ai": "",
+  "files": {
+   "KhronosGroup/glTF-Sample-Assets, last change": "2026-12-31"
+  },
+  "license": "none named",
+  "terms": [
+   ") provided by Kenney under CC0 licenses, including [30+ pirate themed models](https://kenney",
+   "* Assets without licenses or licenses that were not suitable for use in this collection were removed",
+   "A summary of the model license is shown in each display, but see the `README",
+   "All lists include the model name, screen shot, link to display the model in Sample Viewer, a short description, and the license/credits for the model",
+   "Credit:",
+   "It allows searching for assets based on keywords and filtering the asset list based on tags",
+   "Licensed as CC-BY-4",
+   "md` in each model's directory for detailed license information",
+   "org/licenses/by/4"
   ]
  },
  "eric-skiff__resistor-anthems": {
@@ -2101,6 +2137,24 @@
    "com/Landeplage) and is also CC0 licensed"
   ]
  },
+ "khronos__realistic-props": {
+  "ai": "",
+  "files": {
+   "KhronosGroup/glTF-Sample-Assets, last change": "2026-12-31"
+  },
+  "license": "none named",
+  "terms": [
+   ") provided by Kenney under CC0 licenses, including [30+ pirate themed models](https://kenney",
+   "* Assets without licenses or licenses that were not suitable for use in this collection were removed",
+   "A summary of the model license is shown in each display, but see the `README",
+   "All lists include the model name, screen shot, link to display the model in Sample Viewer, a short description, and the license/credits for the model",
+   "Credit:",
+   "It allows searching for assets based on keywords and filtering the asset list based on tags",
+   "Licensed as CC-BY-4",
+   "md` in each model's directory for detailed license information",
+   "org/licenses/by/4"
+  ]
+ },
  "kkryy__forestmodelpack": {
   "ai": "No generative AI was used",
   "files": {
@@ -2202,6 +2256,14 @@
   "terms": [
    "There are acknowledgements spread throughout the source code if you look around, and you can also view a list of credits"
   ]
+ },
+ "loochlabs__cartoon-action-art": {
+  "ai": "",
+  "files": {
+   "loochlabs/vector_art, last change": "2018-05-08"
+  },
+  "license": "CC0-1.0",
+  "terms": []
  },
  "luizmelo__evil-wizard": {
   "ai": "No generative AI was used",
@@ -3630,6 +3692,19 @@
    "# License",
    "No attribution is required",
    "The whole project is licensed as CC0, so use the information and textures how ever you please"
+  ]
+ },
+ "ragnapixel__pixel-piano": {
+  "ai": "No generative AI was used",
+  "files": {
+   "Piano Chords-Cheat Sheet.pdf": "20 kB",
+   "Pixel Piano 1.0.zip": "37 kB"
+  },
+  "license": "Creative Commons Attribution v4.0 International",
+  "terms": [
+   "LICENCE: Creative Commons Attribution v4",
+   "This asset pack can be used in free and commercial projects",
+   "You must credit me as Raphael Hatencia when using this asset pack"
   ]
  },
  "rapidpunches__freshwater": {
