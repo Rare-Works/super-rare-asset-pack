@@ -1,0 +1,32 @@
+{
+  "title": "Furniture and Lamps",
+  "maker": "daftAI",
+  "page": "https://huggingface.co/datasets/daftAI2026/lowpoly-world-assets",
+  "license": "CC-BY 4.0",
+  "credit": "\"Furniture and Lamps\" by daftAI / Lowpoly World (https://huggingface.co/datasets/daftAI2026/lowpoly-world-assets), CC-BY 4.0, changed by Rare Works",
+  "kind": "3D models",
+  "about": "90 pieces of furniture: chairs, tables, desks, cabinets, shelves, beds from a bunk bed to a four poster, sofas, and ten lamps. A fishing stool folds.",
+  "tags": [
+    "low-poly",
+    "furniture",
+    "chair",
+    "table",
+    "desk",
+    "bed",
+    "lamp",
+    "cabinet",
+    "shelf",
+    "sofa",
+    "interior",
+    "house",
+    "room"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "asks": "Credit is needed: copy the credit line.",
+  "changes": [
+    "89 of the 90 models are one mesh now, with one part for each material: 269 parts in place of 2,135 loose pieces, so a game draws them much faster. The shapes are the same.",
+    "Names are the maker's English names.",
+    "Glass is half see-through the plain way, which every engine can show.",
+    "The models that move keep their loose pieces, so that they can move, and their clip has a short name."
+  ]
+}

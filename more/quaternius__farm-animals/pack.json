@@ -1,0 +1,29 @@
+{
+  "title": "Farm Animals",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com/packs/farmanimal.html",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "Seven animals with clips to walk, run, jump and die: cow, horse, llama, pig, pug, sheep and zebra.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "animal",
+    "farm",
+    "cow",
+    "horse",
+    "pig",
+    "sheep",
+    "dog",
+    "zebra",
+    "llama",
+    "rigged",
+    "animated"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius",
+  "changes": [
+    "The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.",
+    "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each."
+  ]
+}

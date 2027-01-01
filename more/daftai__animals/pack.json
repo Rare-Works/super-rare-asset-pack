@@ -1,0 +1,33 @@
+{
+  "title": "Animals from Ant to Elephant",
+  "maker": "daftAI",
+  "page": "https://huggingface.co/datasets/daftAI2026/lowpoly-world-assets",
+  "license": "CC-BY 4.0",
+  "credit": "\"Animals from Ant to Elephant\" by daftAI / Lowpoly World (https://huggingface.co/datasets/daftAI2026/lowpoly-world-assets), CC-BY 4.0, changed by Rare Works",
+  "kind": "3D models",
+  "about": "109 animals: insects, crabs, lobsters, octopus, corals, fish, turtles, crocodiles, birds from a penguin to an eagle, an elephant, a giraffe, a rhino and others. Still models, without a skeleton.",
+  "tags": [
+    "low-poly",
+    "animal",
+    "wildlife",
+    "insect",
+    "bird",
+    "fish",
+    "crab",
+    "elephant",
+    "giraffe",
+    "penguin",
+    "turtle",
+    "sea",
+    "coral",
+    "nature"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "asks": "Credit is needed: copy the credit line.",
+  "changes": [
+    "Each model is one mesh now, with one part for each material: 1,138 parts in place of 6,729 loose pieces, so a game draws them much faster. The shapes are the same.",
+    "Names are the maker's English names.",
+    "Parts without normals have them now.",
+    "90 models stood beside their own middle, or not on the ground. They stand in the middle and on the ground now."
+  ]
+}

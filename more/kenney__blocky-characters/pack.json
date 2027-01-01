@@ -1,0 +1,29 @@
+{
+  "title": "Blocky Characters",
+  "maker": "Kenney",
+  "page": "https://huggingface.co/datasets/codepawl/kenney-glb",
+  "home": "https://kenney.nl/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "18 characters made of blocks, each with its own clothes, and with clips to walk, run, sit, hold things and more.",
+  "tags": [
+    "low-poly",
+    "kenney",
+    "character",
+    "people",
+    "animated",
+    "blocky",
+    "voxel",
+    "npc",
+    "player",
+    "walk",
+    "cartoon"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "asks": "Credit isn't needed. If you want to give it: Kenney (kenney.nl).",
+  "changes": [
+    "The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.",
+    "The models lay there fully bright, also at night, because the files said to ignore the light and had no normals. They have normals now, and take the light of your game.",
+    "The files asked for a glTF extension that they don't use, which some programs can't read. That is gone."
+  ]
+}

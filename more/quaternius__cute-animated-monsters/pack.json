@@ -1,0 +1,28 @@
+{
+  "title": "Cute Animated Monsters",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com/packs/cutemonsters.html",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "21 small round creatures with clips to move, bite, get hit and die: ghost, demon, dragon, yeti, cactus, mushroom, bee, panda, penguin, pig and others.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "monster",
+    "enemy",
+    "cute",
+    "animal",
+    "ghost",
+    "dragon",
+    "demon",
+    "rigged",
+    "animated"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius",
+  "changes": [
+    "The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.",
+    "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.",
+    "The models lay there fully bright, also at night, because the files said to ignore the light and had no normals. They have normals now, and take the light of your game."
+  ]
+}

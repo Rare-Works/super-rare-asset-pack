@@ -1,0 +1,37 @@
+{
+  "title": "Vehicles of Every Kind",
+  "maker": "daftAI",
+  "page": "https://huggingface.co/datasets/daftAI2026/lowpoly-world-assets",
+  "license": "CC-BY 4.0",
+  "credit": "\"Vehicles of Every Kind\" by daftAI / Lowpoly World (https://huggingface.co/datasets/daftAI2026/lowpoly-world-assets), CC-BY 4.0, changed by Rare Works",
+  "kind": "3D models",
+  "about": "141 vehicles: cars, bikes, buses, trucks, fire engines, airport vehicles, trains, trams, cable cars, ships, boats, planes, helicopters, drones, a balloon and an airship. Trains, planes and big ships are small models, 4 to 7 meters long.",
+  "tags": [
+    "low-poly",
+    "vehicle",
+    "car",
+    "truck",
+    "bus",
+    "bicycle",
+    "motorcycle",
+    "train",
+    "ship",
+    "boat",
+    "airplane",
+    "helicopter",
+    "fire truck",
+    "ambulance",
+    "transport",
+    "drone"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "asks": "Credit is needed: copy the credit line.",
+  "changes": [
+    "Each model is one mesh now, with one part for each material: 1,768 parts in place of 18,912 loose pieces, so a game draws them much faster. The shapes are the same.",
+    "Names are the maker's English names.",
+    "25 vehicles were 10 to 20 times too big, such as a sedan of 89 meters. They have real sizes now.",
+    "Glass is half see-through the plain way, which every engine can show.",
+    "Parts without normals have them now.",
+    "74 models stood beside their own middle, or not on the ground. They stand in the middle and on the ground now."
+  ]
+}

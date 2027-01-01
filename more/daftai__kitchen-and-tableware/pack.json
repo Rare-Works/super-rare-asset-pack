@@ -1,0 +1,33 @@
+{
+  "title": "Kitchen and Tableware",
+  "maker": "daftAI",
+  "page": "https://huggingface.co/datasets/daftAI2026/lowpoly-world-assets",
+  "license": "CC-BY 4.0",
+  "credit": "\"Kitchen and Tableware\" by daftAI / Lowpoly World (https://huggingface.co/datasets/daftAI2026/lowpoly-world-assets), CC-BY 4.0, changed by Rare Works",
+  "kind": "3D models",
+  "about": "195 things for cooking, eating and drinking: pans, pots, woks, steamers, graters, tea sets, coffee makers, cups, glasses, plates, bowls and cutlery.",
+  "tags": [
+    "low-poly",
+    "kitchen",
+    "cooking",
+    "pan",
+    "pot",
+    "tableware",
+    "cup",
+    "plate",
+    "glass",
+    "tea",
+    "coffee",
+    "cutlery",
+    "restaurant",
+    "prop"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "asks": "Credit is needed: copy the credit line.",
+  "changes": [
+    "Each model is one mesh now, with one part for each material: 471 parts in place of 2,481 loose pieces, so a game draws them much faster. The shapes are the same.",
+    "Names are the maker's English names.",
+    "Glass is half see-through the plain way, which every engine can show.",
+    "14 models stood beside their own middle, or not on the ground. They stand in the middle and on the ground now."
+  ]
+}

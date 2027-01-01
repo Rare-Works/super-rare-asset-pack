@@ -1,0 +1,29 @@
+{
+  "title": "City Kit: Suburbs",
+  "maker": "Kenney",
+  "page": "https://huggingface.co/datasets/codepawl/kenney-glb",
+  "home": "https://kenney.nl/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "40 pieces for a quiet neighborhood: 21 houses, driveways, garden paths, fences, planters and trees.",
+  "tags": [
+    "low-poly",
+    "kenney",
+    "house",
+    "suburb",
+    "city",
+    "town",
+    "home",
+    "fence",
+    "garden",
+    "building",
+    "neighborhood",
+    "tree"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "asks": "Credit isn't needed. If you want to give it: Kenney (kenney.nl).",
+  "changes": [
+    "The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.",
+    "The files asked for a glTF extension that they don't use, which some programs can't read. That is gone."
+  ]
+}

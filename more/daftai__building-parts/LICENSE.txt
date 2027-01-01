@@ -1,0 +1,21 @@
+Building Parts of the World
+by daftAI
+https://huggingface.co/datasets/daftAI2026/lowpoly-world-assets
+
+License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Credit line for your game: "Building Parts of the World" by daftAI / Lowpoly World (https://huggingface.co/datasets/daftAI2026/lowpoly-world-assets), CC-BY 4.0, changed by Rare Works, CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+The maker asks (a wish, not a rule of the license): Credit is needed: copy the credit line.
+
+Changed for this copy:
+- 260 of the 265 models are one mesh now, with one part for each material: 1,312 parts in place of 11,377 loose pieces, so a game draws them much faster. The shapes are the same.
+- Names are the maker's English names.
+- Glass is half see-through the plain way, which every engine can show.
+- Parts without normals have them now.
+- 126 models stood beside their own middle, or not on the ground. They stand in the middle and on the ground now.
+- The models that move keep their loose pieces, so that they can move, and their clip has a short name.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.
