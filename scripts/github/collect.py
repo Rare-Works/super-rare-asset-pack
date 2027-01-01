@@ -1,4 +1,4 @@
-"""Icons, textures, effects, sounds and fonts that their makers share on GitHub as CC0. Reads the repos as zips, takes the files a game loads,
+"""Sprites, icons, textures, effects, sounds and fonts that their makers share on GitHub, as CC0 or for credit (CREDIT). Reads the repos as zips, takes the files a game loads,
 draws a .png of each icon that comes only as .svg, and writes pack.json in our own words.
 Run: uv run --with pillow,resvg-py python -X utf8 collect.py <folder with the zips, named owner__repo.zip> [pack ...]"""
 import io, json, re, shutil, sys, zipfile
@@ -10,6 +10,8 @@ SILENT = "The maker doesn't mention AI"
 def before(year): return f"The maker doesn't mention AI; the files are from {year} or earlier, before AI picture makers"
 DRAWN = "Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it."
 FREE = "Credit isn't needed."
+
+CREDIT = {"heyhappy-studio__kids-game-ui": "3D assets: HeyHappy Studio, CC BY 4.0"}   # the packs that are CC-BY 4.0; all others are CC0
 
 # pack: repo, title, maker, kind, AI, about, tags, {files in the repo: where they go}, what we changed, what the maker asks. "!" = leave out.
 PACKS = {
@@ -91,6 +93,58 @@ PACKS = {
     "wyzowl__sfx-kit": ("wyzowl/sfx-kit", "SFX Kit", "Wyzowl", "Sounds and voices", "Made with AI: the maker says the sounds, and the code that makes them, were created with Claude, directed by Wyzowl, and that every one was listened to before release. No recordings or samples were used",
         "320 clean sounds in 29 groups: whooshes, swipes, pops, clicks, typing, notifications, phones, money, booms, impacts, cinematic hits, celebration, paper, glass, clocks, writing, machines and logo tunes. Most come soft, medium and firm.",
         "sound effects ui whoosh click notification impact cinematic typing money".split(), {r"sounds/(.+\.wav)": r"\1", r"(sounds\.json)": r"\1"}, ["sounds.json says for each sound what it suits and how loud it is."], FREE),
+    "hoanglong256__pixel-buildings": ("HoangLong256/pixel-buildings", "Pixel Buildings", "HoangLong256", "Tilesets and backgrounds", "The maker calls the buildings hand-designed and doesn't mention AI",
+        "600 pixel-art buildings seen from above at an angle, from a reed fisher's hut to a tea house, a boat shed and city landmarks. Each one in summer and in winter at dusk, from eight sides.",
+        "2d pixel-art buildings houses town village city isometric winter summer snow".split(), {r"buildings/[\d-]+-library/(.+\.(?:png|json))": r"buildings/town-library/\1", r"buildings/[\d-]+-(.+/(?:summer|winter)\.(?:png|json))": r"buildings/\1"},
+        ["The numbers in front of the folder names were taken out.", "The falling snow was left out: at 9,216 pixels it is wider than many games can load.", "Each picture is a column of eight views. The .json beside it says where each view is, and which pixel stands on the ground."], FREE),
+    "open-bundle__sprite-sheets": ("redien/The-Open-Bundle-Sprite-Sheets", "Open Bundle Sprite Sheets", "The Open Bundle makers, sheets by Jesper Oskarsson", "Characters and items", before(2014),
+        "Sprite sheets from two bundles of game art that were freed for everyone: a bomb game, a tower defense with its enemies, towers and maps, a night soldier, blood, sparks and explosions, a turn-based game's monsters, and hand-drawn characters.",
+        "2d sprites characters enemies monsters tower-defense explosions effects platformer".split(), {"!": "Platformer Pack", r"output/(?:Sprite/)?(.+?)/(?:PixelTD Assets/|Spritesheets/)?(.+\.png)": r"\1/\2", r"output/(?:Sprite/)?(.+?)/(?:PixelTD Assets/|Spritesheets/)?(.+?)\.(?:png\.)?json": r"\1/\2.json"},
+        ["Left out: the Platformer Pack, which is by Kenney and can be had from Kenney's own site.", "The .json beside a sheet says where each frame is."], FREE),
+    "andrea-abellera__farmony": ("andreaabellera/CC-Assets-and-Sprite-Packs", "Farmony", "Andrea Abellera", "Characters and items", SILENT,
+        "Art for a cozy farm game in big, outlined pixels: a boy and his mom with walking frames, a dad, a cowboy, a lumberjack and a pirate, a horse, flowers and other plants with their seeds, fences, a well, a tent, a ship, ground tiles and dialog boxes.",
+        "2d pixel-art farm farming characters cowboy pirate horse plants flowers seeds tiles ui".split(), {r"Farmony-Asset-Pack/((?:boyHB|characters|dialogbox|items|plants|seeds|textures)/.+\.png)": r"\1"}, [], FREE, ("Farmony-Asset-Pack/README.md",)),
+    "andrea-abellera__recollection-day": ("andreaabellera/CC-Assets-and-Sprite-Packs", "Recollection Day", "Andrea Abellera", "Tilesets and backgrounds", SILENT,
+        "Painted scenery for a sad, quiet adventure: a poor mining town with huts, ruins, a well, stalls and a train, a cave with its walls and doors, rooms with a stove and bed, bare trees, and the gray people who live there.",
+        "2d painted adventure town village cave mine ruins trees furniture characters dark".split(), {"!": "plan|recollectionbox", r"Recollection-Day-Asset-Pack/(.+\.(?:png|jpg))": r"\1"}, [], FREE, ("Recollection-Day-Asset-Pack/README.md",)),
+    "kaplay__crew": ("kaplayjs/crew", "KAPLAY Crew", "The KAPLAY team", "Characters and items", SILENT,
+        "The cheerful sprites of the KAPLAY game library: a bean, ghosts, a dino, a cat, a skull and other small creatures, food, coins, a sword, a portal, spikes and steel, plus a set of matching interface icons and a pixel font.",
+        "2d pixel-art characters creatures animals food items icons ui font cute".split(), {"!": "discord|github|assetbrew|marks_legend", r"packs/KAWorld/Sprites/\w+/(.+\.png)": r"world/\1", r"packs/Icons/Sprites/\w+/(.+\.png)": r"icons/\1", r"packs/KAWorld/Fonts/happy/(.+\.(?:ttf|png))": r"font/\1"},
+        ["The signs of Discord, GitHub and Asset Brew were left out."], FREE),
+    "project-cordon__sprites": ("doficia/project-cordon-sprites", "Project Cordon Sprites", "doficia and the Project Cordon helpers", "Characters and items", before(2019),
+        "Pixel items for a game after the end of the world: real-world guns, knives, swords, axes and polearms, bows and grenades, hats, helmets, gas masks and monster masks, medicine, food, ore, trees, ground tiles and a subway car.",
+        "2d pixel-art items weapons guns swords armor post-apocalyptic survival inventory rpg".split(), {"!": "ghost-mask|frankenstein|predator|jason|bekah|biorifle|enforcer|flak-cannon|hellfire|redeemer|bfg9000|gravity-gun|portal-gun|vodka", r"sprites/(.+/)golf_club \(1\)\.png": r"\1golf-club-2.png", r"sprites/(.+\.png)": r"\1"},
+        ["Left out: four masks from well-known films, nine weapons from other makers' games, and a bottle that looks like a brand's."], FREE),
+    "vaarn-tilesets__tiles": ("vaarn/vaarn-tilesets", "Vaarn Tilesets", "The Vaarn Tilesets helpers", "Tilesets and backgrounds", SILENT,
+        "Map tiles in deep blue: hexagons with simple signs for water, sand, mountains, badlands, toxic ground, walls, cities and sky islands, the same signs as loose stamps, ten plain hexagons, and a sheet of small squares for dungeon maps.",
+        "2d tileset hexagon map overworld dungeon ascii minimal board-game".split(), {r"tilesets/hex/backgrounds/(\w+)-thin\.png": r"hex/plain/color \1.png", r"tilesets/hex/ascii (solid|stamps)/(.+\.png)": r"hex/\1/\2", r"tilesets/grid/(.+\.png)": r"grid/\1"}, [], FREE),
+    "yoku7hana__pixel-scrapbook": ("yoku7hana/pixel-scrapbook", "Pixel Scrapbook", "yoku7hana", "Characters and items", SILENT,
+        "A small pixel person in separate layers, to dress and animate yourself: body, head, face and arms walking in four directions, plus an egg and two birds.",
+        "2d pixel-art character base body walk animated layers bird".split(), {"!": "_preview", r"modules/(.+\.png)": r"\1", r"((?:props|tiles)/.+\.png)": r"\1"}, ["The maker's preview strips were left out."], FREE),
+    "gdquest__prototype-sprites": ("GDQuest/game-sprites", "Prototype Sprites", "GDQuest", "Characters and items", before(2018),
+        "Clean, simple shapes to try out a game idea: fighters in three colors seen from above with a shadow, two swords and a stick, pieces for a game on a grid, and a button, panel and progress bar.",
+        "2d vector prototype placeholder characters weapons grid ui button".split(), {r"(characters|grid_based|weapons)/(.+\.svg)": r"svg/\1/\2", r"godot_theme/theme/(.+\.png)": r"interface/\1"}, [DRAWN.replace("icon", "sprite")], FREE),
+    "tarrend__simple-space": ("tarrend/Simple-Space-Assets", "Simple Space Assets", "tarrend", "Characters and items", SILENT,
+        "Small pixel art for a space shooter: ships, flying saucers, meteors and bullets, all the planets, moons, stars, dust, a black hole and a few jokes that float past, with four sounds and a music track.",
+        "2d pixel-art space shooter ships ufo planets stars sounds music".split(), {r"Assets/sprites/background_sprites/(.+\.png)": r"background/\1", r"Assets/(.+\.(?:png|wav|ogg))": r"\1"}, [], FREE),
+    "austin-gabriel__playing-cards": ("AustinGabriel/Public-Domain-and-CC0-Playing-Cards", "Classic Playing Cards", "Austin Gabriel", "Characters and items", SILENT,
+        "A full deck of 52 playing cards in the old English style, with sixteen extra jokers, ten fancy aces of spades, and blue and red backs. Large enough to print.",
+        "2d cards playing-cards deck poker solitaire joker casino".split(), {r"png cards/card (backs|fronts)/(.+\.png)": r"\1/\2"}, ["Only the .png files are here. The maker's page has every card as .svg too."], FREE),
+    "spritecook__free-game-assets": ("SpriteCook/spritecook-free-game-assets", "SpriteCook Free Game Assets", "SpriteCook", "Characters and items", "Made with AI: the maker says so, with their own tool SpriteCook.ai",
+        "179 painted spell icons, buildings seen from an angle, inventory icons, detailed fantasy animals in armor, a dungeon set with chests, doors and torches, small animated animals and heroes, and four ground textures.",
+        "2d icons spells skills isometric buildings inventory characters fantasy animated".split(), {"!": "logo-names|splash|preview|cover|examples/pixel-art-characters/", r"examples/([^/]+)/(.+\.png)": r"\1/\2"}, [], FREE),
+    "spriteai__pixel-game-kits": ("spriteai-org/free-cc0-pixel-game-kits", "SpriteAI Pixel Game Kits", "Trey at SpriteAI.io", "Characters and items", "Made with AI: the maker says the pictures and sounds were generated from prompts. The two music loops were arranged by a program from old carols",
+        "Three kits for small pixel games: a seaside farm with a farmer, a beekeeper and a corgi, a forge outpost with an adventurer and a blacksmith, and a Christmas village with an elf, a snowman boss and reindeer. Animated, with ground tiles, items and sounds.",
+        "2d pixel-art characters animated farm forge christmas village tileset sounds".split(), {"!": r"/tiles/|preview", r"kits/(christmas-village/ui/.+)/banner\.png": r"\1/wide sign.png", r"kits/([^/]+)/((?:animated-props|backgrounds|characters|hero-in-other-styles|items|music|textures|tilesets|ui)/.+\.(?:png|wav|ogg|mp3|json))": r"\1/\2"}, ["The engine projects and the loose copies of each ground tile were left out: the tiles are all on the sheets."], FREE),
+    "sabrina-bedjera__sticker-library": ("SabrinaBedjera/sticker-library", "Sticker Library", "Sabrina Bedjera", "Characters and items", "Made with AI: the maker says so, mostly with ChatGPT, and cut each sticker out",
+        "375 stickers in fourteen themes: a cat cafe, a pixel farm, a fantasy quest, the deep sea, a space program, cozy rooms, flowers, witchy candles, old computers, a study desk, a spa, skateboards, and cut-out letters from a to z.",
+        "2d stickers items animals food furniture letters cozy cute pixel-art".split(), {r"sprites/(.+\.png)": r"\1"}, [], FREE),
+    "tuki0918__clay-icons": ("tuki0918/clay-icons", "Clay Icons", "tuki0918", "Icons and interface", "Made with AI, as we read it: the maker's page gives the instructions the icons were generated with",
+        "200 soft, clay-like icons on rounded color tiles, 1024 pixels wide: tools, food, vehicles, clothes, furniture, sports, science and everyday things.",
+        "icons ui 3d-look clay colorful items food vehicles tools".split(), {r"icons/(.+\.png)": r"\1"}, [], FREE),
+    "heyhappy-studio__kids-game-ui": ("Happyazondekon/kids-game-ui", "Kids Game UI", "HeyHappy Studio", "Icons and interface", "The maker doesn't say AI made the pictures: they were rendered in Blender. They are part of a kit for AI coding agents",
+        "Shiny, rounded 3D pictures for a children's game: numbers, letters, signs for plus and minus, coins, gems, gifts, trophies, buttons for a level map, food, toys, balloons, furniture, a few scenes, an owl and a small chef.",
+        "icons ui kids children cute 3d-look letters numbers rewards food furniture".split(), {r"skills/kids-game-ui/assets/((?:characters|furniture|icons|letters|map|objects|scenes)/.+\.webp)": r"\1"}, ["The .webp pictures were saved as .png."], 'Credit is needed: "3D assets: HeyHappy Studio, CC BY 4.0", in the credits or on the store page.', ("skills/kids-game-ui/assets/LICENSE.md",)),
 }
 
 # fonts: small packs of one or two, so they share one. repo: maker, AI, {file in the repo: name}
@@ -129,7 +183,10 @@ def take(files, z, out, rules):
         if skip and re.search(skip, p): continue
         to = next((re.sub(r, t, p) for r, t in rules.items() if r != "!" and re.fullmatch(r, p)), None)
         if not to: continue
-        to = clear(to); t = out / to; t.parent.mkdir(parents=True, exist_ok=True); assert not t.exists(), f"{t} from {p}"; t.write_bytes(z.read(i)); came[to] = p
+        to = clear(to); t = out / to; t.parent.mkdir(parents=True, exist_ok=True); assert not t.exists(), f"{t} from {p}"
+        if p.endswith(".webp"): to = to[:-4] + "png"; Image.open(io.BytesIO(z.read(i))).save(t.with_suffix(".png"), optimize=True)
+        else: t.write_bytes(z.read(i))
+        came[to] = p
     assert came, out; return came
 
 def notes(files, z, out, repo, more=()):
@@ -147,8 +204,8 @@ def card(out, **c): (out / "pack.json").write_text(json.dumps(c, ensure_ascii=Fa
 
 def pack(name):
     repo, title, maker, kind, ai, about, tags, rules, changes, asks, *more = PACKS[name]; files, z = zipped(repo); out = start(name); take(files, z, out, rules); notes(files, z, out, repo, *more)
-    if DRAWN in changes: draw(out)
-    card(out, title=title, maker=maker, page=f"https://github.com/{repo}", license="CC0", kind=kind, about=about, tags=tags, asks=asks, ai=ai, changes=changes)
+    if (out / "svg").exists() and not (out / "png").exists(): draw(out)
+    card(out, title=title, maker=maker, page=f"https://github.com/{repo}", license="CC-BY 4.0" if name in CREDIT else "CC0", **({"credit": CREDIT[name]} if name in CREDIT else {}), kind=kind, about=about, tags=tags, asks=asks, ai=ai, changes=changes)
 
 def fonts():
     out = start("many-makers__game-fonts"); pieces = {}; (out / "from the maker").mkdir()

@@ -1,0 +1,16 @@
+Classic Playing Cards
+by Austin Gabriel
+https://github.com/AustinGabriel/Public-Domain-and-CC0-Playing-Cards
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Classic Playing Cards by Austin Gabriel, https://github.com/AustinGabriel/Public-Domain-and-CC0-Playing-Cards, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- Only the .png files are here. The maker's page has every card as .svg too.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

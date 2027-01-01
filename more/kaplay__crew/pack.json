@@ -1,0 +1,26 @@
+{
+  "title": "KAPLAY Crew",
+  "maker": "The KAPLAY team",
+  "page": "https://github.com/kaplayjs/crew",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "The cheerful sprites of the KAPLAY game library: a bean, ghosts, a dino, a cat, a skull and other small creatures, food, coins, a sword, a portal, spikes and steel, plus a set of matching interface icons and a pixel font.",
+  "tags": [
+    "2d",
+    "pixel-art",
+    "characters",
+    "creatures",
+    "animals",
+    "food",
+    "items",
+    "icons",
+    "ui",
+    "font",
+    "cute"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The signs of Discord, GitHub and Asset Brew were left out."
+  ]
+}

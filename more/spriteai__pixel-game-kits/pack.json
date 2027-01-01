@@ -1,0 +1,25 @@
+{
+  "title": "SpriteAI Pixel Game Kits",
+  "maker": "Trey at SpriteAI.io",
+  "page": "https://github.com/spriteai-org/free-cc0-pixel-game-kits",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "Three kits for small pixel games: a seaside farm with a farmer, a beekeeper and a corgi, a forge outpost with an adventurer and a blacksmith, and a Christmas village with an elf, a snowman boss and reindeer. Animated, with ground tiles, items and sounds.",
+  "tags": [
+    "2d",
+    "pixel-art",
+    "characters",
+    "animated",
+    "farm",
+    "forge",
+    "christmas",
+    "village",
+    "tileset",
+    "sounds"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "Made with AI: the maker says the pictures and sounds were generated from prompts. The two music loops were arranged by a program from old carols",
+  "changes": [
+    "The engine projects and the loose copies of each ground tile were left out: the tiles are all on the sheets."
+  ]
+}

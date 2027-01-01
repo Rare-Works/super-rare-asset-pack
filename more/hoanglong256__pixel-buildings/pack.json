@@ -1,0 +1,28 @@
+{
+  "title": "Pixel Buildings",
+  "maker": "HoangLong256",
+  "page": "https://github.com/HoangLong256/pixel-buildings",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "600 pixel-art buildings seen from above at an angle, from a reed fisher's hut to a tea house, a boat shed and city landmarks. Each one in summer and in winter at dusk, from eight sides.",
+  "tags": [
+    "2d",
+    "pixel-art",
+    "buildings",
+    "houses",
+    "town",
+    "village",
+    "city",
+    "isometric",
+    "winter",
+    "summer",
+    "snow"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker calls the buildings hand-designed and doesn't mention AI",
+  "changes": [
+    "The numbers in front of the folder names were taken out.",
+    "The falling snow was left out: at 9,216 pixels it is wider than many games can load.",
+    "Each picture is a column of eight views. The .json beside it says where each view is, and which pixel stands on the ground."
+  ]
+}

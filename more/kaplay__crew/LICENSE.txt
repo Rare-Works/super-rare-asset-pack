@@ -1,0 +1,16 @@
+KAPLAY Crew
+by The KAPLAY team
+https://github.com/kaplayjs/crew
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: KAPLAY Crew by The KAPLAY team, https://github.com/kaplayjs/crew, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- The signs of Discord, GitHub and Asset Brew were left out.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

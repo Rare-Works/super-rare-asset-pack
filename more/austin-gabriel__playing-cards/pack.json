@@ -1,0 +1,23 @@
+{
+  "title": "Classic Playing Cards",
+  "maker": "Austin Gabriel",
+  "page": "https://github.com/AustinGabriel/Public-Domain-and-CC0-Playing-Cards",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "A full deck of 52 playing cards in the old English style, with sixteen extra jokers, ten fancy aces of spades, and blue and red backs. Large enough to print.",
+  "tags": [
+    "2d",
+    "cards",
+    "playing-cards",
+    "deck",
+    "poker",
+    "solitaire",
+    "joker",
+    "casino"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "Only the .png files are here. The maker's page has every card as .svg too."
+  ]
+}

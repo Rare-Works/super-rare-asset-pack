@@ -1,0 +1,26 @@
+{
+  "title": "Project Cordon Sprites",
+  "maker": "doficia and the Project Cordon helpers",
+  "page": "https://github.com/doficia/project-cordon-sprites",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "Pixel items for a game after the end of the world: real-world guns, knives, swords, axes and polearms, bows and grenades, hats, helmets, gas masks and monster masks, medicine, food, ore, trees, ground tiles and a subway car.",
+  "tags": [
+    "2d",
+    "pixel-art",
+    "items",
+    "weapons",
+    "guns",
+    "swords",
+    "armor",
+    "post-apocalyptic",
+    "survival",
+    "inventory",
+    "rpg"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI; the files are from 2019 or earlier, before AI picture makers",
+  "changes": [
+    "Left out: four masks from well-known films, nine weapons from other makers' games, and a bottle that looks like a brand's."
+  ]
+}

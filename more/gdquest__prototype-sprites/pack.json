@@ -1,0 +1,24 @@
+{
+  "title": "Prototype Sprites",
+  "maker": "GDQuest",
+  "page": "https://github.com/GDQuest/game-sprites",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "Clean, simple shapes to try out a game idea: fighters in three colors seen from above with a shadow, two swords and a stick, pieces for a game on a grid, and a button, panel and progress bar.",
+  "tags": [
+    "2d",
+    "vector",
+    "prototype",
+    "placeholder",
+    "characters",
+    "weapons",
+    "grid",
+    "ui",
+    "button"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI; the files are from 2018 or earlier, before AI picture makers",
+  "changes": [
+    "Each sprite is there twice: as .svg, and as a .png of 256 pixels that we drew from it."
+  ]
+}

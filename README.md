@@ -1,6 +1,6 @@
 # super-rare-asset-pack
 
-Free game art, cleaned up and ready to drop into a game: 230 packs by about 250 makers, with 3,111 models, over 24,000 pictures and icons, over 2,300 songs and sounds and 118 fonts, plus 572 photo textures by [cgbookcase](https://www.cgbookcase.com/textures) and 30,000 animated pixel sprites by [Pixel Grove](https://github.com/goemon-labs/pixel-grove). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
+Free game art, cleaned up and ready to drop into a game: 246 packs by about 265 makers, with 3,111 models, over 27,000 pictures and icons, over 2,300 songs and sounds and 119 fonts, plus 572 photo textures by [cgbookcase](https://www.cgbookcase.com/textures) and 30,000 animated pixel sprites by [Pixel Grove](https://github.com/goemon-labs/pixel-grove). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
 
 ![One piece each from 60 of the packs: characters, monsters, houses, trees, cars, food, icons, tiles and textures.](docs/cover.jpg)
 
@@ -16,6 +16,8 @@ The art was made by the people in [CREDITS.md](CREDITS.md), not by us. They gave
 **3D worlds that match:** ten KayKit packs by [Kay Lousberg](https://kaylousberg.com/), 903 low poly models in one style, from dungeon and city to kitchen and space base, with nine animated characters, are in [v1.7.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.7.0). Kay sells bigger versions on [itch.io](https://kaylousberg.itch.io/).
 
 **Icons, signs and small things:** the 26 packs of [v1.8.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.8.0) come from makers who share on GitHub: over 2,500 icons, the buttons and keys of every common controller (6,500 pictures, as each comes in many styles), flags, textures, lights, 860 sounds and 13 small font families. Icons come as `.svg` and as `.png`, and we count them once.
+
+**Buildings, characters, cards and stickers:** the 16 packs of [v1.9.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.9.0) are 2D art, also from GitHub: 600 pixel-art buildings in summer and winter, each from eight sides, farm and fantasy characters, survival gear, a full deck of cards, 375 stickers and 200 soft icons. Four of the packs were made with AI, and say so on their card.
 
 **Music:** the chiptune album *Resistor Anthems* by [Eric Skiff](https://ericskiff.com/music/), 18 songs, is in [v1.3.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.3.0), shared here with a yes from the maker. Credit Eric in your game, and have a look at [ericskiff.com/music](https://ericskiff.com/music/).
 
