@@ -12,7 +12,7 @@ PAGE = "https://github.com/ToxSam/cc0-models-Polygonal-Mind"
 LOGOS = re.compile(r"(?<!Tiger)logo|CryptoAvatar|CA_Head|Head_|BlockChain_Eth|Coin_Polygonal|Plush|Links_Frames|Poap|TheAvatarShow|Momus_collection|Sticker_0[12346]|Tetris|Gameboy|Skylight|Magazine|Sponsor|PortalThumbnail|Orion|RetroComputerBooth|Computer_S(creen|tructure)$|AvatarBust|CAIO|\.00\d$", re.I)
 # pack: title, size times, {folder in the repo: (sub folder here, what goes from the front of its names)}, left out too, about, tags
 PACKS = {
-    "shape-monsters": ("Shape Monsters", 1, {"xyz": ("", r"\d+_")}, None, "{n} small one-eyed monsters, each an animal built around a geometric shape: bear, shark, turtle, octopus, owl, snail, giraffe, frog, scorpion, pug and many more. They stand still, without a skeleton.", "monster creature animal geometric one eye low poly collectible pet enemy bear shark turtle octopus owl frog"),
+    "shape-monsters": ("Shape Monsters", 1, {"xyz": ("", r"\d+_")}, None, "{n} small one-eyed monsters, each an animal built around a geometric shape: bear, shark, turtle, octopus, owl, snail, giraffe, frog, scorpion, pug and many more. They have a skeleton to move them with, but no moves yet.", "monster creature animal geometric one eye low poly collectible pet enemy bear shark turtle octopus owl frog"),
     "egyptian-tomb": ("Egyptian Tomb", 1, {"tomb-chaser-1": ("", "")}, None, "{n} models for an Egyptian temple and the tomb below it: temple walls and arches, whole floors of a maze, doors, columns, obelisk, heads of Anubis, Bastet and Ra, jars, gems, coins, torches, a trap, a ghost and an oasis.", "egypt pyramid temple tomb desert maze anubis bastet ra obelisk column jar gem coin torch ghost palm oasis low poly"),
     "neon-temple": ("Neon Temple", 1, {"tomb-chaser-2": ("", "")}, r"Ad06", "{n} models for a Japanese temple in a neon city: purple walls, roofs and stairs that fit together, shrine, gate, power poles and wires, lit signs, glitching floor and roof, and a whole skyline around it.", "japan temple cyberpunk neon shrine torii roof wall stairs power pole sign city skyline glitch modular"),
     "christmas-shop": ("Christmas Toy Shop", .4, {"christmas": ("", "")}, None, "{n} models for a wooden toy shop at Christmas: walls, doors, beams, fireplace, shelves, decorated tree, presents, sacks, wreaths, lights, candy cane, stocking, snow globe and a toy tank.", "christmas winter toy shop wood tree present wreath lights candy cane stocking snow globe fireplace holiday santa tank"),
@@ -25,7 +25,7 @@ PACKS = {
     "space-station": ("Hexagon Space Station", 1, {"abm": ("garden station", ""), "aero-system": ("sky station", "Aero_")}, None, "{n} models for a space station of six-sided platforms: domes, gates, teleporters, floor and info panels, holographic trees, a Japanese bridge, cherry tree and gong, and a sky station with its airship.", "space station sci-fi hexagon platform dome teleporter panel hologram bridge sakura airship gong futuristic door modular"),
     "sky-towers": ("Sky Towers", 1, {"towers": ("", ""), "transit": ("train station", r"Tower_Station_(?!01)")}, r"Tower_Station_Sign", "{n} models for tall fantastic towers: haunted house, alien colony, mine, toy factory and overgrown ruin, with the bridges, stairs, rocks, trees, rockets, mine cart and garden tiles around them, and a hanging train station.", "tower haunted house alien colony mine cart factory bridge stairs rocket ufo planet lantern train station spooky ruins fantasy"),
     "show-and-gallery": ("Show, Gallery and Kiosk", 1, {"avatar-show": ("television show", ""), "ca-world": ("gallery", ""), "trash-polka": ("black and white kiosk", "")}, r"Carpet_0[12]|^Wall_01$|^LAND$|Sign_book", "{n} models for rooms: a television studio with seats, lamps, camera and pipes; a marble gallery with walls, windows, shelves, benches and curtains; and a black and white kiosk with a robot and a tank.", "furniture chair sofa table lamp studio stage camera gallery museum marble shelf curtain window kiosk robot interior pipes"),
-    "neon-street": ("Japanese Neon Street", 1, {"cryptoavatars-retro-booth": ("", "")}, None, "{n} models for a narrow Japanese street at night: 16 glowing signs, shop fronts with shutters and windows, walls, roof, sidewalk, pipes, light beams and glass capsules, and three food stickers.", "japan neon sign street shop cyberpunk night alley shutter wall roof sidewalk sticker capsule restaurant"),
+    "neon-street": ("Japanese Neon Street", 1, {"cryptoavatars-retro-booth": ("", "")}, None, "{n} models for a narrow Japanese street at night: 15 glowing signs, paper lanterns, shop fronts with shutters and windows, walls, roof, sidewalk, pipes, light beams and glass capsules, and three food stickers.", "japan neon sign street shop cyberpunk night alley shutter wall roof sidewalk sticker capsule restaurant"),
 }
 WORDS = {"Tabern": "tavern", "Cartel": "sign", "Noel": "santa", "Embelisher": "ornament", "Kiosco": "kiosk", "Outter": "outdoor", "Str": "", "Art": "", "Platea": "seat rows", "Extractor": "air vent", "Coon": "", "Lampost": "lamp post", "Mount": "hill", "Vapor": "", "Retro": "", "Armature": "", "Interactible": "", "Xmas": "christmas", "Sock": "stocking", "Robe": "rope", "Love": "", "Death": "", "Meme": "", "Eff": "effect", "Ad": "neon sign", "Arc": "arch", "Lance": "spear", "Cmd": "terminal", "Amount": "hill", "Efect": "effect", "Banner": "hanging cloth", "Booth": "stand", "Fx": "ripples"}
 
@@ -106,10 +106,13 @@ def one(job):
 
 if __name__ == "__main__":
     only = sys.argv[2:]
+    part = WORK.with_name("polygonal-mind-part")  # becomes WORK only when every file is out of the zip
     if not WORK.exists():
+        if part.exists(): shutil.rmtree(part)
         z = zipfile.ZipFile(Path(sys.argv[1]) / "ToxSam__cc0-models-Polygonal-Mind.zip")
         for n in z.namelist():
-            if n.endswith(".glb"): p = n.split("/")[2:]; t = WORK / p[0] / p[-1]; t.parent.mkdir(parents=True, exist_ok=True); assert not t.exists(), t; t.write_bytes(z.read(n))
+            if n.endswith(".glb"): p = n.split("/")[2:]; t = part / p[0] / p[-1]; t.parent.mkdir(parents=True, exist_ok=True); assert not t.exists(), t; t.write_bytes(z.read(n))
+        part.rename(WORK)
     for key, (title, by, folders, skip, about, tags) in PACKS.items():
         if only and not any(o in key for o in only): continue
         out = OUT / f"polygonal-mind__{key}"; shutil.rmtree(out, ignore_errors=True); jobs, left = [], 0

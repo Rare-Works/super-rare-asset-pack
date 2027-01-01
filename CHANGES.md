@@ -1018,7 +1018,7 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Plain names that say what each model is.
 - Pictures inside the models are 1024 pixels at most.
 - 5 models that lay far away from their own middle point stand on it now.
-- Left out: 5 models with logos or other brands, and copies.
+- Left out: 5 models with logos or other brands, copies, and broken ones.
 
 ## Lunar New Year
 
@@ -1037,7 +1037,7 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Plain names that say what each model is.
 - Pictures inside the models are 1024 pixels at most.
 - 1 models that lay far away from their own middle point stand on it now.
-- Left out: 1 models with logos or other brands, and copies.
+- Left out: 1 models with logos or other brands, copies, and broken ones.
 
 ## Painted Island
 
@@ -1064,7 +1064,7 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Plain names that say what each model is.
 - Pictures inside the models are 1024 pixels at most.
 - 1 models that lay far away from their own middle point stand on it now.
-- Left out: 22 models with logos or other brands, and copies.
+- Left out: 22 models with logos or other brands, copies, and broken ones.
 
 ## Sky Towers
 
@@ -1076,14 +1076,14 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Plain names that say what each model is.
 - Pictures inside the models are 1024 pixels at most.
-- Left out: 3 models with logos or other brands, and copies.
+- Left out: 3 models with logos or other brands, copies, and broken ones.
 
 ## Vaporwave Computer World
 
 - 2 models had their collision box inside as a white block that hid the art. It is taken out.
 - Plain names that say what each model is.
 - Pictures inside the models are 1024 pixels at most.
-- Left out: 2 models with logos or other brands, and copies.
+- Left out: 2 models with logos or other brands, copies, and broken ones.
 
 ## Pixel-Art Soldier Girl Sprite pack
 

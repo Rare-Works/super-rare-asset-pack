@@ -12,7 +12,7 @@ The maker asks (a wish, not a rule of the license): Credit isn't needed. ToxSam 
 Changed for this copy:
 - Plain names that say what each model is.
 - Pictures inside the models are 1024 pixels at most.
-- Left out: 3 models with logos or other brands, and copies.
+- Left out: 3 models with logos or other brands, copies, and broken ones.
 
 This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
 Your work, and you want it out? Write to alan@rare-works.com.

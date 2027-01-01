@@ -4,7 +4,7 @@
   "page": "https://github.com/ToxSam/cc0-models-Polygonal-Mind",
   "license": "CC0",
   "kind": "Characters and items",
-  "about": "60 small one-eyed monsters, each an animal built around a geometric shape: bear, shark, turtle, octopus, owl, snail, giraffe, frog, scorpion, pug and many more. They stand still, without a skeleton.",
+  "about": "60 small one-eyed monsters, each an animal built around a geometric shape: bear, shark, turtle, octopus, owl, snail, giraffe, frog, scorpion, pug and many more. They have a skeleton to move them with, but no moves yet.",
   "tags": [
     "monster",
     "creature",

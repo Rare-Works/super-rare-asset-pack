@@ -13,7 +13,7 @@ Changed for this copy:
 - Plain names that say what each model is.
 - Pictures inside the models are 1024 pixels at most.
 - 1 models that lay far away from their own middle point stand on it now.
-- Left out: 22 models with logos or other brands, and copies.
+- Left out: 22 models with logos or other brands, copies, and broken ones.
 
 This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
 Your work, and you want it out? Write to alan@rare-works.com.
