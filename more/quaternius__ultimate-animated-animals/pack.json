@@ -1,0 +1,30 @@
+{
+  "title": "Ultimate Animated Animals",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "Twelve animals with animations: alpaca, bull, cow, deer, stag, donkey, two horses, fox, husky, shiba inu and wolf.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "animals",
+    "farm",
+    "forest",
+    "horse",
+    "cow",
+    "dog",
+    "fox",
+    "wolf",
+    "deer",
+    "rigged",
+    "animated"
+  ],
+  "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.",
+    "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.",
+    "Each animation is called after its move now, like \"Walk\" in place of \"AnimalArmature|Walk\"."
+  ]
+}

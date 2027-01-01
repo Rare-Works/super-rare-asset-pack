@@ -1,0 +1,27 @@
+{
+  "title": "Modular Streets",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com/packs/modularstreets.html",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "24 parts for a road: straight pieces, curves, crossings, dead ends, raised roads and bridges, with street lights, traffic lights and signs.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "streets",
+    "road",
+    "city",
+    "modular",
+    "bridge",
+    "traffic-light",
+    "street-light",
+    "sign",
+    "town"
+  ],
+  "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.",
+    "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each."
+  ]
+}

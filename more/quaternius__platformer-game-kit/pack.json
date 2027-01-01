@@ -1,0 +1,30 @@
+{
+  "title": "Platformer Game Kit",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com/packs/ultimateplatformer.html",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "100 models for a 3D platformer: a hero, a bee, a crab and another enemy with animations, grass and dirt blocks, platforms, bridges, pipes, traps, a cannon, gems, hearts, keys, coins and numbers.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "platformer",
+    "3d-platformer",
+    "blocks",
+    "platform",
+    "hero",
+    "enemy",
+    "coins",
+    "gems",
+    "traps",
+    "cute",
+    "animated"
+  ],
+  "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.",
+    "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.",
+    "Each animation is called after its move now, like \"Walk\" in place of \"AnimalArmature|Walk\"."
+  ]
+}

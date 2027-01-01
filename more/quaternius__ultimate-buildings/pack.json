@@ -1,0 +1,25 @@
+{
+  "title": "Ultimate Buildings",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com/packs/ultimatetexturedbuildings.html",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "26 city buildings from one to six floors, with flat, gable and round roofs, some with balconies, columns, shop signs or stairs.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "buildings",
+    "city",
+    "houses",
+    "town",
+    "street",
+    "apartment",
+    "shop"
+  ],
+  "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.",
+    "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each."
+  ]
+}

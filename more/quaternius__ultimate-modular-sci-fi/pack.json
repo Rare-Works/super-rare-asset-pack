@@ -1,0 +1,29 @@
+{
+  "title": "Ultimate Modular Sci-Fi",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com/packs/ultimatemodularscifi.html",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "91 parts for the inside of a space station: walls with doors and windows, floor tiles, columns, pipes and wall details, with computers, crates, shelves and teleporters.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "sci-fi",
+    "space",
+    "station",
+    "modular",
+    "interior",
+    "walls",
+    "floor",
+    "door",
+    "corridor",
+    "computer",
+    "crate"
+  ],
+  "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.",
+    "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each."
+  ]
+}
