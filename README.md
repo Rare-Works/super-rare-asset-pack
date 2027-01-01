@@ -1,6 +1,6 @@
 # super-rare-asset-pack
 
-Free game art, cleaned up and ready to drop into a game: 472 packs by about 304 makers, with 21,835 models, over 42,000 pictures and icons, 9,700 songs and sounds and 120 fonts, plus 572 photo textures by [cgbookcase](https://www.cgbookcase.com/textures) and 30,000 animated pixel sprites by [Pixel Grove](https://github.com/goemon-labs/pixel-grove). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
+Free game art, cleaned up and ready to drop into a game: 496 packs by about 306 makers, with 23,534 models, 66 skies, over 42,000 pictures and icons, 9,700 songs and sounds and 120 fonts, plus 580 photo textures by [cgbookcase](https://www.cgbookcase.com/textures) and 30,000 animated pixel sprites by [Pixel Grove](https://github.com/goemon-labs/pixel-grove). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
 
 ![One piece each from 60 of the packs: characters, monsters, houses, trees, cars, food, icons, tiles and textures.](docs/cover.jpg)
 
@@ -43,7 +43,7 @@ The art was made by the people in [CREDITS.md](CREDITS.md), not by us. They gave
 
 **A real street:** 577 German road signs, 26 whole street lamps with the parts to build more, and traffic lights, billboards and litter bins, all in real size, from the city of [Rostock](https://github.com/rostock/3DModels), are in [v1.12.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.12.0).
 
-**One style for everything:** 32 packs by [Quaternius](https://quaternius.com/), 1,514 low poly models for farms, villages, dungeons, cities, houses, nature, space and the sea, with animated animals, dinosaurs, fish and enemies, are in [v1.11.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.11.0).
+**One style for everything:** 32 packs by [Quaternius](https://quaternius.com/), 1,514 low poly models for farms, villages, dungeons, cities, houses, nature, space and the sea, with animated animals, dinosaurs, fish and enemies, are in [v1.11.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.11.0). Fourteen more came back from being broken in [v1.27.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.27.0): furniture, snacks, castle parts, traffic, RPG heroes, guns and a zombie have their colors again, and the modular men and women have their 24 animations.
 
 **3D worlds that match:** ten KayKit packs by [Kay Lousberg](https://kaylousberg.com/), 903 low poly models in one style, from dungeon and city to kitchen and space base, with nine animated characters, are in [v1.7.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.7.0). Kay sells bigger versions on [itch.io](https://kaylousberg.itch.io/).
 
@@ -52,6 +52,10 @@ The art was made by the people in [CREDITS.md](CREDITS.md), not by us. They gave
 **Buildings, characters, cards and stickers:** the 16 packs of [v1.9.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.9.0) are 2D art, also from GitHub: 600 pixel-art buildings in summer and winter, each from eight sides, farm and fantasy characters, survival gear, a full deck of cards, 375 stickers and 200 soft icons. Four of the packs were made with AI, and say so on their card.
 
 **A city, building parts, characters and a horror hospital:** the 14 packs of [v1.10.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.10.0) are mostly 3D: 207 models for a city builder, parts that snap together for a warehouse, a house and a space station, eight blocky characters with ten animations each, and 142 props in the look of early PlayStation games. HoaKit's sounds, textures, icons, effects and backgrounds in the same release go with them. Jony of Kalponic Studio said yes to having the 2D effects here.
+
+**A whole kitchen:** 1,568 models in real size from [RoboCasa](https://robocasa.ai/), made by the RoboCasa team (UT Austin) and Lightwheel, are in [v1.29.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.29.0) (CC-BY 4.0, so credit them). There are fridges, stoves, sinks, coffee machines, toasters, cabinet doors, windows, food, pots and plants. On 500 of them the doors, drawers, lids, knobs and buttons move, each with its own clip.
+
+**Skies:** the 66 HDRI skies of [Open HDRI](https://openhdri.org/) are in [v1.28.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.28.0), shared here with a yes from the maker, Grzegorz Wronkowski. They light a scene and stand behind it: photo studios, old halls, hills and forests, towns and castles, as `.hdr` files in 1K, 2K and 4K. The full files, up to 29K, are on [openhdri.org](https://openhdri.org/). Like them? [Support Open HDRI](https://ko-fi.com/openhdri).
 
 **Music:** the chiptune album *Resistor Anthems* by [Eric Skiff](https://ericskiff.com/music/), 18 songs, is in [v1.3.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.3.0), shared here with a yes from the maker. Credit Eric in your game, and have a look at [ericskiff.com/music](https://ericskiff.com/music/).
 
@@ -68,13 +72,13 @@ We found the 618 pieces in the six packs of v1.2.0 through [Spritefetch](https:/
 **In your own program:** [catalog.json](catalog.json) lists every pack and file, with the link to its zip, triangles, size and animations of models, pixels of pictures, and seconds of sounds. [textures.json](textures/textures.json) does the same for the textures, and [list.json](pixel-grove/list.json) for the pixel sprites.
 
 ## The textures
-572 materials from photos: walls, floors, wood, stone, metal, cloth, bark, roads, leaves and stains. All of them are by Dorian Zgraggen of [cgbookcase.com](https://www.cgbookcase.com/textures), who gave them away under CC0. Like them? [Support cgbookcase on Patreon](https://www.patreon.com/cgbookcase).
+580 materials from photos: walls, floors, wood, stone, metal, cloth, bark, roads, leaves and stains. All of them are by Dorian Zgraggen of [cgbookcase.com](https://www.cgbookcase.com/textures), who gave them away under CC0. Like them? [Support cgbookcase on Patreon](https://www.patreon.com/cgbookcase).
 
 Each zip holds plain `.png` files that say what they are: `brick-wall-01_color.png`, `_normal`, `_roughness`, `_ao`, `_height`, and `_metallic` or `_opacity` where there is one. Leaves have a back side too (`_back_color` and so on), and some patterns come in more colors (`_color_b`, `_color_c`).
 
 **Watch out for:** the normal maps are the OpenGL kind (green points up), as Godot, Unity, Blender and three.js want them. In Unreal, turn on *Flip Green Channel*. We turned most of them ourselves, by measuring each one against its height map; thirteen are so flat that it can't be measured, and we treated those like the rest.
 
-cgbookcase.com has bigger ones, up to 8K for some. `galvanized-steel-02` is only 1K, also there. Two of its textures aren't here: `green-leaf-01` came with only one of its maps, and `maple-leaf-01` was never finished. Eight more can't be downloaded there at the moment; we look for them every week.
+cgbookcase.com has bigger ones, up to 8K for some. `galvanized-steel-02` is only 1K, also there. Two of its textures aren't here: `green-leaf-01` came with only one of its maps, and `maple-leaf-01` was never finished.
 
 ## The pixel sprites
 6,000 subjects, each in 5 styles: characters, monsters, animals, items, buildings, vehicles, effects and icons. All of them move. They are by [Goemon](https://github.com/goemon-labs), who gave them away under CC0 as code that draws them. We drew that code into plain `.png` sheets, so a game can load them. [How they are laid out, and how they were made](pixel-grove/README.md).

@@ -1,7 +1,7 @@
 """Draws look.jpg, one picture with up to 24 pieces of a pack, for packs whose files are only in a release. Needs Blender for models.
-uv run --with pillow,fonttools python -X utf8 scripts/look.py "C:/path/to/blender.exe" clean/<pack> ...     (-> more/<pack>/look.jpg)
+uv run --with pillow,fonttools,numpy python -X utf8 scripts/look.py "C:/path/to/blender.exe" clean/<pack> ...     (-> more/<pack>/look.jpg)
 --only="whole lamps/" draws only files with that in their path, for a pack with many small parts."""
-import json, math, subprocess, sys, tempfile
+import json, math, re, subprocess, sys, tempfile
 from pathlib import Path
 
 
@@ -39,24 +39,26 @@ def letters(pack):
 
 def sheet(blender, pack, only=""):
     from PIL import Image, ImageDraw
+    import hdr
     to = Path(__file__).resolve().parent.parent / "more" / pack.name; to.mkdir(parents=True, exist_ok=True)
     if json.loads((pack / "pack.json").read_text("utf-8"))["kind"] == "Fonts": letters(pack).save(to / "look.jpg", quality=90); return print(pack.name)
-    models, pictures = sorted(pack.rglob("*.glb")), [f for f in sorted([*pack.rglob("*.png"), *pack.rglob("*.jpg")]) if "textures" not in f.parts]
+    models, pictures = sorted(pack.rglob("*.glb")), [f for f in sorted([*pack.rglob("*.png"), *pack.rglob("*.jpg"), *(f for f in pack.rglob("*.hdr") if f.stem.endswith("_1k") or not f.with_name(re.sub(r"_\dk$", "_1k", f.stem) + ".hdr").exists())]) if "textures" not in f.parts]
     some = [f for f in models or pictures if only in f.relative_to(pack).as_posix()]; some = [some[i * len(some) // min(24, len(some))] for i in range(min(24, len(some)))]
     if not some: return print("nothing to draw", pack.name)
     with tempfile.TemporaryDirectory() as t:
         if models:
             subprocess.run([blender, "-b", "--factory-startup", "--disable-autoexec", "-P", __file__, "--", t, *map(str, some)], check=True, capture_output=True); drawn = sorted(Path(t).glob("*.png")); assert len(drawn) == len(some)
         else: drawn = some
-        across = min(6, len(some)); im = Image.new("RGB", (across * 184, -(-len(some) // across) * 200), (120, 140, 120) if not models else "white"); text = ImageDraw.Draw(im)
+        sky = all(f.suffix == ".hdr" for f in some); wide, high = (368, 184) if sky else (180, 180)   # a sky all around is twice as wide as high
+        across = min(3 if sky else 6, len(some)); im = Image.new("RGB", (across * (wide + 4), -(-len(some) // across) * (high + 20)), (120, 140, 120) if not models else "white"); text = ImageDraw.Draw(im)
         for i, (f, d) in enumerate(zip(some, drawn)):
-            a = Image.open(d).convert("RGBA")
+            a = (hdr.picture(d.read_bytes()) if d.suffix == ".hdr" else Image.open(d)).convert("RGBA")
             views = json.loads(f.with_suffix(".json").read_text("utf-8")) if f.with_suffix(".json").exists() else {}
             if isinstance(views, dict) and "frame_size" in views: a = a.crop((0, 0, *views["frame_size"]))   # a column of views: show the first
             elif isinstance(views, dict) and views.get("meta", {}).get("frameTags"):   # moves in one sheet: the middle of the first one, cut to what is drawn
                 move = views["meta"]["frameTags"][0]; c = views["frames"][(move["from"] + move["to"]) // 2]["frame"]; a = a.crop((c["x"], c["y"], c["x"] + c["w"], c["y"] + c["h"])); a = a.crop(a.getbbox())
             if max(a.size) <= 90: a = a.resize([s * (180 // max(a.size)) for s in a.size], Image.NEAREST)
-            a.thumbnail((180, 180)); x, y = i % across * 184, i // across * 200; im.paste(a, (x + 2 + (180 - a.width) // 2, y + 2 + (180 - a.height) // 2), a); text.text((x + 4, y + 184), (f.stem if [g.stem for g in some].count(f.stem) == 1 else f.parent.name)[:30], fill="white" if not models else "black")
+            a.thumbnail((wide, high)); x, y = i % across * (wide + 4), i // across * (high + 20); im.paste(a, (x + 2 + (wide - a.width) // 2, y + 2 + (high - a.height) // 2), a); text.text((x + 4, y + high + 4), (f.stem if [g.stem for g in some].count(f.stem) == 1 else f.parent.name)[:30], fill="white" if not models else "black")
     im.save(to / "look.jpg", quality=86); print(pack.name, len(some))
 
 

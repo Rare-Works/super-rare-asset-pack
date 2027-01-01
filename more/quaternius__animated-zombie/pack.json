@@ -1,0 +1,28 @@
+{
+  "title": "Animated Zombie",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com/packs/animatedzombie.html",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "A zombie in torn clothes, with hard and with smooth edges, with 6 clips: walk, run, crawl, bite, attack and idle.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "zombie",
+    "undead",
+    "monster",
+    "enemy",
+    "horror",
+    "halloween",
+    "character",
+    "rigged",
+    "animated"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius",
+  "changes": [
+    "The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.",
+    "The clips are called after their move, without the word Zombie in front.",
+    "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each."
+  ]
+}

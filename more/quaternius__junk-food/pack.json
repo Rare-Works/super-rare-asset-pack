@@ -1,0 +1,29 @@
+{
+  "title": "Junk Food",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com/packs/junkfood.html",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "16 snacks: a burger, a hot dog, pizza, donuts, cupcakes, a cake, a cookie, ice cream, a milkshake and soda.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "food",
+    "snack",
+    "burger",
+    "pizza",
+    "donut",
+    "cake",
+    "ice-cream",
+    "soda",
+    "hot-dog",
+    "restaurant"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius",
+  "changes": [
+    "The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.",
+    "The pink donut stood on its edge and was 2.5 times too big. It lies flat now, as big as the other donut.",
+    "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each."
+  ]
+}

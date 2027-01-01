@@ -78,11 +78,22 @@ def incompetech(url, ours):
     return {"files": files, "license": ", ".join(sorted(set(files.values()))), "ai": "", "terms": []}
 
 
+@functools.cache
+def openhdri(url):
+    """Open HDRI: the skies on its front page, and what its license page says. One look for all of its packs."""
+    def get(path):
+        with urllib.request.urlopen(urllib.request.Request(url.rstrip("/") + path, headers={"User-Agent": NAME}), timeout=30) as r: return re.sub(r"<(script|head).*?</\1>", "", r.read().decode("utf-8", "replace"), flags=re.S)
+    terms = said(get("/license")); files = {f: "linked" for f in re.findall(r'href="/h/([\w-]+)"', get("/"))}
+    if not files or not any("CC0" in t for t in terms): raise ValueError("this is not the page of Open HDRI, or its license changed")
+    return {"files": files, "license": "CC0", "ai": "", "terms": terms}
+
+
 def read(url, ours=()):
     """What the page says that matters to us. {"gone": why} when it isn't there. "ours": the files in our pack."""
     if url.startswith("https://github.com/"): return github([url])
     if url.startswith("https://huggingface.co/datasets/"): return huggingface(url)
     if url.startswith("https://cda-social.github.io/aquarium/"): return nachat(url)
+    if url == "https://openhdri.org/": return openhdri(url)
     if url.startswith("https://incompetech.com/music/"): return incompetech(url, ours)
     store = url.startswith("https://store.godotengine.org/asset/")
     if store: url = url.replace("/asset/", "/api/v1/assets/")  # the store's own way for programs

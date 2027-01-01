@@ -1,0 +1,28 @@
+{
+  "title": "Animated Man",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com/packs/animatedman.html",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "A man in a T-shirt, in two versions, with 7 clips: walk, run, jump, idle, punch, work and die. Four more pictures change his skin and clothes.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "character",
+    "man",
+    "person",
+    "humanoid",
+    "rigged",
+    "animated",
+    "npc",
+    "villager"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius",
+  "changes": [
+    "The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.",
+    "Two clips without a name were left out: one was empty, the other the same as Run.",
+    "The file of ClothedMan asked for a picture that belongs to the woman. It has the man's own picture now.",
+    "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each."
+  ]
+}

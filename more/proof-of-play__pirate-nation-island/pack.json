@@ -4,7 +4,7 @@
   "page": "https://github.com/proofofplay/piratenation-art",
   "license": "CC0",
   "kind": "3D models",
-  "about": "340 things to build a pirate island: shops, docks, a shipyard and a workshop that grow in steps, each in looks such as haunted, winter and lunar new year, with trees, rocks, wrecks, ruins, totems, graves, fields and ores that are full or empty, and effects.",
+  "about": "341 things to build a pirate island: shops, docks, a shipyard and a workshop that grow in steps, each in looks such as haunted, winter and lunar new year, with trees, rocks, wrecks, ruins, totems, graves, fields and ores that are full or empty, and effects.",
   "tags": [
     "3d",
     "low-poly",
@@ -33,6 +33,7 @@
     "All of it has one size now: 16 of the maker's blocks are 1 meter and people are about 1.5 meters tall, so that people, ships and houses fit together. What had been built at another size was brought in line.",
     "The files had names such as deco_4x6x4_magebuoy or just model; now each says what it is, and moves are called idle, attack, walk and so on.",
     "Out went repeats, older versions that the maker had set aside, and everything with the logo of the game, of its tokens or of another brand.",
-    "Each model is one small .glb file; the maker's .gltf files were about four times as big."
+    "Each model is one small .glb file; the maker's .gltf files were about four times as big.",
+    "The fishing poles had an empty part that kept programs from opening them, and the move of the new year dj deck began before time zero. Both are mended."
   ]
 }

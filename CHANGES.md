@@ -1476,6 +1476,56 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: the Platformer Pack, which is by Kenney and can be had from Kenney's own site.
 - The .json beside a sheet says where each frame is.
 
+## HDRI: Old Halls and Rooms
+
+- Open HDRI gives .exr files. These are .hdr files made from the 4K ones, because every engine reads those as a sky.
+- The sun is as bright as in the original, so it throws real shadows.
+- abandoned-factory-interior: a few specks were darker than black, and are black now.
+
+## HDRI in 4K: Old Halls and Rooms
+
+- Open HDRI gives .exr files. These are .hdr files made from the 4K ones, because every engine reads those as a sky.
+- The sun is as bright as in the original, so it throws real shadows.
+- abandoned-factory-interior: a few specks were darker than black, and are black now.
+
+## HDRI: Hills, Fields and Forests
+
+- Open HDRI gives .exr files. These are .hdr files made from the 4K ones, because every engine reads those as a sky.
+- The sun is as bright as in the original, so it throws real shadows.
+- egg-hill-autumn-noon: a few specks were darker than black, and are black now.
+- egg-hill-cloud-break: a few specks were darker than black, and are black now.
+- egg-hill-cloudy: a few specks were darker than black, and are black now.
+- wlodyka-bunker-entrance: a few specks were darker than black, and are black now.
+
+## HDRI in 4K: Hills, Fields and Forests
+
+- Open HDRI gives .exr files. These are .hdr files made from the 4K ones, because every engine reads those as a sky.
+- The sun is as bright as in the original, so it throws real shadows.
+- egg-hill-autumn-noon: a few specks were darker than black, and are black now.
+- egg-hill-cloud-break: a few specks were darker than black, and are black now.
+- egg-hill-cloudy: a few specks were darker than black, and are black now.
+- wlodyka-bunker-entrance: a few specks were darker than black, and are black now.
+
+## HDRI: Studio Lights
+
+- Open HDRI gives .exr files. These are .hdr files made from the 4K ones, because every engine reads those as a sky.
+- The sun is as bright as in the original, so it throws real shadows.
+
+## HDRI in 4K: Studio Lights
+
+- Open HDRI gives .exr files. These are .hdr files made from the 4K ones, because every engine reads those as a sky.
+- The sun is as bright as in the original, so it throws real shadows.
+
+## HDRI: Towns and Castles
+
+- Open HDRI gives .exr files. These are .hdr files made from the 4K ones, because every engine reads those as a sky.
+- The sun is as bright as in the original, so it throws real shadows.
+
+## HDRI in 4K: Towns and Castles
+
+- Open HDRI gives .exr files. These are .hdr files made from the 4K ones, because every engine reads those as a sky.
+- The sun is as bright as in the original, so it throws real shadows.
+
 ## Coffee Mug
 
 - Left out: the Blender file.
@@ -1525,7 +1575,8 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - 23 models had their collision box inside as a white block that hid the art. It is taken out.
 - Plain names that say what each model is.
 - Pictures inside the models are 1024 pixels at most.
-- Left out: 2 models with logos or other brands, copies, and broken ones.
+- Left out: 1 model with logos or other brands, copies, and broken ones.
+- The beer stand was black in the maker's file, because of wrong colors in its corners. It shows its own picture now.
 
 ## Christmas Toy Shop
 
@@ -1570,7 +1621,8 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - 25 models had their collision box inside as a white block that hid the art. It is taken out.
 - Plain names that say what each model is.
 - Pictures inside the models are 1024 pixels at most.
-- Left out: 13 models with logos or other brands, copies, and broken ones.
+- Left out: 8 models with logos or other brands, copies, and broken ones.
+- The green tree and the four clouds had lost their pictures in the .glb files. They have the maker's own ones again, from the first files. The clouds are flat and faint, as they were painted.
 
 ## Purple Park
 
@@ -1636,6 +1688,7 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The files had names such as deco_4x6x4_magebuoy or just model; now each says what it is, and moves are called idle, attack, walk and so on.
 - Out went repeats, older versions that the maker had set aside, and everything with the logo of the game, of its tokens or of another brand.
 - Each model is one small .glb file; the maker's .gltf files were about four times as big.
+- The fishing poles had an empty part that kept programs from opening them, and the move of the new year dj deck began before time zero. Both are mended.
 
 ## Pirate Nation People
 
@@ -1736,11 +1789,24 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 - Each animation is called after its move now, like "Walk" in place of "AnimalArmature|Walk".
 
+## Animated Guns
+
+- The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.
+- The guns have real sizes in meters now.
+- In the clip Fire, the revolver's spare bullets wait far below the gun, as Quaternius made it.
+
 ## Animated Knight
 
 - The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 - Each animation is called after its move now, like "Walk" in place of "AnimalArmature|Walk".
+
+## Animated Man
+
+- The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.
+- Two clips without a name were left out: one was empty, the other the same as Run.
+- The file of ClothedMan asked for a picture that belongs to the woman. It has the man's own picture now.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 
 ## Animated Mechs
 
@@ -1750,10 +1816,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 ## Animated Men
 
-- The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.
+- The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.
+- The man in the suit has his dark tie back. In the copy we had before, it was white.
+- The clips are called after their move, like "Walk" in place of "Man_Walk".
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
-- Each animation is called after its move now, like "Walk" in place of "Alien_Walk".
-- The tie of the man in the suit is plain white: its pattern is not in this copy.
 
 ## Animated Monsters
 
@@ -1773,11 +1839,23 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 - Each animation is called after its move now, like "Walk" in place of "AnimalArmature|Walk".
 
+## Animated Woman
+
+- The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.
+- The files asked for a picture that isn't in Quaternius' download. They have LightSkin.png from the same download.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
 ## Animated Women
 
 - The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 - Each animation is called after its move now, like "Walk" in place of "Alien_Walk".
+
+## Animated Zombie
+
+- The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.
+- The clips are called after their move, without the word Zombie in front.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 
 ## Buildings Pack
 
@@ -1823,6 +1901,17 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 
+## Furniture Pack
+
+- The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## Junk Food
+
+- The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.
+- The pink donut stood on its edge and was 2.5 times too big. It lies flat now, as big as the other donut.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
 ## Medieval Dungeon
 
 - The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
@@ -1850,11 +1939,17 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 
+## Modular Medieval Buildings
+
+- The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.
+- Banner.glb is called Flag.glb.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
 ## Modular Men
 
-- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The .glb files were made new from Quaternius' own glTF files, as kept on GitHub (osman-1002/3D-3rd-Person-Godot-Game-With-GenAI-Integration), with colors, pictures and clips inside.
+- The copies we had before had no animations. These have all 24.
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
-- These copies don't have the animations that are in the files on Quaternius' page.
 
 ## Modular Platformer
 
@@ -1881,15 +1976,31 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 ## Modular Women
 
-- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The .glb files were made new from Quaternius' own glTF files, as kept on GitHub (osman-1002/3D-3rd-Person-Godot-Game-With-GenAI-Integration), with colors, pictures and clips inside.
+- The copies we had before had no animations. These have all 24.
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
-- These copies don't have the animations that are in the files on Quaternius' page.
 
 ## Platformer Game Kit
 
 - The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 - Each animation is called after its move now, like "Walk" in place of "AnimalArmature|Walk".
+
+## Public Transport
+
+- The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.
+- The sizes didn't fit together: one sign was 6 centimeters tall and a bicycle 69 meters long. All have real sizes in meters now.
+
+## RPG Characters
+
+- The .glb files were made new from Quaternius' own glTF files, as kept on GitHub (mertgurgenyatagi/TurkeyWars), with colors, pictures and clips inside.
+- The heroes were fully bright, also at night, because the files said to ignore the light. They take the light of your game now.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## RPG Essentials
+
+- The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 
 ## Sci-Fi Guns
 
@@ -1930,6 +2041,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## Survival Pack
 
 - The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## Textured Fantasy Nature
+
+- The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 
 ## Ultimate Animated Animals
@@ -2020,6 +2136,43 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 1 x the same model in another format (glb is there).
 - Left out: 1 x the same model as an FBX (glb is there, with its pictures inside).
 - Left out: 2 x a picture that is inside the models already.
+
+## RoboCasa Kitchen Appliances
+
+- Each model is one mesh with one part for each material, instead of a tree of up to 60 nodes for robots. The pictures are .jpg, so the files are about 40% smaller.
+- 225 models move. There was one clip that turned all doors, knobs and buttons at the same time. Now every part has its own clip, such as "open door" or "press button 1": play it backwards to close. Each part is a node at its own hinge, so you can also turn it in code.
+- One fridge had the name of a real company on its display. That is painted over.
+- One range hood was almost 3 meters wide, it has a normal size now.
+
+## RoboCasa Cabinet Doors, Windows and Bar Stools
+
+- Each model is one mesh with one part for each material, instead of a tree of up to 60 nodes for robots. The pictures are .jpg, so the files are about 40% smaller.
+- The light switch and the power outlet were one meter tall. They are 11 cm now.
+
+## RoboCasa Food and Groceries
+
+- Each model is one mesh with one part for each material, instead of a tree of up to 60 nodes for robots. The pictures are .jpg, so the files are about 40% smaller.
+- Eight packages are left out, because their labels look like those of a real company or carry an official seal. Names and slogans on six others are painted over.
+- One slice of tomato was 5 meters wide, it is 8 cm now. One ice cube was made of metal, it looks like ice now.
+- Honey, juice, oil and spices looked grey behind four layers of glass. The glass is thinner and the liquids are solid now, so you see both the glass and the color.
+- Names say what is in the bowl or jar.
+- Left as it is: a few labels have garbled words on them, the way AI makes them. The maker doesn't say if they used AI.
+
+## RoboCasa Small Kitchen Machines
+
+- Each model is one mesh with one part for each material, instead of a tree of up to 60 nodes for robots. The pictures are .jpg, so the files are about 40% smaller.
+- 275 models move. There was one clip that turned all doors, knobs and buttons at the same time. Now every part has its own clip, such as "open door" or "press button 1": play it backwards to close. Each part is a node at its own hinge, so you can also turn it in code.
+- Blue and green see-through boxes are gone. They showed robots where the water goes and where the beater reaches.
+- One coffee machine had the name of a real company on its dial. That is painted over.
+- Two electric kettles, two toasters and four coffee machines were about twice as big as real ones. They have a normal size now.
+- One blender jug came without its glass: it is the jug from the blender of the same set now.
+
+## RoboCasa Kitchen Tools and Tableware
+
+- Each model is one mesh with one part for each material, instead of a tree of up to 60 nodes for robots. The pictures are .jpg, so the files are about 40% smaller.
+- Drinks in pitchers and cleaner in spray bottles looked grey behind four layers of glass. The glass is thinner and the liquid is solid now.
+- Three pots with utensils were too big, they have a normal size now.
+- One knife block had half a name of a company on it. That is painted over.
 
 ## German Road Signs
 
@@ -2367,13 +2520,13 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 ## The textures of cgbookcase
 
-- The maps have plain names, and grey ones are saved as grey. (572 of 572)
-- The normal map was turned: its green pointed down. (535 of 572)
-- Saved again by a browser on the way here: the same picture, but not the maker's own file. (24 of 572)
-- Left out: the metallic map, which was all black. (16 of 572)
-- A see-through map was added, made of the height map: without it the marking can't lie on a road. (6 of 572)
-- A see-through layer was taken off the color map: only a few stray pixels were see-through. (5 of 572)
-- Made 2K: there was only a bigger one. (3 of 572)
+- The maps have plain names, and grey ones are saved as grey. (580 of 580)
+- The normal map was turned: its green pointed down. (543 of 580)
+- Saved again by a browser on the way here: the same picture, but not the maker's own file. (24 of 580)
+- Left out: the metallic map, which was all black. (16 of 580)
+- A see-through map was added, made of the height map: without it the marking can't lie on a road. (6 of 580)
+- A see-through layer was taken off the color map: only a few stray pixels were see-through. (5 of 580)
+- Made 2K: there was only a bigger one. (3 of 580)
 - Every texture was made in two sizes, with the bigger pictures scaled down.
 
 What was done to each one is in [textures.json](textures/textures.json).
