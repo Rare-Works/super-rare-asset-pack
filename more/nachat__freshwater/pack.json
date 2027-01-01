@@ -1,0 +1,31 @@
+{
+  "title": "Swimming River and Pond Fish",
+  "maker": "Nachat",
+  "page": "https://cda-social.github.io/aquarium/models-gallery.html",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "43 fish in real sizes that swim: each has a skeleton and the clips swim, swim fast and idle. Koi in four colors, seven kinds of goldfish, three medaka, trout, carp, bass, bluegill, an eel, a gar, a snakehead and the small fish of Japanese rivers.",
+  "tags": [
+    "fish",
+    "river",
+    "pond",
+    "freshwater",
+    "koi",
+    "goldfish",
+    "trout",
+    "fishing",
+    "animals",
+    "animated",
+    "rigged",
+    "underwater",
+    "realistic",
+    "swimming"
+  ],
+  "ai": "Made with AI: the maker had Codex, an AI agent, generate the pictures, and scripts build the models from them in Blender. The maker says \"biological accuracy is not guaranteed\"",
+  "changes": [
+    "A skeleton and three clips that loop: swim, swim fast and idle. The maker's fish have neither, because a program on the web page bends them. The clips use the formula and the numbers of that program.",
+    "The fish look along +Z and have the middle size of their kind, in meters. The flatfish lie flat, and the garden eels stand with the tail at height 0.",
+    "PNG pictures, because many engines can't read WebP inside a model. Clear edges on the fins in place of half see-through ones, so nothing is drawn in the wrong order. Only the glass catfish stays see-through.",
+    "Left out: a carp with a human face, the lighter copies for a distance, and the pictures for open mouths and gills, which only the maker's program can show."
+  ]
+}

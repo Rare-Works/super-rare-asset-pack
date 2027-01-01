@@ -1,0 +1,15 @@
+Aquarium Plants, Stones and Driftwood
+by Nachat
+https://cda-social.github.io/aquarium/models-gallery.html
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Aquarium Plants, Stones and Driftwood by Nachat, https://cda-social.github.io/aquarium/models-gallery.html, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- PNG and JPG pictures, because many engines can't read WebP inside a model.
+- The ground is at height 0: stones and driftwood go a little deeper, that part is meant to be under the sand.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

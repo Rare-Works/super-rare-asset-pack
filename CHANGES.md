@@ -932,6 +932,39 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: 19 x an older version of the same thing.
 
+## Swimming Aquarium Fish
+
+- A skeleton and three clips that loop: swim, swim fast and idle. The maker's fish have neither, because a program on the web page bends them. The clips use the formula and the numbers of that program.
+- The fish look along +Z and have the middle size of their kind, in meters. The flatfish lie flat, and the garden eels stand with the tail at height 0.
+- PNG pictures, because many engines can't read WebP inside a model. Clear edges on the fins in place of half see-through ones, so nothing is drawn in the wrong order. Only the glass catfish stays see-through.
+- Left out: a carp with a human face, the lighter copies for a distance, and the pictures for open mouths and gills, which only the maker's program can show.
+
+## Swimming River and Pond Fish
+
+- A skeleton and three clips that loop: swim, swim fast and idle. The maker's fish have neither, because a program on the web page bends them. The clips use the formula and the numbers of that program.
+- The fish look along +Z and have the middle size of their kind, in meters. The flatfish lie flat, and the garden eels stand with the tail at height 0.
+- PNG pictures, because many engines can't read WebP inside a model. Clear edges on the fins in place of half see-through ones, so nothing is drawn in the wrong order. Only the glass catfish stays see-through.
+- Left out: a carp with a human face, the lighter copies for a distance, and the pictures for open mouths and gills, which only the maker's program can show.
+
+## Swimming Reef Fish
+
+- A skeleton and three clips that loop: swim, swim fast and idle. The maker's fish have neither, because a program on the web page bends them. The clips use the formula and the numbers of that program.
+- The fish look along +Z and have the middle size of their kind, in meters. The flatfish lie flat, and the garden eels stand with the tail at height 0.
+- PNG pictures, because many engines can't read WebP inside a model. Clear edges on the fins in place of half see-through ones, so nothing is drawn in the wrong order. Only the glass catfish stays see-through.
+- Left out: a carp with a human face, the lighter copies for a distance, and the pictures for open mouths and gills, which only the maker's program can show.
+
+## Swimming Sea Fish
+
+- A skeleton and three clips that loop: swim, swim fast and idle. The maker's fish have neither, because a program on the web page bends them. The clips use the formula and the numbers of that program.
+- The fish look along +Z and have the middle size of their kind, in meters. The flatfish lie flat, and the garden eels stand with the tail at height 0.
+- PNG pictures, because many engines can't read WebP inside a model. Clear edges on the fins in place of half see-through ones, so nothing is drawn in the wrong order. Only the glass catfish stays see-through.
+- Left out: a carp with a human face, the lighter copies for a distance, and the pictures for open mouths and gills, which only the maker's program can show.
+
+## Aquarium Plants, Stones and Driftwood
+
+- PNG and JPG pictures, because many engines can't read WebP inside a model.
+- The ground is at height 0: stones and driftwood go a little deeper, that part is meant to be under the sand.
+
 ## Small Sound Kit
 
 - Saved as 16-bit .wav at 48 kHz at most, which is what games play. Sounds of over 20 seconds are .ogg.

@@ -43,9 +43,33 @@ def github(pages):
     return {"files": files, "license": ", ".join(sorted(licenses)), "ai": "", "terms": sorted(terms)}
 
 
+def page_at(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": NAME}), timeout=30) as r: return r.read().decode("utf-8", "replace")
+
+
+def huggingface(url):
+    """A dataset at Hugging Face: when it changed last, its license, and what its readme says about it."""
+    try: a = json.loads(page_at(url.replace("huggingface.co/", "huggingface.co/api/")))
+    except urllib.error.HTTPError as e:
+        if e.code in (401, 404, 410): return {"gone": f"the dataset is gone ({e.code})"}  # it says 401 for a name it doesn't know
+        raise
+    free = [t[8:] for t in a["tags"] if t.startswith("license:")]; files = {"last change": a["lastModified"][:10]}
+    return {"files": files, "license": ", ".join(free) or "none named", "ai": "", "terms": said(page_at(url + "/raw/main/README.md"))}
+
+
+def nachat(url):
+    """Nachat's Aquarium draws its page with a program, and has a list of all files beside it."""
+    home = url.rsplit("/", 1)[0]; a = json.loads(page_at(f"{home}/kit/manifest.json")); files = {}
+    for v in a["items"].values(): files[v["name"]["en"].lower()] = f"{sum(f['size'] for f in v['files'] if f['path'].endswith('.glb')) >> 10} kB"
+    texts = [page_at(f"{home}/kit/{k}/LICENSE.txt") for k in ("fish", "objects")]
+    return {"files": files, "license": "CC0 1.0" if all("CC0 1.0" in t for t in texts) else "no longer CC0 1.0", "ai": "", "terms": sorted({x for t in texts for x in said(t)})}
+
+
 def read(url):
     """What the page says that matters to us. {"gone": why} when it isn't there."""
     if url.startswith("https://github.com/"): return github([url])
+    if url.startswith("https://huggingface.co/datasets/"): return huggingface(url)
+    if url.startswith("https://cda-social.github.io/aquarium/"): return nachat(url)
     store = url.startswith("https://store.godotengine.org/asset/")
     if store: url = url.replace("/asset/", "/api/v1/assets/")  # the store's own way for programs
     try:

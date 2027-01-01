@@ -1,0 +1,17 @@
+Swimming Aquarium Fish
+by Nachat
+https://cda-social.github.io/aquarium/models-gallery.html
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Swimming Aquarium Fish by Nachat, https://cda-social.github.io/aquarium/models-gallery.html, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- A skeleton and three clips that loop: swim, swim fast and idle. The maker's fish have neither, because a program on the web page bends them. The clips use the formula and the numbers of that program.
+- The fish look along +Z and have the middle size of their kind, in meters. The flatfish lie flat, and the garden eels stand with the tail at height 0.
+- PNG pictures, because many engines can't read WebP inside a model. Clear edges on the fins in place of half see-through ones, so nothing is drawn in the wrong order. Only the glass catfish stays see-through.
+- Left out: a carp with a human face, the lighter copies for a distance, and the pictures for open mouths and gills, which only the maker's program can show.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.
