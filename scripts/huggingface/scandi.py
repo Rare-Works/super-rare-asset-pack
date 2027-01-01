@@ -76,8 +76,12 @@ def joined(data, title):
     return struct.pack("<4sIIII", b"glTF", 2, 28 + len(text) + len(out), len(text), 0x4E4F534A) + text + struct.pack("<II", len(out), 0x004E4942) + out, sum(len(m["primitives"]) * 1 for n in doc["nodes"] if "mesh" in n for m in [doc["meshes"][n["mesh"]]]), len(prims)
 
 
+NOT_THERE = {"blanket_ladder", "chest_of_drawers_tall", "king_bed", "walk_in_shelf", "wardrobe_sliding"}  # in the maker's list, but not in the repo on 2027-01-01
+
+
 if __name__ == "__main__":
-    where = Path(sys.argv[1]); items = [json.loads(l) for l in (where / "metadata.jsonl").read_text("utf-8").splitlines()]; items = [i for i in items if (where / i["files"]["glb"]).exists()]; total = [0, 0, 0]
+    where = Path(sys.argv[1]); items = [json.loads(l) for l in (where / "metadata.jsonl").read_text("utf-8").splitlines()]; gone = {i["name"] for i in items if not (where / i["files"]["glb"]).exists()}; total = [0, 0, 0]
+    assert gone <= NOT_THERE, f"missing from the download: {sorted(gone - NOT_THERE)}"; print("not in the maker's repo yet:", sorted(gone)); items = [i for i in items if i["name"] not in gone]
     for pack, (title, about, tags, rooms) in PACKS.items():
         to = ROOT / "clean" / f"tao__{pack}"; shutil.rmtree(to, ignore_errors=True); seen = set()
         for i in (i for i in items if i["room"] in rooms):
