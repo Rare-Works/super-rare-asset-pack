@@ -1,4 +1,5 @@
 """What the check for updated packs reads from a page, and what it calls a change."""
+import urllib.error
 import sys, unittest
 from pathlib import Path
 from unittest import mock
@@ -48,6 +49,13 @@ class Watch(unittest.TestCase):
             self.assertEqual(watch.read("https://cda-social.github.io/aquarium/models-gallery.html"), {"files": {"koi": "2 kB"}, "license": "CC0 1.0", "ai": "", "terms": []})
         with mock.patch("watch.page_at", side_effect=[kit, "CC0 1.0 Universal", "All rights reserved"]):
             self.assertEqual(watch.read("https://cda-social.github.io/aquarium/models-gallery.html")["license"], "no longer CC0 1.0")
+        with mock.patch("watch.page_at", side_effect=[kit, "CC0 1.0 Universal", ""]):
+            self.assertEqual(watch.read("https://cda-social.github.io/aquarium/models-gallery.html")["license"], "a license file is gone")
+
+    def test_a_missing_page(self):
+        gone = urllib.error.HTTPError("https://a.com/README.md", 404, "Not Found", {}, None)
+        with mock.patch("urllib.request.urlopen", side_effect=gone):
+            self.assertEqual(watch.page_at("https://a.com/README.md", ""), ""); self.assertRaises(urllib.error.HTTPError, watch.page_at, "https://a.com/README.md")
 
     def test_reads_quaternius(self):
         page = b'<div class="infoitem">Models<div class="text-right">6</div></div><a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a><button onclick="window.open(\'https://drive.google.com/drive/folders/1Qf-x?usp=sharing\')">'

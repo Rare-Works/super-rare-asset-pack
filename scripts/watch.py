@@ -43,8 +43,13 @@ def github(pages):
     return {"files": files, "license": ", ".join(sorted(licenses)), "ai": "", "terms": sorted(terms)}
 
 
-def page_at(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": NAME}), timeout=30) as r: return r.read().decode("utf-8", "replace")
+def page_at(url, missing=None):
+    """What is there. "missing" is the answer for a page that isn't (404); without it that is an error."""
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": NAME}), timeout=30) as r: return r.read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        if e.code not in (404, 410) or missing is None: raise
+        return missing
 
 
 def huggingface(url):
@@ -54,15 +59,15 @@ def huggingface(url):
         if e.code in (401, 404, 410): return {"gone": f"the dataset is gone ({e.code})"}  # it says 401 for a name it doesn't know
         raise
     free = [t[8:] for t in a["tags"] if t.startswith("license:")]; files = {"last change": a["lastModified"][:10]}
-    return {"files": files, "license": ", ".join(free) or "none named", "ai": "", "terms": said(page_at(url + "/raw/main/README.md"))}
+    return {"files": files, "license": ", ".join(free) or "none named", "ai": "", "terms": said(page_at(url + "/raw/main/README.md", ""))}
 
 
 def nachat(url):
     """Nachat's Aquarium draws its page with a program, and has a list of all files beside it."""
     home = url.rsplit("/", 1)[0]; a = json.loads(page_at(f"{home}/kit/manifest.json")); files = {}
     for v in a["items"].values(): files[v["name"]["en"].lower()] = f"{sum(f['size'] for f in v['files'] if f['path'].endswith('.glb')) >> 10} kB"
-    texts = [page_at(f"{home}/kit/{k}/LICENSE.txt") for k in ("fish", "objects")]
-    return {"files": files, "license": "CC0 1.0" if all("CC0 1.0" in t for t in texts) else "no longer CC0 1.0", "ai": "", "terms": sorted({x for t in texts for x in said(t)})}
+    texts = [page_at(f"{home}/kit/{k}/LICENSE.txt", "") for k in ("fish", "objects")]
+    return {"files": files, "license": "a license file is gone" if "" in texts else "CC0 1.0" if all("CC0 1.0" in t for t in texts) else "no longer CC0 1.0", "ai": "", "terms": sorted({x for t in texts for x in said(t)})}
 
 
 def read(url):

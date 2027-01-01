@@ -135,6 +135,7 @@ if __name__ == "__main__":
     for i in FILES: S.setdefault(i, {"id": i, "en": M[i]["name"]["en"]})
     only = sys.argv[2:]; to = ROOT / ("work/fish-try" if only else "clean"); jobs = [(K / "fish-kit" / f, to / f"nachat__{group(i)}" / f"{name(S[i])}.glb", S[i], name(S[i])) for i, f in FILES.items() if i not in OUT and (not only or i in only)]
     assert len({j[1] for j in jobs}) == len(jobs), sorted(j[3] for j in jobs if [k[1] for k in jobs].count(j[1]) > 1)
+    if not only: [shutil.rmtree(to / f"nachat__{g}", ignore_errors=True) for g in CARDS]  # a fish with a new name must not stay under the old one too
     with ProcessPoolExecutor(6) as ex: R = list(ex.map(one, jobs))
     if not only:
         for i, v in M.items():
