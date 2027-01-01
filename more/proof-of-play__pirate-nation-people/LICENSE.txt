@@ -12,7 +12,7 @@ The maker asks (a wish, not a rule of the license): Credit isn't needed.
 Changed for this copy:
 - They faced sideways; now they face forward, like everything else.
 - The move called arms out is the pose they were built in.
-- All of it has one size now: 16 of the maker's blocks are 1 meter, so that people, ships and houses fit together as they did in the game.
+- All of it has one size now: 16 of the maker's blocks are 1 meter and people are about 1.5 meters tall, so that people, ships and houses fit together. What had been built at another size was brought in line.
 - The files had names such as deco_4x6x4_magebuoy or just model; now each says what it is, and moves are called idle, attack, walk and so on.
 - Out went repeats, older versions that the maker had set aside, and everything with the logo of the game, of its tokens or of another brand.
 - Each model is one small .glb file; the maker's .gltf files were about four times as big.

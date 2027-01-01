@@ -20,7 +20,7 @@ def one(o):
         except OSError:
             if again == 2: raise
             time.sleep(3)
-    assert hashlib.sha256(data).hexdigest() == o["oid"]; (OBJ / o["oid"]).write_bytes(data)
+    assert hashlib.sha256(data).hexdigest() == o["oid"]; part = OBJ / (o["oid"] + ".part"); part.write_bytes(data); part.replace(OBJ / o["oid"])
 
 with ThreadPoolExecutor(8) as x:
     for i in range(0, len(WANT), 100): list(x.map(one, links(WANT[i:i + 100])))
