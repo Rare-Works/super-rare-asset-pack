@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 NOTES = "from the maker"  # the folder for the maker's own texts
 LICENSES = ("CC0", "CC-BY 4.0")
 KINDS = ("3D models", "Characters and items", "Tilesets and backgrounds", "Icons and interface", "Textures and skies", "Effects", "Music", "Sounds and voices", "Fonts")
-ART = {".glb", ".png", ".jpg", ".webp", ".svg", ".wav", ".ogg", ".mp3", ".ttf", ".otf", ".json"}
+ART = {".glb", ".png", ".jpg", ".webp", ".svg", ".hdr", ".wav", ".ogg", ".mp3", ".ttf", ".otf", ".json"}
 TEXT = {".txt", ".md", ".pdf"}
 WHY_NOT = {  # what people send most, and what to do about it
     **dict.fromkeys((".blend", ".max", ".ma", ".mb", ".c4d", ".ztl", ".blend1", ".psd", ".psb", ".kra", ".xcf", ".ase", ".aseprite", ".pdn", ".ai", ".afdesign", ".spp", ".sbs", ".flp", ".als", ".aup3"), "a working file: export what a game loads"),
@@ -21,7 +21,7 @@ WHY_NOT = {  # what people send most, and what to do about it
     **dict.fromkeys((".zip", ".rar", ".7z", ".tar", ".gz"), "unpack it: the files have to be there one by one"),
     **dict.fromkeys((".exe", ".dll", ".bat", ".cmd", ".ps1", ".sh", ".js", ".html", ".py", ".lnk", ".url", ".msi", ".jar"), "programs, scripts and web links don't belong in a pack"),
     ".gif": "send the frames, or a sheet with all frames, as .png", ".flac": "send .wav or .ogg", ".aif": "send .wav or .ogg", ".aiff": "send .wav or .ogg", ".m4a": "send .wav or .ogg",
-    ".tga": "send .png", ".bmp": "send .png", ".tif": "send .png", ".tiff": "send .png", ".jpeg": "name it .jpg", ".exr": "send .png", ".mp4": "videos don't belong in a pack", ".woff": "send .ttf or .otf", ".woff2": "send .ttf or .otf",
+    ".tga": "send .png", ".bmp": "send .png", ".tif": "send .png", ".tiff": "send .png", ".jpeg": "name it .jpg", ".exr": "send .png, or .hdr for the light of a sky", ".mp4": "videos don't belong in a pack", ".woff": "send .ttf or .otf", ".woff2": "send .ttf or .otf",
 }
 JUNK = re.compile(r"^(__MACOSX|\.DS_Store|\._.*|thumbs\.db|desktop\.ini|\.git.*|\.vscode|\.idea|node_modules|Library|Temp)$", re.I)
 SHOWS_OFF = re.compile(r"^_?(previews?|thumbnails?|banner|cover([ _-]?art)?|mock-?ups?|promo.*|screenshots?.*|socials?([ _-]?\d+|[ _-]?(media|previews?|cards?|images?|banners?|posts?)([ _\d-].*)?)?|adverts?|itch.*)$", re.I)
@@ -68,6 +68,17 @@ def picture(path):
         im.load()
         bad = ["is empty: every pixel is see-through"] if im.convert("RGBA").getchannel("A").getextrema()[1] == 0 else []
         return bad + ([f"is {im.width}x{im.height}; 8192 is the most a game can load"] if max(im.size) > 8192 else [])
+
+
+def sky(data):
+    """What is wrong with an .hdr."""
+    import hdr
+    try:
+        w, h = hdr.size(data)   # first the size, which costs nothing: a huge one would fill the memory
+        if w != 2 * h: return [f"is {w}x{h}; a sky all around is twice as wide as high"]
+        if w > 8192: return [f"is {w}x{h}; 8192 is the most a game can load"]
+        hdr.light(data); return []
+    except (ValueError, IndexError) as e: return [str(e) if isinstance(e, ValueError) else "is cut off"]
 
 
 def sound(data, ext):
@@ -140,7 +151,7 @@ def check(pack):
         if not data: fix.append(f"{name}: is empty"); continue
         if len(data) > 50 * MB: fix.append(f"{name}: is {len(data) // MB} MB; 50 is the most")
         try:
-            bad = glb(data) if ext == ".glb" else picture(f) if ext in (".png", ".jpg", ".webp") else sound(data, ext) if ext in (".wav", ".ogg", ".mp3") else []
+            bad = glb(data) if ext == ".glb" else picture(f) if ext in (".png", ".jpg", ".webp") else sky(data) if ext == ".hdr" else sound(data, ext) if ext in (".wav", ".ogg", ".mp3") else []
         except Exception as e:  # a broken file can fail in any way
             bad = [f"can't be opened ({type(e).__name__}: {e})"]
         fix += [f"{name}: {b}" for b in bad]

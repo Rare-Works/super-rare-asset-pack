@@ -4,7 +4,7 @@
   "page": "https://github.com/ToxSam/cc0-models-Polygonal-Mind",
   "license": "CC0",
   "kind": "3D models",
-  "about": "113 models for a painted tropical island: palms and autumn trees, bushes, flowers, grass, rocks, bridge, dock, huts, portals, easels with paintings, signs, planks, and a set of carved stone stands.",
+  "about": "118 models for a painted tropical island: palms and autumn trees, clouds, bushes, flowers, grass, rocks, bridge, dock, huts, portals, easels with paintings, signs, planks, and a set of carved stone stands.",
   "tags": [
     "island",
     "tropical",
@@ -30,7 +30,8 @@
     "25 models had their collision box inside as a white block that hid the art. It is taken out.",
     "Plain names that say what each model is.",
     "Pictures inside the models are 1024 pixels at most.",
-    "Left out: 13 models with logos or other brands, copies, and broken ones."
+    "Left out: 8 models with logos or other brands, copies, and broken ones.",
+    "The green tree and the four clouds had lost their pictures in the .glb files. They have the maker's own ones again, from the first files. The clouds are flat and faint, as they were painted."
   ],
   "asks": "Credit isn't needed. ToxSam turned the models into .glb files."
 }
