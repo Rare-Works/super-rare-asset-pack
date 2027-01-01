@@ -79,6 +79,7 @@ def spritefetch(packs):
         if not any(i == piece for i, _ in public): out.append(f"TAKE OUT {name}: no longer public at Spritefetch {via}")
         elif piece not in free: out.append(f"TAKE OUT {name}: no longer listed as CC0 {via}")
         elif (piece, version) not in public: out.append(f"new version of {name} {via}")
+    if any(o.startswith("TAKE OUT") for o in out): out.insert(0, "We promised Spritefetch: every piece marked TAKE OUT leaves the repo and the release files within a week.")
     return out
 
 

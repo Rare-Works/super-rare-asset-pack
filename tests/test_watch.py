@@ -61,6 +61,7 @@ class Watch(unittest.TestCase):
             get.return_value.__enter__.return_value.read.side_effect = [watch.json.dumps(a).encode() for a in answers]
             found = watch.spritefetch(packs)
             self.assertIn("cursor=x%3D", get.call_args[0][0].full_url)
+        self.assertIn("within a week", found.pop(0))
         self.assertEqual([f.split(" https")[0] for f in found], ["TAKE OUT many__sprites/b.png: no longer listed as CC0", "TAKE OUT many__sprites/c.png: no longer public at Spritefetch", "new version of many__sprites/d.png"])
         self.assertEqual(watch.spritefetch({"me__cats": {}}), [])
 
