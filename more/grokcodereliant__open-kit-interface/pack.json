@@ -1,0 +1,28 @@
+{
+  "title": "Open Kit Interface",
+  "maker": "GrokCodeReliant",
+  "page": "https://github.com/GrokCodeReliant/OpenKit",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "45 pieces for menus in wood, parchment and gold: mouse pointers, panels, buttons, checkboxes, bars, item slots for five grades of rarity, badges and frames.",
+  "tags": [
+    "2d",
+    "ui",
+    "interface",
+    "cursors",
+    "buttons",
+    "panels",
+    "frames",
+    "slots",
+    "badges",
+    "bars",
+    "rpg",
+    "fantasy"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "Made with AI: the maker says it was made with Grok and Grok Imagine",
+  "changes": [
+    "The repo also has most of them as .svg files.",
+    "Words such as icon, tile or prop in front of the names are gone; the folders say what it is."
+  ]
+}

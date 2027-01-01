@@ -1,0 +1,31 @@
+{
+  "title": "Open Kit Icons",
+  "maker": "GrokCodeReliant",
+  "page": "https://github.com/GrokCodeReliant/OpenKit",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "744 drawn icons of 256 pixels with a dark outline, in 81 groups: potions, weapons, armor, spells, quests, weather and faces, and whole sets for trades and hobbies such as fishing, beekeeping, pottery, diving and making tea.",
+  "tags": [
+    "2d",
+    "icons",
+    "inventory",
+    "items",
+    "skills",
+    "status",
+    "quest",
+    "crafting",
+    "food",
+    "weapons",
+    "armor",
+    "potions",
+    "weather",
+    "rpg",
+    "outline"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "Made with AI: the maker says it was made with Grok and Grok Imagine",
+  "changes": [
+    "The repo also has most of them as .svg files.",
+    "Words such as icon, tile or prop in front of the names are gone; the folders say what it is."
+  ]
+}

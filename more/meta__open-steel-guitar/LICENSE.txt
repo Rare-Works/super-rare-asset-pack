@@ -1,0 +1,18 @@
+Open Steel Guitar
+by Meta
+https://github.com/facebookincubator/Meta-open-sound
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Open Steel Guitar by Meta, https://github.com/facebookincubator/Meta-open-sound, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- Each file says its note now, such as c-sharp-4, in a folder for how hard it is played.
+- These are the maker's .ogg files. The full .wav files are on the releases page of the repo.
+- The maker's .sfz list for music programs stayed out, because it goes by the old names; it is in the repo.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

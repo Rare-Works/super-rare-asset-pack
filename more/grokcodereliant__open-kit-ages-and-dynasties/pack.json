@@ -1,0 +1,31 @@
+{
+  "title": "Open Kit Ages and Dynasties",
+  "maker": "GrokCodeReliant",
+  "page": "https://github.com/GrokCodeReliant/OpenKit",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "141 pictures for a strategy game that goes from tribes over bronze and iron to the Middle Ages: units with and without a colored disc, 12 towns, 32 portraits of ruling families, icons for 32 inventions, ground and a blue and gold interface.",
+  "tags": [
+    "2d",
+    "painted",
+    "strategy",
+    "4x",
+    "civilization",
+    "history",
+    "units",
+    "portraits",
+    "cities",
+    "technology",
+    "icons",
+    "terrain",
+    "ui",
+    "bronze-age",
+    "medieval"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "Made with AI: the maker says it was made with Grok and Grok Imagine",
+  "changes": [
+    "The cut-outs had a thin line of their pink backdrop at the edges; that is gone, except from a few that are purple themselves.",
+    "The smaller copies stayed out."
+  ]
+}

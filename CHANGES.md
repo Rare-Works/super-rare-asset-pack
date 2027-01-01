@@ -463,6 +463,44 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 12 x the same model as an FBX (glb is there, with its pictures inside).
 - Left out: 1 x a picture that is inside the models already.
 
+## Open Kit Ages and Dynasties
+
+- The cut-outs had a thin line of their pink backdrop at the edges; that is gone, except from a few that are purple themselves.
+- The smaller copies stayed out.
+
+## Open Kit Icons
+
+- The repo also has most of them as .svg files.
+- Words such as icon, tile or prop in front of the names are gone; the folders say what it is.
+
+## Open Kit Interface
+
+- The repo also has most of them as .svg files.
+- Words such as icon, tile or prop in front of the names are gone; the folders say what it is.
+
+## Open Kit Props and Creatures
+
+- The repo also has most of them as .svg files.
+- Words such as icon, tile or prop in front of the names are gone; the folders say what it is.
+
+## Open Kit Tabletop Grounds
+
+- The cut-outs had a thin line of their pink backdrop at the edges; that is gone, except from a few that are purple themselves.
+- They are single pictures of different sizes; not all of them repeat without a seam.
+
+## Open Kit Tabletop Monsters and People
+
+- The cut-outs had a thin line of their pink backdrop at the edges; that is gone, except from a few that are purple themselves.
+
+## Open Kit Tabletop Things
+
+- The cut-outs had a thin line of their pink backdrop at the edges; that is gone, except from a few that are purple themselves.
+
+## Open Kit Tiles
+
+- The repo also has most of them as .svg files.
+- Words such as icon, tile or prop in front of the names are gone; the folders say what it is.
+
 ## 3D Low Poly Potions and Flasks (3 Color variations)
 
 - 93 models were turned into glb files with their pictures inside.
@@ -764,6 +802,30 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Each prompt is there twice: as .svg, and as the maker's .png of 256 pixels.
 - The maker's guide to the folders is in the folder from the maker. Folders that the guide calls _ were taken out of the path, and the digit 0 is called key 0.
 
+## Open Electric Bass
+
+- Each file says its note now, such as c-sharp-2, and its string, in a folder for how it is played.
+- These are the maker's .ogg files. The full .wav files are on the releases page of the repo.
+- The maker's .sfz list for music programs stayed out, because it goes by the old names; it is on the same page.
+
+## Open Nylon Guitar
+
+- Each file says its note now, such as c-sharp-4, in a folder for how hard it is played.
+- These are the maker's .ogg files. The full .wav files are on the releases page of the repo.
+- The maker's .sfz list for music programs stayed out, because it goes by the old names; it is in the repo.
+
+## Open Piano
+
+- Each file says its note now, such as c-sharp-4, in a folder for how hard it is played.
+- The .ogg files are made from the maker's full .wav files, in stereo, because the maker's own are Opus inside, which Unity and Godot cannot read.
+- The maker's .sfz list for music programs stayed out, because it goes by the old names; it is in the repo.
+
+## Open Steel Guitar
+
+- Each file says its note now, such as c-sharp-4, in a folder for how hard it is played.
+- These are the maker's .ogg files. The full .wav files are on the releases page of the repo.
+- The maker's .sfz list for music programs stayed out, because it goes by the old names; it is in the repo.
+
 ## Metroidvania Forge Assets
 
 - Sorted by kind: sprites, icons, sounds and music. Before, they were sorted by the chapters of the maker's course.
@@ -796,6 +858,12 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## Game Icon Pack
 
 - Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it.
+
+## Oculus Audio Pack
+
+- The repo named them by a code for sound libraries, such as FEETHmn_ShoeSnowWalk_OS_03; they have their first names of 2015 again, a little plainer, in ten folders by use.
+- These are the maker's .ogg files. The full .wav files are on the releases page of the repo.
+- A name that ends in loop plays round and round without a gap.
 
 ## Open Bundle Sprite Sheets
 

@@ -1,0 +1,28 @@
+{
+  "title": "Open Piano",
+  "maker": "Meta",
+  "page": "https://github.com/facebookincubator/Meta-open-sound",
+  "license": "CC0",
+  "kind": "Sounds and voices",
+  "about": "Every one of the 88 keys of a warm upright piano, recorded one note at a time and at four strengths from very soft to loud: 352 notes for a piano the player can play, or for music that a game makes as it goes.",
+  "tags": [
+    "sounds",
+    "music",
+    "instrument",
+    "notes",
+    "samples",
+    "sampler",
+    "acoustic",
+    "realistic",
+    "piano",
+    "keys",
+    "keyboard"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "Each file says its note now, such as c-sharp-4, in a folder for how hard it is played.",
+    "The .ogg files are made from the maker's full .wav files, in stereo, because the maker's own are Opus inside, which Unity and Godot cannot read.",
+    "The maker's .sfz list for music programs stayed out, because it goes by the old names; it is in the repo."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Open Kit Tabletop Things",
+  "maker": "GrokCodeReliant",
+  "page": "https://github.com/GrokCodeReliant/OpenKit",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "430 painted things for fantasy games: furniture, workshops, chests, traps, siege weapons, altars, lanterns, market stalls, camps, and strange things from the frozen north, the fairy woods, heaven and hell.",
+  "tags": [
+    "2d",
+    "painted",
+    "fantasy",
+    "props",
+    "items",
+    "furniture",
+    "traps",
+    "siege",
+    "market",
+    "dungeon",
+    "tavern",
+    "tabletop",
+    "rpg",
+    "realistic"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "Made with AI: the maker says it was made with Grok and Grok Imagine",
+  "changes": [
+    "The cut-outs had a thin line of their pink backdrop at the edges; that is gone, except from a few that are purple themselves."
+  ]
+}

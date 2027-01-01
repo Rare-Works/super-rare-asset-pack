@@ -1,0 +1,31 @@
+{
+  "title": "Open Kit Props and Creatures",
+  "maker": "GrokCodeReliant",
+  "page": "https://github.com/GrokCodeReliant/OpenKit",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "712 drawn sprites of 256 pixels with a dark outline: 16 characters, 16 creatures, vehicles, weapons, furniture and plants, and the insides of about 60 places such as a tavern, a bakery, a wizard tower, a bank, a greenhouse and a train station.",
+  "tags": [
+    "2d",
+    "sprites",
+    "props",
+    "furniture",
+    "shop",
+    "workshop",
+    "village",
+    "dungeon",
+    "farm",
+    "characters",
+    "creatures",
+    "vehicles",
+    "medieval",
+    "fantasy",
+    "outline"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "Made with AI: the maker says it was made with Grok and Grok Imagine",
+  "changes": [
+    "The repo also has most of them as .svg files.",
+    "Words such as icon, tile or prop in front of the names are gone; the folders say what it is."
+  ]
+}
