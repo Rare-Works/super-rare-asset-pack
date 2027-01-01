@@ -1,0 +1,29 @@
+{
+  "title": "Animated Monsters",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com/packs/animatedmonster.html",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "Four monsters with clips to move, attack and die: a bat, a dragon, a skeleton and a slime.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "monster",
+    "enemy",
+    "bat",
+    "dragon",
+    "skeleton",
+    "slime",
+    "fantasy",
+    "rpg",
+    "rigged",
+    "animated"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius",
+  "changes": [
+    "The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.",
+    "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.",
+    "Each animation is called after its move now, like \"Walk\" in place of \"Alien_Walk\"."
+  ]
+}

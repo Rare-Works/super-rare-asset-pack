@@ -2181,6 +2181,108 @@
    "The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software"
   ]
  },
+ "kenney__blaster-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__blocky-characters": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__brick-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__building-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__car-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__castle-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
  "kenney__city-builder-kit": {
   "ai": "",
   "files": {
@@ -2196,6 +2298,159 @@
    "The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software"
   ]
  },
+ "kenney__city-kit-commercial": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__city-kit-industrial": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__city-kit-roads": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__city-kit-suburban": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__coaster-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__cube-pets": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__factory-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__fantasy-town-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__food-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
  "kenney__fps-kit": {
   "ai": "",
   "files": {
@@ -2209,6 +2464,91 @@
    "MIT License",
    "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, includin",
    "The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software"
+  ]
+ },
+ "kenney__furniture-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__graveyard-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__hexagon-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__holiday-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__marble-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
   ]
  },
  "kenney__match-3-kit": {
@@ -2227,6 +2567,278 @@
    "The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software"
   ]
  },
+ "kenney__mini-arcade": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__mini-arena": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__mini-characters": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__mini-dungeon": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__mini-forest": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__mini-shop": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__mini-skate": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__minigolf-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__modular-buildings": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__modular-cave-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__modular-dungeon-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__modular-space-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__nature-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__pirate-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__platformer-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__prototype-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
  "kenney__racing-kit": {
   "ai": "",
   "files": {
@@ -2242,6 +2854,176 @@
    "The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software",
    "The skid sound effect was made by [Landeplage](https://github",
    "com/Landeplage) and is also CC0 licensed"
+  ]
+ },
+ "kenney__racing-track-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__retro-fantasy-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__retro-urban-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__space-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__space-station-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__survival-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__tower-defense-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__toy-car-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__train-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "kenney__watercraft-kit": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: 3D models by Kenney (https://kenney",
+   "Crediting Kenney is appreciated, not required",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
   ]
  },
  "kevin-macleod__free-music": {
@@ -4576,6 +5358,25 @@
    "utm_source=huggingface&utm_medium=dataset_card) | [Theme Music Hub](https://ai-purplemaple"
   ]
  },
+ "quaternius__animated-alien": {
+  "ai": "",
+  "files": {
+   "Google Drive folder 1ADdETHqjSIEUhjKjhLB9hQjeppXEqcvL": "linked",
+   "models": "2"
+  },
+  "license": "creativecommons.org/publicdomain/zero/1.0",
+  "terms": [
+   "(Use your credits on the Discord server)",
+   "5x of your pledge in Claim Credits you can use to get any of the Source kits",
+   "5x what you pay each month in Credits to claim Source keys",
+   "License",
+   "LicenseCC0",
+   "This pack contains a cute animated alien in FBX, OBJ and Blend formats, free to use in personal and commercial projects",
+   "Your $10 pledge gets you 15 Claim Credits every month",
+   "Your $20 pledge gets you 30 Claim Credits every month",
+   "Your $50 pledge gets you 75 Claim Credits every month"
+  ]
+ },
  "quaternius__animated-cute-fish": {
   "ai": "",
   "files": {
@@ -4671,6 +5472,63 @@
    "Your $50 pledge gets you 75 Claim Credits every month"
   ]
  },
+ "quaternius__animated-men": {
+  "ai": "",
+  "files": {
+   "Google Drive folder 17LibivOaUidsQhSkcxP3YYvDr0n7wIwu": "linked",
+   "models": "4"
+  },
+  "license": "creativecommons.org/publicdomain/zero/1.0",
+  "terms": [
+   "(Use your credits on the Discord server)",
+   "5x of your pledge in Claim Credits you can use to get any of the Source kits",
+   "5x what you pay each month in Credits to claim Source keys",
+   "In FBX, OBJ and Blend formats, free to use in personal and commercial projects",
+   "License",
+   "LicenseCC0",
+   "Your $10 pledge gets you 15 Claim Credits every month",
+   "Your $20 pledge gets you 30 Claim Credits every month",
+   "Your $50 pledge gets you 75 Claim Credits every month"
+  ]
+ },
+ "quaternius__animated-monsters": {
+  "ai": "",
+  "files": {
+   "Google Drive folder 102H-oyUM8SGYi1mW0GOgkjEu7xSdaORA": "linked",
+   "models": "4"
+  },
+  "license": "creativecommons.org/publicdomain/zero/1.0",
+  "terms": [
+   "(Use your credits on the Discord server)",
+   "5x of your pledge in Claim Credits you can use to get any of the Source kits",
+   "5x what you pay each month in Credits to claim Source keys",
+   "All in FBX, OBJ and Blend formats, free to use in personal and commercial projects",
+   "License",
+   "LicenseCC0",
+   "Your $10 pledge gets you 15 Claim Credits every month",
+   "Your $20 pledge gets you 30 Claim Credits every month",
+   "Your $50 pledge gets you 75 Claim Credits every month"
+  ]
+ },
+ "quaternius__animated-robot": {
+  "ai": "",
+  "files": {
+   "Google Drive folder 18MU0RtRu9G6SU6uSZ_zMQFmVkRlB4zH5": "linked",
+   "models": "1"
+  },
+  "license": "creativecommons.org/publicdomain/zero/1.0",
+  "terms": [
+   "(Use your credits on the Discord server)",
+   "5x of your pledge in Claim Credits you can use to get any of the Source kits",
+   "5x what you pay each month in Credits to claim Source keys",
+   "License",
+   "LicenseCC0",
+   "This pack contains a cute animated robot in FBX, OBJ and Blend formats, free to use in personal and commercial projects",
+   "Your $10 pledge gets you 15 Claim Credits every month",
+   "Your $20 pledge gets you 30 Claim Credits every month",
+   "Your $50 pledge gets you 75 Claim Credits every month"
+  ]
+ },
  "quaternius__animated-tanks": {
   "ai": "",
   "files": {
@@ -4690,11 +5548,68 @@
    "Your $50 pledge gets you 75 Claim Credits every month"
   ]
  },
+ "quaternius__animated-women": {
+  "ai": "",
+  "files": {
+   "Google Drive folder 1c13R--fMqdR6r2MRlcKKsbPky0__T-yJ": "linked",
+   "models": "4"
+  },
+  "license": "creativecommons.org/publicdomain/zero/1.0",
+  "terms": [
+   "(Use your credits on the Discord server)",
+   "5x of your pledge in Claim Credits you can use to get any of the Source kits",
+   "5x what you pay each month in Credits to claim Source keys",
+   "In FBX, OBJ and Blend formats, free to use in personal and commercial projects",
+   "License",
+   "LicenseCC0",
+   "Your $10 pledge gets you 15 Claim Credits every month",
+   "Your $20 pledge gets you 30 Claim Credits every month",
+   "Your $50 pledge gets you 75 Claim Credits every month"
+  ]
+ },
  "quaternius__buildings-pack": {
   "ai": "",
   "files": {
    "Google Drive folder 1uWCsV9QfnAu8u_QbwkYwOfuU3McME7CA": "linked",
    "models": "9"
+  },
+  "license": "creativecommons.org/publicdomain/zero/1.0",
+  "terms": [
+   "(Use your credits on the Discord server)",
+   "5x of your pledge in Claim Credits you can use to get any of the Source kits",
+   "5x what you pay each month in Credits to claim Source keys",
+   "All in FBX, OBJ and Blend formats, free to use in personal and commercial projects",
+   "License",
+   "LicenseCC0",
+   "Your $10 pledge gets you 15 Claim Credits every month",
+   "Your $20 pledge gets you 30 Claim Credits every month",
+   "Your $50 pledge gets you 75 Claim Credits every month"
+  ]
+ },
+ "quaternius__cars-pack": {
+  "ai": "",
+  "files": {
+   "Google Drive folder 1fKlbDry77iY8KlEoxzUxIAZQL_XhzWlA": "linked",
+   "models": "8"
+  },
+  "license": "creativecommons.org/publicdomain/zero/1.0",
+  "terms": [
+   "(Use your credits on the Discord server)",
+   "5x of your pledge in Claim Credits you can use to get any of the Source kits",
+   "5x what you pay each month in Credits to claim Source keys",
+   "Blend formats, free to use in both personal and commercial projects",
+   "License",
+   "LicenseCC0",
+   "Your $10 pledge gets you 15 Claim Credits every month",
+   "Your $20 pledge gets you 30 Claim Credits every month",
+   "Your $50 pledge gets you 75 Claim Credits every month"
+  ]
+ },
+ "quaternius__cute-animated-monsters": {
+  "ai": "",
+  "files": {
+   "Google Drive folder 1zLLO_7ZoWgUsS4uooYnVSErQYRu1VdS0": "linked",
+   "models": "21"
   },
   "license": "creativecommons.org/publicdomain/zero/1.0",
   "terms": [
@@ -4756,6 +5671,44 @@
   "terms": [
    "(CC0 License)",
    "Free to use in personal, educational and commercial projects"
+  ]
+ },
+ "quaternius__farm-animals": {
+  "ai": "",
+  "files": {
+   "Google Drive folder 1is1ax2V0mIEDS7BbbzBV_x2Pabya1dVJ": "linked",
+   "models": "7"
+  },
+  "license": "creativecommons.org/publicdomain/zero/1.0",
+  "terms": [
+   "(Use your credits on the Discord server)",
+   "5x of your pledge in Claim Credits you can use to get any of the Source kits",
+   "5x what you pay each month in Credits to claim Source keys",
+   "All in FBX, OBJ and Blend formats, free to use in personal and commercial projects",
+   "License",
+   "LicenseCC0",
+   "Your $10 pledge gets you 15 Claim Credits every month",
+   "Your $20 pledge gets you 30 Claim Credits every month",
+   "Your $50 pledge gets you 75 Claim Credits every month"
+  ]
+ },
+ "quaternius__farm-buildings": {
+  "ai": "",
+  "files": {
+   "Google Drive folder 1gdZ39vcLML_ULU5sHirkKQ-gEkk458Ak": "linked",
+   "models": "13"
+  },
+  "license": "creativecommons.org/publicdomain/zero/1.0",
+  "terms": [
+   "(Use your credits on the Discord server)",
+   "5x of your pledge in Claim Credits you can use to get any of the Source kits",
+   "5x what you pay each month in Credits to claim Source keys",
+   "All in FBX, OBJ and Blend formats, free to use in personal and commercial projects",
+   "License",
+   "LicenseCC0",
+   "Your $10 pledge gets you 15 Claim Credits every month",
+   "Your $20 pledge gets you 30 Claim Credits every month",
+   "Your $50 pledge gets you 75 Claim Credits every month"
   ]
  },
  "quaternius__medieval-dungeon": {
@@ -4913,6 +5866,25 @@
    "Your $50 pledge gets you 75 Claim Credits every month"
   ]
  },
+ "quaternius__modular-trains": {
+  "ai": "",
+  "files": {
+   "Google Drive folder 15UgTB4JZgsSxdBDTTk0Qv1iiCbH9bdMk": "linked",
+   "models": "15"
+  },
+  "license": "creativecommons.org/publicdomain/zero/1.0",
+  "terms": [
+   "(Use your credits on the Discord server)",
+   "5x of your pledge in Claim Credits you can use to get any of the Source kits",
+   "5x what you pay each month in Credits to claim Source keys",
+   "Blend formats, free to use in both personal and commercial projects",
+   "License",
+   "LicenseCC0",
+   "Your $10 pledge gets you 15 Claim Credits every month",
+   "Your $20 pledge gets you 30 Claim Credits every month",
+   "Your $50 pledge gets you 75 Claim Credits every month"
+  ]
+ },
  "quaternius__modular-women": {
   "ai": "",
   "files": {
@@ -4944,6 +5916,25 @@
    "5x of your pledge in Claim Credits you can use to get any of the Source kits",
    "5x what you pay each month in Credits to claim Source keys",
    "In FBX, OBJ, glTF and Blend formats, free to use in personal and commercial projects",
+   "License",
+   "LicenseCC0",
+   "Your $10 pledge gets you 15 Claim Credits every month",
+   "Your $20 pledge gets you 30 Claim Credits every month",
+   "Your $50 pledge gets you 75 Claim Credits every month"
+  ]
+ },
+ "quaternius__sci-fi-guns": {
+  "ai": "",
+  "files": {
+   "Google Drive folder 1jaszGQ7QN2KIWFFoOVYy8y8qFe27yVL2": "linked",
+   "models": "7"
+  },
+  "license": "creativecommons.org/publicdomain/zero/1.0",
+  "terms": [
+   "(Use your credits on the Discord server)",
+   "5x of your pledge in Claim Credits you can use to get any of the Source kits",
+   "5x what you pay each month in Credits to claim Source keys",
+   "All in FBX, OBJ and Blend formats, free to use in personal and commercial projects",
    "License",
    "LicenseCC0",
    "Your $10 pledge gets you 15 Claim Credits every month",
@@ -5000,6 +5991,44 @@
    "(Use your credits on the Discord server)",
    "5x of your pledge in Claim Credits you can use to get any of the Source kits",
    "5x what you pay each month in Credits to claim Source keys",
+   "License",
+   "LicenseCC0",
+   "Your $10 pledge gets you 15 Claim Credits every month",
+   "Your $20 pledge gets you 30 Claim Credits every month",
+   "Your $50 pledge gets you 75 Claim Credits every month"
+  ]
+ },
+ "quaternius__spaceships-pack": {
+  "ai": "",
+  "files": {
+   "Google Drive folder 1ZxWZ-KuSOA-9s53PA1B1-O0txRJvne2i": "linked",
+   "models": "5"
+  },
+  "license": "creativecommons.org/publicdomain/zero/1.0",
+  "terms": [
+   "(Use your credits on the Discord server)",
+   "5x of your pledge in Claim Credits you can use to get any of the Source kits",
+   "5x what you pay each month in Credits to claim Source keys",
+   "In FBX, OBJ and Blend formats, free to use in personal and commercial projects",
+   "License",
+   "LicenseCC0",
+   "Your $10 pledge gets you 15 Claim Credits every month",
+   "Your $20 pledge gets you 30 Claim Credits every month",
+   "Your $50 pledge gets you 75 Claim Credits every month"
+  ]
+ },
+ "quaternius__steampunk-turrets": {
+  "ai": "",
+  "files": {
+   "Google Drive folder 1HenXNzxU2HJMDOGQj9LKRHk9eHrBgoya": "linked",
+   "models": "37"
+  },
+  "license": "creativecommons.org/publicdomain/zero/1.0",
+  "terms": [
+   "(Use your credits on the Discord server)",
+   "5x of your pledge in Claim Credits you can use to get any of the Source kits",
+   "5x what you pay each month in Credits to claim Source keys",
+   "All in FBX, OBJ and Blend formats, free to use in personal and commercial projects",
    "License",
    "LicenseCC0",
    "Your $10 pledge gets you 15 Claim Credits every month",

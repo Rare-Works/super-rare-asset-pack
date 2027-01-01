@@ -1,0 +1,30 @@
+{
+  "title": "Toy Car Kit",
+  "maker": "Kenney",
+  "page": "https://huggingface.co/datasets/codepawl/kenney-glb",
+  "home": "https://kenney.nl/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "157 pieces for toy cars: track that fits together with bends, loops, bumps and slopes, supports, gates, eight toy cars, wheels, and items like a banana, a box and coins.",
+  "tags": [
+    "low-poly",
+    "kenney",
+    "toy",
+    "car",
+    "racing",
+    "track",
+    "kart",
+    "loop",
+    "vehicle",
+    "coin",
+    "banana",
+    "modular",
+    "monster truck"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "asks": "Credit isn't needed. If you want to give it: Kenney (kenney.nl).",
+  "changes": [
+    "The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.",
+    "The files asked for a glTF extension that they don't use, which some programs can't read. That is gone."
+  ]
+}

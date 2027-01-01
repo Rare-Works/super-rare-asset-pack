@@ -767,27 +767,264 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The colors were a picture beside the models; now it is inside each .glb.
 - Left out: the Godot project with its code, its font, the title pictures and the screenshot. They are in the maker's repo.
 
+## Blaster Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Blocky Characters
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The models lay there fully bright, also at night, because the files said to ignore the light and had no normals. They have normals now, and take the light of your game.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Brick Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Building Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Car Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Castle Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
 ## City Builder Kit
 
 - The colors were a picture beside the models; now it is inside each .glb.
 - The picture with the keys of the example game was left out.
 - Left out: the Godot project with its code, its font, the title pictures and the screenshot. They are in the maker's repo.
 
+## City Kit: Shops and Offices
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## City Kit: Factories
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## City Kit: Roads
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## City Kit: Suburbs
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Roller Coaster Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Cube Pets
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Factory Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Fantasy Town Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Food Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
 ## First-Person Shooter Kit
 
 - The colors were a picture beside the models; now it is inside each .glb.
 - Left out: the Godot project with its code, its font, the title pictures and the screenshot. They are in the maker's repo.
+
+## Furniture Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The colors were washed out, black tires were light gray: they were saved as you see them, but a .glb file counts them as light. They are strong again, as Kenney mixed them.
+
+## Graveyard Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Hexagon Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Holiday Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Marble Run Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
 
 ## Match-3 Kit
 
 - Two tiles were left out: they show the logos of Godot and Kenney.
 - Left out: the Godot project with its code, its font, the title pictures and the screenshot. They are in the maker's repo.
 
+## Mini Arcade
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Mini Arena
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Mini Characters
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Mini Dungeon
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Mini Forest
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Mini Shop
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Mini Skate
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Minigolf Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Modular Buildings
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Modular Cave Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Modular Dungeon Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Modular Space Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Nature Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files left out how metallic the colors are, and then the standard says: fully metal. In many engines they looked dark, like metal. They are plain colors now.
+- The colors were washed out, black tires were light gray: they were saved as you see them, but a .glb file counts them as light. They are strong again, as Kenney mixed them.
+
+## Pirate Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Platformer Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Prototype Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
 ## Racing Kit
 
 - The colors were a picture beside the models; now it is inside each .glb.
 - The skid sound is by Landeplage, also CC0, as the maker's readme says.
 - Left out: the Godot project with its code, its font, the title pictures and the screenshot. They are in the maker's repo.
+
+## Racing Track Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The colors were washed out, black tires were light gray: they were saved as you see them, but a .glb file counts them as light. They are strong again, as Kenney mixed them.
+
+## Retro Fantasy Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The models lay there fully bright, also at night, because the files said to ignore the light and had no normals. They have normals now, and take the light of your game.
+- Thin walls could only be seen from one side. You see them from both sides now, as in Kenney's other kits.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Retro Urban Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The models lay there fully bright, also at night, because the files said to ignore the light and had no normals. They have normals now, and take the light of your game.
+- Thin walls could only be seen from one side. You see them from both sides now, as in Kenney's other kits.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Space Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files left out how metallic the colors are, and then the standard says: fully metal. In many engines they looked dark, like metal. They are plain colors now.
+- The colors were washed out, black tires were light gray: they were saved as you see them, but a .glb file counts them as light. They are strong again, as Kenney mixed them.
+
+## Space Station Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Survival Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Tower Defense Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Toy Car Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Train Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
+
+## Watercraft Kit
+
+- The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.
+- The files asked for a glTF extension that they don't use, which some programs can't read. That is gone.
 
 ## Kevin MacLeod's FreePD Songs
 
@@ -1288,6 +1525,12 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The songs are unchanged. They are sorted into folders by mood, and the numbers in the file names are gone.
 - songs.json gives the length, speed and key of each song, and where its loop starts and ends, in seconds. RPG Maker reads the loop from the file itself.
 
+## Animated Alien
+
+- The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+- Each animation is called after its move now, like "Walk" in place of "Alien_Walk".
+
 ## Animated Cute Fish
 
 - The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
@@ -1318,16 +1561,52 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 - Each animation is called after its move now, like "Walk" in place of "AnimalArmature|Walk".
 
+## Animated Men
+
+- The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+- Each animation is called after its move now, like "Walk" in place of "Alien_Walk".
+- The tie of the man in the suit is plain white: its pattern is not in this copy.
+
+## Animated Monsters
+
+- The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+- Each animation is called after its move now, like "Walk" in place of "Alien_Walk".
+
+## Animated Robot
+
+- The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+- Each animation is called after its move now, like "Walk" in place of "Alien_Walk".
+
 ## Animated Tanks
 
 - The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 - Each animation is called after its move now, like "Walk" in place of "AnimalArmature|Walk".
 
+## Animated Women
+
+- The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+- Each animation is called after its move now, like "Walk" in place of "Alien_Walk".
+
 ## Buildings Pack
 
 - The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## Cars Pack
+
+- The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## Cute Animated Monsters
+
+- The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+- The models lay there fully bright, also at night, because the files said to ignore the light and had no normals. They have normals now, and take the light of your game.
 
 ## Cyberpunk Game Kit
 
@@ -1346,6 +1625,16 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Turned from .gltf with loose pictures into one .glb each, with the pictures inside at 1024 px.
 - The full-size pictures are in the folder textures, for whoever wants them sharper.
 - Left out: the same models as .fbx and .obj, and the preview pictures.
+
+## Farm Animals
+
+- The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## Farm Buildings
+
+- The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 
 ## Medieval Dungeon
 
@@ -1398,6 +1687,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 
+## Modular Trains
+
+- The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
 ## Modular Women
 
 - The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
@@ -1409,6 +1703,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 - Each animation is called after its move now, like "Walk" in place of "AnimalArmature|Walk".
+
+## Sci-Fi Guns
+
+- The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 
 ## Sci-Fi Modular Guns
 
@@ -1423,6 +1722,16 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## Simple Nature
 
 - The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## Spaceships Pack
+
+- The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## Steampunk Turrets
+
+- The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 
 ## Stylized Nature MegaKit
