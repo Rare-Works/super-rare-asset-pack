@@ -43,6 +43,14 @@ class Watch(unittest.TestCase):
             self.assertEqual(watch.read("https://huggingface.co/datasets/ann/chairs"), {"files": {"last change": "2026-11-19"}, "license": "cc-by-4.0", "ai": "", "terms": ["Please credit Ann"]})
             self.assertEqual([c[0][0] for c in get.call_args_list], ["https://huggingface.co/api/datasets/ann/chairs", "https://huggingface.co/datasets/ann/chairs/raw/main/README.md"])
 
+    def test_reads_open_hdri(self):
+        watch.openhdri.cache_clear()
+        with mock.patch("urllib.request.urlopen") as get:
+            get.return_value.__enter__.return_value.read.side_effect = [b"<p>All maps are CC0, redistribution is allowed.</p>", b'<a href="/h/egg-hill">x</a><a href="/h/old-mill">y</a>']
+            for _ in range(2): self.assertEqual(watch.read("https://openhdri.org/"), {"files": {"egg-hill": "linked", "old-mill": "linked"}, "license": "CC0", "ai": "", "terms": ["All maps are CC0, redistribution is allowed"]})
+            self.assertEqual(get.call_count, 2)
+        watch.openhdri.cache_clear()
+
     def test_reads_nachats_list(self):
         kit = '{"items": {"koi": {"name": {"en": "Koi"}, "files": [{"path": "fish/koi.glb", "size": 2048}, {"path": "fish/koi_head.webp", "size": 9000}]}}}'
         with mock.patch("watch.page_at", side_effect=[kit, "CC0 1.0 Universal", "CC0 1.0 Universal"]):
