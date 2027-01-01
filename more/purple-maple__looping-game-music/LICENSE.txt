@@ -1,0 +1,17 @@
+Looping Game Music
+by Purple Maple
+https://huggingface.co/datasets/AI-Purple-maple/purplemaple-anime-game-bgm
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Looping Game Music by Purple Maple, https://huggingface.co/datasets/AI-Purple-maple/purplemaple-anime-game-bgm, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- The songs are unchanged. They are sorted into folders by mood, and the numbers in the file names are gone.
+- songs.json gives the length, speed and key of each song, and where its loop starts and ends, in seconds. RPG Maker reads the loop from the file itself.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

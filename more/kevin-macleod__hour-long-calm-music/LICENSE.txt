@@ -1,0 +1,17 @@
+Hour-Long Calm Music
+by Kevin MacLeod
+https://incompetech.com/music/royalty-free/music.html
+
+License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Credit line for your game: Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, http://creativecommons.org/licenses/by/4.0/, CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+The maker asks (a wish, not a rule of the license): Credit is needed. songs.json has the line for each song.
+
+Changed for this copy:
+- The .mp3 files of 135 MB each are .ogg now and much smaller.
+- songs.json gives the length, style and mood of each song, from the site's own list.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

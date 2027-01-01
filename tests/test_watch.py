@@ -52,6 +52,16 @@ class Watch(unittest.TestCase):
         with mock.patch("watch.page_at", side_effect=[kit, "CC0 1.0 Universal", ""]):
             self.assertEqual(watch.read("https://cda-social.github.io/aquarium/models-gallery.html")["license"], "a license file is gone")
 
+    def test_reads_incompetech(self):
+        by = "https://creativecommons.org/licenses/by/4.0/"; songs = lambda **l: __import__("json").dumps([{"title": t.replace("_", " "), "license": x} for t, x in l.items()])
+        def ask(answer):
+            with mock.patch("watch.page_at", return_value=answer): return watch.read("https://incompetech.com/music/royalty-free/music.html", ["calm/Night Vigil.mp3", "Still Pickin.ogg", "songs.json"])
+        old = ask(songs(Night_Vigil=by, Still_Pickin=by)); self.assertEqual(old["license"], by)
+        self.assertEqual(watch.differs(old, ask(songs(Night_Vigil=by, Still_Pickin=by, Someone_Elses="ask me"))), [])  # not one of ours
+        self.assertIn(f"file changed: Still Pickin, {by} is now ask me", watch.differs(old, ask(songs(Night_Vigil=by, Still_Pickin="ask me"))))
+        self.assertEqual(watch.differs(old, ask(songs(Night_Vigil=by))), ["file taken away: Still Pickin"])
+        self.assertRaises(ValueError, ask, songs(Someone_Elses=by))
+
     def test_a_missing_page(self):
         gone = urllib.error.HTTPError("https://a.com/README.md", 404, "Not Found", {}, None)
         with mock.patch("urllib.request.urlopen", side_effect=gone):
