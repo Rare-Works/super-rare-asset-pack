@@ -1,0 +1,34 @@
+{
+  "title": "Crystal Ruins",
+  "maker": "Polygonal Mind",
+  "page": "https://github.com/ToxSam/cc0-models-Polygonal-Mind",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "64 models for a desert ruin where old stone meets machines: green crystals, sand and tile floors, columns, broken walls, stairs, vases, picture frames and hanging plants, with antenna, batteries, drone and bridge.",
+  "tags": [
+    "ruins",
+    "desert",
+    "crystal",
+    "sand",
+    "column",
+    "vase",
+    "stairs",
+    "wall",
+    "sci-fi",
+    "drone",
+    "battery",
+    "antenna",
+    "floor",
+    "tiles",
+    "plant",
+    "painting",
+    "temple"
+  ],
+  "ai": "The maker doesn't mention AI; the models are from 2018 to 2023",
+  "changes": [
+    "Plain names that say what each model is.",
+    "Pictures inside the models are 1024 pixels at most.",
+    "4 models that lay far away from their own middle point stand on it now."
+  ],
+  "asks": "Credit isn't needed. ToxSam turned the models into .glb files."
+}

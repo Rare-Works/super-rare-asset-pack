@@ -1,0 +1,32 @@
+{
+  "title": "Japanese Neon Street",
+  "maker": "Polygonal Mind",
+  "page": "https://github.com/ToxSam/cc0-models-Polygonal-Mind",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "44 models for a narrow Japanese street at night: 15 glowing signs, paper lanterns, shop fronts with shutters and windows, walls, roof, sidewalk, pipes, light beams and glass capsules, and three food stickers.",
+  "tags": [
+    "japan",
+    "neon sign",
+    "street",
+    "shop",
+    "cyberpunk",
+    "night",
+    "alley",
+    "shutter",
+    "wall",
+    "roof",
+    "sidewalk",
+    "sticker",
+    "capsule",
+    "restaurant"
+  ],
+  "ai": "The maker doesn't mention AI; the models are from 2018 to 2023",
+  "changes": [
+    "Plain names that say what each model is.",
+    "Pictures inside the models are 1024 pixels at most.",
+    "2 models that lay far away from their own middle point stand on it now.",
+    "Left out: 10 models with logos or other brands, copies, and broken ones."
+  ],
+  "asks": "Credit isn't needed. ToxSam turned the models into .glb files."
+}

@@ -1,0 +1,19 @@
+Show, Gallery and Kiosk
+by Polygonal Mind
+https://github.com/ToxSam/cc0-models-Polygonal-Mind
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Show, Gallery and Kiosk by Polygonal Mind, https://github.com/ToxSam/cc0-models-Polygonal-Mind, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed. ToxSam turned the models into .glb files.
+
+Changed for this copy:
+- Plain names that say what each model is.
+- Pictures inside the models are 1024 pixels at most.
+- 1 models that lay far away from their own middle point stand on it now.
+- Left out: 22 models with logos or other brands, copies, and broken ones.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

@@ -1,0 +1,32 @@
+{
+  "title": "Sky Towers",
+  "maker": "Polygonal Mind",
+  "page": "https://github.com/ToxSam/cc0-models-Polygonal-Mind",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "109 models for tall fantastic towers: haunted house, alien colony, mine, toy factory and overgrown ruin, with the bridges, stairs, rocks, trees, rockets, mine cart and garden tiles around them, and a hanging train station.",
+  "tags": [
+    "tower",
+    "haunted house",
+    "alien colony",
+    "mine cart",
+    "factory",
+    "bridge",
+    "stairs",
+    "rocket",
+    "ufo",
+    "planet",
+    "lantern",
+    "train station",
+    "spooky",
+    "ruins",
+    "fantasy"
+  ],
+  "ai": "The maker doesn't mention AI; the models are from 2018 to 2023",
+  "changes": [
+    "Plain names that say what each model is.",
+    "Pictures inside the models are 1024 pixels at most.",
+    "Left out: 3 models with logos or other brands, copies, and broken ones."
+  ],
+  "asks": "Credit isn't needed. ToxSam turned the models into .glb files."
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Show, Gallery and Kiosk",
+  "maker": "Polygonal Mind",
+  "page": "https://github.com/ToxSam/cc0-models-Polygonal-Mind",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "124 models for rooms: a television studio with seats, lamps, camera and pipes; a marble gallery with walls, windows, shelves, benches and curtains; and a black and white kiosk with a robot and a tank.",
+  "tags": [
+    "furniture",
+    "chair",
+    "sofa",
+    "table",
+    "lamp",
+    "studio",
+    "stage",
+    "camera",
+    "gallery",
+    "museum",
+    "marble",
+    "shelf",
+    "curtain",
+    "window",
+    "kiosk",
+    "robot",
+    "interior",
+    "pipes"
+  ],
+  "ai": "The maker doesn't mention AI; the models are from 2018 to 2023",
+  "changes": [
+    "Plain names that say what each model is.",
+    "Pictures inside the models are 1024 pixels at most.",
+    "1 models that lay far away from their own middle point stand on it now.",
+    "Left out: 22 models with logos or other brands, copies, and broken ones."
+  ],
+  "asks": "Credit isn't needed. ToxSam turned the models into .glb files."
+}

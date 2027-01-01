@@ -1,0 +1,32 @@
+{
+  "title": "Hexagon Space Station",
+  "maker": "Polygonal Mind",
+  "page": "https://github.com/ToxSam/cc0-models-Polygonal-Mind",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "66 models for a space station of six-sided platforms: domes, gates, teleporters, floor and info panels, holographic trees, a Japanese bridge, cherry tree and gong, and a sky station with its airship.",
+  "tags": [
+    "space station",
+    "sci-fi",
+    "hexagon",
+    "platform",
+    "dome",
+    "teleporter",
+    "panel",
+    "hologram",
+    "bridge",
+    "sakura",
+    "airship",
+    "gong",
+    "futuristic",
+    "door",
+    "modular"
+  ],
+  "ai": "The maker doesn't mention AI; the models are from 2018 to 2023",
+  "changes": [
+    "Plain names that say what each model is.",
+    "Pictures inside the models are 1024 pixels at most.",
+    "Left out: 3 models with logos or other brands, copies, and broken ones."
+  ],
+  "asks": "Credit isn't needed. ToxSam turned the models into .glb files."
+}

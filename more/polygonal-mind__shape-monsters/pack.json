@@ -1,0 +1,31 @@
+{
+  "title": "Shape Monsters",
+  "maker": "Polygonal Mind",
+  "page": "https://github.com/ToxSam/cc0-models-Polygonal-Mind",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "60 small one-eyed monsters, each an animal built around a geometric shape: bear, shark, turtle, octopus, owl, snail, giraffe, frog, scorpion, pug and many more. They have a skeleton to move them with, but no moves yet.",
+  "tags": [
+    "monster",
+    "creature",
+    "animal",
+    "geometric",
+    "one eye",
+    "low poly",
+    "collectible",
+    "pet",
+    "enemy",
+    "bear",
+    "shark",
+    "turtle",
+    "octopus",
+    "owl",
+    "frog"
+  ],
+  "ai": "The maker doesn't mention AI; the models are from 2018 to 2023",
+  "changes": [
+    "Plain names that say what each model is.",
+    "Pictures inside the models are 1024 pixels at most."
+  ],
+  "asks": "Credit isn't needed. ToxSam turned the models into .glb files."
+}

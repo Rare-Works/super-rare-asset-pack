@@ -994,6 +994,97 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - This is the free version; the full pack with more styles is for sale on the maker's page.
 
+## Beer Fair
+
+- 23 models had their collision box inside as a white block that hid the art. It is taken out.
+- Plain names that say what each model is.
+- Pictures inside the models are 1024 pixels at most.
+- Left out: 2 models with logos or other brands, copies, and broken ones.
+
+## Christmas Toy Shop
+
+- Plain names that say what each model is.
+- Pictures inside the models are 1024 pixels at most.
+- All models are 0.4 times their size in the repo, where the shop door is six meters high.
+
+## Crystal Ruins
+
+- Plain names that say what each model is.
+- Pictures inside the models are 1024 pixels at most.
+- 4 models that lay far away from their own middle point stand on it now.
+
+## Egyptian Tomb
+
+- Plain names that say what each model is.
+- Pictures inside the models are 1024 pixels at most.
+- 5 models that lay far away from their own middle point stand on it now.
+- Left out: 5 models with logos or other brands, copies, and broken ones.
+
+## Lunar New Year
+
+- Plain names that say what each model is.
+- Pictures inside the models are 1024 pixels at most.
+
+## Japanese Neon Street
+
+- Plain names that say what each model is.
+- Pictures inside the models are 1024 pixels at most.
+- 2 models that lay far away from their own middle point stand on it now.
+- Left out: 10 models with logos or other brands, copies, and broken ones.
+
+## Neon Temple
+
+- Plain names that say what each model is.
+- Pictures inside the models are 1024 pixels at most.
+- 1 models that lay far away from their own middle point stand on it now.
+- Left out: 1 models with logos or other brands, copies, and broken ones.
+
+## Painted Island
+
+- 25 models had their collision box inside as a white block that hid the art. It is taken out.
+- Plain names that say what each model is.
+- Pictures inside the models are 1024 pixels at most.
+- Left out: 13 models with logos or other brands, copies, and broken ones.
+
+## Purple Park
+
+- 46 models had their collision box inside as a white block that hid the art. It is taken out.
+- Plain names that say what each model is.
+- Pictures inside the models are 1024 pixels at most.
+- 4 models that lay far away from their own middle point stand on it now.
+- Left out: 3 models with logos or other brands, copies, and broken ones.
+
+## Shape Monsters
+
+- Plain names that say what each model is.
+- Pictures inside the models are 1024 pixels at most.
+
+## Show, Gallery and Kiosk
+
+- Plain names that say what each model is.
+- Pictures inside the models are 1024 pixels at most.
+- 1 models that lay far away from their own middle point stand on it now.
+- Left out: 22 models with logos or other brands, copies, and broken ones.
+
+## Sky Towers
+
+- Plain names that say what each model is.
+- Pictures inside the models are 1024 pixels at most.
+- Left out: 3 models with logos or other brands, copies, and broken ones.
+
+## Hexagon Space Station
+
+- Plain names that say what each model is.
+- Pictures inside the models are 1024 pixels at most.
+- Left out: 3 models with logos or other brands, copies, and broken ones.
+
+## Vaporwave Computer World
+
+- 2 models had their collision box inside as a white block that hid the art. It is taken out.
+- Plain names that say what each model is.
+- Pictures inside the models are 1024 pixels at most.
+- Left out: 2 models with logos or other brands, copies, and broken ones.
+
 ## Pixel-Art Soldier Girl Sprite pack
 
 - Left out: 21 x a game engine can't open it (the drawing program's own file).
