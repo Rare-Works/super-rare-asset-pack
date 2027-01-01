@@ -1,0 +1,36 @@
+{
+  "title": "Recorders, Saxophones and Harmonicas",
+  "maker": "Versilian Studios",
+  "page": "https://github.com/sgossner/VCSL",
+  "license": "CC0",
+  "kind": "Sounds and voices",
+  "about": "479 recorded notes and calls of things you blow: four wooden recorders, two ocarinas, two saxophones, three harmonicas and a didgeridoo, most with long and short notes, and a ball whistle, a toy train whistle and a siren whistle.",
+  "tags": [
+    "sounds",
+    "music",
+    "instrument",
+    "samples",
+    "realistic",
+    "recorder",
+    "flute",
+    "ocarina",
+    "saxophone",
+    "harmonica",
+    "didgeridoo",
+    "whistle",
+    "siren",
+    "train",
+    "wind",
+    "notes",
+    "sampler"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The names say what you hear: instrument, how it is played, note and how hard. A number at the end is another take of the same.",
+    "Most of the library's names give a note one octave too low. Here c4 is middle C for every instrument, checked by measuring the sounds.",
+    "Each instrument is louder as a whole, because many were so quiet that you would not hear them in a game; soft notes are still softer than loud ones.",
+    "The silence before and after each sound is gone, so it plays at once, and the big .wav files are .ogg now.",
+    "The short sounds of a key or string being let go stayed out; they are in the repo."
+  ]
+}

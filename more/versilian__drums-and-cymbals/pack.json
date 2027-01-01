@@ -1,0 +1,35 @@
+{
+  "title": "Drums and Cymbals",
+  "maker": "Versilian Studios",
+  "page": "https://github.com/sgossner/VCSL",
+  "license": "CC0",
+  "kind": "Sounds and voices",
+  "about": "713 recorded hits and rolls: three bass drums, eight snare drums, toms, kettledrums in many tunings, cymbals crashed, struck, bowed and scraped, a hi-hat and a car's brake drum, most of them from very soft to very loud.",
+  "tags": [
+    "sounds",
+    "music",
+    "instrument",
+    "samples",
+    "realistic",
+    "drum",
+    "drums",
+    "drum-kit",
+    "snare",
+    "kick",
+    "bass-drum",
+    "tom",
+    "timpani",
+    "cymbal",
+    "hi-hat",
+    "drum-roll",
+    "orchestra"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The names say what you hear: instrument, how it is played, note and how hard. A number at the end is another take of the same.",
+    "Each instrument is louder as a whole, because many were so quiet that you would not hear them in a game; soft notes are still softer than loud ones.",
+    "The silence before and after each sound is gone, so it plays at once, and the big .wav files are .ogg now.",
+    "The short sounds of a key or string being let go stayed out; they are in the repo."
+  ]
+}

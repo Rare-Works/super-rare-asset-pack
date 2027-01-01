@@ -1,0 +1,38 @@
+{
+  "title": "Hand Percussion and Noise Makers",
+  "maker": "Versilian Studios",
+  "page": "https://github.com/sgossner/VCSL",
+  "license": "CC0",
+  "kind": "Sounds and voices",
+  "about": "270 recorded sounds of small instruments: bongos, conga, darbuka, frame drum and cajon, tambourines, shakers, claves, woodblock, guiro, claps, and things for effects such as an anvil, a ratchet, a whip crack, a flexatone, a vibraslap and the sea in an ocean drum.",
+  "tags": [
+    "sounds",
+    "music",
+    "instrument",
+    "samples",
+    "realistic",
+    "percussion",
+    "bongo",
+    "conga",
+    "darbuka",
+    "cajon",
+    "tambourine",
+    "shaker",
+    "claps",
+    "anvil",
+    "ratchet",
+    "woodblock",
+    "guiro",
+    "whip",
+    "sea",
+    "latin"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The names say what you hear: instrument, how it is played, note and how hard. A number at the end is another take of the same.",
+    "Each instrument is louder as a whole, because many were so quiet that you would not hear them in a game; soft notes are still softer than loud ones.",
+    "The silence before and after each sound is gone, so it plays at once, and the big .wav files are .ogg now.",
+    "The short sounds of a key or string being let go stayed out; they are in the repo."
+  ]
+}
