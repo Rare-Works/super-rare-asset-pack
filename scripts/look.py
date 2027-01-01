@@ -1,5 +1,5 @@
 """Draws look.jpg, one picture with up to 24 pieces of a pack, for packs whose files are only in a release. Needs Blender for models.
-uv run --with pillow,fonttools python -X utf8 scripts/look.py "C:/path/to/blender.exe" clean/<pack> ...     (-> more/<pack>/look.jpg)
+uv run --with pillow,fonttools,numpy python -X utf8 scripts/look.py "C:/path/to/blender.exe" clean/<pack> ...     (-> more/<pack>/look.jpg)
 --only="whole lamps/" draws only files with that in their path, for a pack with many small parts."""
 import json, math, subprocess, sys, tempfile
 from pathlib import Path
@@ -39,9 +39,10 @@ def letters(pack):
 
 def sheet(blender, pack, only=""):
     from PIL import Image, ImageDraw
+    import hdr
     to = Path(__file__).resolve().parent.parent / "more" / pack.name; to.mkdir(parents=True, exist_ok=True)
     if json.loads((pack / "pack.json").read_text("utf-8"))["kind"] == "Fonts": letters(pack).save(to / "look.jpg", quality=90); return print(pack.name)
-    models, pictures = sorted(pack.rglob("*.glb")), [f for f in sorted([*pack.rglob("*.png"), *pack.rglob("*.jpg")]) if "textures" not in f.parts]
+    models, pictures = sorted(pack.rglob("*.glb")), [f for f in sorted([*pack.rglob("*.png"), *pack.rglob("*.jpg"), *(f for f in pack.rglob("*_1k.hdr"))]) if "textures" not in f.parts]
     some = [f for f in models or pictures if only in f.relative_to(pack).as_posix()]; some = [some[i * len(some) // min(24, len(some))] for i in range(min(24, len(some)))]
     if not some: return print("nothing to draw", pack.name)
     with tempfile.TemporaryDirectory() as t:
@@ -50,7 +51,7 @@ def sheet(blender, pack, only=""):
         else: drawn = some
         across = min(6, len(some)); im = Image.new("RGB", (across * 184, -(-len(some) // across) * 200), (120, 140, 120) if not models else "white"); text = ImageDraw.Draw(im)
         for i, (f, d) in enumerate(zip(some, drawn)):
-            a = Image.open(d).convert("RGBA")
+            a = (hdr.picture(d.read_bytes()) if d.suffix == ".hdr" else Image.open(d)).convert("RGBA")
             views = json.loads(f.with_suffix(".json").read_text("utf-8")) if f.with_suffix(".json").exists() else {}
             if isinstance(views, dict) and "frame_size" in views: a = a.crop((0, 0, *views["frame_size"]))   # a column of views: show the first
             elif isinstance(views, dict) and views.get("meta", {}).get("frameTags"):   # moves in one sheet: the middle of the first one, cut to what is drawn

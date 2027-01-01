@@ -7,6 +7,7 @@ from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from game_assets import glb
 from PIL import Image
+import hdr
 
 Image.MAX_IMAGE_PIXELS = None
 ROOT = Path(__file__).resolve().parent.parent
@@ -43,6 +44,7 @@ def about(f):
         if clips := [a.get("name", "") for a in j.get("animations", [])]: d["clips"] = clips
         if j.get("skins"): d["bones"] = max(len(s["joints"]) for s in j["skins"])
     elif e in (".png", ".jpg"): d["pixels"] = list(Image.open(f).size)
+    elif e == ".hdr": d["pixels"] = list(hdr.size(f.read_bytes()))
     elif e in (".wav", ".ogg") and (s := seconds(f)): d["seconds"] = round(s, 2)
     return d
 

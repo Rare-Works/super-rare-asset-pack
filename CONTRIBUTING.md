@@ -68,7 +68,7 @@ Animations need names too: `walk`, `attack`, `die`, not `Armature|Take 001`.
 | What | Send | Because |
 |---|---|---|
 | Models | `.glb`, one thing in each file | One file that every engine reads. `.fbx` and `.obj` lose their pictures on the way |
-| Pictures | `.png`, `.jpg` or `.webp`; `.svg` for icons | |
+| Pictures | `.png`, `.jpg` or `.webp`; `.svg` for icons; `.hdr` for the light of a sky | |
 | Sprite sheets | `.png`, and if you have it the frame list as `.json` with the same name | |
 | Sounds | `.wav` for short sounds, `.ogg` for whole songs; one sound in each file | `.mp3` only if you have nothing else |
 | Fonts | `.ttf` or `.otf` | |
