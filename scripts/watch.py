@@ -70,18 +70,20 @@ def nachat(url):
     return {"files": files, "license": "a license file is gone" if "" in texts else "CC0 1.0" if all("CC0 1.0" in t for t in texts) else "no longer CC0 1.0", "ai": "", "terms": sorted({x for t in texts for x in said(t)})}
 
 
-def incompetech(url):
-    """Kevin MacLeod's list of his songs, with a license for each. New songs are no news, so only the licenses count."""
-    licenses = {p["license"] for p in json.loads(page_at(url.rsplit("/", 1)[0] + "/pieces.json"))}
-    return {"files": {}, "license": ", ".join(sorted(licenses)), "ai": "", "terms": []}
+def incompetech(url, ours):
+    """Kevin MacLeod's list of all his songs, with a license for each. Only the songs in the pack count."""
+    plain_name = lambda t: re.sub("[^a-z0-9]", "", t.lower()); his = {plain_name(p["title"]): p["license"] for p in json.loads(page_at(url.rsplit("/", 1)[0] + "/pieces.json"))}
+    files = {t: his[plain_name(t)] for t in sorted(Path(f).stem for f in ours if f.endswith((".mp3", ".ogg"))) if plain_name(t) in his}
+    if not files: raise ValueError("none of the pack's songs are in his list")
+    return {"files": files, "license": ", ".join(sorted(set(files.values()))), "ai": "", "terms": []}
 
 
-def read(url):
-    """What the page says that matters to us. {"gone": why} when it isn't there."""
+def read(url, ours=()):
+    """What the page says that matters to us. {"gone": why} when it isn't there. "ours": the files in our pack."""
     if url.startswith("https://github.com/"): return github([url])
     if url.startswith("https://huggingface.co/datasets/"): return huggingface(url)
     if url.startswith("https://cda-social.github.io/aquarium/"): return nachat(url)
-    if url.startswith("https://incompetech.com/music/"): return incompetech(url)
+    if url.startswith("https://incompetech.com/music/"): return incompetech(url, ours)
     store = url.startswith("https://store.godotengine.org/asset/")
     if store: url = url.replace("/asset/", "/api/v1/assets/")  # the store's own way for programs
     try:
@@ -155,6 +157,7 @@ def main():
     file = ROOT / "watch.json"; keep = "--seen" in sys.argv; asked = [a for a in sys.argv[1:] if not a.startswith("--")]
     known = json.loads(file.read_text("utf-8")) if file.exists() else {}
     packs = {f.parent.name: json.loads(f.read_text("utf-8")) for f in [*sorted((ROOT / "packs").glob("*/pack.json")), *sorted((ROOT / "more").glob("*/pack.json"))]}
+    files = {p["id"]: p["files"] for p in json.loads((ROOT / "catalog.json").read_text("utf-8"))["packs"]}
     if unknown := set(asked) - set(packs): raise SystemExit(f"no such pack: {', '.join(unknown)}")
     known = {k: v for k, v in known.items() if k in packs}; news = failed = 0
     for name, pack in packs.items():
@@ -162,7 +165,7 @@ def main():
         there = [p["from"] for p in pack.get("pieces", {}).values() if not p["via"].startswith("https://spritefetch.com/")]
         if pack.get("pieces") and not there: continue  # those are asked about in spritefetch()
         try:
-            now = github(there) if there else read(pack["page"])
+            now = github(there) if there else read(pack["page"], files.get(name, ()))
         except (OSError, ValueError) as e:
             failed += 1; print(f"COULD NOT READ {name}: {e} {pack['page']}", flush=True); continue
         finally:
