@@ -3073,6 +3073,30 @@
   "license": "Creative Commons Attribution v4.0 International",
   "terms": []
  },
+ "rostock__german-road-signs": {
+  "ai": "",
+  "files": {
+   "rostock/3DModels, last change": "2026-05-28"
+  },
+  "license": "CC0-1.0",
+  "terms": []
+ },
+ "rostock__street-lamps": {
+  "ai": "",
+  "files": {
+   "rostock/3DModels, last change": "2026-05-28"
+  },
+  "license": "CC0-1.0",
+  "terms": []
+ },
+ "rostock__traffic-lights-boards-and-bins": {
+  "ai": "",
+  "files": {
+   "rostock/3DModels, last change": "2026-05-28"
+  },
+  "license": "CC0-1.0",
+  "terms": []
+ },
  "runemarkstudio__poly-desert": {
   "ai": "No generative AI was used",
   "files": {
