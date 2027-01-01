@@ -1,7 +1,7 @@
 """3D collections their makers share on GitHub as CC0, and the rest of HoaKit. Reads the repos as zips, takes the .glb files a game loads, and writes pack.json in our own words.
 Blender turns the .fbx files of Kuhleb's models into .glb (fbx_to_glb.py); this prints the folder for it.
 Run: uv run --with pillow python -X utf8 models.py <folder with the zips, named owner__repo.zip> [pack ...]"""
-import json, re, sys, unicodedata
+import json, re, struct, sys, unicodedata
 from collect import CLEAN, CREDIT, FREE, SILENT, card, notes, start, take, zipped
 from clean import glb
 
@@ -37,14 +37,10 @@ PACKS = {
         "Made with AI: each started as one picture, and the maker's own AI tool made the model, skeleton and animations",
         "Two fantasy creatures with skeletons: a big orc cook who walks, stands, runs, attacks and gets hurt, and a tusked war boar that walks.",
         "3d characters rigged animated orc cook boar fantasy monster animal enemy".split(), {r".+/([^/]+\.glb)": r"\1"}, ["Left out: the same two as FBX."], FREE),
-    "tse-wei-chen__polyhedral-dice": ("tse-wei-chen/PolyhedralDice", None, "Polyhedral Dice", "Tse-Wei Chen (Gary)", "3D models", SILENT,
-        "Seven dice for role-playing and board games in black and red with gold numbers: with 4, 6, 8, 12 and 20 sides, and two with 10 sides, one of them for percent.",
-        "3d dice d4 d6 d8 d10 d12 d20 board-game tabletop rpg gold realistic".split(), {r"addons/(.+\.gltf)": r"\1"},
-        ["Each die is one .glb with its pictures inside. Left out: the files for Blender."], FREE),
     "wriks__wrad-arms": ("wwwriks/wrad-arms", None, "WRAD Arms", "wriks", "Characters and items", SILENT,
         "A pair of low poly arms for a first-person game in the look of late 1990s shooters, with a skeleton to pose and animate. A second picture gives darker skin.",
         "3d low-poly first-person fps arms hands viewmodel rigged retro psx shooter".split(), {r"arms\.glb": "first person arms.glb", r"arm_albedo_dark\.png": "skin dark.png"},
-        ["Left out: the same arms as FBX, OBJ and for Blender. The .glb has the pale skin inside; put \"skin dark.png\" on it for the other."], FREE),
+        ["Left out: the same arms as FBX, OBJ and for Blender. The .glb has the pale skin inside; put \"skin dark.png\" on it for the other. The arms were about nine times too big for a game that counts in meters, and were made as long as real ones."], FREE),
     "hoakit__psx-props-and-monsters": ("hoa-git/cc0-game-assets", HOA + "low-poly-psx-props-pack", "PSX Props and Monsters", "HoaKit", "3D models", hoa("models"),
         "142 props in the look of early PlayStation games: furniture, food, weapons, graves, trees and building parts for a fantasy village, and a run-down hospital for horror. Also two monsters that move: a hound and a patient.",
         "3d low-poly psx ps1 retro horror hospital fantasy village dungeon furniture weapons food trees monsters animated".split(),
@@ -84,11 +80,19 @@ def city(files, z, out):
         if to.exists(): to = to.with_name(f"{stem} {key.rsplit('_', 1)[-1]}.glb")
         to.parent.mkdir(parents=True, exist_ok=True); assert not to.exists(), to; to.write_bytes(z.read(files[f"models/{key}.glb"]))
 
+def scale(f, by):
+    """Puts everything in a .glb under one new node with that scale, so the skeleton shrinks with the rest."""
+    b = f.read_bytes(); n = struct.unpack("<I", b[12:16])[0]; j = json.loads(b[20:20 + n]); s = j["scenes"][j.get("scene", 0)]
+    j["nodes"].append({"name": "scale", "scale": [by] * 3, "children": s["nodes"]}); s["nodes"] = [len(j["nodes"]) - 1]
+    t = json.dumps(j, separators=(",", ":"), ensure_ascii=False).encode(); t += b" " * (-len(t) % 4); rest = b[20 + n:]
+    f.write_bytes(b"glTF" + struct.pack("<II", 2, 20 + len(t) + len(rest)) + struct.pack("<I", len(t)) + b"JSON" + t + rest)
+
 def pack(name):
     repo, page, title, maker, kind, ai, about, tags, rules, changes, asks = PACKS[name]; files, z = zipped(repo); out = start(name)
     if rules is None: city(files, z, out)
     else: take(files, z, out, rules)
     for f in list(out.rglob("*.gltf")): f.with_suffix(".glb").write_bytes(glb(f.read_bytes(), lambda u: z.read(files[f"addons/{u}"]))); f.unlink()
+    if name == "wriks__wrad-arms": scale(out / "first person arms.glb", .12)
     notes(files, z, out, repo); card(out, title=title, maker=maker, page=page or GIT(repo), license="CC0", kind=kind, about=about, tags=tags, asks=asks, ai=ai, changes=changes)
 
 def kuhleb():
@@ -100,4 +104,4 @@ def kuhleb():
 
 if __name__ == "__main__":
     asked = sys.argv[2:] or [*PACKS, "dj-kuhleb__house-and-space-station"]
-    for a in asked: pack(a) if a in PACKS else kuhleb()
+    for a in asked: {"dj-kuhleb__house-and-space-station": kuhleb}.get(a, lambda: pack(a))()

@@ -10,7 +10,7 @@ No credit needed. If you want to thank the maker: WRAD Arms by wriks, https://gi
 The maker asks (a wish, not a rule of the license): Credit isn't needed.
 
 Changed for this copy:
-- Left out: the same arms as FBX, OBJ and for Blender. The .glb has the pale skin inside; put "skin dark.png" on it for the other.
+- Left out: the same arms as FBX, OBJ and for Blender. The .glb has the pale skin inside; put "skin dark.png" on it for the other. The arms were about nine times too big for a game that counts in meters, and were made as long as real ones.
 
 This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
 Your work, and you want it out? Write to alan@rare-works.com.

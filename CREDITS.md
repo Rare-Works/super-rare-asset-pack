@@ -1,6 +1,6 @@
 # Credits
 
-261 packs by 305 makers, plus the textures of one more and the pixel sprites of another. Each of them put their work out for everyone to use. Thank you.
+260 packs by 304 makers, plus the textures of one more and the pixel sprites of another. Each of them put their work out for everyone to use. Thank you.
 
 - **CC0**: no credit needed.
 - **CC-BY 4.0**: name the maker in your game. The line to copy is in the pack's LICENSE.txt.
@@ -198,7 +198,6 @@ Your work, and you want it out, or your name written another way? Write to alan@
 | [Plenticons](https://github.com/foxssake/plenticons) | [Fox's Sake Studio](https://github.com/foxssake) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [zip](https://github.com/Rare-Works/super-rare-asset-pack/releases/download/v1.8.0/foxs-sake-studio__plenticons.zip), [look](more/foxs-sake-studio__plenticons/look.jpg) |
 | [Poly Desert [FREE]](https://runemarkstudio.itch.io/poly-desert) | [runemarkstudio](https://runemarkstudio.itch.io) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [open](packs/runemarkstudio__poly-desert) |
 | [Polyhedral Dice](https://store.godotengine.org/asset/gary/polyhedraldice/) | [Gary](https://store.godotengine.org/publisher/gary/) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [zip](https://github.com/Rare-Works/super-rare-asset-pack/releases/download/v1.1.0/gary__polyhedraldice.zip), [look](more/gary__polyhedraldice/look.jpg) |
-| [Polyhedral Dice](https://github.com/tse-wei-chen/PolyhedralDice) | [Tse-Wei Chen (Gary)](https://github.com/tse-wei-chen) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [zip](https://github.com/Rare-Works/super-rare-asset-pack/releases/download/v1.10.0/tse-wei-chen__polyhedral-dice.zip), [look](more/tse-wei-chen__polyhedral-dice/look.jpg) |
 | [Project Cordon Sprites](https://github.com/doficia/project-cordon-sprites) | [doficia and the Project Cordon helpers](https://github.com/doficia) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [zip](https://github.com/Rare-Works/super-rare-asset-pack/releases/download/v1.9.0/project-cordon__sprites.zip), [look](more/project-cordon__sprites/look.jpg) |
 | [Prototype Sprites](https://github.com/GDQuest/game-sprites) | [GDQuest](https://github.com/GDQuest) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [zip](https://github.com/Rare-Works/super-rare-asset-pack/releases/download/v1.9.0/gdquest__prototype-sprites.zip), [look](more/gdquest__prototype-sprites/look.jpg) |
 | [PSX Derelict Furniture](https://daniel-jurys.itch.io/psx-derelict-furniture) | [Daniel Jurys](https://daniel-jurys.itch.io) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [open](packs/daniel-jurys__psx-derelict-furniture) |

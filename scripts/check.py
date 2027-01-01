@@ -24,7 +24,7 @@ WHY_NOT = {  # what people send most, and what to do about it
     ".tga": "send .png", ".bmp": "send .png", ".tif": "send .png", ".tiff": "send .png", ".jpeg": "name it .jpg", ".exr": "send .png", ".mp4": "videos don't belong in a pack", ".woff": "send .ttf or .otf", ".woff2": "send .ttf or .otf",
 }
 JUNK = re.compile(r"^(__MACOSX|\.DS_Store|\._.*|thumbs\.db|desktop\.ini|\.git.*|\.vscode|\.idea|node_modules|Library|Temp)$", re.I)
-SHOWS_OFF = re.compile(r"^_?(previews?|thumbnails?|banner|cover([ _-]?art)?|mock-?ups?|promo.*|screenshots?.*|social([ _-]?(media|preview|card|image|banner|post)s?)?[ _-]?\d*|adverts?|itch.*)$", re.I)
+SHOWS_OFF = re.compile(r"^_?(previews?|thumbnails?|banner|cover([ _-]?art)?|mock-?ups?|promo.*|screenshots?.*|socials?([ _-]?\d+|[ _-]?(media|previews?|cards?|images?|banners?|posts?)([ _-].*)?)?|adverts?|itch.*)$", re.I)
 NO_NAME = re.compile(r"^(untitled|new|image|copy|test|asdf|final|export|new project|\d+)[ _\-()\d]*$", re.I)
 NOT_FREE = re.compile(r"(?<!and )(?<!or )non-?commercial|\bBY-(NC|SA|ND)|share-?alike|no derivatives|personal use only|(may|must|can|do) ?no?'?t (be )?(re-?distribut|re-?s(ell|old)|re-?upload|shared?\b)|not allowed to (share|re)", re.I)
 MB = 1_000_000

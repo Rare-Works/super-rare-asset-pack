@@ -942,10 +942,6 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Logos of companies and one comic hero were left out.
 - The number at the end of a name is its size in pixels.
 
-## Polyhedral Dice
-
-- Each die is one .glb with its pictures inside. Left out: the files for Blender.
-
 ## PBR Arming Sword
 
 - The file had 17 scenes, 16 of them empty; it has one now.
@@ -1041,7 +1037,7 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 ## WRAD Arms
 
-- Left out: the same arms as FBX, OBJ and for Blender. The .glb has the pale skin inside; put "skin dark.png" on it for the other.
+- Left out: the same arms as FBX, OBJ and for Blender. The .glb has the pale skin inside; put "skin dark.png" on it for the other. The arms were about nine times too big for a game that counts in meters, and were made as long as real ones.
 
 ## SFX Kit
 

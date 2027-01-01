@@ -66,6 +66,19 @@ def build(folder, release="v1.0.0"):
     return {"id": name} | d | {"zip": out.name, "url": f"{RELEASE}/{release}/{out.name}", "bytes": out.stat().st_size, "sha256": hashlib.sha256(out.read_bytes()).hexdigest(),
                                "files": {p: about(files[p]) | pieces.get(p, {}) for p in art}}
 
+def doubles(packs, new):
+    """New packs that are here already under another id: the same title, or half of their files there under the same name and with the same shape, size or length."""
+    def letters(t): return "".join(c for c in t.lower() if c.isalnum())
+    def what(p): return {(letters(Path(n).stem), str(f.get("triangles") or f.get("pixels") or f.get("seconds") or f["size"])) for n, f in p["files"].items()}
+    found = []
+    for a in (p for p in packs if p["id"] in new):
+        mine = what(a)
+        for b in packs:
+            if b["id"] == a["id"]: continue
+            same = len(mine & what(b))
+            if letters(a["title"]) == letters(b["title"]) or same * 2 >= len(mine): found.append(f"{a['id']} looks like {b['id']}: {same} of {len(mine)} files are the same")
+    return found
+
 if __name__ == "__main__":
     DIST.mkdir(exist_ok=True); catalog = ROOT / "catalog.json"; known = {p["id"]: p for p in json.loads(catalog.read_text("utf-8"))["packs"]}
     here = {p.name for p in PACKS.iterdir() if p.is_dir()}; known = {k: v for k, v in known.items() if k in here or (MORE / k / "pack.json").exists()}
@@ -78,6 +91,7 @@ if __name__ == "__main__":
     else:
         with ProcessPoolExecutor(6) as x: made = list(x.map(build, sorted(PACKS / n for n in here)))
     packs = sorted((known | {p["id"]: p for p in made}).values(), key=lambda p: p["id"])
+    if "--release" in sys.argv and "--doubles-ok" not in sys.argv and (found := doubles(packs, {p["id"] for p in made})): sys.exit("\n".join(found) + "\nReally another pack? Put --doubles-ok before --release.")
     catalog.write_text('{"packs":[\n' + ",\n".join(json.dumps(p, separators=(",", ":"), ensure_ascii=False) for p in packs) + "\n]}\n", "utf-8", newline="\n")
     def esc(s): return s.replace("|", "\\|")
     def home(p):
