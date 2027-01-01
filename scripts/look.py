@@ -50,8 +50,10 @@ def sheet(blender, pack):
         across = min(6, len(some)); im = Image.new("RGB", (across * 184, -(-len(some) // across) * 200), (120, 140, 120) if not models else "white"); text = ImageDraw.Draw(im)
         for i, (f, d) in enumerate(zip(some, drawn)):
             a = Image.open(d).convert("RGBA")
+            views = json.loads(f.with_suffix(".json").read_text("utf-8")) if f.with_suffix(".json").exists() else {}
+            if isinstance(views, dict) and "frame_size" in views: a = a.crop((0, 0, *views["frame_size"]))   # a column of views: show the first
             if max(a.size) <= 90: a = a.resize([s * (180 // max(a.size)) for s in a.size], Image.NEAREST)
-            a.thumbnail((180, 180)); x, y = i % across * 184, i // across * 200; im.paste(a, (x + 2 + (180 - a.width) // 2, y + 2 + (180 - a.height) // 2), a); text.text((x + 4, y + 184), f.stem[:30], fill="white" if not models else "black")
+            a.thumbnail((180, 180)); x, y = i % across * 184, i // across * 200; im.paste(a, (x + 2 + (180 - a.width) // 2, y + 2 + (180 - a.height) // 2), a); text.text((x + 4, y + 184), (f.stem if [g.stem for g in some].count(f.stem) == 1 else f.parent.name)[:30], fill="white" if not models else "black")
     im.save(to / "look.jpg", quality=86); print(pack.name, len(some))
 
 

@@ -1,0 +1,27 @@
+{
+  "title": "Kids Game UI",
+  "maker": "HeyHappy Studio",
+  "page": "https://github.com/Happyazondekon/kids-game-ui",
+  "license": "CC-BY 4.0",
+  "credit": "3D assets: HeyHappy Studio, CC BY 4.0",
+  "kind": "Icons and interface",
+  "about": "Shiny, rounded 3D pictures for a children's game: numbers, letters, signs for plus and minus, coins, gems, gifts, trophies, buttons for a level map, food, toys, balloons, furniture, a few scenes, an owl and a small chef.",
+  "tags": [
+    "icons",
+    "ui",
+    "kids",
+    "children",
+    "cute",
+    "3d-look",
+    "letters",
+    "numbers",
+    "rewards",
+    "food",
+    "furniture"
+  ],
+  "asks": "Credit is needed: \"3D assets: HeyHappy Studio, CC BY 4.0\", in the credits or on the store page.",
+  "ai": "The maker doesn't say AI made the pictures: they were rendered in Blender. They are part of a kit for AI coding agents",
+  "changes": [
+    "The .webp pictures were saved as .png."
+  ]
+}

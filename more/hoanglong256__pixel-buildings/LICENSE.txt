@@ -1,0 +1,18 @@
+Pixel Buildings
+by HoangLong256
+https://github.com/HoangLong256/pixel-buildings
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Pixel Buildings by HoangLong256, https://github.com/HoangLong256/pixel-buildings, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- The numbers in front of the folder names were taken out.
+- The falling snow was left out: at 9,216 pixels it is wider than many games can load.
+- Each picture is a column of eight views. The .json beside it says where each view is, and which pixel stands on the ground.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

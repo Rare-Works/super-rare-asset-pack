@@ -1,0 +1,22 @@
+{
+  "title": "Vaarn Tilesets",
+  "maker": "The Vaarn Tilesets helpers",
+  "page": "https://github.com/vaarn/vaarn-tilesets",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "Map tiles in deep blue: hexagons with simple signs for water, sand, mountains, badlands, toxic ground, walls and sky islands, the same signs and a city as loose stamps, ten plain hexagons, and a sheet of small squares for dungeon maps.",
+  "tags": [
+    "2d",
+    "tileset",
+    "hexagon",
+    "map",
+    "overworld",
+    "dungeon",
+    "ascii",
+    "minimal",
+    "board-game"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": []
+}

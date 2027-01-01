@@ -95,6 +95,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 4 x advert, banner, preview or screenshot.
 - Left out: 3 x a game engine can't open it (the drawing program's own file).
 
+## Classic Playing Cards
+
+- Only the .png files are here. The maker's page has every card as .svg too.
+
 ## Terrabandiere
 
 - ania is Asia and Oceania, arch is islands and territories, as the maker named them.
@@ -422,6 +426,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Turned from .gltf with loose pictures into one .glb each.
 - Left out: the loose pictures that are inside the models now.
 
+## Prototype Sprites
+
+- Each sprite is there twice: as .svg, and as a .png of 256 pixels that we drew from it.
+
 ## GGBotNet Fonts (CC0)
 
 - Only the TTF files are here: the OTF and web versions hold the same letters.
@@ -496,6 +504,16 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: 88 x leftover of a program (Unity, Ableton, Paint.NET and so on).
 
+## Kids Game UI
+
+- The .webp pictures were saved as .png.
+
+## Pixel Buildings
+
+- The numbers in front of the folder names were taken out.
+- The falling snow was left out: at 9,216 pixels it is wider than many games can load.
+- Each picture is a column of eight views. The .json beside it says where each view is, and which pixel stands on the ground.
+
 ## 8 Directional Knight Character
 
 - Left out: 264 x an animated picture of what is there as a sheet or frames.
@@ -519,6 +537,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Its materials said wholly see-through, so nothing showed in a game; they are solid now.
 - 31 models were turned into glb files with their pictures inside.
 - Left out: 31 x the same model as an FBX (glb is there, with its pictures inside).
+
+## KAPLAY Crew
+
+- The signs of Discord, GitHub and Asset Brew were left out.
 
 ## KayKit Adventurers
 
@@ -713,6 +735,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it.
 
+## Open Bundle Sprite Sheets
+
+- Left out: the Platformer Pack, which is by Kenney and can be had from Kenney's own site.
+- The .json beside a sheet says where each frame is.
+
 ## Coffee Mug
 
 - Left out: the Blender file.
@@ -755,6 +782,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: 21 x a game engine can't open it (the drawing program's own file).
 - Left out: 5 x an animated picture of what is there as a sheet or frames.
+
+## Project Cordon Sprites
+
+- Left out: four masks from well-known films, nine weapons from other makers' games, and a bottle that looks like a brand's.
 
 ## Fantasy Props MegaKit
 
@@ -848,6 +879,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 24 x left by a Mac or Windows.
 - Left out: 2 x a manual, not art.
 - Left out: 30 x the same font for one office program or for web pages.
+
+## SpriteAI Pixel Game Kits
+
+- The engine projects and the loose copies of each ground tile were left out: the tiles are all on the sheets.
 
 ## Mini Flat Flags
 
@@ -964,6 +999,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## SFX Kit
 
 - sounds.json says for each sound what it suits and how loud it is.
+
+## Pixel Scrapbook
+
+- The maker's preview strips were left out.
 
 ## 24 Aircraft
 
