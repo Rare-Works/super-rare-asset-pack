@@ -20,7 +20,7 @@ def oculus():
     base = "corpora/oculus-audio-pack/"; out = start("oculus-vr__oculus-audio-pack"); sounds = [s for p in files if re.fullmatch(base + r"index/\w+\.json", p) for s in json.loads(z.read(files[p]))["sounds"]]; taken = Counter()
     for s in sorted(sounds, key=lambda s: s["id"]):
         w = s["provenance"]; name = FOLDER[w["source_collection"][:2]] + "/" + plain(w["original_name"]); loop = "-loop" if s["classification"]["loop"] else ""
-        for t in s["takes"]: taken[name] += 1; n = taken[name]; copy(out, f"{name}{loop}{'' if len(s['takes']) == 1 and n == 1 else f'-{n}'}.ogg", f"{base}ogg/{t['file'][:-4]}.ogg")
+        for t in s["takes"]: taken[name] += 1; n = taken[name]; copy(out, f"{name}{'' if len(s['takes']) == 1 and n == 1 else f'-{n}'}{loop}.ogg", f"{base}ogg/{t['file'][:-4]}.ogg")
     (out / "from the maker").mkdir()
     for f in ("LICENSE", "ATTRIBUTION.md"): (out / "from the maker" / (f if "." in f else f + ".txt")).write_bytes(z.read(files[base + f]))
     card(out, title="Oculus Audio Pack", maker="Oculus VR", page=PAGE, license="CC-BY 4.0", credit=LINE, kind="Sounds and voices",
