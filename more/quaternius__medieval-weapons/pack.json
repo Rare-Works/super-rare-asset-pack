@@ -1,0 +1,29 @@
+{
+  "title": "Medieval Weapons",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com/packs/medievalweapons.html",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "24 weapons and shields: swords, a claymore, daggers, axes, hammers, a spear, a scythe, bows and arrows.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "medieval",
+    "fantasy",
+    "weapons",
+    "sword",
+    "axe",
+    "bow",
+    "shield",
+    "hammer",
+    "spear",
+    "dagger",
+    "rpg"
+  ],
+  "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.",
+    "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Animated Cute Fish",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com/packs/cutefish.html",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "35 colorful fish that swim, from goldfish, koi and clownfish to sharks and a blobfish, plus a boat, dock parts, fishing rods, lures and worms.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "fish",
+    "fishing",
+    "sea",
+    "ocean",
+    "water",
+    "aquarium",
+    "shark",
+    "goldfish",
+    "boat",
+    "dock",
+    "animated",
+    "cute"
+  ],
+  "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.",
+    "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.",
+    "Each animation is called after its move now, like \"Walk\" in place of \"AnimalArmature|Walk\"."
+  ]
+}

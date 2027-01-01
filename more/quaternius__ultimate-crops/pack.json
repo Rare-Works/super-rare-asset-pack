@@ -1,0 +1,28 @@
+{
+  "title": "Ultimate Crops",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com/packs/ultimatecrops.html",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "102 models for a farm: fruit, vegetables, mushrooms, flowers, palms, cacti, rice and wheat, most of them in several steps from seedling to harvested plant, and the picked crop.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "farm",
+    "crops",
+    "plants",
+    "vegetables",
+    "fruit",
+    "garden",
+    "harvest",
+    "growth-stages",
+    "food",
+    "nature"
+  ],
+  "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.",
+    "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each."
+  ]
+}

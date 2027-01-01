@@ -1,6 +1,6 @@
 # super-rare-asset-pack
 
-Free game art, cleaned up and ready to drop into a game: 260 packs by about 275 makers, with 3,559 models, over 29,000 pictures and icons, 2,800 songs and sounds and 120 fonts, plus 572 photo textures by [cgbookcase](https://www.cgbookcase.com/textures) and 30,000 animated pixel sprites by [Pixel Grove](https://github.com/goemon-labs/pixel-grove). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
+Free game art, cleaned up and ready to drop into a game: 292 packs by about 275 makers, with 5,073 models, over 29,000 pictures and icons, 2,800 songs and sounds and 120 fonts, plus 572 photo textures by [cgbookcase](https://www.cgbookcase.com/textures) and 30,000 animated pixel sprites by [Pixel Grove](https://github.com/goemon-labs/pixel-grove). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
 
 ![One piece each from 60 of the packs: characters, monsters, houses, trees, cars, food, icons, tiles and textures.](docs/cover.jpg)
 
@@ -12,6 +12,8 @@ The art was made by the people in [CREDITS.md](CREDITS.md), not by us. They gave
 **One pack:** find it in [CREDITS.md](CREDITS.md), and take its zip from a release: the first 87 packs are in [v1.0.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.0.0), the 43 from Godot's Asset Store in [v1.1.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.1.0), 6 packs of 2D art by many makers in [v1.2.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.2.0), 18 more from itch.io in [v1.4.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.4.0), 29 by one maker in [v1.5.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.5.0) and [v1.6.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.6.0), and 20 from GitHub in [v1.7.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.7.0).
 
 **Cartoon characters, tilesets and menus that match:** the 29 packs of v1.5.0 and v1.6.0 are all by Zuhria Alfitra, who sells more in the same style at [GameArt2D.com](https://www.gameart2d.com/) and said yes to this copy of the free ones.
+
+**One style for everything:** 32 packs by [Quaternius](https://quaternius.com/), 1,514 low poly models for farms, villages, dungeons, cities, houses, nature, space and the sea, with animated animals, dinosaurs, fish and enemies, are in [v1.11.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.11.0).
 
 **3D worlds that match:** ten KayKit packs by [Kay Lousberg](https://kaylousberg.com/), 903 low poly models in one style, from dungeon and city to kitchen and space base, with nine animated characters, are in [v1.7.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.7.0). Kay sells bigger versions on [itch.io](https://kaylousberg.itch.io/).
 

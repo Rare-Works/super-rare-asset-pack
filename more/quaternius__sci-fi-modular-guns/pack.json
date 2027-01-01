@@ -1,0 +1,29 @@
+{
+  "title": "Sci-Fi Modular Guns",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com/packs/scifimodularguns.html",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "78 models of made-up guns: rifles, pistols, submachine guns, sniper rifles and crossbows, whole and as parts to mix, such as barrels, grips, scopes and stocks.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "sci-fi",
+    "guns",
+    "weapons",
+    "modular",
+    "rifle",
+    "pistol",
+    "sniper",
+    "crossbow",
+    "grenade",
+    "scope",
+    "shooter"
+  ],
+  "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.",
+    "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each."
+  ]
+}

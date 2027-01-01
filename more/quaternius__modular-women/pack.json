@@ -1,0 +1,29 @@
+{
+  "title": "Modular Women",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com/packs/ultimatemodularwomen.html",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "Ten women in parts that can be swapped: adventurer, medieval, witch, punk, soldier, worker, sci-fi, suit, formal and everyday clothes.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "characters",
+    "people",
+    "women",
+    "humanoid",
+    "rigged",
+    "modular",
+    "witch",
+    "soldier",
+    "worker",
+    "adventurer"
+  ],
+  "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.",
+    "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.",
+    "These copies don't have the animations that are in the files on Quaternius' page."
+  ]
+}

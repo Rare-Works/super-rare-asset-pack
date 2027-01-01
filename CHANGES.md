@@ -822,11 +822,74 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: four masks from well-known films, nine weapons from other makers' games, and a bottle that looks like a brand's.
 
+## Animated Cute Fish
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+- Each animation is called after its move now, like "Walk" in place of "AnimalArmature|Walk".
+
+## Animated Dinosaurs
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+- Each animation is called after its move now, like "Walk" in place of "AnimalArmature|Walk".
+
+## Animated Fish
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+- Each animation is called after its move now, like "Walk" in place of "AnimalArmature|Walk".
+
+## Animated Knight
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+- Each animation is called after its move now, like "Walk" in place of "AnimalArmature|Walk".
+
+## Animated Mechs
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+- Each animation is called after its move now, like "Walk" in place of "AnimalArmature|Walk".
+
+## Animated Tanks
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+- Each animation is called after its move now, like "Walk" in place of "AnimalArmature|Walk".
+
+## Buildings Pack
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## Cyberpunk Game Kit
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+- Each animation is called after its move now, like "Walk" in place of "AnimalArmature|Walk".
+
+## Easy Enemies
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+- Each animation is called after its move now, like "Walk" in place of "AnimalArmature|Walk".
+
 ## Fantasy Props MegaKit
 
 - Turned from .gltf with loose pictures into one .glb each, with the pictures inside at 1024 px.
 - The full-size pictures are in the folder textures, for whoever wants them sharper.
 - Left out: the same models as .fbx and .obj, and the preview pictures.
+
+## Medieval Dungeon
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## Medieval Village
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 
 ## Medieval Village MegaKit
 
@@ -834,6 +897,27 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The full-size pictures are in the folder textures, for whoever wants them sharper.
 - Left out: the same models as .fbx and .obj, and the preview pictures.
 - Roof_RoundTiles_8x14 had gray wood, because it looked at the wrong picture coordinates. It has its wood now.
+
+## Medieval Weapons
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## Modular Dungeons
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## Modular Men
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+- These copies don't have the animations that are in the files on Quaternius' page.
+
+## Modular Platformer
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 
 ## Modular Sci-Fi MegaKit
 
@@ -843,11 +927,101 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Decal_Line_90 asked for a file of another name, so it couldn't be opened. It works now.
 - The glass in the windows was solid white. You can see through it now.
 
+## Modular Streets
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## Modular Women
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+- These copies don't have the animations that are in the files on Quaternius' page.
+
+## Platformer Game Kit
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+- Each animation is called after its move now, like "Walk" in place of "AnimalArmature|Walk".
+
+## Sci-Fi Modular Guns
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## Ships Pack
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## Simple Nature
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
 ## Stylized Nature MegaKit
 
 - Turned from .gltf with loose pictures into one .glb each, with the pictures inside at 1024 px.
 - The full-size pictures are in the folder textures, for whoever wants them sharper.
 - Left out: the same models as .fbx and .obj, and the preview pictures.
+
+## Survival Pack
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## Ultimate Animated Animals
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+- Each animation is called after its move now, like "Walk" in place of "AnimalArmature|Walk".
+
+## Ultimate Buildings
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## Ultimate Crops
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## Ultimate Fantasy RTS
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## Ultimate House Interior
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## Ultimate Modular Sci-Fi
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## Ultimate Nature
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## Ultimate RPG Items
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## Ultimate Space Kit
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+- Each animation is called after its move now, like "Walk" in place of "AnimalArmature|Walk".
+- The copies were compressed (Draco); they are plain .glb files now, which any engine can read.
+
+## Ultimate Spaceships
+
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 
 ## Universal Animation Library
 

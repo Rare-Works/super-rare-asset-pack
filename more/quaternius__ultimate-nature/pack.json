@@ -1,0 +1,30 @@
+{
+  "title": "Ultimate Nature",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com/packs/ultimatenature.html",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "150 plants and rocks: birches, pines, willows, palms and other trees, many also in autumn, dead and with snow, and bushes, cacti, grass, flowers, logs and stumps.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "nature",
+    "trees",
+    "forest",
+    "rocks",
+    "bushes",
+    "grass",
+    "snow",
+    "autumn",
+    "winter",
+    "palm",
+    "cactus",
+    "plants"
+  ],
+  "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.",
+    "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each."
+  ]
+}

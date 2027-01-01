@@ -1,0 +1,17 @@
+Survival Pack
+by Quaternius
+https://quaternius.com/packs/survival.html
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Survival Pack by Quaternius, https://quaternius.com/packs/survival.html, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius
+
+Changed for this copy:
+- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.
