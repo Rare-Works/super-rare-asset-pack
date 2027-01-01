@@ -1,0 +1,27 @@
+{
+  "title": "Interface, Retro and Horror Sounds",
+  "maker": "HoaKit",
+  "page": "https://hoakit.itch.io/ui-sound-effects-pack",
+  "license": "CC0",
+  "kind": "Sounds and voices",
+  "about": "453 short sounds in three groups: clicks, coins, messages, alarms, hits and explosions; 8-bit jumps, pickups and blasts; and doors, footsteps, creatures and eerie rooms for horror games.",
+  "tags": [
+    "sound",
+    "sfx",
+    "ui",
+    "menu",
+    "click",
+    "retro",
+    "8-bit",
+    "coin",
+    "jump",
+    "explosion",
+    "horror",
+    "ambience",
+    "doors",
+    "footsteps"
+  ],
+  "asks": "Credit isn't needed. The maker sells bigger packs on itch.io.",
+  "ai": "The maker says their own Python scripts make the sounds, not an AI model; the scripts were written with an AI coding assistant",
+  "changes": []
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Free Stylized Sprite VFX",
+  "maker": "Kalponic Studio",
+  "page": "https://kalponic-studio.itch.io/free-stylized-sprite-vfx",
+  "license": "CC-BY 4.0",
+  "kind": "Effects",
+  "about": "Hand-drawn style effects as single frames: bonfire, torch, gas burner, smoke, two portals, heal, shield aura, sword slash, quest markers, dizzy stars, butterfly, fireflies and falling leaves.",
+  "tags": [
+    "effects",
+    "vfx",
+    "2d",
+    "sprites",
+    "stylized",
+    "fire",
+    "torch",
+    "smoke",
+    "portal",
+    "heal",
+    "shield",
+    "slash",
+    "quest",
+    "butterfly",
+    "fireflies",
+    "leaves",
+    "dizzy"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Frames that were called \"screenshot (2).png\" and so on have a number as their name.",
+    "238 files that were only called 1, 2, 3 are named after their folder.",
+    "Left out: 4 x an older version of the same thing."
+  ],
+  "credit": "Free Stylized Sprite VFX by Kalponic Studio, https://kalponic-studio.itch.io/free-stylized-sprite-vfx",
+  "asks": "Credit is needed: the maker's name and a link to the pack's page. Jony of Kalponic Studio agreed on December 31, 2026 that the pack is here."
+}

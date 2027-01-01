@@ -52,6 +52,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: 1 x advert, banner, preview or screenshot.
 
+## Orc Cook and War Boar
+
+- Left out: the same two as FBX.
+
 ## Backrooms Textures
 
 - The carpet was left out: it was made from a picture by someone else, and we found no clear license for that picture.
@@ -219,6 +223,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: the Godot materials that use the pictures.
 - Two names were put right: arcs and blurry.
+
+## House and Space Station Parts
+
+- The .fbx files were turned into .glb, and glass is half see-through: the .fbx files don't say how much. Left out: the files for Unity. Two parts that were there twice are there once.
 
 ## PSX First Person Arms
 
@@ -508,6 +516,14 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - The .webp pictures were saved as .png.
 
+## Pixel Effects and Spells
+
+- Left out: the same effects as .gif.
+
+## PSX Props and Monsters
+
+- Left out: the small pictures of each model.
+
 ## Pixel Buildings
 
 - The numbers in front of the folder names were taken out.
@@ -532,11 +548,21 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 4 x advert, banner, preview or screenshot.
 - Left out: 1 x a game engine can't open it (the drawing program's own file).
 
+## ModKit
+
+- Left out: the same models as FBX and for Blender, and the example scene. They are in the maker's repo.
+
 ## LowPoly Environment Pack
 
 - Its materials said wholly see-through, so nothing showed in a game; they are solid now.
 - 31 models were turned into glb files with their pictures inside.
 - Left out: 31 x the same model as an FBX (glb is there, with its pictures inside).
+
+## Free Stylized Sprite VFX
+
+- Frames that were called "screenshot (2).png" and so on have a number as their name.
+- 238 files that were only called 1, 2, 3 are named after their folder.
+- Left out: 4 x an older version of the same thing.
 
 ## KAPLAY Crew
 
@@ -581,6 +607,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## KayKit Space Base Bits
 
 - Each model is one .glb with its picture inside. The same models as OBJ and the files for Godot were left out; they are in the maker's GitHub repo.
+
+## Low Poly City Kit
+
+- The files have the maker's English names instead of the Portuguese ones, without accents, in folders by theme.
+- Left out: the maker's scripts for Blender and the small pictures of each model.
 
 ## Forest Model Pack
 
@@ -649,6 +680,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## Pet Cats Pack
 
 - Left out: 1 x advert, banner, preview or screenshot.
+
+## Retro Shipyard Kit
+
+- Left out: a blue container with the logo of a real shipping company, and the same models as FBX and for Blender.
 
 ## 2D Buildings and Graveyard
 
@@ -907,6 +942,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Logos of companies and one comic hero were left out.
 - The number at the end of a name is its size in pixels.
 
+## Polyhedral Dice
+
+- Each die is one .glb with its pictures inside. Left out: the files for Blender.
+
 ## PBR Arming Sword
 
 - The file had 17 scenes, 16 of them empty; it has one now.
@@ -937,6 +976,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## Hand-Painted Seamless Terrain Textures – Watercolor Grass, Stone, Dirt & Water (16 PNGs)
 
 - Left out: 17 x left by a Mac or Windows.
+
+## Eight Blocky Characters
+
+- Left out: the same characters as FBX and the sample project for Godot. The numbers are gone from the names.
 
 ## Ability Icon
 
@@ -995,6 +1038,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Turned from .fbx into .glb, one thing in each file, at a likely real size.
 - The names are in English now; they were in Chinese.
 - Left out: pictures of the UV layouts, which only help when painting.
+
+## WRAD Arms
+
+- Left out: the same arms as FBX, OBJ and for Blender. The .glb has the pale skin inside; put "skin dark.png" on it for the other.
 
 ## SFX Kit
 

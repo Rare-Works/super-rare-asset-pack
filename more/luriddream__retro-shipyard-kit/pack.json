@@ -1,0 +1,29 @@
+{
+  "title": "Retro Shipyard Kit",
+  "maker": "luriddream",
+  "page": "https://github.com/luriddream/retro-shipyard-kit",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "Eight models for a harbor in the look of early PlayStation games: a yellow shipping container, two wooden crates, a cardboard box, a barrel, a bollard to tie ships to, a traffic cone and a warehouse.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "psx",
+    "ps1",
+    "retro",
+    "harbor",
+    "shipyard",
+    "container",
+    "crate",
+    "box",
+    "barrel",
+    "warehouse",
+    "bollard",
+    "cone"
+  ],
+  "asks": "Credit isn't needed, the maker appreciates it.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "Left out: a blue container with the logo of a real shipping company, and the same models as FBX and for Blender."
+  ]
+}

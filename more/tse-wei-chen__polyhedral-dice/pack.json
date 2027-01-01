@@ -1,0 +1,28 @@
+{
+  "title": "Polyhedral Dice",
+  "maker": "Tse-Wei Chen (Gary)",
+  "page": "https://github.com/tse-wei-chen/PolyhedralDice",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "Seven dice for role-playing and board games in black and red with gold numbers: with 4, 6, 8, 12 and 20 sides, and two with 10 sides, one of them for percent.",
+  "tags": [
+    "3d",
+    "dice",
+    "d4",
+    "d6",
+    "d8",
+    "d10",
+    "d12",
+    "d20",
+    "board-game",
+    "tabletop",
+    "rpg",
+    "gold",
+    "realistic"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "Each die is one .glb with its pictures inside. Left out: the files for Blender."
+  ]
+}

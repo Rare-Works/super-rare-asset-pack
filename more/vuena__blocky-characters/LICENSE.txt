@@ -1,0 +1,16 @@
+Eight Blocky Characters
+by Vuena
+https://github.com/Vuena/free-low-poly-characters-cc0
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Eight Blocky Characters by Vuena, https://github.com/Vuena/free-low-poly-characters-cc0, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed. The maker sells 40 more characters for the same skeleton on itch.io.
+
+Changed for this copy:
+- Left out: the same characters as FBX and the sample project for Godot. The numbers are gone from the names.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

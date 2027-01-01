@@ -1,0 +1,26 @@
+{
+  "title": "Seamless Textures in Three Styles",
+  "maker": "HoaKit",
+  "page": "https://hoakit.itch.io/seamless-textures-pack",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "255 textures that repeat without a seam, in three looks: painted, pixel art, and grimy ones for horror in the look of early PlayStation games.",
+  "tags": [
+    "2d",
+    "textures",
+    "seamless",
+    "tileable",
+    "pixel-art",
+    "psx",
+    "horror",
+    "wall",
+    "floor",
+    "ground",
+    "wood",
+    "stone",
+    "metal"
+  ],
+  "asks": "Credit isn't needed. The maker sells bigger packs on itch.io.",
+  "ai": "The maker says their own Python scripts make the pictures, not an AI model; the scripts were written with an AI coding assistant",
+  "changes": []
+}

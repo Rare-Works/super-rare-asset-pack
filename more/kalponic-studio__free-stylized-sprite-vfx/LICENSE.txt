@@ -1,0 +1,18 @@
+Free Stylized Sprite VFX
+by Kalponic Studio
+https://kalponic-studio.itch.io/free-stylized-sprite-vfx
+
+License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Credit line for your game: Free Stylized Sprite VFX by Kalponic Studio, https://kalponic-studio.itch.io/free-stylized-sprite-vfx, CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+The maker asks (a wish, not a rule of the license): Credit is needed: the maker's name and a link to the pack's page. Jony of Kalponic Studio agreed on December 31, 2026 that the pack is here.
+
+Changed for this copy:
+- Frames that were called "screenshot (2).png" and so on have a number as their name.
+- 238 files that were only called 1, 2, 3 are named after their folder.
+- Left out: 4 x an older version of the same thing.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

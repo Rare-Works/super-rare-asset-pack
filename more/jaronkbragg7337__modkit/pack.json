@@ -1,0 +1,29 @@
+{
+  "title": "ModKit",
+  "maker": "JaronKBragg7337",
+  "page": "https://github.com/JaronKBragg7337/asset-pack-ue-threejs-blender-unity",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "38 pieces of an industrial building that snap together on a grid of four metres: walls, a broken wall, doors, windows, roofs, stairs and beams, with crates, barrels, a pallet, pipes and rubble. Plain colors, no pictures needed.",
+  "tags": [
+    "3d",
+    "modular",
+    "building",
+    "industrial",
+    "walls",
+    "roof",
+    "floor",
+    "stairs",
+    "door",
+    "crates",
+    "barrels",
+    "pipes",
+    "rubble",
+    "warehouse"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker says a script makes all the models. The repo holds notes for AI coding tools, so the script may have had help from one",
+  "changes": [
+    "Left out: the same models as FBX and for Blender, and the example scene. They are in the maker's repo."
+  ]
+}
