@@ -50,6 +50,10 @@ class Check(unittest.TestCase):
         self.assertIn("not a real .wav", self.found({"a.wav": b"no sound"})[0])
         self.assertIn("two formats", self.found({"ogg/click.ogg": b"OggS", "mp3/click.mp3": b"ID3"})[0])
 
+    def test_the_notes_are_a_list(self):
+        self.assertIn("changes has to be a list", self.found({"barrel.glb": glb()}, changes="Turned into glb.")[0])
+        self.assertEqual(self.found({"barrel.glb": glb()}, changes=["Turned into glb."])[0], "")
+
     def test_what_it_says_about_itself(self):
         for about, why in [({"license": "CC BY-NC 4.0"}, "license"), ({"about": "Nice!"}, "15 to 300"), ({"tags": ["Barrel"]}, "small letters"), ({"page": "me.itch.io"}, "https"), ({"ai": ""}, "ai is missing"), ({"kind": "Stuff"}, "kind")]:
             with self.subTest(why): self.assertIn(why, self.found({"barrel.glb": glb()}, **about)[0])

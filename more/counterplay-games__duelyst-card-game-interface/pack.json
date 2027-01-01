@@ -28,5 +28,8 @@
     "sci-fi"
   ],
   "ai": "no",
-  "changes": "The large version of each picture, with a name that says what it shows. Full figures are cut to what is painted, and the loot crates put together from their parts."
+  "changes": [
+    "The large version of each picture, with a name that says what it shows.",
+    "Full figures are cut to what is painted, and the loot crates put together from their parts."
+  ]
 }

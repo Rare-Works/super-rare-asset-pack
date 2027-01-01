@@ -10,7 +10,7 @@ from pathlib import Path
 from PIL import Image
 
 OUT = Path(__file__).resolve().parents[2] / "clean"; PAGE = "https://github.com/open-duelyst/duelyst"; ZIP = "open-duelyst__duelyst.zip"
-CHANGES = "The large version of each picture, with a name that says what it shows. Full figures are cut to what is painted, and the loot crates put together from their parts."
+CHANGES = ["The large version of each picture, with a name that says what it shows.", "Full figures are cut to what is painted, and the loot crates put together from their parts."]
 CODEX = dict(x.split(" ", 1) for x in """1 dark red valley;2 glowing crater;3 jungle with dragon egg;4 giant roots;5 red crystal cliffs;6 hall of colored light;7 red planets;8 twisted tree and moon;9 ruins on a cliff;10 frozen canyon;11 blue mountains;12 pink valley with lake;13 desert rock arch;14 golden cave;15 red palace city;16 white hall in battle;17 scholar with blue light;18 purple coast with rocks;19 frozen monument;20 purple ruins;21 teal cave;22 ridge with pillars at sunset;23 orange canyon;24 desert with pillars""".split(";"))
 GATES = dict(x.split(" ", 1) for x in """001 gate at a great tree;002 gate in red rocks;003 round red gate in the jungle;004 gate between skull rocks;005 gate in a purple canyon;007 round gate with a tree;010 ice gate;012 gate in a rock tower;013 dark crystal gate;014 stone ring gate;015 crystal burst gate""".split(";"))
 PLAY = {"arenagauntlet": "crowd of monsters", "bossbattle": "golden mech", "festive": "purple city", "rankedladder": "blue hall with sword", "rift": "fiery rift", "sandbox": "dark tree monster", "unranked": "white hall with window"}

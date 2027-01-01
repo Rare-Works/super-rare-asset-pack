@@ -25,5 +25,8 @@
     "sprite sheet"
   ],
   "ai": "no",
-  "changes": "Every piece is one sheet with cells of one size and a row for each move, with a frame list that holds the game's own timing. Names that say what it shows."
+  "changes": [
+    "Every piece is one sheet with cells of one size and a row for each move, with a frame list that holds the game's own timing.",
+    "Names that say what it shows."
+  ]
 }

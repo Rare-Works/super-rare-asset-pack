@@ -310,7 +310,7 @@ def pack(folder, title, kind, about, tags, jobs):
     print(folder, n, "sheets", f, "frames", len({str(j[2]) for j in jobs}) == len(jobs))
 
 
-CHANGES = "Every piece is one sheet with cells of one size and a row for each move, with a frame list that holds the game's own timing. Names that say what it shows."
+CHANGES = ["Every piece is one sheet with cells of one size and a row for each move, with a frame list that holds the game's own timing.", "Names that say what it shows."]
 
 if __name__ == "__main__":
     at = Path(sys.argv[1]) / ZIP; which = sys.argv[2:] or ["fighters", "icons", "effects"]; z = zipfile.ZipFile(at); names = z.namelist(); R = names[0] + "app/resources/"
