@@ -1224,6 +1224,126 @@
    "You can freely use these assets for personal and commercial use"
   ]
  },
+ "grokcodereliant__open-kit-ages-and-dynasties": {
+  "ai": "",
+  "files": {
+   "GrokCodeReliant/OpenKit, last change": "2026-12-17"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "0 Universal (public domain); no credit required",
+   "Details in `LICENSE",
+   "License: CC0 1",
+   "No credit required, commercial use allowed, free forever",
+   "Use them however you want, including commercial games",
+   "`packs/` also holds 206 packs (rolling 2D icons, tiles, prop sprites and UI frames, plus the Halloween art pack) under the same CC0 license"
+  ]
+ },
+ "grokcodereliant__open-kit-icons": {
+  "ai": "",
+  "files": {
+   "GrokCodeReliant/OpenKit, last change": "2026-12-17"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "0 Universal (public domain); no credit required",
+   "Details in `LICENSE",
+   "License: CC0 1",
+   "No credit required, commercial use allowed, free forever",
+   "Use them however you want, including commercial games",
+   "`packs/` also holds 206 packs (rolling 2D icons, tiles, prop sprites and UI frames, plus the Halloween art pack) under the same CC0 license"
+  ]
+ },
+ "grokcodereliant__open-kit-interface": {
+  "ai": "",
+  "files": {
+   "GrokCodeReliant/OpenKit, last change": "2026-12-17"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "0 Universal (public domain); no credit required",
+   "Details in `LICENSE",
+   "License: CC0 1",
+   "No credit required, commercial use allowed, free forever",
+   "Use them however you want, including commercial games",
+   "`packs/` also holds 206 packs (rolling 2D icons, tiles, prop sprites and UI frames, plus the Halloween art pack) under the same CC0 license"
+  ]
+ },
+ "grokcodereliant__open-kit-props-and-creatures": {
+  "ai": "",
+  "files": {
+   "GrokCodeReliant/OpenKit, last change": "2026-12-17"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "0 Universal (public domain); no credit required",
+   "Details in `LICENSE",
+   "License: CC0 1",
+   "No credit required, commercial use allowed, free forever",
+   "Use them however you want, including commercial games",
+   "`packs/` also holds 206 packs (rolling 2D icons, tiles, prop sprites and UI frames, plus the Halloween art pack) under the same CC0 license"
+  ]
+ },
+ "grokcodereliant__open-kit-tabletop-grounds": {
+  "ai": "",
+  "files": {
+   "GrokCodeReliant/OpenKit, last change": "2026-12-17"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "0 Universal (public domain); no credit required",
+   "Details in `LICENSE",
+   "License: CC0 1",
+   "No credit required, commercial use allowed, free forever",
+   "Use them however you want, including commercial games",
+   "`packs/` also holds 206 packs (rolling 2D icons, tiles, prop sprites and UI frames, plus the Halloween art pack) under the same CC0 license"
+  ]
+ },
+ "grokcodereliant__open-kit-tabletop-monsters-and-people": {
+  "ai": "",
+  "files": {
+   "GrokCodeReliant/OpenKit, last change": "2026-12-17"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "0 Universal (public domain); no credit required",
+   "Details in `LICENSE",
+   "License: CC0 1",
+   "No credit required, commercial use allowed, free forever",
+   "Use them however you want, including commercial games",
+   "`packs/` also holds 206 packs (rolling 2D icons, tiles, prop sprites and UI frames, plus the Halloween art pack) under the same CC0 license"
+  ]
+ },
+ "grokcodereliant__open-kit-tabletop-things": {
+  "ai": "",
+  "files": {
+   "GrokCodeReliant/OpenKit, last change": "2026-12-17"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "0 Universal (public domain); no credit required",
+   "Details in `LICENSE",
+   "License: CC0 1",
+   "No credit required, commercial use allowed, free forever",
+   "Use them however you want, including commercial games",
+   "`packs/` also holds 206 packs (rolling 2D icons, tiles, prop sprites and UI frames, plus the Halloween art pack) under the same CC0 license"
+  ]
+ },
+ "grokcodereliant__open-kit-tiles": {
+  "ai": "",
+  "files": {
+   "GrokCodeReliant/OpenKit, last change": "2026-12-17"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "0 Universal (public domain); no credit required",
+   "Details in `LICENSE",
+   "License: CC0 1",
+   "No credit required, commercial use allowed, free forever",
+   "Use them however you want, including commercial games",
+   "`packs/` also holds 206 packs (rolling 2D icons, tiles, prop sprites and UI frames, plus the Halloween art pack) under the same CC0 license"
+  ]
+ },
  "gualtierisgg__3d-low-poly-potions-and-flasks": {
   "ai": "No generative AI was used",
   "files": {
@@ -2206,6 +2326,142 @@
    "This asset pack was made by @hergergy who sometimes uses Meritite Union for games stuff"
   ]
  },
+ "meta__open-electric-bass": {
+  "ai": "",
+  "files": {
+   "facebookincubator/Meta-open-sound, last change": "2026-12-21"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "## License",
+   "** Not for a CC0 collection; credit is appreciated",
+   "**Can I use these sounds commercially",
+   "**Do I have to credit Meta",
+   "- Each collection's `LICENSE` holds its license text, and its `manifest",
+   "0 Universal](LICENSE)",
+   "0 Universal](LICENSE): use them",
+   "0) has an `ATTRIBUTION",
+   "0](corpora/oculus-audio-pack/LICENSE):",
+   "> **AI agents:** start with [AGENTS",
+   "A collection under a license that requires credit (such as",
+   "Each collection is licensed separately",
+   "Its directory has a `LICENSE` with the",
+   "See [License](#license)",
+   "`index/` by description, copy the OGGs you need, and add its credit line to",
+   "carries the same `license` id",
+   "category, path, tags, license)",
+   "commercial use, modification, and redistribution",
+   "commercially, change them, and redistribute them, and you don't need to credit",
+   "id, and a collection that requires credit also has an `ATTRIBUTION",
+   "json` carry the `license`",
+   "just as free to use, but you must credit it",
+   "metadata carry no license restrictions",
+   "your credits",
+   "| Collection | Samples | License | Description |"
+  ]
+ },
+ "meta__open-nylon-guitar": {
+  "ai": "",
+  "files": {
+   "facebookincubator/Meta-open-sound, last change": "2026-12-21"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "## License",
+   "** Not for a CC0 collection; credit is appreciated",
+   "**Can I use these sounds commercially",
+   "**Do I have to credit Meta",
+   "- Each collection's `LICENSE` holds its license text, and its `manifest",
+   "0 Universal](LICENSE)",
+   "0 Universal](LICENSE): use them",
+   "0) has an `ATTRIBUTION",
+   "0](corpora/oculus-audio-pack/LICENSE):",
+   "> **AI agents:** start with [AGENTS",
+   "A collection under a license that requires credit (such as",
+   "Each collection is licensed separately",
+   "Its directory has a `LICENSE` with the",
+   "See [License](#license)",
+   "`index/` by description, copy the OGGs you need, and add its credit line to",
+   "carries the same `license` id",
+   "category, path, tags, license)",
+   "commercial use, modification, and redistribution",
+   "commercially, change them, and redistribute them, and you don't need to credit",
+   "id, and a collection that requires credit also has an `ATTRIBUTION",
+   "json` carry the `license`",
+   "just as free to use, but you must credit it",
+   "metadata carry no license restrictions",
+   "your credits",
+   "| Collection | Samples | License | Description |"
+  ]
+ },
+ "meta__open-piano": {
+  "ai": "",
+  "files": {
+   "facebookincubator/Meta-open-sound, last change": "2026-12-21"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "## License",
+   "** Not for a CC0 collection; credit is appreciated",
+   "**Can I use these sounds commercially",
+   "**Do I have to credit Meta",
+   "- Each collection's `LICENSE` holds its license text, and its `manifest",
+   "0 Universal](LICENSE)",
+   "0 Universal](LICENSE): use them",
+   "0) has an `ATTRIBUTION",
+   "0](corpora/oculus-audio-pack/LICENSE):",
+   "> **AI agents:** start with [AGENTS",
+   "A collection under a license that requires credit (such as",
+   "Each collection is licensed separately",
+   "Its directory has a `LICENSE` with the",
+   "See [License](#license)",
+   "`index/` by description, copy the OGGs you need, and add its credit line to",
+   "carries the same `license` id",
+   "category, path, tags, license)",
+   "commercial use, modification, and redistribution",
+   "commercially, change them, and redistribute them, and you don't need to credit",
+   "id, and a collection that requires credit also has an `ATTRIBUTION",
+   "json` carry the `license`",
+   "just as free to use, but you must credit it",
+   "metadata carry no license restrictions",
+   "your credits",
+   "| Collection | Samples | License | Description |"
+  ]
+ },
+ "meta__open-steel-guitar": {
+  "ai": "",
+  "files": {
+   "facebookincubator/Meta-open-sound, last change": "2026-12-21"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "## License",
+   "** Not for a CC0 collection; credit is appreciated",
+   "**Can I use these sounds commercially",
+   "**Do I have to credit Meta",
+   "- Each collection's `LICENSE` holds its license text, and its `manifest",
+   "0 Universal](LICENSE)",
+   "0 Universal](LICENSE): use them",
+   "0) has an `ATTRIBUTION",
+   "0](corpora/oculus-audio-pack/LICENSE):",
+   "> **AI agents:** start with [AGENTS",
+   "A collection under a license that requires credit (such as",
+   "Each collection is licensed separately",
+   "Its directory has a `LICENSE` with the",
+   "See [License](#license)",
+   "`index/` by description, copy the OGGs you need, and add its credit line to",
+   "carries the same `license` id",
+   "category, path, tags, license)",
+   "commercial use, modification, and redistribution",
+   "commercially, change them, and redistribute them, and you don't need to credit",
+   "id, and a collection that requires credit also has an `ATTRIBUTION",
+   "json` carry the `license`",
+   "just as free to use, but you must credit it",
+   "metadata carry no license restrictions",
+   "your credits",
+   "| Collection | Samples | License | Description |"
+  ]
+ },
  "michael-games__metroidvania-forge-assets": {
   "ai": "no AI",
   "files": {
@@ -2303,6 +2559,40 @@
   "terms": [
    "📋 License: CCO (no restrictions whatsoever 😃)",
    "🤙 Credit appreciated, but not required"
+  ]
+ },
+ "oculus-vr__oculus-audio-pack": {
+  "ai": "",
+  "files": {
+   "facebookincubator/Meta-open-sound, last change": "2026-12-21"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "## License",
+   "** Not for a CC0 collection; credit is appreciated",
+   "**Can I use these sounds commercially",
+   "**Do I have to credit Meta",
+   "- Each collection's `LICENSE` holds its license text, and its `manifest",
+   "0 Universal](LICENSE)",
+   "0 Universal](LICENSE): use them",
+   "0) has an `ATTRIBUTION",
+   "0](corpora/oculus-audio-pack/LICENSE):",
+   "> **AI agents:** start with [AGENTS",
+   "A collection under a license that requires credit (such as",
+   "Each collection is licensed separately",
+   "Its directory has a `LICENSE` with the",
+   "See [License](#license)",
+   "`index/` by description, copy the OGGs you need, and add its credit line to",
+   "carries the same `license` id",
+   "category, path, tags, license)",
+   "commercial use, modification, and redistribution",
+   "commercially, change them, and redistribute them, and you don't need to credit",
+   "id, and a collection that requires credit also has an `ATTRIBUTION",
+   "json` carry the `license`",
+   "just as free to use, but you must credit it",
+   "metadata carry no license restrictions",
+   "your credits",
+   "| Collection | Samples | License | Description |"
   ]
  },
  "open-bundle__sprite-sheets": {
