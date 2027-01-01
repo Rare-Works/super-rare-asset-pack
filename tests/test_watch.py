@@ -52,6 +52,18 @@ class Watch(unittest.TestCase):
         self.assertEqual(says(names, ours["said"]), [])
         self.assertEqual(says([*names[1:], "lava-01"], "All rights reserved"), ["new texture: lava-01", f"texture taken away: {names[0]}", "LICENSE changed: the page no longer says what it said"])
 
+    def test_spritefetch(self):
+        def piece(i): return {"by": "Ann", "via": f"https://spritefetch.com/assets/asset_{i}/v/1/"}
+        packs = {"many__sprites": {"pieces": {f"{i}.png": piece(i) for i in "abcd"}}, "me__cats": {}}
+        answers = [{"assets": [{"id": "asset_a", "version": 1}, {"id": "asset_b", "version": 1}, {"id": "asset_d", "version": 2}]},
+                   {"results": [{"id": "asset_a"}], "next_cursor": "x="}, {"results": [{"id": "asset_d"}], "next_cursor": None}]
+        with mock.patch("urllib.request.urlopen") as get, mock.patch("time.sleep"):
+            get.return_value.__enter__.return_value.read.side_effect = [watch.json.dumps(a).encode() for a in answers]
+            found = watch.spritefetch(packs)
+            self.assertIn("cursor=x%3D", get.call_args[0][0].full_url)
+        self.assertEqual([f.split(" https")[0] for f in found], ["TAKE OUT many__sprites/b.png: no longer listed as CC0", "TAKE OUT many__sprites/c.png: no longer public at Spritefetch", "new version of many__sprites/d.png"])
+        self.assertEqual(watch.spritefetch({"me__cats": {}}), [])
+
     def test_another_page_is_not_taken_for_a_pack(self):
         with mock.patch("urllib.request.urlopen") as get, self.assertRaises(ValueError):
             get.return_value.__enter__.return_value.read.return_value = b"<body>Are you a robot?</body>"

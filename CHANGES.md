@@ -359,6 +359,40 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: 1 x advert, banner, preview or screenshot.
 
+## 2D Buildings and Graveyard
+
+- Each picture got a readable name and a folder.
+
+## 2D Characters and Creatures
+
+- Each picture got a readable name and a folder.
+- crypt-monster-sprites-and-bricks-nes-style.png: took away the solid background.
+- orange-cat-run-cycle.png: took away the solid background.
+
+## 2D Effects
+
+- Each picture got a readable name and a folder.
+
+## 2D Icons and Cursors
+
+- Each picture got a readable name and a folder.
+
+## 2D Items and Props
+
+- Each picture got a readable name and a folder.
+- traps/3-traps-in-pixel-art.png: took away the solid background.
+- books/pixel-book-flower.png: took away the solid background.
+- books/pixel-book-globe.png: took away the solid background.
+- food-and-plants/ripe-tomato-plant.png: took away the solid background.
+- food-and-plants/tomato-plant.png: took away the solid background.
+
+## 2D Tilesets
+
+- Each picture got a readable name and a folder.
+- east-asian-building-tiles.png: took away the solid background.
+- isometric-asphalt-road-tiles.png: took away the solid background.
+- isometric-toon-road-tiles.png: took away the solid background.
+
 ## Free 16x16 Assorted RPG Icons
 
 - Left out: 1 x advert, banner, preview or screenshot.

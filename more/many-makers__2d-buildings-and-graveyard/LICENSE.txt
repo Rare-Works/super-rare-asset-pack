@@ -1,0 +1,261 @@
+2D Buildings and Graveyard
+by Many makers
+https://spritefetch.com/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank a maker, the line for each file is below.
+
+Changed for this copy:
+- Each picture got a readable name and a folder.
+
+Who made what:
+
+1-bit-angel-statue.png
+  1-Bit Angel Statue by Fava Beans, from OpenGameArt.org (CC0, credit appreciated)
+  by Fava Beans: https://opengameart.org/content/1-bit-graveyard-pixel-art-asset-pack
+  found through https://spritefetch.com/assets/asset_s2pf2rc7dhs9/v/1/
+1-bit-cemetery-gate-closed.png
+  1-Bit Cemetery Gate (Closed) by Fava Beans, from OpenGameArt.org (CC0, credit appreciated)
+  by Fava Beans: https://opengameart.org/content/1-bit-graveyard-pixel-art-asset-pack
+  found through https://spritefetch.com/assets/asset_kjtppjj6eu9b/v/1/
+1-bit-cemetery-gate-open.png
+  1-Bit Cemetery Gate (Open) by Fava Beans, from OpenGameArt.org (CC0, credit appreciated)
+  by Fava Beans: https://opengameart.org/content/1-bit-graveyard-pixel-art-asset-pack
+  found through https://spritefetch.com/assets/asset_brfscudur9bg/v/1/
+1-bit-crypt-building.png
+  1-Bit Crypt Building by Fava Beans, from OpenGameArt.org (CC0, credit appreciated)
+  by Fava Beans: https://opengameart.org/content/1-bit-graveyard-pixel-art-asset-pack
+  found through https://spritefetch.com/assets/asset_5j2d4hmgwb5q/v/1/
+1-bit-mausoleum.png
+  1-Bit Mausoleum by Fava Beans, from OpenGameArt.org (CC0, credit appreciated)
+  by Fava Beans: https://opengameart.org/content/1-bit-graveyard-pixel-art-asset-pack
+  found through https://spritefetch.com/assets/asset_nvafg7tp7896/v/1/
+1-bit-skull-gravestone.png
+  1-Bit Skull Gravestone by Fava Beans, from OpenGameArt.org (CC0, credit appreciated)
+  by Fava Beans: https://opengameart.org/content/1-bit-graveyard-pixel-art-asset-pack
+  found through https://spritefetch.com/assets/asset_h82su7tyumzu/v/1/
+1-bit-skull-statue.png
+  1-Bit Skull Statue by Fava Beans, from OpenGameArt.org (CC0, credit appreciated)
+  by Fava Beans: https://opengameart.org/content/1-bit-graveyard-pixel-art-asset-pack
+  found through https://spritefetch.com/assets/asset_efzduarzp3h6/v/1/
+brick-tombstone.png
+  Brick Tombstone by CTatz, from OpenGameArt.org (CC0, credit appreciated)
+  by CTatz: https://opengameart.org/content/free-platformer-asset-pack-spooky
+  found through https://spritefetch.com/assets/asset_wnuwe79yu8gh/v/1/
+broken-tombstone.png
+  Broken Tombstone by CTatz, from OpenGameArt.org (CC0, credit appreciated)
+  by CTatz: https://opengameart.org/content/free-platformer-asset-pack-spooky
+  found through https://spritefetch.com/assets/asset_5z48tts2tr64/v/1/
+chipped-tombstone.png
+  Chipped Tombstone by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)
+  by ansimuz (Luis Zuno): https://opengameart.org/content/gothicvania-cemetery-pack
+  found through https://spritefetch.com/assets/asset_pyxd3xymcaqq/v/1/
+corner-spider-web-bottom-left.png
+  Corner Spider Web (Bottom Left) by electronsandsuch, from OpenGameArt.org (CC0, no credit required; optional: Christina Lee (https://electronsandsuch.com))
+  by electronsandsuch: https://opengameart.org/content/2d-spider-webs
+  found through https://spritefetch.com/assets/asset_bu5sazpsawc5/v/1/
+corner-spider-web-top-left.png
+  Corner Spider Web (Top Left) by electronsandsuch, from OpenGameArt.org (CC0, no credit required; optional: Christina Lee (https://electronsandsuch.com))
+  by electronsandsuch: https://opengameart.org/content/2d-spider-webs
+  found through https://spritefetch.com/assets/asset_24hcm9tn2cf7/v/1/
+cross-tombstone.png
+  Cross Tombstone by CTatz, from OpenGameArt.org (CC0, credit appreciated)
+  by CTatz: https://opengameart.org/content/free-platformer-asset-pack-spooky
+  found through https://spritefetch.com/assets/asset_vxh7tymk8yz2/v/1/
+crowned-crystal-base.png
+  Crowned Crystal Base from The Open Bundle (Pixel Tower Defense set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Pixel Tower Defense set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Pixel%20Tower%20Defense/PixelTD%20Assets/Base/pixelBase.png
+  found through https://spritefetch.com/assets/asset_bkja32gbzj9v/v/1/
+crystal-spire-tower.png
+  Crystal Spire Tower from The Open Bundle (Pixel Tower Defense set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Pixel Tower Defense set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Pixel%20Tower%20Defense/PixelTD%20Assets/Towers/Tower4/tower4.png
+  found through https://spritefetch.com/assets/asset_2r2pb2a8pymk/v/1/
+dark-jagged-mountains-layer.png
+  Dark Jagged Mountains Layer by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)
+  by ansimuz (Luis Zuno): https://opengameart.org/content/gothicvania-cemetery-pack
+  found through https://spritefetch.com/assets/asset_q6q6tgd2yupt/v/1/
+dark-stone-column.png
+  Dark Stone Column by CTatz, from OpenGameArt.org (CC0, credit appreciated)
+  by CTatz: https://opengameart.org/content/free-platformer-asset-pack-spooky
+  found through https://spritefetch.com/assets/asset_n2npg8dspz69/v/1/
+dead-bush.png
+  Dead Bush by pzUH, from OpenGameArt.org (CC0, credit appreciated)
+  by pzUH: https://opengameart.org/content/free-graveyard-platformer-tileset
+  found through https://spritefetch.com/assets/asset_bwwe5drcpsrg/v/1/
+dead-skull-tree.png
+  Dead Skull Tree by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)
+  by ansimuz (Luis Zuno): https://opengameart.org/content/gothicvania-cemetery-pack
+  found through https://spritefetch.com/assets/asset_58spcqxeryrk/v/1/
+dead-tree-graveyard-layers.png
+  Dead Tree Graveyard Layers by LarryIRL, from OpenGameArt.org (CC0, no credit required; optional: a mention is appreciated)
+  by LarryIRL: https://opengameart.org/content/seamless-2d-graveyard-background
+  found through https://spritefetch.com/assets/asset_39q3gq56ufa6/v/1/
+dead-tree-with-hanging-rags.png
+  Dead Tree With Hanging Rags by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)
+  by ansimuz (Luis Zuno): https://opengameart.org/content/gothicvania-cemetery-pack
+  found through https://spritefetch.com/assets/asset_gcbzk623agp8/v/1/
+gnarled-dead-tree.png
+  Gnarled Dead Tree by pzUH, from OpenGameArt.org (CC0, credit appreciated)
+  by pzUH: https://opengameart.org/content/free-graveyard-platformer-tileset
+  found through https://spritefetch.com/assets/asset_qnqw776txnwe/v/1/
+gothic-graveyard-hills-layer.png
+  Gothic Graveyard Hills Layer by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)
+  by ansimuz (Luis Zuno): https://opengameart.org/content/gothicvania-cemetery-pack
+  found through https://spritefetch.com/assets/asset_vrw2jara3w4h/v/1/
+gothic-graveyard-objects-sheet.png
+  Gothic Graveyard Objects Sheet by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)
+  by ansimuz (Luis Zuno): https://opengameart.org/content/gothicvania-cemetery-pack
+  found through https://spritefetch.com/assets/asset_9vb8jcxb96fs/v/1/
+gothic-night-sky-background.png
+  Gothic Night Sky Background by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)
+  by ansimuz (Luis Zuno): https://opengameart.org/content/gothicvania-cemetery-pack
+  found through https://spritefetch.com/assets/asset_3pvjetygxwrt/v/1/
+grafxkid-city-mega-sheet.png
+  GrafxKid City Mega Sheet by GrafxKid, from OpenGameArt.org (CC0, credit appreciated)
+  by GrafxKid: https://opengameart.org/content/city-mega-pack
+  found through https://spritefetch.com/assets/asset_3e236rhx3g9n/v/1/
+grafxkid-shipping-docks-area.png
+  GrafxKid Shipping Docks Area by GrafxKid, from OpenGameArt.org (CC0, credit appreciated)
+  by GrafxKid: https://opengameart.org/content/city-mega-pack
+  found through https://spritefetch.com/assets/asset_37k7vkyetfkr/v/1/
+grannys-house-interior.png
+  Granny's House Interior by congusbongus, from OpenGameArt.org (CC0, credit appreciated)
+  by congusbongus: https://opengameart.org/content/grannys-house
+  found through https://spritefetch.com/assets/asset_d6kx8yw4u7bq/v/1/
+graveyard-bush-with-crosses.png
+  Graveyard Bush With Crosses by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)
+  by ansimuz (Luis Zuno): https://opengameart.org/content/gothicvania-cemetery-pack
+  found through https://spritefetch.com/assets/asset_xch94wdtstqw/v/1/
+graveyard-parallax-layers.png
+  Graveyard Parallax Layers by LarryIRL, from OpenGameArt.org (CC0, no credit required; optional: a mention is appreciated)
+  by LarryIRL: https://opengameart.org/content/seamless-2d-graveyard-background
+  found through https://spritefetch.com/assets/asset_gnm6dx2sd4gf/v/1/
+gray-cross-tombstone.png
+  Gray Cross Tombstone by pzUH, from OpenGameArt.org (CC0, credit appreciated)
+  by pzUH: https://opengameart.org/content/free-graveyard-platformer-tileset
+  found through https://spritefetch.com/assets/asset_v9x2muztxexk/v/1/
+haunted-house-sheet.png
+  Haunted House Sheet by Chasersgaming, from OpenGameArt.org (CC0, credit appreciated)
+  by Chasersgaming: https://opengameart.org/content/spooky-house
+  found through https://spritefetch.com/assets/asset_yg62p4nsbgnn/v/1/
+hooded-graveyard-statue.png
+  Hooded Graveyard Statue by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)
+  by ansimuz (Luis Zuno): https://opengameart.org/content/gothicvania-cemetery-pack
+  found through https://spritefetch.com/assets/asset_6jg6fq6yg5xc/v/1/
+isaiah658-apartment-building.png
+  Isaiah658 Apartment Building by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_wkpsymtghzvm/v/1/
+isaiah658-business-building.png
+  Isaiah658 Business Building by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_r7yg5kpvhwgm/v/1/
+isaiah658-grocery-store.png
+  Isaiah658 Grocery Store by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_e84x6n6ee2y8/v/1/
+isaiah658-house-1.png
+  Isaiah658 House 1 by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_sbeb2farezzf/v/1/
+isaiah658-house-2.png
+  Isaiah658 House 2 by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_gpga8pzqm8rp/v/1/
+isaiah658-house-3.png
+  Isaiah658 House 3 by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_fx2rwbefsj92/v/1/
+isaiah658-house-4.png
+  Isaiah658 House 4 by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_gbkdqwgxtjpb/v/1/
+isaiah658-house-5.png
+  Isaiah658 House 5 by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_aqq3wvpyhxub/v/1/
+isaiah658-old-coffee-shop.png
+  Isaiah658 Old Coffee Shop by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_9trnftca7k2k/v/1/
+large-spider-web.png
+  Large Spider Web by electronsandsuch, from OpenGameArt.org (CC0, no credit required; optional: Christina Lee (https://electronsandsuch.com))
+  by electronsandsuch: https://opengameart.org/content/2d-spider-webs
+  found through https://spritefetch.com/assets/asset_g7ma67c5wtgd/v/1/
+moonlit-graveyard-background.png
+  Moonlit Graveyard Background by pzUH, from OpenGameArt.org (CC0, credit appreciated)
+  by pzUH: https://opengameart.org/content/free-graveyard-platformer-tileset
+  found through https://spritefetch.com/assets/asset_7x79xbn3677y/v/1/
+mossy-arrow-signpost.png
+  Mossy Arrow Signpost by pzUH, from OpenGameArt.org (CC0, credit appreciated)
+  by pzUH: https://opengameart.org/content/free-graveyard-platformer-tileset
+  found through https://spritefetch.com/assets/asset_rj64p9d8m8qk/v/1/
+mossy-tombstone.png
+  Mossy Tombstone by CTatz, from OpenGameArt.org (CC0, credit appreciated)
+  by CTatz: https://opengameart.org/content/free-platformer-asset-pack-spooky
+  found through https://spritefetch.com/assets/asset_pjyvws67bagp/v/1/
+mossy-wooden-sign.png
+  Mossy Wooden Sign by pzUH, from OpenGameArt.org (CC0, credit appreciated)
+  by pzUH: https://opengameart.org/content/free-graveyard-platformer-tileset
+  found through https://spritefetch.com/assets/asset_6jfvd5v2c97c/v/1/
+mushroom-cannon-tower.png
+  Mushroom Cannon Tower from The Open Bundle (Pixel Tower Defense set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Pixel Tower Defense set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Pixel%20Tower%20Defense/PixelTD%20Assets/Towers/Tower3/tower3.png
+  found through https://spritefetch.com/assets/asset_atjwygu4vbvz/v/1/
+narrow-tombstone.png
+  Narrow Tombstone by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)
+  by ansimuz (Luis Zuno): https://opengameart.org/content/gothicvania-cemetery-pack
+  found through https://spritefetch.com/assets/asset_g86dvmk6dj4f/v/1/
+pixel-city-block.png
+  Pixel City Block by pixel32, from OpenGameArt.org (CC0, credit appreciated)
+  by pixel32: https://opengameart.org/content/pixel-city
+  found through https://spritefetch.com/assets/asset_erkr4gxpkp38/v/1/
+pixel-city-brick-apartments.png
+  Pixel City Brick Apartments by pixel32, from OpenGameArt.org (CC0, credit appreciated)
+  by pixel32: https://opengameart.org/content/pixel-city-brick-apartments
+  found through https://spritefetch.com/assets/asset_76vxu8rw3ekt/v/1/
+pixel-cross-tombstone.png
+  Pixel Cross Tombstone by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)
+  by ansimuz (Luis Zuno): https://opengameart.org/content/gothicvania-cemetery-pack
+  found through https://spritefetch.com/assets/asset_a72vse3qyn2p/v/1/
+round-spider-web.png
+  Round Spider Web by CTatz, from OpenGameArt.org (CC0, credit appreciated)
+  by CTatz: https://opengameart.org/content/free-platformer-asset-pack-spooky
+  found through https://spritefetch.com/assets/asset_qrctjwyehxjd/v/1/
+rounded-gray-tombstone.png
+  Rounded Gray Tombstone by pzUH, from OpenGameArt.org (CC0, credit appreciated)
+  by pzUH: https://opengameart.org/content/free-graveyard-platformer-tileset
+  found through https://spritefetch.com/assets/asset_fn5h9ht2rt5u/v/1/
+rounded-tombstone.png
+  Rounded Tombstone by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)
+  by ansimuz (Luis Zuno): https://opengameart.org/content/gothicvania-cemetery-pack
+  found through https://spritefetch.com/assets/asset_uevhgerm63zf/v/1/
+svg-apartment-interior.png
+  SVG Apartment Interior by PINKCANNON, from OpenGameArt.org (CC0, credit appreciated)
+  by PINKCANNON: https://opengameart.org/content/svg-apartment
+  found through https://spritefetch.com/assets/asset_jpr2764anp6v/v/1/
+small-graveyard-bush.png
+  Small Graveyard Bush by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)
+  by ansimuz (Luis Zuno): https://opengameart.org/content/gothicvania-cemetery-pack
+  found through https://spritefetch.com/assets/asset_7q52haf484ze/v/1/
+tall-dead-tree.png
+  Tall Dead Tree by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)
+  by ansimuz (Luis Zuno): https://opengameart.org/content/gothicvania-cemetery-pack
+  found through https://spritefetch.com/assets/asset_fwk44euq2ret/v/1/
+tombstone-silhouette-pattern.png
+  Tombstone Silhouette Pattern by SpiderDave, from OpenGameArt.org (CC0, no credit required; optional: SpiderDave)
+  by SpiderDave: https://opengameart.org/content/tombstones
+  found through https://spritefetch.com/assets/asset_q6vbfjtegbzf/v/1/
+triangle-spider-web.png
+  Triangle Spider Web by electronsandsuch, from OpenGameArt.org (CC0, no credit required; optional: Christina Lee (https://electronsandsuch.com))
+  by electronsandsuch: https://opengameart.org/content/2d-spider-webs
+  found through https://spritefetch.com/assets/asset_u97kmpw2s63d/v/1/
+wide-spider-web.png
+  Wide Spider Web by electronsandsuch, from OpenGameArt.org (CC0, no credit required; optional: Christina Lee (https://electronsandsuch.com))
+  by electronsandsuch: https://opengameart.org/content/2d-spider-webs
+  found through https://spritefetch.com/assets/asset_22cuje3nafuh/v/1/
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

@@ -1,0 +1,474 @@
+{
+  "title": "2D Tilesets",
+  "maker": "Many makers",
+  "page": "https://spritefetch.com/",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "Small tilesets and ground tiles for games seen from the side, from above or at an angle: caves, dungeons, towns, farms, offices, kitchens, roads, grass, sand, water and hexes.",
+  "tags": [
+    "2d",
+    "pixel-art",
+    "tileset",
+    "tiles",
+    "dungeon",
+    "cave",
+    "town",
+    "farm",
+    "road",
+    "ground",
+    "platformer",
+    "top-down",
+    "isometric",
+    "hex"
+  ],
+  "ai": "No AI-made art, say the records at Spritefetch",
+  "changes": [
+    "Each picture got a readable name and a folder.",
+    "east-asian-building-tiles.png: took away the solid background.",
+    "isometric-asphalt-road-tiles.png: took away the solid background.",
+    "isometric-toon-road-tiles.png: took away the solid background."
+  ],
+  "pieces": {
+    "16x16-interior-tiles.png": {
+      "by": "InThePixel",
+      "from": "https://opengameart.org/content/interior-spritesheet-16x16-tiles",
+      "via": "https://spritefetch.com/assets/asset_tcfjrpjvwe5e/v/1/",
+      "credit": "16x16 Interior Tiles by InThePixel, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "4-colour-interior-tileset.png": {
+      "by": "stealthix",
+      "from": "https://opengameart.org/content/4-colour-interior-tileset",
+      "via": "https://spritefetch.com/assets/asset_z9m4n7u3a5a9/v/1/",
+      "credit": "4-Colour Interior Tileset by stealthix, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "8x8-brick-autotiles.png": {
+      "by": "UnholyMoly",
+      "from": "https://opengameart.org/content/8x8-platformer-set",
+      "via": "https://spritefetch.com/assets/asset_jphywypzctex/v/1/",
+      "credit": "8x8 Brick Autotiles by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "8x8-brick-tiles.png": {
+      "by": "UnholyMoly",
+      "from": "https://opengameart.org/content/8x8-platformer-set",
+      "via": "https://spritefetch.com/assets/asset_y5scfyxeb7ra/v/1/",
+      "credit": "8x8 Brick Tiles by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "8x8-grass-autotiles.png": {
+      "by": "UnholyMoly",
+      "from": "https://opengameart.org/content/8x8-platformer-set",
+      "via": "https://spritefetch.com/assets/asset_sp4wcm7cmenw/v/1/",
+      "credit": "8x8 Grass Autotiles by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "8x8-grass-tiles.png": {
+      "by": "UnholyMoly",
+      "from": "https://opengameart.org/content/8x8-platformer-set",
+      "via": "https://spritefetch.com/assets/asset_hfxf2yk8f23z/v/1/",
+      "credit": "8x8 Grass Tiles by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "8x8-parallax-background.png": {
+      "by": "UnholyMoly",
+      "from": "https://opengameart.org/content/8x8-platformer-set",
+      "via": "https://spritefetch.com/assets/asset_39nbk34k32ve/v/1/",
+      "credit": "8x8 Parallax Background by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "8x8-platformer-all-tiles.png": {
+      "by": "UnholyMoly",
+      "from": "https://opengameart.org/content/8x8-platformer-set",
+      "via": "https://spritefetch.com/assets/asset_asjvrfazzj8k/v/1/",
+      "credit": "8x8 Platformer All Tiles by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "8x8-platformer-all-tiles-and-enemies.png": {
+      "by": "UnholyMoly",
+      "from": "https://opengameart.org/content/8x8-platformer-set",
+      "via": "https://spritefetch.com/assets/asset_cp23apc9mxfk/v/1/",
+      "credit": "8x8 Platformer All Tiles and Enemies by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "8x8-rock-tiles.png": {
+      "by": "UnholyMoly",
+      "from": "https://opengameart.org/content/8x8-platformer-set",
+      "via": "https://spritefetch.com/assets/asset_c8c95u49eehz/v/1/",
+      "credit": "8x8 Rock Tiles by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "8x8-rocky-autotiles.png": {
+      "by": "UnholyMoly",
+      "from": "https://opengameart.org/content/8x8-platformer-set",
+      "via": "https://spritefetch.com/assets/asset_cjr7rp7h4zch/v/1/",
+      "credit": "8x8 Rocky Autotiles by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "8x8-stone-grass-spikes-tileset.png": {
+      "by": "VluDs",
+      "from": "https://opengameart.org/content/platformer-tileset-5",
+      "via": "https://spritefetch.com/assets/asset_6tmt87xqcf46/v/1/",
+      "credit": "8x8 Stone Grass Spikes Tileset by VluDs, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "bad-kitchen-tileset.png": {
+      "by": "adythewolf",
+      "from": "https://opengameart.org/content/bad-kitchen-tileset",
+      "via": "https://spritefetch.com/assets/asset_x96fbwgnv5j3/v/1/",
+      "credit": "Bad Kitchen Tileset by adythewolf, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "badlands-hex-tile.png": {
+      "by": "Vaults of Vaarn tileset contributors",
+      "from": "https://github.com/vaarn/vaarn-tilesets/blob/master/tilesets/hex/ascii%20solid/badlands-hex.png",
+      "via": "https://spritefetch.com/assets/asset_wt4rbfjm28er/v/1/",
+      "credit": "Badlands Hex Tile from vaarn-tilesets (CC0, credit appreciated)",
+      "frames": {
+        "tile_width": 210,
+        "tile_height": 210,
+        "margin": 0,
+        "spacing": 0,
+        "tile_count": 1,
+        "columns": 1,
+        "tile_properties": [
+          {
+            "id": 0,
+            "collision": false,
+            "terrain": "badlands"
+          }
+        ]
+      }
+    },
+    "bomber-arena-floor-and-wall-tileset.png": {
+      "by": "The Open Bundle contributors (Bombermine set)",
+      "from": "https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Bombermine/tileset_02_03.png",
+      "via": "https://spritefetch.com/assets/asset_2xjemxrczjmg/v/1/",
+      "credit": "Bomber Arena Floor and Wall Tileset from The Open Bundle (Bombermine set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)",
+      "frames": {
+        "tile_width": 32,
+        "tile_height": 40,
+        "margin": 0,
+        "spacing": 0,
+        "tile_count": 72,
+        "columns": 8
+      }
+    },
+    "cavern-back-walls.png": {
+      "by": "ansimuz",
+      "from": "https://opengameart.org/content/cavern-tile-set",
+      "via": "https://spritefetch.com/assets/asset_qtdgq68yu6qb/v/1/",
+      "credit": "Cavern Back Walls by ansimuz, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "cavern-background.png": {
+      "by": "ansimuz",
+      "from": "https://opengameart.org/content/cavern-tile-set",
+      "via": "https://spritefetch.com/assets/asset_entv9e9app9f/v/1/",
+      "credit": "Cavern Background by ansimuz, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "cavern-tiles.png": {
+      "by": "ansimuz",
+      "from": "https://opengameart.org/content/cavern-tile-set",
+      "via": "https://spritefetch.com/assets/asset_zyv4hdy37k3b/v/1/",
+      "credit": "Cavern Tiles by ansimuz, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "cemetery-tileset-sheet.png": {
+      "by": "mutantleg",
+      "from": "https://opengameart.org/content/tileset-cemetery-16x16",
+      "via": "https://spritefetch.com/assets/asset_8fndcj7mjyq6/v/1/",
+      "credit": "Cemetery Tileset Sheet by mutantleg, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "cobblestone-texture.png": {
+      "by": "Andrea Abellera (andreaabellera)",
+      "from": "https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/textures/cobble.png",
+      "via": "https://spritefetch.com/assets/asset_m47p32ftpyvz/v/1/",
+      "credit": "Cobblestone Texture by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)",
+      "frames": {
+        "tile_width": 75,
+        "tile_height": 75,
+        "margin": 0,
+        "spacing": 0,
+        "tile_count": 1,
+        "columns": 1,
+        "tile_properties": [
+          {
+            "id": 0,
+            "collision": false,
+            "terrain": "cobblestone"
+          }
+        ]
+      }
+    },
+    "db32-cave-tileset.png": {
+      "by": "Buch",
+      "from": "https://opengameart.org/content/db32-cave-tileset",
+      "via": "https://spritefetch.com/assets/asset_cevdy9e5hjz5/v/1/",
+      "credit": "DB32 Cave Tileset by Buch, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "east-asian-building-tiles.png": {
+      "by": "Talosaurus",
+      "from": "https://opengameart.org/content/old-eastern-themed-building-tiles-tree",
+      "via": "https://spritefetch.com/assets/asset_bgk54as6tj6v/v/1/",
+      "credit": "East Asian Building Tiles by Talosaurus (credit as Talon), from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "gothic-graveyard-terrain-sheet.png": {
+      "by": "ansimuz (Luis Zuno)",
+      "from": "https://opengameart.org/content/gothicvania-cemetery-pack",
+      "via": "https://spritefetch.com/assets/asset_2sjjggw65vtb/v/1/",
+      "credit": "Gothic Graveyard Terrain Sheet by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)"
+    },
+    "grafxkid-cave-tileset.png": {
+      "by": "GrafxKid",
+      "from": "https://opengameart.org/content/cave-tileset-4",
+      "via": "https://spritefetch.com/assets/asset_prw9useaf4cb/v/1/",
+      "credit": "GrafxKid Cave Tileset by GrafxKid, from OpenGameArt.org (CC0). Voluntary credit (optional, not required): GrafxKid"
+    },
+    "grass-ground-tile.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/tiles/grass.png",
+      "via": "https://spritefetch.com/assets/asset_9jhn4d44bpyw/v/1/",
+      "credit": "Grass Ground Tile from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)",
+      "frames": {
+        "tile_width": 64,
+        "tile_height": 64,
+        "margin": 0,
+        "spacing": 0,
+        "tile_count": 1,
+        "columns": 1,
+        "tile_properties": [
+          {
+            "id": 0,
+            "collision": false,
+            "terrain": "grass"
+          }
+        ]
+      }
+    },
+    "gravel-ground-tile.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/tiles/gravel.png",
+      "via": "https://spritefetch.com/assets/asset_waqg8c3y5g9v/v/1/",
+      "credit": "Gravel Ground Tile from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)",
+      "frames": {
+        "tile_width": 64,
+        "tile_height": 64,
+        "margin": 0,
+        "spacing": 0,
+        "tile_count": 1,
+        "columns": 1,
+        "tile_properties": [
+          {
+            "id": 0,
+            "collision": false,
+            "terrain": "gravel"
+          }
+        ]
+      }
+    },
+    "hedge-maze-tiles.png": {
+      "by": "Spring Spring",
+      "from": "https://opengameart.org/content/hedge-maze-and-ice-palace-tiles",
+      "via": "https://spritefetch.com/assets/asset_8w5466z5gu9m/v/1/",
+      "credit": "Hedge Maze Tiles by Spring Spring, from OpenGameArt.org (CC0). Voluntary credit (optional, not required): Produced by Julie Damsgaard/Spring Spring/Spring Enterprises @ https://spring-enterprises.neocities.org"
+    },
+    "indoor-office-appliances.png": {
+      "by": "semtex99",
+      "from": "https://opengameart.org/content/indoor-office-appliances",
+      "via": "https://spritefetch.com/assets/asset_kc4ujrwgyc3t/v/1/",
+      "credit": "Indoor Office Appliances by semtex99, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "isometric-asphalt-road-tiles.png": {
+      "by": "Screaming Brain Studios",
+      "from": "https://opengameart.org/content/700-isometric-road-tiles",
+      "via": "https://spritefetch.com/assets/asset_ygpdjhzy5hbu/v/1/",
+      "credit": "Isometric Asphalt Road Tiles by Screaming Brain Studios, from OpenGameArt.org (CC0, credit appreciated)",
+      "frames": {
+        "tile_width": 128,
+        "tile_height": 64,
+        "margin": 0,
+        "spacing": 0,
+        "tile_count": 12,
+        "columns": 4
+      }
+    },
+    "isometric-avenue-tiles.png": {
+      "by": "psycho_666",
+      "from": "https://opengameart.org/content/pixel-art-street-and-avenue",
+      "via": "https://spritefetch.com/assets/asset_d6jcuh7nhhny/v/1/",
+      "credit": "Isometric Avenue Tiles by psycho_666, from OpenGameArt.org (CC0, credit appreciated)",
+      "frames": {
+        "tile_width": 64,
+        "tile_height": 32,
+        "margin": 0,
+        "spacing": 0,
+        "tile_count": 30,
+        "columns": 5
+      }
+    },
+    "isometric-street-tiles.png": {
+      "by": "psycho_666",
+      "from": "https://opengameart.org/content/pixel-art-street-and-avenue",
+      "via": "https://spritefetch.com/assets/asset_52j5jd2wbjzs/v/1/",
+      "credit": "Isometric Street Tiles by psycho_666, from OpenGameArt.org (CC0, credit appreciated)",
+      "frames": {
+        "tile_width": 64,
+        "tile_height": 32,
+        "margin": 0,
+        "spacing": 0,
+        "tile_count": 15,
+        "columns": 3
+      }
+    },
+    "isometric-toon-road-tiles.png": {
+      "by": "Screaming Brain Studios",
+      "from": "https://opengameart.org/content/700-isometric-road-tiles",
+      "via": "https://spritefetch.com/assets/asset_av2g6dd562az/v/1/",
+      "credit": "Isometric Toon Road Tiles by Screaming Brain Studios, from OpenGameArt.org (CC0, credit appreciated)",
+      "frames": {
+        "tile_width": 128,
+        "tile_height": 64,
+        "margin": 0,
+        "spacing": 0,
+        "tile_count": 12,
+        "columns": 4
+      }
+    },
+    "meadow-grass-texture.png": {
+      "by": "Andrea Abellera (andreaabellera)",
+      "from": "https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/textures/grass1.png",
+      "via": "https://spritefetch.com/assets/asset_mmf2qgczbzjz/v/1/",
+      "credit": "Meadow Grass Texture by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)",
+      "frames": {
+        "tile_width": 75,
+        "tile_height": 75,
+        "margin": 0,
+        "spacing": 0,
+        "tile_count": 1,
+        "columns": 1,
+        "tile_properties": [
+          {
+            "id": 0,
+            "collision": false,
+            "terrain": "grass"
+          }
+        ]
+      }
+    },
+    "modern-houses-tileset-top-down.png": {
+      "by": "Ritpop",
+      "from": "https://opengameart.org/content/modern-houses-tileset-topdown",
+      "via": "https://spritefetch.com/assets/asset_6cf25qmt3umc/v/1/",
+      "credit": "Modern Houses Tileset Top-Down by Ritpop, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "office-space-tileset.png": {
+      "by": "no2games",
+      "from": "https://opengameart.org/content/office-space-tileset",
+      "via": "https://spritefetch.com/assets/asset_z2zqpnrvfc5s/v/1/",
+      "credit": "Office Space Tileset by no2games, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "puny-dungeon-tileset.png": {
+      "by": "Shade",
+      "from": "https://opengameart.org/content/16x16-puny-dungeon-tileset",
+      "via": "https://spritefetch.com/assets/asset_hwem3sc9yjmk/v/1/",
+      "credit": "Puny Dungeon Tileset by Shade, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "rpg-town-tileset.png": {
+      "by": "ansimuz",
+      "from": "https://opengameart.org/content/rpg-town-pixel-art-assets",
+      "via": "https://spritefetch.com/assets/asset_afxdknjh6bn4/v/1/",
+      "credit": "RPG Town Tileset by ansimuz, from OpenGameArt.org (CC0, credit appreciated)",
+      "frames": {
+        "tile_width": 16,
+        "tile_height": 16,
+        "margin": 0,
+        "spacing": 0,
+        "tile_count": 396,
+        "columns": 22
+      }
+    },
+    "sand-texture.png": {
+      "by": "Andrea Abellera (andreaabellera)",
+      "from": "https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/textures/sand1.png",
+      "via": "https://spritefetch.com/assets/asset_pzrdch3j9mgd/v/1/",
+      "credit": "Sand Texture by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)",
+      "frames": {
+        "tile_width": 75,
+        "tile_height": 75,
+        "margin": 0,
+        "spacing": 0,
+        "tile_count": 1,
+        "columns": 1,
+        "tile_properties": [
+          {
+            "id": 0,
+            "collision": false,
+            "terrain": "sand"
+          }
+        ]
+      }
+    },
+    "shallow-water-texture.png": {
+      "by": "Andrea Abellera (andreaabellera)",
+      "from": "https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/textures/water.png",
+      "via": "https://spritefetch.com/assets/asset_cwvg69q7xuvb/v/1/",
+      "credit": "Shallow Water Texture by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)",
+      "frames": {
+        "tile_width": 75,
+        "tile_height": 75,
+        "margin": 0,
+        "spacing": 0,
+        "tile_count": 1,
+        "columns": 1,
+        "tile_properties": [
+          {
+            "id": 0,
+            "collision": true,
+            "terrain": "water"
+          }
+        ]
+      }
+    },
+    "simple-farm-tiles.png": {
+      "by": "ChikenwingJJA",
+      "from": "https://opengameart.org/content/simple-farm-tiles",
+      "via": "https://spritefetch.com/assets/asset_sgu3xpxads97/v/1/",
+      "credit": "Simple Farm Tiles by ChikenwingJJA, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "spooky-mansion-tiles-and-doors.png": {
+      "by": "NeoCrazyGlouton",
+      "from": "https://opengameart.org/content/spooky-mansion-tiles",
+      "via": "https://spritefetch.com/assets/asset_fv5zepx8vju5/v/1/",
+      "credit": "Spooky Mansion Tiles and Doors by NeoCrazyGlouton, from OpenGameArt.org (CC0, no credit required; optional: neoglouton)"
+    },
+    "water-ground-tile.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/tiles/water.png",
+      "via": "https://spritefetch.com/assets/asset_5ccbctfxak8p/v/1/",
+      "credit": "Water Ground Tile from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)",
+      "frames": {
+        "tile_width": 64,
+        "tile_height": 64,
+        "margin": 0,
+        "spacing": 0,
+        "tile_count": 1,
+        "columns": 1,
+        "tile_properties": [
+          {
+            "id": 0,
+            "collision": true,
+            "terrain": "water"
+          }
+        ]
+      }
+    },
+    "water-hex-tile.png": {
+      "by": "Vaults of Vaarn tileset contributors",
+      "from": "https://github.com/vaarn/vaarn-tilesets/blob/master/tilesets/hex/ascii%20solid/water-hex.png",
+      "via": "https://spritefetch.com/assets/asset_q2thru78nw5k/v/1/",
+      "credit": "Water Hex Tile from vaarn-tilesets (CC0, credit appreciated)",
+      "frames": {
+        "tile_width": 210,
+        "tile_height": 210,
+        "margin": 0,
+        "spacing": 0,
+        "tile_count": 1,
+        "columns": 1,
+        "tile_properties": [
+          {
+            "id": 0,
+            "collision": true,
+            "terrain": "water"
+          }
+        ]
+      }
+    }
+  }
+}

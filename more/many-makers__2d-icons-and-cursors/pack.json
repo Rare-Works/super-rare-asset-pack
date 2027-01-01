@@ -1,0 +1,189 @@
+{
+  "title": "2D Icons and Cursors",
+  "maker": "Many makers",
+  "page": "https://spritefetch.com/",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "Pixel icons for menus and game screens: heart, star, coin, key, lock, potions, play and pause, save, home, warning. Also four spooky hands as mouse pointers, and a paper box for dialog.",
+  "tags": [
+    "2d",
+    "pixel-art",
+    "icons",
+    "ui",
+    "cursor",
+    "pointer",
+    "heart",
+    "key",
+    "potion",
+    "menu",
+    "dialog"
+  ],
+  "ai": "No AI-made art, say the records at Spritefetch",
+  "changes": [
+    "Each picture got a readable name and a folder."
+  ],
+  "pieces": {
+    "blue-mana-potion-icon.png": {
+      "by": "tstamborski",
+      "from": "https://github.com/tstamborski/pixelart-icons/blob/main/png/potion-blue32.png",
+      "via": "https://spritefetch.com/assets/asset_9z6yq4ywgefn/v/1/",
+      "credit": "Blue Mana Potion Icon by tstamborski, pixelart-icons (CC0, credit appreciated)"
+    },
+    "dice-icon.png": {
+      "by": "tstamborski",
+      "from": "https://github.com/tstamborski/pixelart-icons/blob/main/png/dices32.png",
+      "via": "https://spritefetch.com/assets/asset_f6gxa8u7xkpn/v/1/",
+      "credit": "Dice Icon by tstamborski, pixelart-icons (CC0, credit appreciated)"
+    },
+    "gamepad-icon.png": {
+      "by": "tstamborski",
+      "from": "https://github.com/tstamborski/pixelart-icons/blob/main/png/joypad16.png",
+      "via": "https://spritefetch.com/assets/asset_ywxpgh6kgs55/v/1/",
+      "credit": "Gamepad Icon by tstamborski, pixelart-icons (CC0, credit appreciated)"
+    },
+    "ghost-icon.png": {
+      "by": "tstamborski",
+      "from": "https://github.com/tstamborski/pixelart-icons/blob/main/png/ghost32.png",
+      "via": "https://spritefetch.com/assets/asset_6nyhqgm5tsdu/v/1/",
+      "credit": "Ghost Icon by tstamborski, pixelart-icons (CC0, credit appreciated)"
+    },
+    "gold-coin-icon.png": {
+      "by": "tstamborski",
+      "from": "https://github.com/tstamborski/pixelart-icons/blob/main/png/coin16.png",
+      "via": "https://spritefetch.com/assets/asset_jjkyggpfz9ge/v/1/",
+      "credit": "Gold Coin Icon by tstamborski, pixelart-icons (CC0, credit appreciated)"
+    },
+    "gold-key-icon.png": {
+      "by": "tstamborski",
+      "from": "https://github.com/tstamborski/pixelart-icons/blob/main/png/key16.png",
+      "via": "https://spritefetch.com/assets/asset_fahrdwmgt9mj/v/1/",
+      "credit": "Gold Key Icon by tstamborski, pixelart-icons (CC0, credit appreciated)"
+    },
+    "green-poison-potion-icon.png": {
+      "by": "tstamborski",
+      "from": "https://github.com/tstamborski/pixelart-icons/blob/main/png/potion-green32.png",
+      "via": "https://spritefetch.com/assets/asset_dd9tj8ppr5cx/v/1/",
+      "credit": "Green Poison Potion Icon by tstamborski, pixelart-icons (CC0, credit appreciated)"
+    },
+    "heart-icon.png": {
+      "by": "tstamborski",
+      "from": "https://github.com/tstamborski/pixelart-icons/blob/main/png/heart16.png",
+      "via": "https://spritefetch.com/assets/asset_t7hsg8gc2ve2/v/1/",
+      "credit": "Heart Icon by tstamborski, pixelart-icons (CC0, credit appreciated)"
+    },
+    "home-icon.png": {
+      "by": "tstamborski",
+      "from": "https://github.com/tstamborski/pixelart-icons/blob/main/png/home16.png",
+      "via": "https://spritefetch.com/assets/asset_tp3bea2k6h4t/v/1/",
+      "credit": "Home Icon by tstamborski, pixelart-icons (CC0, credit appreciated)"
+    },
+    "info-icon.png": {
+      "by": "tstamborski",
+      "from": "https://github.com/tstamborski/pixelart-icons/blob/main/png/info32.png",
+      "via": "https://spritefetch.com/assets/asset_34d5wc5te4vw/v/1/",
+      "credit": "Info Icon by tstamborski, pixelart-icons (CC0, credit appreciated)"
+    },
+    "large-heart-icon.png": {
+      "by": "tstamborski",
+      "from": "https://github.com/tstamborski/pixelart-icons/blob/main/png/heart32.png",
+      "via": "https://spritefetch.com/assets/asset_65knkz79qck5/v/1/",
+      "credit": "Large Heart Icon by tstamborski, pixelart-icons (CC0, credit appreciated)"
+    },
+    "large-red-gem-icon.png": {
+      "by": "tstamborski",
+      "from": "https://github.com/tstamborski/pixelart-icons/blob/main/png/gem32.png",
+      "via": "https://spritefetch.com/assets/asset_6782zy97dwq3/v/1/",
+      "credit": "Large Red Gem Icon by tstamborski, pixelart-icons (CC0, credit appreciated)"
+    },
+    "padlock-icon.png": {
+      "by": "tstamborski",
+      "from": "https://github.com/tstamborski/pixelart-icons/blob/main/png/lock16.png",
+      "via": "https://spritefetch.com/assets/asset_utykgkrjhdu3/v/1/",
+      "credit": "Padlock Icon by tstamborski, pixelart-icons (CC0, credit appreciated)"
+    },
+    "paper-dialog-box.png": {
+      "by": "Andrea Abellera (andreaabellera)",
+      "from": "https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/dialogbox/dialogboxpaper.png",
+      "via": "https://spritefetch.com/assets/asset_7kfzkrydebpp/v/1/",
+      "credit": "Paper Dialog Box by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)"
+    },
+    "pause-button-icon.png": {
+      "by": "tstamborski",
+      "from": "https://github.com/tstamborski/pixelart-icons/blob/main/png/pause16.png",
+      "via": "https://spritefetch.com/assets/asset_psr66yvpc2zy/v/1/",
+      "credit": "Pause Button Icon by tstamborski, pixelart-icons (CC0, credit appreciated)"
+    },
+    "play-button-icon.png": {
+      "by": "tstamborski",
+      "from": "https://github.com/tstamborski/pixelart-icons/blob/main/png/play16.png",
+      "via": "https://spritefetch.com/assets/asset_n2s78549442z/v/1/",
+      "credit": "Play Button Icon by tstamborski, pixelart-icons (CC0, credit appreciated)"
+    },
+    "poison-bottle-icon.png": {
+      "by": "tstamborski",
+      "from": "https://github.com/tstamborski/pixelart-icons/blob/main/png/poison32.png",
+      "via": "https://spritefetch.com/assets/asset_nh9hh2f96q7p/v/1/",
+      "credit": "Poison Bottle Icon by tstamborski, pixelart-icons (CC0, credit appreciated)"
+    },
+    "red-gem-icon.png": {
+      "by": "tstamborski",
+      "from": "https://github.com/tstamborski/pixelart-icons/blob/main/png/gem16.png",
+      "via": "https://spritefetch.com/assets/asset_ff9p3xn5pmu7/v/1/",
+      "credit": "Red Gem Icon by tstamborski, pixelart-icons (CC0, credit appreciated)"
+    },
+    "red-health-potion-icon.png": {
+      "by": "tstamborski",
+      "from": "https://github.com/tstamborski/pixelart-icons/blob/main/png/potion-red32.png",
+      "via": "https://spritefetch.com/assets/asset_m5skj65rmzr3/v/1/",
+      "credit": "Red Health Potion Icon by tstamborski, pixelart-icons (CC0, credit appreciated)"
+    },
+    "save-disk-icon.png": {
+      "by": "tstamborski",
+      "from": "https://github.com/tstamborski/pixelart-icons/blob/main/png/savefile16.png",
+      "via": "https://spritefetch.com/assets/asset_37s59nxm6nt2/v/1/",
+      "credit": "Save Disk Icon by tstamborski, pixelart-icons (CC0, credit appreciated)"
+    },
+    "skeleton-hand-cursor.png": {
+      "by": "Tisroc",
+      "from": "https://opengameart.org/content/spooky-cursors-pack",
+      "via": "https://spritefetch.com/assets/asset_xw95hgkxebm2/v/1/",
+      "credit": "Skeleton Hand Cursor by Tisroc, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "tnt-crate-icon.png": {
+      "by": "tstamborski",
+      "from": "https://github.com/tstamborski/pixelart-icons/blob/main/png/tnt32.png",
+      "via": "https://spritefetch.com/assets/asset_dstyeh73p4vj/v/1/",
+      "credit": "TNT Crate Icon by tstamborski, pixelart-icons (CC0, credit appreciated)"
+    },
+    "warning-sign-icon.png": {
+      "by": "tstamborski",
+      "from": "https://github.com/tstamborski/pixelart-icons/blob/main/png/warning32.png",
+      "via": "https://spritefetch.com/assets/asset_73en57y7gbw7/v/1/",
+      "credit": "Warning Sign Icon by tstamborski, pixelart-icons (CC0, credit appreciated)"
+    },
+    "werewolf-claw-cursor.png": {
+      "by": "Tisroc",
+      "from": "https://opengameart.org/content/spooky-cursors-pack",
+      "via": "https://spritefetch.com/assets/asset_rwsfxy5qhktm/v/1/",
+      "credit": "Werewolf Claw Cursor by Tisroc, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "witch-hand-cursor.png": {
+      "by": "Tisroc",
+      "from": "https://opengameart.org/content/spooky-cursors-pack",
+      "via": "https://spritefetch.com/assets/asset_8ydszjvenett/v/1/",
+      "credit": "Witch Hand Cursor by Tisroc, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "yellow-star-icon.png": {
+      "by": "tstamborski",
+      "from": "https://github.com/tstamborski/pixelart-icons/blob/main/png/star-yellow32.png",
+      "via": "https://spritefetch.com/assets/asset_jd85d9uaea5g/v/1/",
+      "credit": "Yellow Star Icon by tstamborski, pixelart-icons (CC0, credit appreciated)"
+    },
+    "zombie-hand-cursor.png": {
+      "by": "Tisroc",
+      "from": "https://opengameart.org/content/spooky-cursors-pack",
+      "via": "https://spritefetch.com/assets/asset_5tyvmvddynfe/v/1/",
+      "credit": "Zombie Hand Cursor by Tisroc, from OpenGameArt.org (CC0, credit appreciated)"
+    }
+  }
+}

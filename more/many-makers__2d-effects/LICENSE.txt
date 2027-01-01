@@ -1,0 +1,249 @@
+2D Effects
+by Many makers
+https://spritefetch.com/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank a maker, the line for each file is below.
+
+Changed for this copy:
+- Each picture got a readable name and a folder.
+
+Who made what:
+
+blood-hit-splash.png
+  Blood Hit Splash by para, from OpenGameArt.org (CC0, credit appreciated)
+  by para: https://opengameart.org/content/animated-particle-effects-2
+  found through https://spritefetch.com/assets/asset_w3zvzphu9qqk/v/1/
+blue-fire-effect.png
+  Blue Fire Effect by CodeManu, from OpenGameArt.org (CC0, credit appreciated)
+  by CodeManu: https://opengameart.org/content/free-pixel-effects-pack
+  found through https://spritefetch.com/assets/asset_5km9q7xhfvx5/v/1/
+bright-fire-effect.png
+  Bright Fire Effect by CodeManu, from OpenGameArt.org (CC0, credit appreciated)
+  by CodeManu: https://opengameart.org/content/free-pixel-effects-pack
+  found through https://spritefetch.com/assets/asset_w6chgccqy4q7/v/1/
+campfire-flames.png
+  Campfire Flames by para, from OpenGameArt.org (CC0, credit appreciated)
+  by para: https://opengameart.org/content/animated-particle-effects-2
+  found through https://spritefetch.com/assets/asset_7f5ads9ec8uc/v/1/
+fel-spell-effect.png
+  Fel Spell Effect by CodeManu, from OpenGameArt.org (CC0, credit appreciated)
+  by CodeManu: https://opengameart.org/content/free-pixel-effects-pack
+  found through https://spritefetch.com/assets/asset_av5mjgf4zy3w/v/1/
+fire-effect.png
+  Fire Effect by CodeManu, from OpenGameArt.org (CC0, credit appreciated)
+  by CodeManu: https://opengameart.org/content/free-pixel-effects-pack
+  found through https://spritefetch.com/assets/asset_6babngfkj89g/v/1/
+fire-spin-effect.png
+  Fire Spin Effect by CodeManu, from OpenGameArt.org (CC0, credit appreciated)
+  by CodeManu: https://opengameart.org/content/free-pixel-effects-pack
+  found through https://spritefetch.com/assets/asset_xamqk443da88/v/1/
+flame-lash-effect.png
+  Flame Lash Effect by CodeManu, from OpenGameArt.org (CC0, credit appreciated)
+  by CodeManu: https://opengameart.org/content/free-pixel-effects-pack
+  found through https://spritefetch.com/assets/asset_gqkkautfvcwp/v/1/
+freezing-effect.png
+  Freezing Effect by CodeManu, from OpenGameArt.org (CC0, credit appreciated)
+  by CodeManu: https://opengameart.org/content/free-pixel-effects-pack
+  found through https://spritefetch.com/assets/asset_shfxhhn3a573/v/1/
+large-pixel-smoke-cloud.png
+  Large Pixel Smoke Cloud by Reactorcore, from OpenGameArt.org (CC0, credit appreciated)
+  by Reactorcore: https://opengameart.org/content/fire-smoke-animations
+  found through https://spritefetch.com/assets/asset_fbjevqqev7e2/v/1/
+lighter-flame.png
+  Lighter Flame by para, from OpenGameArt.org (CC0, credit appreciated)
+  by para: https://opengameart.org/content/animated-particle-effects-2
+  found through https://spritefetch.com/assets/asset_wz7e4cvnhxmt/v/1/
+loading-ring-effect.png
+  Loading Ring Effect by CodeManu, from OpenGameArt.org (CC0, credit appreciated)
+  by CodeManu: https://opengameart.org/content/free-pixel-effects-pack
+  found through https://spritefetch.com/assets/asset_khme8p7626e6/v/1/
+magic-bubbles-effect.png
+  Magic Bubbles Effect by CodeManu, from OpenGameArt.org (CC0, credit appreciated)
+  by CodeManu: https://opengameart.org/content/free-pixel-effects-pack
+  found through https://spritefetch.com/assets/asset_gc6rt9sbeqnw/v/1/
+magic-eight-burst-effect.png
+  Magic Eight Burst Effect by CodeManu, from OpenGameArt.org (CC0, credit appreciated)
+  by CodeManu: https://opengameart.org/content/free-pixel-effects-pack
+  found through https://spritefetch.com/assets/asset_rrkuwpgvbhr9/v/1/
+magic-hit-effect.png
+  Magic Hit Effect by CodeManu, from OpenGameArt.org (CC0, credit appreciated)
+  by CodeManu: https://opengameart.org/content/free-pixel-effects-pack
+  found through https://spritefetch.com/assets/asset_xg54um7mfz7b/v/1/
+magic-spell-effect.png
+  Magic Spell Effect by CodeManu, from OpenGameArt.org (CC0, credit appreciated)
+  by CodeManu: https://opengameart.org/content/free-pixel-effects-pack
+  found through https://spritefetch.com/assets/asset_6vnbt29gbppd/v/1/
+midnight-effect.png
+  Midnight Effect by CodeManu, from OpenGameArt.org (CC0, credit appreciated)
+  by CodeManu: https://opengameart.org/content/free-pixel-effects-pack
+  found through https://spritefetch.com/assets/asset_wt6fz6h5eq2q/v/1/
+nebula-effect.png
+  Nebula Effect by CodeManu, from OpenGameArt.org (CC0, credit appreciated)
+  by CodeManu: https://opengameart.org/content/free-pixel-effects-pack
+  found through https://spritefetch.com/assets/asset_wwz3angrhakd/v/1/
+oily-fireball.png
+  Oily Fireball by Reactorcore, from OpenGameArt.org (CC0, credit appreciated)
+  by Reactorcore: https://opengameart.org/content/fire-smoke-animations
+  found through https://spritefetch.com/assets/asset_2mhu44kme6tx/v/1/
+phantom-effect.png
+  Phantom Effect by CodeManu, from OpenGameArt.org (CC0, credit appreciated)
+  by CodeManu: https://opengameart.org/content/free-pixel-effects-pack
+  found through https://spritefetch.com/assets/asset_y245rpprsz53/v/1/
+pixel-art-drone-explosion.png
+  Pixel Art Drone Explosion by RUOK, from OpenGameArt.org (CC0, credit appreciated)
+  by RUOK: https://opengameart.org/content/pixel-art-drone
+  found through https://spritefetch.com/assets/asset_4sedbv9bzzxs/v/1/
+pixel-art-sword-slash.png
+  Pixel Art Sword Slash by tbbk, from OpenGameArt.org (CC0, credit appreciated)
+  by tbbk: https://opengameart.org/content/pixel-art-sword-slash-effect
+  found through https://spritefetch.com/assets/asset_nt3bfkwpb3bn/v/1/
+pixel-explosion-1.png
+  Pixel Explosion 1 by ansimuz, from OpenGameArt.org (CC0, credit appreciated)
+  by ansimuz: https://opengameart.org/content/animated-explosions
+  found through https://spritefetch.com/assets/asset_33j8s7jj533g/v/1/
+pixel-explosion-2.png
+  Pixel Explosion 2 by ansimuz, from OpenGameArt.org (CC0, credit appreciated)
+  by ansimuz: https://opengameart.org/content/animated-explosions
+  found through https://spritefetch.com/assets/asset_df9b2sfxm9qj/v/1/
+pixel-explosion-3.png
+  Pixel Explosion 3 by ansimuz, from OpenGameArt.org (CC0, credit appreciated)
+  by ansimuz: https://opengameart.org/content/animated-explosions
+  found through https://spritefetch.com/assets/asset_grw8tmust5e2/v/1/
+pixel-explosion-4.png
+  Pixel Explosion 4 by ansimuz, from OpenGameArt.org (CC0, credit appreciated)
+  by ansimuz: https://opengameart.org/content/animated-explosions
+  found through https://spritefetch.com/assets/asset_n5chypdschru/v/1/
+pixel-explosion-5.png
+  Pixel Explosion 5 by ansimuz, from OpenGameArt.org (CC0, credit appreciated)
+  by ansimuz: https://opengameart.org/content/animated-explosions
+  found through https://spritefetch.com/assets/asset_z3q7tyjnkqtp/v/1/
+pixel-explosion-6.png
+  Pixel Explosion 6 by ansimuz, from OpenGameArt.org (CC0, credit appreciated)
+  by ansimuz: https://opengameart.org/content/animated-explosions
+  found through https://spritefetch.com/assets/asset_cauvhn33xqjj/v/1/
+pixel-fire-blast.png
+  Pixel Fire Blast by Reactorcore, from OpenGameArt.org (CC0, credit appreciated)
+  by Reactorcore: https://opengameart.org/content/fire-smoke-animations
+  found through https://spritefetch.com/assets/asset_4fewbudcqpap/v/1/
+pixel-fire-burst.png
+  Pixel Fire Burst by Reactorcore, from OpenGameArt.org (CC0, credit appreciated)
+  by Reactorcore: https://opengameart.org/content/fire-smoke-animations
+  found through https://spritefetch.com/assets/asset_anbscbkmkp8s/v/1/
+pixel-fire-plume.png
+  Pixel Fire Plume by Reactorcore, from OpenGameArt.org (CC0, credit appreciated)
+  by Reactorcore: https://opengameart.org/content/fire-smoke-animations
+  found through https://spritefetch.com/assets/asset_26fnv27sx5jr/v/1/
+pixel-gas-cloud.png
+  Pixel Gas Cloud by Reactorcore, from OpenGameArt.org (CC0, credit appreciated)
+  by Reactorcore: https://opengameart.org/content/fire-smoke-animations
+  found through https://spritefetch.com/assets/asset_6fb95dej32zy/v/1/
+pixel-smoke-poof.png
+  Pixel Smoke Poof by Reactorcore, from OpenGameArt.org (CC0, credit appreciated)
+  by Reactorcore: https://opengameart.org/content/fire-smoke-animations
+  found through https://spritefetch.com/assets/asset_8u5p4wb3y7g2/v/1/
+pixel-smoke-puff.png
+  Pixel Smoke Puff by Reactorcore, from OpenGameArt.org (CC0, credit appreciated)
+  by Reactorcore: https://opengameart.org/content/fire-smoke-animations
+  found through https://spritefetch.com/assets/asset_a6qvs827jtqy/v/1/
+protection-circle-effect.png
+  Protection Circle Effect by CodeManu, from OpenGameArt.org (CC0, credit appreciated)
+  by CodeManu: https://opengameart.org/content/free-pixel-effects-pack
+  found through https://spritefetch.com/assets/asset_4gykjusvj8jv/v/1/
+purple-magic-bolt.png
+  Purple Magic Bolt from The Open Bundle (Pixel Tower Defense set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Pixel Tower Defense set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Pixel%20Tower%20Defense/PixelTD%20Assets/Towers/Tower1/Tower1_bullet/tower1_bullet.png
+  found through https://spritefetch.com/assets/asset_57a5hk93rwsb/v/1/
+roguelike-spell-effects-atlas.png
+  Roguelike Spell Effects Atlas from The Open Bundle (Sprite set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Sprite set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Sprite/DoZ/effects.png
+  found through https://spritefetch.com/assets/asset_38yf34mz9mqz/v/1/
+slash-effect-desaturated.png
+  Slash Effect (Desaturated) by MetaShinryu, from OpenGameArt.org (CC0, credit appreciated)
+  by MetaShinryu: https://opengameart.org/content/slash-effect
+  found through https://spritefetch.com/assets/asset_rtvdsfxfcv25/v/1/
+slash-effect-red.png
+  Slash Effect (Red) by MetaShinryu, from OpenGameArt.org (CC0, credit appreciated)
+  by MetaShinryu: https://opengameart.org/content/slash-effect
+  found through https://spritefetch.com/assets/asset_u8qeuqfy2eqq/v/1/
+slash-effect-symmetrical-blue.png
+  Slash Effect (Symmetrical Blue) by MetaShinryu, from OpenGameArt.org (CC0, credit appreciated)
+  by MetaShinryu: https://opengameart.org/content/slash-effect
+  found through https://spritefetch.com/assets/asset_9eapjdxxpzkz/v/1/
+slash-effect-symmetrical.png
+  Slash Effect (Symmetrical) by MetaShinryu, from OpenGameArt.org (CC0, credit appreciated)
+  by MetaShinryu: https://opengameart.org/content/slash-effect
+  found through https://spritefetch.com/assets/asset_3mnhmw2cky2x/v/1/
+slash-effect-collection-big-sheet.png
+  Slash Effect Collection Big Sheet by MetaShinryu, from OpenGameArt.org (CC0, credit appreciated)
+  by MetaShinryu: https://opengameart.org/content/slash-effect-collection
+  found through https://spritefetch.com/assets/asset_b9j3w8rc4ev5/v/1/
+slash-effect-collection-huge-sheet.png
+  Slash Effect Collection Huge Sheet by MetaShinryu, from OpenGameArt.org (CC0, credit appreciated)
+  by MetaShinryu: https://opengameart.org/content/slash-effect-collection
+  found through https://spritefetch.com/assets/asset_wtvgz8shvk72/v/1/
+slash-effect-collection-small-sheet.png
+  Slash Effect Collection Small Sheet by MetaShinryu, from OpenGameArt.org (CC0, credit appreciated)
+  by MetaShinryu: https://opengameart.org/content/slash-effect-collection
+  found through https://spritefetch.com/assets/asset_xj5s8twn4dfa/v/1/
+small-pixel-smoke-puff.png
+  Small Pixel Smoke Puff by Reactorcore, from OpenGameArt.org (CC0, credit appreciated)
+  by Reactorcore: https://opengameart.org/content/fire-smoke-animations
+  found through https://spritefetch.com/assets/asset_hdymxm9jqc3e/v/1/
+soft-smoke-particle-texture-1.png
+  Soft Smoke Particle Texture 1 by Fupi, from OpenGameArt.org (CC0, credit appreciated)
+  by Fupi: https://opengameart.org/content/smoke-vapor-particles
+  found through https://spritefetch.com/assets/asset_a5yzw9vk8t9p/v/1/
+soft-smoke-particle-texture-2.png
+  Soft Smoke Particle Texture 2 by Fupi, from OpenGameArt.org (CC0, credit appreciated)
+  by Fupi: https://opengameart.org/content/smoke-vapor-particles
+  found through https://spritefetch.com/assets/asset_dj62ecefd6n4/v/1/
+soft-smoke-particle-texture-3.png
+  Soft Smoke Particle Texture 3 by Fupi, from OpenGameArt.org (CC0, credit appreciated)
+  by Fupi: https://opengameart.org/content/smoke-vapor-particles
+  found through https://spritefetch.com/assets/asset_xrypeqvwm8z3/v/1/
+soft-smoke-particle-texture-4.png
+  Soft Smoke Particle Texture 4 by Fupi, from OpenGameArt.org (CC0, credit appreciated)
+  by Fupi: https://opengameart.org/content/smoke-vapor-particles
+  found through https://spritefetch.com/assets/asset_s5uq56ppzskn/v/1/
+spell-casting-effect.png
+  Spell Casting Effect by CodeManu, from OpenGameArt.org (CC0, credit appreciated)
+  by CodeManu: https://opengameart.org/content/free-pixel-effects-pack
+  found through https://spritefetch.com/assets/asset_nv522nty9rnh/v/1/
+sunburn-effect.png
+  Sunburn Effect by CodeManu, from OpenGameArt.org (CC0, credit appreciated)
+  by CodeManu: https://opengameart.org/content/free-pixel-effects-pack
+  found through https://spritefetch.com/assets/asset_g5e62srmgz57/v/1/
+teleporter-beam.png
+  Teleporter Beam by para, from OpenGameArt.org (CC0, credit appreciated)
+  by para: https://opengameart.org/content/animated-particle-effects-2
+  found through https://spritefetch.com/assets/asset_vtkupsqb5ffd/v/1/
+thick-pixel-smoke.png
+  Thick Pixel Smoke by Reactorcore, from OpenGameArt.org (CC0, credit appreciated)
+  by Reactorcore: https://opengameart.org/content/fire-smoke-animations
+  found through https://spritefetch.com/assets/asset_tj7bumh8sjvv/v/1/
+tiny-thick-smoke-puff.png
+  Tiny Thick Smoke Puff by Reactorcore, from OpenGameArt.org (CC0, credit appreciated)
+  by Reactorcore: https://opengameart.org/content/fire-smoke-animations
+  found through https://spritefetch.com/assets/asset_grd8s5ud9s52/v/1/
+vortex-effect.png
+  Vortex Effect by CodeManu, from OpenGameArt.org (CC0, credit appreciated)
+  by CodeManu: https://opengameart.org/content/free-pixel-effects-pack
+  found through https://spritefetch.com/assets/asset_4tqcq3rtkkft/v/1/
+weapon-hit-effect.png
+  Weapon Hit Effect by CodeManu, from OpenGameArt.org (CC0, credit appreciated)
+  by CodeManu: https://opengameart.org/content/free-pixel-effects-pack
+  found through https://spritefetch.com/assets/asset_wpvefhf36jdw/v/1/
+white-burst-explosion.png
+  White Burst Explosion from The Open Bundle (Pixel Tower Defense set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Pixel Tower Defense set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Pixel%20Tower%20Defense/PixelTD%20Assets/Enemies/Explosion/explosion.png
+  found through https://spritefetch.com/assets/asset_bkf3vw5dje3a/v/1/
+white-smoke-puff-burst.png
+  White Smoke Puff Burst by Aidan_Walker, from OpenGameArt.org (CC0, credit appreciated)
+  by Aidan_Walker: https://opengameart.org/content/smoke-puff
+  found through https://spritefetch.com/assets/asset_vfefr567mpcw/v/1/
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

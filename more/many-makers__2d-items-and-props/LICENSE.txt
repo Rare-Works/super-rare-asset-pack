@@ -1,0 +1,1222 @@
+2D Items and Props
+by Many makers
+https://spritefetch.com/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank a maker, the line for each file is below.
+
+Changed for this copy:
+- Each picture got a readable name and a folder.
+- traps/3-traps-in-pixel-art.png: took away the solid background.
+- books/pixel-book-flower.png: took away the solid background.
+- books/pixel-book-globe.png: took away the solid background.
+- food-and-plants/ripe-tomato-plant.png: took away the solid background.
+- food-and-plants/tomato-plant.png: took away the solid background.
+
+Who made what:
+
+more/1-bit-chess-knight.png
+  1-Bit Chess Knight by crmaykish, 1-bit Chess Sprites (CC0, credit appreciated)
+  by crmaykish: https://github.com/crmaykish/chess_sprites_1bit/blob/main/png/knight.png
+  found through https://spritefetch.com/assets/asset_qdb4ptdwe73w/v/1/
+more/1-bit-chess-queen.png
+  1-Bit Chess Queen by crmaykish, 1-bit Chess Sprites (CC0, credit appreciated)
+  by crmaykish: https://github.com/crmaykish/chess_sprites_1bit/blob/main/png/queen.png
+  found through https://spritefetch.com/assets/asset_gs7en4mjmgrf/v/1/
+more/1-bit-chess-rook.png
+  1-Bit Chess Rook by crmaykish, 1-bit Chess Sprites (CC0, credit appreciated)
+  by crmaykish: https://github.com/crmaykish/chess_sprites_1bit/blob/main/png/rook.png
+  found through https://spritefetch.com/assets/asset_c9uk3k5tknjp/v/1/
+halloween/1-bit-coffin.png
+  1-Bit Coffin by Fava Beans, from OpenGameArt.org (CC0, credit appreciated)
+  by Fava Beans: https://opengameart.org/content/1-bit-graveyard-pixel-art-asset-pack
+  found through https://spritefetch.com/assets/asset_bwzg4x6yg29u/v/1/
+halloween/1-bit-pumpkin.png
+  1-Bit Pumpkin by Fava Beans, from OpenGameArt.org (CC0, credit appreciated)
+  by Fava Beans: https://opengameart.org/content/1-bit-graveyard-pixel-art-asset-pack
+  found through https://spritefetch.com/assets/asset_z6bufhgjfb8n/v/1/
+books/2d-magic-book-closed.png
+  2D Magic Book Closed by osanimate, from OpenGameArt.org (CC0, credit appreciated)
+  by osanimate: https://opengameart.org/content/2d-magic-book
+  found through https://spritefetch.com/assets/asset_a4fmrquwngyr/v/1/
+books/2d-magic-book-open.png
+  2D Magic Book Open by osanimate, from OpenGameArt.org (CC0, credit appreciated)
+  by osanimate: https://opengameart.org/content/2d-magic-book
+  found through https://spritefetch.com/assets/asset_ta284wxyqzke/v/1/
+traps/3-traps-in-pixel-art.png
+  3 Traps in Pixel Art by NeoCrazyGlouton, from OpenGameArt.org (CC0, credit appreciated)
+  by NeoCrazyGlouton: https://opengameart.org/content/3-traps-in-pixel-art-0
+  found through https://spritefetch.com/assets/asset_mspnfx6e4cku/v/1/
+traps/8x8-brick-big-spike-block.png
+  8x8 Brick Big Spike Block by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)
+  by UnholyMoly: https://opengameart.org/content/8x8-platformer-set
+  found through https://spritefetch.com/assets/asset_mddzthjd3w62/v/1/
+traps/8x8-brick-big-spike-block-2.png
+  8x8 Brick Big Spike Block 2 by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)
+  by UnholyMoly: https://opengameart.org/content/8x8-platformer-set
+  found through https://spritefetch.com/assets/asset_acj3yqxxy8as/v/1/
+more/8x8-castle-door-animation.png
+  8x8 Castle Door Animation by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)
+  by UnholyMoly: https://opengameart.org/content/8x8-platformer-set
+  found through https://spritefetch.com/assets/asset_bdtdbyfzy2k8/v/1/
+treasure/8x8-gold-coin-animation.png
+  8x8 Gold Coin Animation by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)
+  by UnholyMoly: https://opengameart.org/content/8x8-platformer-set
+  found through https://spritefetch.com/assets/asset_wtu89z37g6au/v/1/
+traps/8x8-grass-big-spike-cube.png
+  8x8 Grass Big Spike Cube by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)
+  by UnholyMoly: https://opengameart.org/content/8x8-platformer-set
+  found through https://spritefetch.com/assets/asset_554wdwrtjm2g/v/1/
+traps/8x8-grass-big-spike-cube-2.png
+  8x8 Grass Big Spike Cube 2 by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)
+  by UnholyMoly: https://opengameart.org/content/8x8-platformer-set
+  found through https://spritefetch.com/assets/asset_b6xxf3asfet9/v/1/
+more/8x8-grass-door-animation.png
+  8x8 Grass Door Animation by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)
+  by UnholyMoly: https://opengameart.org/content/8x8-platformer-set
+  found through https://spritefetch.com/assets/asset_auet8zf858bn/v/1/
+more/8x8-torch-animation.png
+  8x8 Torch Animation by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)
+  by UnholyMoly: https://opengameart.org/content/8x8-platformer-set
+  found through https://spritefetch.com/assets/asset_w58y2ex3gs6j/v/1/
+food-and-plants/8x8-trees.png
+  8x8 Trees by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)
+  by UnholyMoly: https://opengameart.org/content/8x8-platformer-set
+  found through https://spritefetch.com/assets/asset_at9vhj8vghew/v/1/
+vehicles/airplane-variations.png
+  Airplane Variations by zwonky, from OpenGameArt.org (CC0, credit appreciated)
+  by zwonky: https://opengameart.org/content/airplane-variations
+  found through https://spritefetch.com/assets/asset_ksmv8er54hnv/v/1/
+more/bandage-roll.png
+  Bandage Roll from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/consumables/bandage.png
+  found through https://spritefetch.com/assets/asset_wyav33qy8hnz/v/1/
+vehicles/basic-2d-car-collection.png
+  Basic 2D Car Collection by Master484, from OpenGameArt.org (CC0, credit appreciated)
+  by Master484: https://opengameart.org/content/basic-2d-car-collection
+  found through https://spritefetch.com/assets/asset_3sd88qpx5f54/v/1/
+traps/bear-trap-animation.png
+  Bear Trap Animation by stealthix, from OpenGameArt.org (CC0, credit appreciated)
+  by stealthix: https://opengameart.org/content/animated-traps
+  found through https://spritefetch.com/assets/asset_3awuswx7r9f2/v/1/
+books/bizmaster-studios-book.png
+  Bizmaster Studios Book by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_neyk89jkswwn/v/1/
+more/blue-flask.png
+  Blue Flask from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/consumables/flask.png
+  found through https://spritefetch.com/assets/asset_ks9qtquskhdb/v/2/
+vehicles/bomber-plane-player-sheet.png
+  Bomber Plane Player Sheet by CptDrunkBear, from OpenGameArt.org (CC0, credit appreciated)
+  by CptDrunkBear: https://opengameart.org/content/jet-plane-sprites-effects-and-tilesets
+  found through https://spritefetch.com/assets/asset_tnq69z4apc8x/v/1/
+more/bomber-power-up-icons.png
+  Bomber Power-Up Icons from The Open Bundle (Bombermine set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Bombermine set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Bombermine/items.png
+  found through https://spritefetch.com/assets/asset_2n44k4mnq2tb/v/1/
+more/bombs-and-power-orbs.png
+  Bombs and Power Orbs from The Open Bundle (Bombermine set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Bombermine set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Bombermine/bomb_64x64_2.png
+  found through https://spritefetch.com/assets/asset_k47v42nzp6mz/v/1/
+furniture/bookshelf.png
+  Bookshelf by AlejandroHaibi, from OpenGameArt.org (CC0, credit appreciated)
+  by AlejandroHaibi: https://opengameart.org/content/bookshelf-3
+  found through https://spritefetch.com/assets/asset_c8njv7trj7dq/v/1/
+furniture/bookshelf-clean-64px-4-sides.png
+  Bookshelf Clean 64px 4 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/interior/bookshelf/
+  found through https://spritefetch.com/assets/asset_yy96zr4b72b8/v/1/
+furniture/bookshelf-clean-64px-8-sides.png
+  Bookshelf Clean 64px 8 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/interior/bookshelf/
+  found through https://spritefetch.com/assets/asset_5zpphaetvp8k/v/1/
+furniture/bookshelf-flat-64px-4-sides.png
+  Bookshelf Flat 64px 4 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/interior/bookshelf/
+  found through https://spritefetch.com/assets/asset_hqceuhanx3bk/v/1/
+furniture/bookshelf-flat-64px-8-sides.png
+  Bookshelf Flat 64px 8 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/interior/bookshelf/
+  found through https://spritefetch.com/assets/asset_fxhuybkj4ffg/v/1/
+furniture/bookshelf-retro-64px-4-sides.png
+  Bookshelf Retro 64px 4 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/interior/bookshelf/
+  found through https://spritefetch.com/assets/asset_kq7ck56v2w49/v/1/
+furniture/bookshelf-retro-64px-8-sides.png
+  Bookshelf Retro 64px 8 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/interior/bookshelf/
+  found through https://spritefetch.com/assets/asset_3zus9agagpwn/v/1/
+furniture/bookshelf-selout-32px-4-sides.png
+  Bookshelf Selout 32px 4 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/interior/bookshelf/
+  found through https://spritefetch.com/assets/asset_nbzvuk3hs9d5/v/1/
+furniture/bookshelf-selout-32px-8-sides.png
+  Bookshelf Selout 32px 8 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/interior/bookshelf/
+  found through https://spritefetch.com/assets/asset_aevag5u9zxzw/v/1/
+furniture/bookshelf-selout-48px-4-sides.png
+  Bookshelf Selout 48px 4 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/interior/bookshelf/
+  found through https://spritefetch.com/assets/asset_etc6mdmzdcnj/v/1/
+furniture/bookshelf-selout-48px-8-sides.png
+  Bookshelf Selout 48px 8 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/interior/bookshelf/
+  found through https://spritefetch.com/assets/asset_r9k6znf7hpqk/v/1/
+furniture/bookshelf-selout-64px-4-sides.png
+  Bookshelf Selout 64px 4 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/interior/bookshelf/
+  found through https://spritefetch.com/assets/asset_gxtyfzq7ywje/v/1/
+furniture/bookshelf-selout-64px-8-sides.png
+  Bookshelf Selout 64px 8 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/interior/bookshelf/
+  found through https://spritefetch.com/assets/asset_7q2p64qg6pbe/v/1/
+food-and-plants/bread-loaf.png
+  Bread Loaf from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/consumables/bread.png
+  found through https://spritefetch.com/assets/asset_jffhcf5ns9zc/v/1/
+halloween/bright-pumpkin.png
+  Bright Pumpkin by CTatz, from OpenGameArt.org (CC0, credit appreciated)
+  by CTatz: https://opengameart.org/content/free-platformer-asset-pack-spooky
+  found through https://spritefetch.com/assets/asset_8afsp4np7wmk/v/1/
+weapons-and-armor/buckler-icon.png
+  Buckler Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)
+  by Blarumyrran: https://opengameart.org/content/osare-weapon-icons
+  found through https://spritefetch.com/assets/asset_kbcdesd6kajf/v/1/
+food-and-plants/bushes-and-hedges.png
+  Bushes and Hedges by .bee, from OpenGameArt.org (CC0, credit appreciated)
+  by .bee: https://opengameart.org/content/bushes-4
+  found through https://spritefetch.com/assets/asset_2q8svgdbmyps/v/1/
+food-and-plants/cake-slices.png
+  Cake Slices by josepharaoh99, from OpenGameArt.org (CC0, credit appreciated)
+  by josepharaoh99: https://opengameart.org/content/cake-pixel-art
+  found through https://spritefetch.com/assets/asset_uvgadm2p4ejt/v/1/
+more/camping-tent.png
+  Camping Tent by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)
+  by Andrea Abellera (andreaabellera): https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/items/tent.png
+  found through https://spritefetch.com/assets/asset_7by6bpzh3ee6/v/1/
+food-and-plants/carrot.png
+  Carrot from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/materials/carrot.png
+  found through https://spritefetch.com/assets/asset_fn8jup6cj6f9/v/1/
+more/chinese-icons.png
+  Chinese Icons by Pixel Archer, from OpenGameArt.org (CC0, credit appreciated)
+  by Pixel Archer: https://opengameart.org/content/chinese-icons
+  found through https://spritefetch.com/assets/asset_x77kq9cvazh9/v/1/
+furniture/classy-nightstand.png
+  Classy Nightstand by Turnovus, from OpenGameArt.org (CC0, credit appreciated)
+  by Turnovus: https://opengameart.org/content/classy-furniture
+  found through https://spritefetch.com/assets/asset_tmuqurtvu9e8/v/1/
+furniture/classy-nightstand-lit.png
+  Classy Nightstand Lit by Turnovus, from OpenGameArt.org (CC0, credit appreciated)
+  by Turnovus: https://opengameart.org/content/classy-furniture
+  found through https://spritefetch.com/assets/asset_ss47pu2959ge/v/1/
+furniture/classy-table.png
+  Classy Table by Turnovus, from OpenGameArt.org (CC0, credit appreciated)
+  by Turnovus: https://opengameart.org/content/classy-furniture
+  found through https://spritefetch.com/assets/asset_tze3vb67v7ar/v/1/
+furniture/classy-table-lit.png
+  Classy Table Lit by Turnovus, from OpenGameArt.org (CC0, credit appreciated)
+  by Turnovus: https://opengameart.org/content/classy-furniture
+  found through https://spritefetch.com/assets/asset_bxt3sa8b7wau/v/1/
+weapons-and-armor/cloth-tunic-icon.png
+  Cloth Tunic Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)
+  by Blarumyrran: https://opengameart.org/content/osare-weapon-icons
+  found through https://spritefetch.com/assets/asset_vhn9uyc27wbh/v/1/
+more/copper-ore.png
+  Copper Ore from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/materials/ore.png
+  found through https://spritefetch.com/assets/asset_hnas6sdsyv67/v/1/
+halloween/cream-skull.png
+  Cream Skull by CTatz, from OpenGameArt.org (CC0, credit appreciated)
+  by CTatz: https://opengameart.org/content/free-platformer-asset-pack-spooky
+  found through https://spritefetch.com/assets/asset_tkf2tbcfdmcc/v/1/
+furniture/crimelike-bank-counter.png
+  Crimelike Bank Counter by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_d73gv39vw9bw/v/1/
+furniture/crimelike-desk.png
+  Crimelike Desk by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_3zt7sb9uxk9h/v/1/
+furniture/crimelike-empty-bath-east.png
+  Crimelike Empty Bath East by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_rn8cpnny2m2q/v/1/
+furniture/crimelike-empty-bath-north.png
+  Crimelike Empty Bath North by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_xnyzn3y3vxds/v/1/
+furniture/crimelike-empty-bath-south.png
+  Crimelike Empty Bath South by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_zzhjkyfh2efq/v/1/
+furniture/crimelike-empty-bath-west.png
+  Crimelike Empty Bath West by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_mpdv5f63cujq/v/1/
+furniture/crimelike-full-bath-east.png
+  Crimelike Full Bath East by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_kq5f4jbme7ex/v/1/
+furniture/crimelike-full-bath-north.png
+  Crimelike Full Bath North by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_jd5mt6px6g2u/v/1/
+furniture/crimelike-full-bath-south.png
+  Crimelike Full Bath South by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_t4k5b4quactb/v/1/
+furniture/crimelike-full-bath-west.png
+  Crimelike Full Bath West by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_yet3q7s3hduv/v/1/
+furniture/crimelike-hi-fi.png
+  Crimelike Hi-Fi by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_rtpffsvxwce8/v/1/
+furniture/crimelike-metal-counter.png
+  Crimelike Metal Counter by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_rpa6zkvrxntn/v/1/
+furniture/crimelike-oven.png
+  Crimelike Oven by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_gjs6uq339gc3/v/1/
+furniture/crimelike-pool-table-east.png
+  Crimelike Pool Table East by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_6wmrprnvgc3c/v/1/
+furniture/crimelike-pool-table-north.png
+  Crimelike Pool Table North by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_468hen3x98dg/v/1/
+furniture/crimelike-pool-table-south.png
+  Crimelike Pool Table South by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_zqxss6fn6ymw/v/1/
+furniture/crimelike-pool-table-west.png
+  Crimelike Pool Table West by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_ymb3pjgwqx5c/v/1/
+furniture/crimelike-red-wooden-counter.png
+  Crimelike Red Wooden Counter by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_zams8jcdb3kg/v/1/
+furniture/crimelike-red-wooden-counter-2.png
+  Crimelike Red Wooden Counter 2 by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_xgy8mkxj35pd/v/1/
+furniture/crimelike-sofa-down-1.png
+  Crimelike Sofa Down 1 by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_9a87fns6qh7s/v/1/
+furniture/crimelike-sofa-down-2.png
+  Crimelike Sofa Down 2 by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_xz627wv3wxfh/v/1/
+furniture/crimelike-sofa-left-1.png
+  Crimelike Sofa Left 1 by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_zfkm89sxc7rh/v/1/
+furniture/crimelike-sofa-left-2.png
+  Crimelike Sofa Left 2 by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_gfs83pwz32ag/v/1/
+furniture/crimelike-sofa-right-1.png
+  Crimelike Sofa Right 1 by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_vkvsppp9feh8/v/1/
+furniture/crimelike-sofa-right-2.png
+  Crimelike Sofa Right 2 by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_s44nwskxfynq/v/1/
+furniture/crimelike-sofa-up-1.png
+  Crimelike Sofa Up 1 by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_9k2jx8us7hsn/v/1/
+furniture/crimelike-sofa-up-2.png
+  Crimelike Sofa Up 2 by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_vusgz7y24u7e/v/1/
+furniture/crimelike-speaker.png
+  Crimelike Speaker by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_cx3mskdefzx8/v/1/
+furniture/crimelike-teller-counter.png
+  Crimelike Teller Counter by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_pqb3b2kyvmkj/v/1/
+furniture/crimelike-wooden-bed-east.png
+  Crimelike Wooden Bed East by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_33pueazwp4bn/v/1/
+furniture/crimelike-wooden-bed-north.png
+  Crimelike Wooden Bed North by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_pexmfba8a7rg/v/1/
+furniture/crimelike-wooden-bed-south.png
+  Crimelike Wooden Bed South by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_ra3etbbu4ts8/v/1/
+furniture/crimelike-wooden-bed-west.png
+  Crimelike Wooden Bed West by extradave, from OpenGameArt.org (CC0, credit appreciated)
+  by extradave: https://opengameart.org/content/crimelike-furniture
+  found through https://spritefetch.com/assets/asset_n96kk5s7t6ze/v/1/
+food-and-plants/crops-cc0-sheet-1px-outline.png
+  Crops CC0 Sheet (1px Outline) by SnoopethDuckDuck, from OpenGameArt.org (CC0, credit appreciated)
+  by SnoopethDuckDuck: https://opengameart.org/content/crops-cc0
+  found through https://spritefetch.com/assets/asset_rh6x8mc939hp/v/1/
+food-and-plants/crops-cc0-sheet-2px-outline.png
+  Crops CC0 Sheet (2px Outline) by SnoopethDuckDuck, from OpenGameArt.org (CC0, credit appreciated)
+  by SnoopethDuckDuck: https://opengameart.org/content/crops-cc0
+  found through https://spritefetch.com/assets/asset_6dt86nxjcgp9/v/1/
+food-and-plants/crops-cc0-sheet-gold.png
+  Crops CC0 Sheet (Gold) by SnoopethDuckDuck, from OpenGameArt.org (CC0, credit appreciated)
+  by SnoopethDuckDuck: https://opengameart.org/content/crops-cc0
+  found through https://spritefetch.com/assets/asset_x6ww5kc8nv9g/v/1/
+food-and-plants/crops-cc0-sheet-grey.png
+  Crops CC0 Sheet (Grey) by SnoopethDuckDuck, from OpenGameArt.org (CC0, credit appreciated)
+  by SnoopethDuckDuck: https://opengameart.org/content/crops-cc0
+  found through https://spritefetch.com/assets/asset_xe54vdcwuscb/v/1/
+food-and-plants/crops-cc0-sheet-no-outline.png
+  Crops CC0 Sheet (No Outline) by SnoopethDuckDuck, from OpenGameArt.org (CC0, credit appreciated)
+  by SnoopethDuckDuck: https://opengameart.org/content/crops-cc0
+  found through https://spritefetch.com/assets/asset_maxa6pa52kz4/v/1/
+food-and-plants/crops-cc0-sheet-shader-for-recolouring.png
+  Crops CC0 Sheet (Shader (for Recolouring)) by SnoopethDuckDuck, from OpenGameArt.org (CC0, credit appreciated)
+  by SnoopethDuckDuck: https://opengameart.org/content/crops-cc0
+  found through https://spritefetch.com/assets/asset_sxf5vttefea5/v/1/
+weapons-and-armor/crossbow.png
+  Crossbow from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/weapons/crossbow.png
+  found through https://spritefetch.com/assets/asset_rjnmfjag37q5/v/1/
+weapons-and-armor/crowbar.png
+  Crowbar from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/weapons/crowbar.png
+  found through https://spritefetch.com/assets/asset_qg4jc45wvb95/v/2/
+weapons-and-armor/dagger.png
+  Dagger from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/weapons/dagger.png
+  found through https://spritefetch.com/assets/asset_d5jf8vyf24dt/v/1/
+weapons-and-armor/dagger-icon.png
+  Dagger Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)
+  by Blarumyrran: https://opengameart.org/content/osare-weapon-icons
+  found through https://spritefetch.com/assets/asset_dkbhb33jqgbq/v/1/
+books/dark-fantasy-book-01.png
+  Dark Fantasy Book 01 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_x8vv7qhygg2h/v/1/
+books/dark-fantasy-book-02.png
+  Dark Fantasy Book 02 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_5cfmyg2cr75t/v/1/
+halloween/demon-mask.png
+  Demon Mask from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/aa879085c1cd3aea647bf4acb85f7953bc9373cd/sprites/armors/demon-mask.png
+  found through https://spritefetch.com/assets/asset_kzuw7bf6t7kv/v/1/
+food-and-plants/desert-cactus.png
+  Desert Cactus by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)
+  by Andrea Abellera (andreaabellera): https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/items/cactus1.png
+  found through https://spritefetch.com/assets/asset_zz4jp8cqgyep/v/1/
+treasure/dragon-head-coin-emblem.png
+  Dragon Head Coin Emblem by Oyasumi, from OpenGameArt.org (CC0, credit appreciated)
+  by Oyasumi: https://opengameart.org/content/dragon-head-symbol
+  found through https://spritefetch.com/assets/asset_sk2r49zmrn9g/v/1/
+more/dragon-head-symbol.png
+  Dragon Head Symbol by Oyasumi, from OpenGameArt.org (CC0, credit appreciated)
+  by Oyasumi: https://opengameart.org/content/dragon-head-symbol
+  found through https://spritefetch.com/assets/asset_pgd55e57tuq8/v/1/
+treasure/eight-gold-coin-stacks.png
+  Eight Gold Coin Stacks by Bonsaiheldin, from OpenGameArt.org (CC0, credit appreciated)
+  by Bonsaiheldin: https://opengameart.org/content/gold-treasure-icons-16x16
+  found through https://spritefetch.com/assets/asset_xf5wf5thm8ku/v/1/
+halloween/fallen-skeleton.png
+  Fallen Skeleton by pzUH, from OpenGameArt.org (CC0, credit appreciated)
+  by pzUH: https://opengameart.org/content/free-graveyard-platformer-tileset
+  found through https://spritefetch.com/assets/asset_9n8a7hd6sx56/v/1/
+food-and-plants/farming-crops-16x16.png
+  Farming Crops 16x16 by josehzz, from OpenGameArt.org (CC0, credit appreciated)
+  by josehzz: https://opengameart.org/content/farming-crops-16x16
+  found through https://spritefetch.com/assets/asset_4r82gskyb36g/v/1/
+weapons-and-armor/fire-axe.png
+  Fire Axe from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/weapons/fireaxe.png
+  found through https://spritefetch.com/assets/asset_kuz2jpbcj9hp/v/1/
+traps/fire-trap-animation.png
+  Fire Trap Animation by stealthix, from OpenGameArt.org (CC0, credit appreciated)
+  by stealthix: https://opengameart.org/content/animated-traps
+  found through https://spritefetch.com/assets/asset_sugv76hhj6xs/v/1/
+traps/floor-spike-trap-animation.png
+  Floor Spike Trap Animation by stealthix, from OpenGameArt.org (CC0, credit appreciated)
+  by stealthix: https://opengameart.org/content/animated-traps
+  found through https://spritefetch.com/assets/asset_54q6vfqdyx77/v/1/
+food-and-plants/frying-pan.png
+  Frying Pan by Osmic, from OpenGameArt.org (CC0, credit appreciated)
+  by Osmic: https://opengameart.org/content/pan
+  found through https://spritefetch.com/assets/asset_3pu6nj64ymnt/v/1/
+more/gas-mask.png
+  Gas Mask from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/armors/gasmask.png
+  found through https://spritefetch.com/assets/asset_38zw9fwtjeqv/v/1/
+books/generic-fantasy-book.png
+  Generic Fantasy Book by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_j2v93fn8uwmf/v/1/
+treasure/gold-chalice.png
+  Gold Chalice by Bonsaiheldin, from OpenGameArt.org (CC0, credit appreciated)
+  by Bonsaiheldin: https://opengameart.org/content/gold-treasure-icons-16x16
+  found through https://spritefetch.com/assets/asset_7ktaf4384pwm/v/1/
+treasure/gold-crown.png
+  Gold Crown by Bonsaiheldin, from OpenGameArt.org (CC0, credit appreciated)
+  by Bonsaiheldin: https://opengameart.org/content/gold-treasure-icons-16x16
+  found through https://spritefetch.com/assets/asset_xrqswt68qje2/v/1/
+weapons-and-armor/gold-sword-in-coins.png
+  Gold Sword in Coins by Bonsaiheldin, from OpenGameArt.org (CC0, credit appreciated)
+  by Bonsaiheldin: https://opengameart.org/content/gold-treasure-icons-16x16
+  found through https://spritefetch.com/assets/asset_yqrwqh7t3vhj/v/1/
+treasure/gold-treasure-chest.png
+  Gold Treasure Chest by Bonsaiheldin, from OpenGameArt.org (CC0, credit appreciated)
+  by Bonsaiheldin: https://opengameart.org/content/gold-treasure-icons-16x16
+  found through https://spritefetch.com/assets/asset_jjc5et6fcxxc/v/1/
+more/grafxkid-items-and-elements.png
+  GrafxKid Items and Elements by GrafxKid, from OpenGameArt.org (CC0, credit appreciated)
+  by GrafxKid: https://opengameart.org/content/items-and-elements
+  found through https://spritefetch.com/assets/asset_c8hvybptghyb/v/1/
+halloween/grave-digger-shovel.png
+  Grave Digger Shovel by CTatz, from OpenGameArt.org (CC0, credit appreciated)
+  by CTatz: https://opengameart.org/content/free-platformer-asset-pack-spooky
+  found through https://spritefetch.com/assets/asset_qbns6eck79ew/v/1/
+weapons-and-armor/greatbow-icon.png
+  Greatbow Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)
+  by Blarumyrran: https://opengameart.org/content/osare-weapon-icons
+  found through https://spritefetch.com/assets/asset_69zne67e7m9r/v/1/
+weapons-and-armor/greatstaff-icon.png
+  Greatstaff Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)
+  by Blarumyrran: https://opengameart.org/content/osare-weapon-icons
+  found through https://spritefetch.com/assets/asset_qm45kv26vbdu/v/1/
+weapons-and-armor/greatsword-icon.png
+  Greatsword Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)
+  by Blarumyrran: https://opengameart.org/content/osare-weapon-icons
+  found through https://spritefetch.com/assets/asset_zffeu2hbf8t8/v/1/
+more/hard-hat.png
+  Hard Hat from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/armors/hard-hat.png
+  found through https://spritefetch.com/assets/asset_wap4asya6tbn/v/2/
+vehicles/helicopter-player-sheet.png
+  Helicopter Player Sheet by CptDrunkBear, from OpenGameArt.org (CC0, credit appreciated)
+  by CptDrunkBear: https://opengameart.org/content/jet-plane-sprites-effects-and-tilesets
+  found through https://spritefetch.com/assets/asset_7jy7da3qr2fv/v/1/
+vehicles/helicopter-world-sheet.png
+  Helicopter World Sheet by CptDrunkBear, from OpenGameArt.org (CC0, credit appreciated)
+  by CptDrunkBear: https://opengameart.org/content/jet-plane-sprites-effects-and-tilesets
+  found through https://spritefetch.com/assets/asset_unmzj7t3gwqc/v/1/
+furniture/home-objects.png
+  Home Objects by Jannax, from OpenGameArt.org (CC0, no credit required; optional: credit as Janna or Lilius)
+  by Jannax: https://opengameart.org/content/home-objects
+  found through https://spritefetch.com/assets/asset_z4v77kbhtyk8/v/1/
+furniture/home-objects-revised.png
+  Home Objects Revised by Jannax, from OpenGameArt.org (CC0, no credit required; optional: credit as Janna or Lilius)
+  by Jannax: https://opengameart.org/content/home-objects
+  found through https://spritefetch.com/assets/asset_jyptv7hztp2p/v/1/
+traps/industrial-traps-2d.png
+  Industrial Traps 2D by LarryIRL, from OpenGameArt.org (CC0, credit appreciated)
+  by LarryIRL: https://opengameart.org/content/industrial-traps-2d-sidescroller
+  found through https://spritefetch.com/assets/asset_f7qspffgvgnk/v/1/
+vehicles/interceptor-jet-player-sheet.png
+  Interceptor Jet Player Sheet by CptDrunkBear, from OpenGameArt.org (CC0, credit appreciated)
+  by CptDrunkBear: https://opengameart.org/content/jet-plane-sprites-effects-and-tilesets
+  found through https://spritefetch.com/assets/asset_d7qguwstf5bt/v/1/
+vehicles/interceptor-jet-world-sheet.png
+  Interceptor Jet World Sheet by CptDrunkBear, from OpenGameArt.org (CC0, credit appreciated)
+  by CptDrunkBear: https://opengameart.org/content/jet-plane-sprites-effects-and-tilesets
+  found through https://spritefetch.com/assets/asset_bst8tegxz8pk/v/1/
+furniture/isaiah658-blue-bed.png
+  Isaiah658 Blue Bed by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_fk8gea758ymw/v/1/
+furniture/isaiah658-blue-sofa-front.png
+  Isaiah658 Blue Sofa Front by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_6nta75c7ah7z/v/1/
+furniture/isaiah658-blue-sofa-side.png
+  Isaiah658 Blue Sofa Side by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_6cuh69bunqet/v/1/
+furniture/isaiah658-green-bed.png
+  Isaiah658 Green Bed by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_cnzf6jfrrd3c/v/1/
+furniture/isaiah658-green-sofa-front.png
+  Isaiah658 Green Sofa Front by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_ddyjtwbckkxu/v/1/
+furniture/isaiah658-green-sofa-side-1.png
+  Isaiah658 Green Sofa Side 1 by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_we79qakfkw2x/v/1/
+furniture/isaiah658-green-sofa-side-2.png
+  Isaiah658 Green Sofa Side 2 by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_rh5dj3hs4wat/v/1/
+furniture/isaiah658-large-table.png
+  Isaiah658 Large Table by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_hy357v75t2bs/v/1/
+furniture/isaiah658-red-bed.png
+  Isaiah658 Red Bed by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_29qdc34mbwfa/v/1/
+furniture/isaiah658-red-sofa-front.png
+  Isaiah658 Red Sofa Front by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_c3vghm9aw8zu/v/1/
+furniture/isaiah658-red-sofa-side-1.png
+  Isaiah658 Red Sofa Side 1 by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_53q7ujwevxrx/v/1/
+furniture/isaiah658-red-sofa-side-2.png
+  Isaiah658 Red Sofa Side 2 by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_uqasdva4c9sv/v/1/
+furniture/isaiah658-small-table.png
+  Isaiah658 Small Table by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_fd4vje353qdr/v/1/
+furniture/isaiah658-yellow-bed.png
+  Isaiah658 Yellow Bed by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_vqw4x3guqj2u/v/1/
+furniture/isaiah658-yellow-sofa-front.png
+  Isaiah658 Yellow Sofa Front by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_gmj7a5rmbr3z/v/1/
+furniture/isaiah658-yellow-sofa-side-1.png
+  Isaiah658 Yellow Sofa Side 1 by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_uj8srwkcbrf4/v/1/
+furniture/isaiah658-yellow-sofa-side-2.png
+  Isaiah658 Yellow Sofa Side 2 by isaiah658, from OpenGameArt.org (CC0, credit appreciated)
+  by isaiah658: https://opengameart.org/content/isaiah658s-pixel-pack-1
+  found through https://spritefetch.com/assets/asset_kqwpqkbv8qw7/v/1/
+furniture/isometric-bed-0.png
+  Isometric Bed 0 by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)
+  by RatMoleRat: https://opengameart.org/content/isometric-furniture
+  found through https://spritefetch.com/assets/asset_w6zzhrbxgh73/v/1/
+furniture/isometric-bed-1.png
+  Isometric Bed 1 by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)
+  by RatMoleRat: https://opengameart.org/content/isometric-furniture
+  found through https://spritefetch.com/assets/asset_nhuppa9ycu3s/v/1/
+furniture/isometric-bed-2.png
+  Isometric Bed 2 by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)
+  by RatMoleRat: https://opengameart.org/content/isometric-furniture
+  found through https://spritefetch.com/assets/asset_t5hupvvn739k/v/1/
+furniture/isometric-bed-3.png
+  Isometric Bed 3 by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)
+  by RatMoleRat: https://opengameart.org/content/isometric-furniture
+  found through https://spritefetch.com/assets/asset_w84v77ejsf9j/v/1/
+furniture/isometric-cabinet-0.png
+  Isometric Cabinet 0 by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)
+  by RatMoleRat: https://opengameart.org/content/isometric-furniture
+  found through https://spritefetch.com/assets/asset_hdpr2qgpzth8/v/1/
+furniture/isometric-cabinet-1.png
+  Isometric Cabinet 1 by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)
+  by RatMoleRat: https://opengameart.org/content/isometric-furniture
+  found through https://spritefetch.com/assets/asset_xxfx8sbnpjnm/v/1/
+furniture/isometric-cabinet-2.png
+  Isometric Cabinet 2 by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)
+  by RatMoleRat: https://opengameart.org/content/isometric-furniture
+  found through https://spritefetch.com/assets/asset_t7wngsk49h8z/v/1/
+furniture/isometric-cabinet-3.png
+  Isometric Cabinet 3 by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)
+  by RatMoleRat: https://opengameart.org/content/isometric-furniture
+  found through https://spritefetch.com/assets/asset_pwvtfgzejbcu/v/1/
+furniture/isometric-chair-0.png
+  Isometric Chair 0 by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)
+  by RatMoleRat: https://opengameart.org/content/isometric-furniture
+  found through https://spritefetch.com/assets/asset_sbnhyz6g7rty/v/1/
+furniture/isometric-chair-1.png
+  Isometric Chair 1 by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)
+  by RatMoleRat: https://opengameart.org/content/isometric-furniture
+  found through https://spritefetch.com/assets/asset_rs5myw2mc6gf/v/1/
+furniture/isometric-chair-2.png
+  Isometric Chair 2 by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)
+  by RatMoleRat: https://opengameart.org/content/isometric-furniture
+  found through https://spritefetch.com/assets/asset_mrakc5wqc8dt/v/1/
+furniture/isometric-chair-3.png
+  Isometric Chair 3 by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)
+  by RatMoleRat: https://opengameart.org/content/isometric-furniture
+  found through https://spritefetch.com/assets/asset_cfp46tnnn5eq/v/1/
+furniture/isometric-table.png
+  Isometric Table by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)
+  by RatMoleRat: https://opengameart.org/content/isometric-furniture
+  found through https://spritefetch.com/assets/asset_56gjtsgpym96/v/1/
+vehicles/isometric-vehicles-black.png
+  Isometric Vehicles (Black) by eracoon, from OpenGameArt.org (CC0, credit appreciated)
+  by eracoon: https://opengameart.org/content/isometric-vehicles
+  found through https://spritefetch.com/assets/asset_nvj3vuu2acr7/v/1/
+vehicles/isometric-vehicles-blue.png
+  Isometric Vehicles (Blue) by eracoon, from OpenGameArt.org (CC0, credit appreciated)
+  by eracoon: https://opengameart.org/content/isometric-vehicles
+  found through https://spritefetch.com/assets/asset_znx6bf69bxsm/v/1/
+vehicles/isometric-vehicles-green.png
+  Isometric Vehicles (Green) by eracoon, from OpenGameArt.org (CC0, credit appreciated)
+  by eracoon: https://opengameart.org/content/isometric-vehicles
+  found through https://spritefetch.com/assets/asset_wxjyansprdup/v/1/
+vehicles/isometric-vehicles-grey.png
+  Isometric Vehicles (Grey) by eracoon, from OpenGameArt.org (CC0, credit appreciated)
+  by eracoon: https://opengameart.org/content/isometric-vehicles
+  found through https://spritefetch.com/assets/asset_b69c3c64hcrb/v/1/
+vehicles/isometric-vehicles-orange.png
+  Isometric Vehicles (Orange) by eracoon, from OpenGameArt.org (CC0, credit appreciated)
+  by eracoon: https://opengameart.org/content/isometric-vehicles
+  found through https://spritefetch.com/assets/asset_t2zq3ek3f3ke/v/1/
+vehicles/isometric-vehicles-red.png
+  Isometric Vehicles (Red) by eracoon, from OpenGameArt.org (CC0, credit appreciated)
+  by eracoon: https://opengameart.org/content/isometric-vehicles
+  found through https://spritefetch.com/assets/asset_7u3thehmcybk/v/1/
+vehicles/isometric-vehicles-white.png
+  Isometric Vehicles (White) by eracoon, from OpenGameArt.org (CC0, credit appreciated)
+  by eracoon: https://opengameart.org/content/isometric-vehicles
+  found through https://spritefetch.com/assets/asset_6ybhn69r7y49/v/1/
+vehicles/isometric-vehicles-yellow.png
+  Isometric Vehicles (Yellow) by eracoon, from OpenGameArt.org (CC0, credit appreciated)
+  by eracoon: https://opengameart.org/content/isometric-vehicles
+  found through https://spritefetch.com/assets/asset_vbbux7f2636h/v/1/
+halloween/jack-o-lantern-animation.png
+  Jack-o'-Lantern Animation by MELLE, from OpenGameArt.org (CC0, credit appreciated)
+  by MELLE: https://opengameart.org/content/halloween-animation-pumpkin
+  found through https://spritefetch.com/assets/asset_a2g7mufp6xxc/v/1/
+halloween/jack-o-lantern-mask.png
+  Jack-o'-Lantern Mask from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/aa879085c1cd3aea647bf4acb85f7953bc9373cd/sprites/armors/jack-o-lantern-mask.png
+  found through https://spritefetch.com/assets/asset_wryvfbthnzwd/v/1/
+halloween/jack-o-lantern-dark-eyes.png
+  Jack-o'-Lantern, Dark Eyes by GreyFrogGames, from OpenGameArt.org (CC0, credit appreciated)
+  by GreyFrogGames: https://opengameart.org/content/halloween-pumpkin-1
+  found through https://spritefetch.com/assets/asset_cbkgt742b274/v/1/
+halloween/jack-o-lantern-glowing-eyes.png
+  Jack-o'-Lantern, Glowing Eyes by GreyFrogGames, from OpenGameArt.org (CC0, credit appreciated)
+  by GreyFrogGames: https://opengameart.org/content/halloween-pumpkin-1
+  found through https://spritefetch.com/assets/asset_p2922wt329jw/v/1/
+vehicles/jet-fighter-banking-32x32.png
+  Jet Fighter Banking 32x32 by knekko, from OpenGameArt.org (CC0, credit appreciated)
+  by knekko: https://opengameart.org/content/jet-fighter-concept
+  found through https://spritefetch.com/assets/asset_wh2fgp39j47t/v/1/
+vehicles/jet-fighter-banking-32x39.png
+  Jet Fighter Banking 32x39 by knekko, from OpenGameArt.org (CC0, credit appreciated)
+  by knekko: https://opengameart.org/content/jet-fighter-concept
+  found through https://spritefetch.com/assets/asset_c8fjr99d4577/v/1/
+vehicles/jet-fighter-high-resolution.png
+  Jet Fighter High Resolution by knekko, from OpenGameArt.org (CC0, credit appreciated)
+  by knekko: https://opengameart.org/content/jet-fighter-concept
+  found through https://spritefetch.com/assets/asset_53wj3vs5b8cy/v/1/
+weapons-and-armor/katana.png
+  Katana from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/weapons/katana.png
+  found through https://spritefetch.com/assets/asset_wfj6cdb5amns/v/1/
+weapons-and-armor/kite-shield-icon.png
+  Kite Shield Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)
+  by Blarumyrran: https://opengameart.org/content/osare-weapon-icons
+  found through https://spritefetch.com/assets/asset_929dqmnqs2xj/v/1/
+weapons-and-armor/leather-armor-icon.png
+  Leather Armor Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)
+  by Blarumyrran: https://opengameart.org/content/osare-weapon-icons
+  found through https://spritefetch.com/assets/asset_xhbf3zqyxjx7/v/1/
+more/leather-boots.png
+  Leather Boots from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/armors/boots.png
+  found through https://spritefetch.com/assets/asset_khgze36m9xgx/v/1/
+weapons-and-armor/longbow-icon.png
+  Longbow Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)
+  by Blarumyrran: https://opengameart.org/content/osare-weapon-icons
+  found through https://spritefetch.com/assets/asset_ttjueje3ycg4/v/1/
+weapons-and-armor/longsword.png
+  Longsword from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/weapons/longsword.png
+  found through https://spritefetch.com/assets/asset_4ryhgn5w67uv/v/1/
+weapons-and-armor/longsword-icon.png
+  Longsword Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)
+  by Blarumyrran: https://opengameart.org/content/osare-weapon-icons
+  found through https://spritefetch.com/assets/asset_6pdm97jr92ev/v/1/
+books/magic-book-blue.png
+  Magic Book Blue by Rafaelchm, from OpenGameArt.org (CC0, credit appreciated)
+  by Rafaelchm: https://opengameart.org/content/magic-books
+  found through https://spritefetch.com/assets/asset_5dmacrb4c53k/v/1/
+books/magic-book-brown.png
+  Magic Book Brown by Rafaelchm, from OpenGameArt.org (CC0, credit appreciated)
+  by Rafaelchm: https://opengameart.org/content/magic-books
+  found through https://spritefetch.com/assets/asset_p9vv2c2srfpx/v/1/
+books/magic-book-green.png
+  Magic Book Green by Rafaelchm, from OpenGameArt.org (CC0, credit appreciated)
+  by Rafaelchm: https://opengameart.org/content/magic-books
+  found through https://spritefetch.com/assets/asset_mexjmzn9s4rb/v/1/
+books/magic-book-red.png
+  Magic Book Red by Rafaelchm, from OpenGameArt.org (CC0, credit appreciated)
+  by Rafaelchm: https://opengameart.org/content/magic-books
+  found through https://spritefetch.com/assets/asset_feyq7ekpj4ua/v/1/
+weapons-and-armor/magic-rod-icon.png
+  Magic Rod Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)
+  by Blarumyrran: https://opengameart.org/content/osare-weapon-icons
+  found through https://spritefetch.com/assets/asset_y7cb26xgfdta/v/1/
+weapons-and-armor/magic-wand-icon.png
+  Magic Wand Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)
+  by Blarumyrran: https://opengameart.org/content/osare-weapon-icons
+  found through https://spritefetch.com/assets/asset_bahw8nu9gmjv/v/1/
+more/medkit.png
+  Medkit from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/consumables/medkit.png
+  found through https://spritefetch.com/assets/asset_r8j3msned7m4/v/1/
+halloween/melting-candle.png
+  Melting Candle by CTatz, from OpenGameArt.org (CC0, credit appreciated)
+  by CTatz: https://opengameart.org/content/free-platformer-asset-pack-spooky
+  found through https://spritefetch.com/assets/asset_m8jth7g5bprn/v/1/
+treasure/metal-ingot.png
+  Metal Ingot from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/materials/ingot.png
+  found through https://spritefetch.com/assets/asset_7h4d9q4r9zdg/v/1/
+more/mini-power-up-icons.png
+  Mini Power-Up Icons from The Open Bundle (Bombermine set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Bombermine set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Bombermine/items_mini.png
+  found through https://spritefetch.com/assets/asset_svqbpvgntkzx/v/1/
+more/minimalist-block-tile.png
+  Minimalist Block Tile by bart, from OpenGameArt.org (CC0, credit appreciated)
+  by bart: https://opengameart.org/content/man
+  found through https://spritefetch.com/assets/asset_tbct36x6bkcw/v/1/
+more/minimalist-brick-tile.png
+  Minimalist Brick Tile by bart, from OpenGameArt.org (CC0, credit appreciated)
+  by bart: https://opengameart.org/content/man
+  found through https://spritefetch.com/assets/asset_zp8yuxaq42as/v/1/
+more/minimalist-filled-block-tile.png
+  Minimalist Filled Block Tile by bart, from OpenGameArt.org (CC0, credit appreciated)
+  by bart: https://opengameart.org/content/man
+  found through https://spritefetch.com/assets/asset_kn7k83ajt8xf/v/1/
+traps/minimalist-spike-tile.png
+  Minimalist Spike Tile by bart, from OpenGameArt.org (CC0, credit appreciated)
+  by bart: https://opengameart.org/content/man
+  found through https://spritefetch.com/assets/asset_2pygyjywgu8e/v/1/
+more/minimalist-water-tile.png
+  Minimalist Water Tile by bart, from OpenGameArt.org (CC0, credit appreciated)
+  by bart: https://opengameart.org/content/man
+  found through https://spritefetch.com/assets/asset_afrmnh4x6euh/v/1/
+more/minimalist-water-wave-tile.png
+  Minimalist Water Wave Tile by bart, from OpenGameArt.org (CC0, credit appreciated)
+  by bart: https://opengameart.org/content/man
+  found through https://spritefetch.com/assets/asset_srxmsx2y63te/v/1/
+halloween/mummy-mask.png
+  Mummy Mask from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/aa879085c1cd3aea647bf4acb85f7953bc9373cd/sprites/armors/mummy-mask.png
+  found through https://spritefetch.com/assets/asset_casxkzk6kf6c/v/1/
+books/openclipart-book-01.png
+  OpenClipart Book 01 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_6ecuj3kfkw6p/v/1/
+books/openclipart-book-02.png
+  OpenClipart Book 02 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_wda58aw7v4y2/v/1/
+books/openclipart-book-03.png
+  OpenClipart Book 03 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_5gbhjkfahu4h/v/1/
+books/openclipart-book-04.png
+  OpenClipart Book 04 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_n8gxpfkrnxtu/v/1/
+books/openclipart-book-05.png
+  OpenClipart Book 05 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_dc5c2j47h9cv/v/1/
+books/openclipart-book-06.png
+  OpenClipart Book 06 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_gbua3482swun/v/1/
+books/openclipart-book-07.png
+  OpenClipart Book 07 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_gk4k8pg2yxx4/v/1/
+books/openclipart-book-08.png
+  OpenClipart Book 08 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_u8gf8gy6qnjy/v/1/
+books/openclipart-book-09.png
+  OpenClipart Book 09 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_f7kf9mgm22ey/v/1/
+books/openclipart-book-10.png
+  OpenClipart Book 10 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_ea8vev2w979r/v/1/
+books/openclipart-book-11.png
+  OpenClipart Book 11 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_grcj2h55u9tj/v/1/
+books/openclipart-book-12.png
+  OpenClipart Book 12 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_4znxp75qkcsv/v/1/
+books/openclipart-book-13.png
+  OpenClipart Book 13 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_jpr7x656d6ua/v/1/
+books/openclipart-book-14.png
+  OpenClipart Book 14 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_ffg3g5u2ddfh/v/1/
+books/openclipart-book-15.png
+  OpenClipart Book 15 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_9yvxsbbzsen5/v/1/
+books/openclipart-holy-book-01.png
+  OpenClipart Holy Book 01 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_h5df4e4y3zr4/v/1/
+books/openclipart-holy-book-02.png
+  OpenClipart Holy Book 02 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_cmrk59hz4usy/v/1/
+books/openclipart-notebook.png
+  OpenClipart Notebook by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_r9bzzrvwfzz7/v/1/
+books/openclipart-open-book-01.png
+  OpenClipart Open Book 01 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_grrawsck4b5p/v/1/
+books/openclipart-open-book-02.png
+  OpenClipart Open Book 02 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_22zh6aj32p64/v/1/
+books/openclipart-open-book-03.png
+  OpenClipart Open Book 03 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_udnvk8ykxsyh/v/1/
+books/openclipart-open-book-04.png
+  OpenClipart Open Book 04 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_9t72m4fejhae/v/1/
+books/openclipart-open-book-05.png
+  OpenClipart Open Book 05 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_rfdusju76enb/v/1/
+books/openclipart-open-book-06.png
+  OpenClipart Open Book 06 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_n3fbpp2x952n/v/1/
+books/openclipart-open-book-07.png
+  OpenClipart Open Book 07 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_npym2ets2uhq/v/1/
+halloween/pale-pumpkin.png
+  Pale Pumpkin by CTatz, from OpenGameArt.org (CC0, credit appreciated)
+  by CTatz: https://opengameart.org/content/free-platformer-asset-pack-spooky
+  found through https://spritefetch.com/assets/asset_fb6srnjjbhhz/v/1/
+food-and-plants/palm-tree.png
+  Palm Tree from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/trees/palm_tree.png
+  found through https://spritefetch.com/assets/asset_3bfyp38f8gec/v/1/
+weapons-and-armor/pickaxe.png
+  Pickaxe from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/weapons/pickaxe.png
+  found through https://spritefetch.com/assets/asset_8xv8tqmwkjbg/v/1/
+food-and-plants/pine-tree.png
+  Pine Tree from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/trees/pine.png
+  found through https://spritefetch.com/assets/asset_3ybbn83f32hq/v/1/
+more/pirate-hat.png
+  Pirate Hat from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/armors/pirate-hat.png
+  found through https://spritefetch.com/assets/asset_mnjw9y523tr7/v/1/
+traps/pit-trap-spikes.png
+  Pit Trap Spikes by stealthix, from OpenGameArt.org (CC0, credit appreciated)
+  by stealthix: https://opengameart.org/content/animated-traps
+  found through https://spritefetch.com/assets/asset_v7ecnpz7h3bg/v/1/
+furniture/pixel-art-bed.png
+  Pixel Art Bed by ArlanTR, from OpenGameArt.org (CC0, credit appreciated)
+  by ArlanTR: https://opengameart.org/content/bed-pixel-art
+  found through https://spritefetch.com/assets/asset_63nzteyrgbmf/v/1/
+furniture/pixel-art-bookcase.png
+  Pixel Art Bookcase by bonzille, from OpenGameArt.org (CC0, credit appreciated)
+  by bonzille: https://opengameart.org/content/pixel-art-bookcase
+  found through https://spritefetch.com/assets/asset_p2uzf8sk2mhg/v/1/
+vehicles/pixel-art-drone.png
+  Pixel Art Drone by RUOK, from OpenGameArt.org (CC0, credit appreciated)
+  by RUOK: https://opengameart.org/content/pixel-art-drone
+  found through https://spritefetch.com/assets/asset_qs35ygc3ud7w/v/1/
+books/pixel-book-flower.png
+  Pixel Book Flower by Blue, from OpenGameArt.org (CC0, credit appreciated)
+  by Blue: https://opengameart.org/content/pixel-books
+  found through https://spritefetch.com/assets/asset_gjtg974yjmhy/v/1/
+books/pixel-book-globe.png
+  Pixel Book Globe by Blue, from OpenGameArt.org (CC0, credit appreciated)
+  by Blue: https://opengameart.org/content/pixel-books
+  found through https://spritefetch.com/assets/asset_36szs6wap76f/v/1/
+furniture/pixel-couches.png
+  Pixel Couches by iletzy, from OpenGameArt.org (CC0, credit appreciated)
+  by iletzy: https://opengameart.org/content/pixel-couches
+  found through https://spritefetch.com/assets/asset_p6h5uppk868n/v/1/
+halloween/plague-doctor-mask.png
+  Plague Doctor Mask from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/aa879085c1cd3aea647bf4acb85f7953bc9373cd/sprites/armors/plague-doctor-mask.png
+  found through https://spritefetch.com/assets/asset_y8y4qwcft4cv/v/1/
+food-and-plants/potato.png
+  Potato from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/consumables/potato.png
+  found through https://spritefetch.com/assets/asset_48e7g9kx9mwf/v/1/
+traps/push-trap-front-animation.png
+  Push Trap Front Animation by stealthix, from OpenGameArt.org (CC0, credit appreciated)
+  by stealthix: https://opengameart.org/content/animated-traps
+  found through https://spritefetch.com/assets/asset_xxrxwzmfw5d8/v/1/
+traps/push-trap-right-animation.png
+  Push Trap Right Animation by stealthix, from OpenGameArt.org (CC0, credit appreciated)
+  by stealthix: https://opengameart.org/content/animated-traps
+  found through https://spritefetch.com/assets/asset_pg392gqybbjr/v/1/
+vehicles/quadcopter-drone.png
+  Quadcopter Drone by NettySvit, from OpenGameArt.org (CC0, credit appreciated)
+  by NettySvit: https://opengameart.org/content/drone-48x48px
+  found through https://spritefetch.com/assets/asset_8bqw72kkx42f/v/1/
+books/rpg-item-book-closed.png
+  RPG Item Book Closed by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_tkg3pva6trt8/v/1/
+books/rpg-item-book-face-down.png
+  RPG Item Book Face Down by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_er73rnz5jwkb/v/1/
+books/rpg-item-book-open.png
+  RPG Item Book Open by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_98dgn5d79esq/v/1/
+books/rpg-item-parchment.png
+  RPG Item Parchment by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge: https://opengameart.org/content/cc0-book-icons
+  found through https://spritefetch.com/assets/asset_bgj9zfnxmdvp/v/1/
+traps/red-spikes.png
+  Red Spikes by MrOnion, from OpenGameArt.org (CC0, credit appreciated)
+  by MrOnion: https://opengameart.org/content/red-spikes
+  found through https://spritefetch.com/assets/asset_8hg8dpe7fmgr/v/1/
+food-and-plants/ripe-tomato-plant.png
+  Ripe Tomato Plant by Monklet80, from OpenGameArt.org (CC0, credit appreciated)
+  by Monklet80: https://opengameart.org/content/32-pixels-tomato-plants
+  found through https://spritefetch.com/assets/asset_e6tduy5abyh2/v/1/
+food-and-plants/round-maple-tree.png
+  Round Maple Tree from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/trees/maple.png
+  found through https://spritefetch.com/assets/asset_zjxweypkde57/v/1/
+halloween/scarecrow-mask.png
+  Scarecrow Mask from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/aa879085c1cd3aea647bf4acb85f7953bc9373cd/sprites/armors/scarecrow-mask.png
+  found through https://spritefetch.com/assets/asset_wt968uek9q6c/v/1/
+treasure/shiny-3d-spinning-coin.png
+  Shiny 3D Spinning Coin by Dominical, from OpenGameArt.org (CC0, credit appreciated)
+  by Dominical: https://opengameart.org/content/3d-spinning-gold-coin-sprite
+  found through https://spritefetch.com/assets/asset_bkh2m8xbvxgg/v/1/
+weapons-and-armor/shortbow-icon.png
+  Shortbow Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)
+  by Blarumyrran: https://opengameart.org/content/osare-weapon-icons
+  found through https://spritefetch.com/assets/asset_2uwsvd45kbnw/v/1/
+weapons-and-armor/shortsword-icon.png
+  Shortsword Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)
+  by Blarumyrran: https://opengameart.org/content/osare-weapon-icons
+  found through https://spritefetch.com/assets/asset_7pkmsnrr9xa5/v/1/
+more/shrine-headstone.png
+  Shrine Headstone by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)
+  by Andrea Abellera (andreaabellera): https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/items/headstone.png
+  found through https://spritefetch.com/assets/asset_8dx7tbea34ww/v/1/
+vehicles/side-view-bus.png
+  Side-View Bus by knik1985, from OpenGameArt.org (CC0, credit appreciated)
+  by knik1985: https://opengameart.org/content/bus
+  found through https://spritefetch.com/assets/asset_wpczx4u63ua4/v/1/
+treasure/single-gold-coin.png
+  Single Gold Coin by Bonsaiheldin, from OpenGameArt.org (CC0, credit appreciated)
+  by Bonsaiheldin: https://opengameart.org/content/gold-treasure-icons-16x16
+  found through https://spritefetch.com/assets/asset_sdvu5z8cj5g8/v/1/
+traps/single-spike-trap.png
+  Single Spike Trap by mr_eze, from OpenGameArt.org (CC0, credit appreciated)
+  by mr_eze: https://opengameart.org/content/spike-trap
+  found through https://spritefetch.com/assets/asset_bfpd3c6xhpp8/v/1/
+treasure/sixteen-gold-coin-stacks.png
+  Sixteen Gold Coin Stacks by Bonsaiheldin, from OpenGameArt.org (CC0, credit appreciated)
+  by Bonsaiheldin: https://opengameart.org/content/gold-treasure-icons-16x16
+  found through https://spritefetch.com/assets/asset_zgc3d9g8s2p7/v/1/
+weapons-and-armor/sledgehammer.png
+  Sledgehammer from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/weapons/sledgehammer.png
+  found through https://spritefetch.com/assets/asset_huujpwf3s2y3/v/1/
+weapons-and-armor/slingshot-icon.png
+  Slingshot Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)
+  by Blarumyrran: https://opengameart.org/content/osare-weapon-icons
+  found through https://spritefetch.com/assets/asset_s825a2q9kw4m/v/1/
+food-and-plants/snowy-pine-tree.png
+  Snowy Pine Tree by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)
+  by Andrea Abellera (andreaabellera): https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/items/tree.png
+  found through https://spritefetch.com/assets/asset_a3kxbss23z4m/v/1/
+weapons-and-armor/spear.png
+  Spear from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/weapons/spear.png
+  found through https://spritefetch.com/assets/asset_mfkncr4s5g8f/v/1/
+traps/spike-trap-base.png
+  Spike Trap Base by mr_eze, from OpenGameArt.org (CC0, credit appreciated)
+  by mr_eze: https://opengameart.org/content/spike-trap
+  found through https://spritefetch.com/assets/asset_28f5ez73gr3a/v/1/
+traps/spike-trap-clean-40px-4-sides.png
+  Spike Trap Clean 40px 4 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/dungeon/spike-trap/
+  found through https://spritefetch.com/assets/asset_y3bbtgnpn9b7/v/1/
+traps/spike-trap-clean-40px-8-sides.png
+  Spike Trap Clean 40px 8 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/dungeon/spike-trap/
+  found through https://spritefetch.com/assets/asset_r6544dtr8wgk/v/1/
+traps/spike-trap-flat-40px-4-sides.png
+  Spike Trap Flat 40px 4 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/dungeon/spike-trap/
+  found through https://spritefetch.com/assets/asset_gedsqknnjn8j/v/1/
+traps/spike-trap-flat-40px-8-sides.png
+  Spike Trap Flat 40px 8 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/dungeon/spike-trap/
+  found through https://spritefetch.com/assets/asset_cm77fv3eqy7w/v/1/
+traps/spike-trap-height-strip.png
+  Spike Trap Height Strip by mr_eze, from OpenGameArt.org (CC0, credit appreciated)
+  by mr_eze: https://opengameart.org/content/spike-trap
+  found through https://spritefetch.com/assets/asset_r52ew8hm8n56/v/1/
+traps/spike-trap-retro-40px-4-sides.png
+  Spike Trap Retro 40px 4 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/dungeon/spike-trap/
+  found through https://spritefetch.com/assets/asset_yred7bqbp5gq/v/1/
+traps/spike-trap-retro-40px-8-sides.png
+  Spike Trap Retro 40px 8 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/dungeon/spike-trap/
+  found through https://spritefetch.com/assets/asset_fcmzgpebur5v/v/1/
+traps/spike-trap-selout-32px-4-sides.png
+  Spike Trap Selout 32px 4 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/dungeon/spike-trap/
+  found through https://spritefetch.com/assets/asset_gyx3xkwdcp84/v/1/
+traps/spike-trap-selout-32px-8-sides.png
+  Spike Trap Selout 32px 8 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/dungeon/spike-trap/
+  found through https://spritefetch.com/assets/asset_ap8fqn3uep34/v/1/
+traps/spike-trap-selout-40px-4-sides.png
+  Spike Trap Selout 40px 4 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/dungeon/spike-trap/
+  found through https://spritefetch.com/assets/asset_tdzqr6k5z4r7/v/1/
+traps/spike-trap-selout-40px-8-sides.png
+  Spike Trap Selout 40px 8 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/dungeon/spike-trap/
+  found through https://spritefetch.com/assets/asset_c7fd3qyam5m7/v/1/
+traps/spike-trap-selout-48px-4-sides.png
+  Spike Trap Selout 48px 4 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/dungeon/spike-trap/
+  found through https://spritefetch.com/assets/asset_zy3vjza949h3/v/1/
+traps/spike-trap-selout-48px-8-sides.png
+  Spike Trap Selout 48px 8 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/dungeon/spike-trap/
+  found through https://spritefetch.com/assets/asset_t7bk65ur2q38/v/1/
+traps/spike-trap-selout-64px-4-sides.png
+  Spike Trap Selout 64px 4 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/dungeon/spike-trap/
+  found through https://spritefetch.com/assets/asset_bbxj7b685bdk/v/1/
+traps/spike-trap-selout-64px-8-sides.png
+  Spike Trap Selout 64px 8 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/dungeon/spike-trap/
+  found through https://spritefetch.com/assets/asset_mvcgvsydatte/v/1/
+treasure/spinning-gold-coin.png
+  Spinning Gold Coin by Pixel-boy for Sparklin Labs (CC0, credit appreciated)
+  by Pixel-boy (Sparklin Labs): https://github.com/sparklinlabs/superpowers-asset-packs/blob/master/ninja-adventure/items/coin-2.png
+  found through https://spritefetch.com/assets/asset_nkd9yt55wpm8/v/1/
+treasure/stack-of-four-gold-coins.png
+  Stack of Four Gold Coins by Bonsaiheldin, from OpenGameArt.org (CC0, credit appreciated)
+  by Bonsaiheldin: https://opengameart.org/content/gold-treasure-icons-16x16
+  found through https://spritefetch.com/assets/asset_u64y5rdhm35v/v/1/
+weapons-and-armor/steel-plate-armor-icon.png
+  Steel Plate Armor Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)
+  by Blarumyrran: https://opengameart.org/content/osare-weapon-icons
+  found through https://spritefetch.com/assets/asset_5x2mnhrrr44s/v/1/
+more/stone-fountain.png
+  Stone Fountain by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)
+  by Andrea Abellera (andreaabellera): https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/items/fountain.png
+  found through https://spritefetch.com/assets/asset_awxjguxesywq/v/1/
+more/stone-well.png
+  Stone Well by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)
+  by Andrea Abellera (andreaabellera): https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/items/well.png
+  found through https://spritefetch.com/assets/asset_y35uh7hjbw9h/v/1/
+more/street-lamppost.png
+  Street Lamppost by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)
+  by Andrea Abellera (andreaabellera): https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/items/lamppost.png
+  found through https://spritefetch.com/assets/asset_8fg58sgrqcy6/v/1/
+vehicles/supply-plane-player-sheet.png
+  Supply Plane Player Sheet by CptDrunkBear, from OpenGameArt.org (CC0, credit appreciated)
+  by CptDrunkBear: https://opengameart.org/content/jet-plane-sprites-effects-and-tilesets
+  found through https://spritefetch.com/assets/asset_urt6q5tnfmjm/v/1/
+vehicles/supply-plane-world-sheet.png
+  Supply Plane World Sheet by CptDrunkBear, from OpenGameArt.org (CC0, credit appreciated)
+  by CptDrunkBear: https://opengameart.org/content/jet-plane-sprites-effects-and-tilesets
+  found through https://spritefetch.com/assets/asset_xvygs964f7ys/v/1/
+vehicles/the-boat.png
+  The Boat by shangri-la, from OpenGameArt.org (CC0, credit appreciated)
+  by shangri-la: https://opengameart.org/content/the-boat
+  found through https://spritefetch.com/assets/asset_k8gdg8yvhbz7/v/1/
+treasure/three-gold-ingots.png
+  Three Gold Ingots by Bonsaiheldin, from OpenGameArt.org (CC0, credit appreciated)
+  by Bonsaiheldin: https://opengameart.org/content/gold-treasure-icons-16x16
+  found through https://spritefetch.com/assets/asset_vjuxkhfg3ecf/v/1/
+traps/three-spike-traps.png
+  Three Spike Traps by mr_eze, from OpenGameArt.org (CC0, credit appreciated)
+  by mr_eze: https://opengameart.org/content/spike-trap
+  found through https://spritefetch.com/assets/asset_8as5fdshnffx/v/1/
+food-and-plants/tomato-plant.png
+  Tomato Plant by Monklet80, from OpenGameArt.org (CC0, credit appreciated)
+  by Monklet80: https://opengameart.org/content/32-pixels-tomato-plants
+  found through https://spritefetch.com/assets/asset_xnny35zuj4jp/v/1/
+more/top-down-dumpster.png
+  Top-Down Dumpster by An_On_JP, from OpenGameArt.org (CC0, credit appreciated)
+  by An_On_JP: https://opengameart.org/content/top-down-dumpster
+  found through https://spritefetch.com/assets/asset_fdtbw53tuard/v/1/
+more/trash-can.png
+  Trash Can by dant-e, from OpenGameArt.org (CC0, credit appreciated)
+  by dant-e: https://opengameart.org/content/trash-can
+  found through https://spritefetch.com/assets/asset_vprgzqm7nb92/v/1/
+food-and-plants/trees-and-bushes.png
+  Trees and Bushes by ansimuz, from OpenGameArt.org (CC0, credit appreciated)
+  by ansimuz: https://opengameart.org/content/trees-bushes
+  found through https://spritefetch.com/assets/asset_aykhsez3mrwn/v/1/
+treasure/two-gold-coins.png
+  Two Gold Coins by Bonsaiheldin, from OpenGameArt.org (CC0, credit appreciated)
+  by Bonsaiheldin: https://opengameart.org/content/gold-treasure-icons-16x16
+  found through https://spritefetch.com/assets/asset_5xsbjdrjd6ha/v/1/
+halloween/uncarved-pixel-pumpkin.png
+  Uncarved Pixel Pumpkin by GreyFrogGames, from OpenGameArt.org (CC0, credit appreciated)
+  by GreyFrogGames: https://opengameart.org/content/halloween-pumpkin-1
+  found through https://spritefetch.com/assets/asset_3p73ktjwa8uu/v/1/
+halloween/werewolf-mask.png
+  Werewolf Mask from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/aa879085c1cd3aea647bf4acb85f7953bc9373cd/sprites/armors/werewolf-mask.png
+  found through https://spritefetch.com/assets/asset_mphy4atjgu3c/v/1/
+food-and-plants/willow-tree.png
+  Willow Tree from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/trees/willow.png
+  found through https://spritefetch.com/assets/asset_g5e2husn64kx/v/1/
+more/wood-log.png
+  Wood Log from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/materials/log.png
+  found through https://spritefetch.com/assets/asset_ybg5s3sqpjgt/v/1/
+more/wooden-barrel.png
+  Wooden Barrel by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)
+  by Andrea Abellera (andreaabellera): https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/items/barrel.png
+  found through https://spritefetch.com/assets/asset_5jnds6akdmru/v/1/
+weapons-and-armor/wooden-staff-icon.png
+  Wooden Staff Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)
+  by Blarumyrran: https://opengameart.org/content/osare-weapon-icons
+  found through https://spritefetch.com/assets/asset_fb4c4b56uuyz/v/1/
+weapons-and-armor/wrench.png
+  Wrench from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/weapons/wrench.png
+  found through https://spritefetch.com/assets/asset_e3926txydmq4/v/1/
+halloween/zombie-mask.png
+  Zombie Mask from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/armors/zombie-mask.png
+  found through https://spritefetch.com/assets/asset_km3j5znf7nry/v/1/
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

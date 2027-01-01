@@ -1,0 +1,2014 @@
+{
+  "title": "2D Items and Props",
+  "maker": "Many makers",
+  "page": "https://spritefetch.com/",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "Single things for 2D games: weapons, books, gold, food and plants, furniture, vehicles, traps, pumpkins and masks for Halloween, chess pieces and more, sorted in folders. Most are pixel art.",
+  "tags": [
+    "2d",
+    "pixel-art",
+    "items",
+    "props",
+    "icons",
+    "weapons",
+    "books",
+    "furniture",
+    "vehicles",
+    "traps",
+    "food",
+    "halloween",
+    "inventory"
+  ],
+  "ai": "No AI-made art, say the records at Spritefetch",
+  "changes": [
+    "Each picture got a readable name and a folder.",
+    "traps/3-traps-in-pixel-art.png: took away the solid background.",
+    "books/pixel-book-flower.png: took away the solid background.",
+    "books/pixel-book-globe.png: took away the solid background.",
+    "food-and-plants/ripe-tomato-plant.png: took away the solid background.",
+    "food-and-plants/tomato-plant.png: took away the solid background."
+  ],
+  "pieces": {
+    "more/1-bit-chess-knight.png": {
+      "by": "crmaykish",
+      "from": "https://github.com/crmaykish/chess_sprites_1bit/blob/main/png/knight.png",
+      "via": "https://spritefetch.com/assets/asset_qdb4ptdwe73w/v/1/",
+      "credit": "1-Bit Chess Knight by crmaykish, 1-bit Chess Sprites (CC0, credit appreciated)"
+    },
+    "more/1-bit-chess-queen.png": {
+      "by": "crmaykish",
+      "from": "https://github.com/crmaykish/chess_sprites_1bit/blob/main/png/queen.png",
+      "via": "https://spritefetch.com/assets/asset_gs7en4mjmgrf/v/1/",
+      "credit": "1-Bit Chess Queen by crmaykish, 1-bit Chess Sprites (CC0, credit appreciated)"
+    },
+    "more/1-bit-chess-rook.png": {
+      "by": "crmaykish",
+      "from": "https://github.com/crmaykish/chess_sprites_1bit/blob/main/png/rook.png",
+      "via": "https://spritefetch.com/assets/asset_c9uk3k5tknjp/v/1/",
+      "credit": "1-Bit Chess Rook by crmaykish, 1-bit Chess Sprites (CC0, credit appreciated)"
+    },
+    "halloween/1-bit-coffin.png": {
+      "by": "Fava Beans",
+      "from": "https://opengameart.org/content/1-bit-graveyard-pixel-art-asset-pack",
+      "via": "https://spritefetch.com/assets/asset_bwzg4x6yg29u/v/1/",
+      "credit": "1-Bit Coffin by Fava Beans, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "halloween/1-bit-pumpkin.png": {
+      "by": "Fava Beans",
+      "from": "https://opengameart.org/content/1-bit-graveyard-pixel-art-asset-pack",
+      "via": "https://spritefetch.com/assets/asset_z6bufhgjfb8n/v/1/",
+      "credit": "1-Bit Pumpkin by Fava Beans, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/2d-magic-book-closed.png": {
+      "by": "osanimate",
+      "from": "https://opengameart.org/content/2d-magic-book",
+      "via": "https://spritefetch.com/assets/asset_a4fmrquwngyr/v/1/",
+      "credit": "2D Magic Book Closed by osanimate, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/2d-magic-book-open.png": {
+      "by": "osanimate",
+      "from": "https://opengameart.org/content/2d-magic-book",
+      "via": "https://spritefetch.com/assets/asset_ta284wxyqzke/v/1/",
+      "credit": "2D Magic Book Open by osanimate, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "traps/3-traps-in-pixel-art.png": {
+      "by": "NeoCrazyGlouton",
+      "from": "https://opengameart.org/content/3-traps-in-pixel-art-0",
+      "via": "https://spritefetch.com/assets/asset_mspnfx6e4cku/v/1/",
+      "credit": "3 Traps in Pixel Art by NeoCrazyGlouton, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "traps/8x8-brick-big-spike-block.png": {
+      "by": "UnholyMoly",
+      "from": "https://opengameart.org/content/8x8-platformer-set",
+      "via": "https://spritefetch.com/assets/asset_mddzthjd3w62/v/1/",
+      "credit": "8x8 Brick Big Spike Block by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "traps/8x8-brick-big-spike-block-2.png": {
+      "by": "UnholyMoly",
+      "from": "https://opengameart.org/content/8x8-platformer-set",
+      "via": "https://spritefetch.com/assets/asset_acj3yqxxy8as/v/1/",
+      "credit": "8x8 Brick Big Spike Block 2 by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "more/8x8-castle-door-animation.png": {
+      "by": "UnholyMoly",
+      "from": "https://opengameart.org/content/8x8-platformer-set",
+      "via": "https://spritefetch.com/assets/asset_bdtdbyfzy2k8/v/1/",
+      "credit": "8x8 Castle Door Animation by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "treasure/8x8-gold-coin-animation.png": {
+      "by": "UnholyMoly",
+      "from": "https://opengameart.org/content/8x8-platformer-set",
+      "via": "https://spritefetch.com/assets/asset_wtu89z37g6au/v/1/",
+      "credit": "8x8 Gold Coin Animation by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "traps/8x8-grass-big-spike-cube.png": {
+      "by": "UnholyMoly",
+      "from": "https://opengameart.org/content/8x8-platformer-set",
+      "via": "https://spritefetch.com/assets/asset_554wdwrtjm2g/v/1/",
+      "credit": "8x8 Grass Big Spike Cube by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "traps/8x8-grass-big-spike-cube-2.png": {
+      "by": "UnholyMoly",
+      "from": "https://opengameart.org/content/8x8-platformer-set",
+      "via": "https://spritefetch.com/assets/asset_b6xxf3asfet9/v/1/",
+      "credit": "8x8 Grass Big Spike Cube 2 by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "more/8x8-grass-door-animation.png": {
+      "by": "UnholyMoly",
+      "from": "https://opengameart.org/content/8x8-platformer-set",
+      "via": "https://spritefetch.com/assets/asset_auet8zf858bn/v/1/",
+      "credit": "8x8 Grass Door Animation by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "more/8x8-torch-animation.png": {
+      "by": "UnholyMoly",
+      "from": "https://opengameart.org/content/8x8-platformer-set",
+      "via": "https://spritefetch.com/assets/asset_w58y2ex3gs6j/v/1/",
+      "credit": "8x8 Torch Animation by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "food-and-plants/8x8-trees.png": {
+      "by": "UnholyMoly",
+      "from": "https://opengameart.org/content/8x8-platformer-set",
+      "via": "https://spritefetch.com/assets/asset_at9vhj8vghew/v/1/",
+      "credit": "8x8 Trees by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "vehicles/airplane-variations.png": {
+      "by": "zwonky",
+      "from": "https://opengameart.org/content/airplane-variations",
+      "via": "https://spritefetch.com/assets/asset_ksmv8er54hnv/v/1/",
+      "credit": "Airplane Variations by zwonky, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "more/bandage-roll.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/consumables/bandage.png",
+      "via": "https://spritefetch.com/assets/asset_wyav33qy8hnz/v/1/",
+      "credit": "Bandage Roll from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "vehicles/basic-2d-car-collection.png": {
+      "by": "Master484",
+      "from": "https://opengameart.org/content/basic-2d-car-collection",
+      "via": "https://spritefetch.com/assets/asset_3sd88qpx5f54/v/1/",
+      "credit": "Basic 2D Car Collection by Master484, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "traps/bear-trap-animation.png": {
+      "by": "stealthix",
+      "from": "https://opengameart.org/content/animated-traps",
+      "via": "https://spritefetch.com/assets/asset_3awuswx7r9f2/v/1/",
+      "credit": "Bear Trap Animation by stealthix, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/bizmaster-studios-book.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_neyk89jkswwn/v/1/",
+      "credit": "Bizmaster Studios Book by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "more/blue-flask.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/consumables/flask.png",
+      "via": "https://spritefetch.com/assets/asset_ks9qtquskhdb/v/2/",
+      "credit": "Blue Flask from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "vehicles/bomber-plane-player-sheet.png": {
+      "by": "CptDrunkBear",
+      "from": "https://opengameart.org/content/jet-plane-sprites-effects-and-tilesets",
+      "via": "https://spritefetch.com/assets/asset_tnq69z4apc8x/v/1/",
+      "credit": "Bomber Plane Player Sheet by CptDrunkBear, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "more/bomber-power-up-icons.png": {
+      "by": "The Open Bundle contributors (Bombermine set)",
+      "from": "https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Bombermine/items.png",
+      "via": "https://spritefetch.com/assets/asset_2n44k4mnq2tb/v/1/",
+      "credit": "Bomber Power-Up Icons from The Open Bundle (Bombermine set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)",
+      "frames": {
+        "frame_width": 32,
+        "frame_height": 32,
+        "grid_cols": 3,
+        "grid_rows": 7,
+        "margin": 0,
+        "spacing": 0,
+        "pivot": {
+          "x": 16,
+          "y": 16
+        },
+        "animations": [],
+        "frame_count": 18,
+        "empty_frames": [
+          13,
+          14,
+          20
+        ]
+      }
+    },
+    "more/bombs-and-power-orbs.png": {
+      "by": "The Open Bundle contributors (Bombermine set)",
+      "from": "https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Bombermine/bomb_64x64_2.png",
+      "via": "https://spritefetch.com/assets/asset_k47v42nzp6mz/v/1/",
+      "credit": "Bombs and Power Orbs from The Open Bundle (Bombermine set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)",
+      "frames": {
+        "frame_width": 64,
+        "frame_height": 64,
+        "grid_cols": 2,
+        "grid_rows": 14,
+        "margin": 0,
+        "spacing": 0,
+        "pivot": {
+          "x": 32,
+          "y": 32
+        },
+        "animations": [
+          {
+            "name": "bomb_fuse",
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              18,
+              20,
+              22,
+              24,
+              26
+            ],
+            "fps": 8,
+            "loop": true
+          }
+        ],
+        "frame_count": 22,
+        "empty_frames": [
+          17,
+          19,
+          21,
+          23,
+          25,
+          27
+        ]
+      }
+    },
+    "furniture/bookshelf.png": {
+      "by": "AlejandroHaibi",
+      "from": "https://opengameart.org/content/bookshelf-3",
+      "via": "https://spritefetch.com/assets/asset_c8njv7trj7dq/v/1/",
+      "credit": "Bookshelf by AlejandroHaibi, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/bookshelf-clean-64px-4-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/interior/bookshelf/",
+      "via": "https://spritefetch.com/assets/asset_yy96zr4b72b8/v/1/",
+      "credit": "Bookshelf Clean 64px 4 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "furniture/bookshelf-clean-64px-8-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/interior/bookshelf/",
+      "via": "https://spritefetch.com/assets/asset_5zpphaetvp8k/v/1/",
+      "credit": "Bookshelf Clean 64px 8 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "furniture/bookshelf-flat-64px-4-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/interior/bookshelf/",
+      "via": "https://spritefetch.com/assets/asset_hqceuhanx3bk/v/1/",
+      "credit": "Bookshelf Flat 64px 4 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "furniture/bookshelf-flat-64px-8-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/interior/bookshelf/",
+      "via": "https://spritefetch.com/assets/asset_fxhuybkj4ffg/v/1/",
+      "credit": "Bookshelf Flat 64px 8 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "furniture/bookshelf-retro-64px-4-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/interior/bookshelf/",
+      "via": "https://spritefetch.com/assets/asset_kq7ck56v2w49/v/1/",
+      "credit": "Bookshelf Retro 64px 4 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "furniture/bookshelf-retro-64px-8-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/interior/bookshelf/",
+      "via": "https://spritefetch.com/assets/asset_3zus9agagpwn/v/1/",
+      "credit": "Bookshelf Retro 64px 8 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "furniture/bookshelf-selout-32px-4-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/interior/bookshelf/",
+      "via": "https://spritefetch.com/assets/asset_nbzvuk3hs9d5/v/1/",
+      "credit": "Bookshelf Selout 32px 4 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "furniture/bookshelf-selout-32px-8-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/interior/bookshelf/",
+      "via": "https://spritefetch.com/assets/asset_aevag5u9zxzw/v/1/",
+      "credit": "Bookshelf Selout 32px 8 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "furniture/bookshelf-selout-48px-4-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/interior/bookshelf/",
+      "via": "https://spritefetch.com/assets/asset_etc6mdmzdcnj/v/1/",
+      "credit": "Bookshelf Selout 48px 4 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "furniture/bookshelf-selout-48px-8-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/interior/bookshelf/",
+      "via": "https://spritefetch.com/assets/asset_r9k6znf7hpqk/v/1/",
+      "credit": "Bookshelf Selout 48px 8 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "furniture/bookshelf-selout-64px-4-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/interior/bookshelf/",
+      "via": "https://spritefetch.com/assets/asset_gxtyfzq7ywje/v/1/",
+      "credit": "Bookshelf Selout 64px 4 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "furniture/bookshelf-selout-64px-8-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/interior/bookshelf/",
+      "via": "https://spritefetch.com/assets/asset_7q2p64qg6pbe/v/1/",
+      "credit": "Bookshelf Selout 64px 8 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "food-and-plants/bread-loaf.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/consumables/bread.png",
+      "via": "https://spritefetch.com/assets/asset_jffhcf5ns9zc/v/1/",
+      "credit": "Bread Loaf from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "halloween/bright-pumpkin.png": {
+      "by": "CTatz",
+      "from": "https://opengameart.org/content/free-platformer-asset-pack-spooky",
+      "via": "https://spritefetch.com/assets/asset_8afsp4np7wmk/v/1/",
+      "credit": "Bright Pumpkin by CTatz, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/buckler-icon.png": {
+      "by": "Blarumyrran",
+      "from": "https://opengameart.org/content/osare-weapon-icons",
+      "via": "https://spritefetch.com/assets/asset_kbcdesd6kajf/v/1/",
+      "credit": "Buckler Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "food-and-plants/bushes-and-hedges.png": {
+      "by": ".bee",
+      "from": "https://opengameart.org/content/bushes-4",
+      "via": "https://spritefetch.com/assets/asset_2q8svgdbmyps/v/1/",
+      "credit": "Bushes and Hedges by .bee, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "food-and-plants/cake-slices.png": {
+      "by": "josepharaoh99",
+      "from": "https://opengameart.org/content/cake-pixel-art",
+      "via": "https://spritefetch.com/assets/asset_uvgadm2p4ejt/v/1/",
+      "credit": "Cake Slices by josepharaoh99, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "more/camping-tent.png": {
+      "by": "Andrea Abellera (andreaabellera)",
+      "from": "https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/items/tent.png",
+      "via": "https://spritefetch.com/assets/asset_7by6bpzh3ee6/v/1/",
+      "credit": "Camping Tent by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)"
+    },
+    "food-and-plants/carrot.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/materials/carrot.png",
+      "via": "https://spritefetch.com/assets/asset_fn8jup6cj6f9/v/1/",
+      "credit": "Carrot from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "more/chinese-icons.png": {
+      "by": "Pixel Archer",
+      "from": "https://opengameart.org/content/chinese-icons",
+      "via": "https://spritefetch.com/assets/asset_x77kq9cvazh9/v/1/",
+      "credit": "Chinese Icons by Pixel Archer, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/classy-nightstand.png": {
+      "by": "Turnovus",
+      "from": "https://opengameart.org/content/classy-furniture",
+      "via": "https://spritefetch.com/assets/asset_tmuqurtvu9e8/v/1/",
+      "credit": "Classy Nightstand by Turnovus, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/classy-nightstand-lit.png": {
+      "by": "Turnovus",
+      "from": "https://opengameart.org/content/classy-furniture",
+      "via": "https://spritefetch.com/assets/asset_ss47pu2959ge/v/1/",
+      "credit": "Classy Nightstand Lit by Turnovus, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/classy-table.png": {
+      "by": "Turnovus",
+      "from": "https://opengameart.org/content/classy-furniture",
+      "via": "https://spritefetch.com/assets/asset_tze3vb67v7ar/v/1/",
+      "credit": "Classy Table by Turnovus, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/classy-table-lit.png": {
+      "by": "Turnovus",
+      "from": "https://opengameart.org/content/classy-furniture",
+      "via": "https://spritefetch.com/assets/asset_bxt3sa8b7wau/v/1/",
+      "credit": "Classy Table Lit by Turnovus, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/cloth-tunic-icon.png": {
+      "by": "Blarumyrran",
+      "from": "https://opengameart.org/content/osare-weapon-icons",
+      "via": "https://spritefetch.com/assets/asset_vhn9uyc27wbh/v/1/",
+      "credit": "Cloth Tunic Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "more/copper-ore.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/materials/ore.png",
+      "via": "https://spritefetch.com/assets/asset_hnas6sdsyv67/v/1/",
+      "credit": "Copper Ore from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "halloween/cream-skull.png": {
+      "by": "CTatz",
+      "from": "https://opengameart.org/content/free-platformer-asset-pack-spooky",
+      "via": "https://spritefetch.com/assets/asset_tkf2tbcfdmcc/v/1/",
+      "credit": "Cream Skull by CTatz, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-bank-counter.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_d73gv39vw9bw/v/1/",
+      "credit": "Crimelike Bank Counter by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-desk.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_3zt7sb9uxk9h/v/1/",
+      "credit": "Crimelike Desk by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-empty-bath-east.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_rn8cpnny2m2q/v/1/",
+      "credit": "Crimelike Empty Bath East by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-empty-bath-north.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_xnyzn3y3vxds/v/1/",
+      "credit": "Crimelike Empty Bath North by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-empty-bath-south.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_zzhjkyfh2efq/v/1/",
+      "credit": "Crimelike Empty Bath South by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-empty-bath-west.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_mpdv5f63cujq/v/1/",
+      "credit": "Crimelike Empty Bath West by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-full-bath-east.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_kq5f4jbme7ex/v/1/",
+      "credit": "Crimelike Full Bath East by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-full-bath-north.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_jd5mt6px6g2u/v/1/",
+      "credit": "Crimelike Full Bath North by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-full-bath-south.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_t4k5b4quactb/v/1/",
+      "credit": "Crimelike Full Bath South by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-full-bath-west.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_yet3q7s3hduv/v/1/",
+      "credit": "Crimelike Full Bath West by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-hi-fi.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_rtpffsvxwce8/v/1/",
+      "credit": "Crimelike Hi-Fi by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-metal-counter.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_rpa6zkvrxntn/v/1/",
+      "credit": "Crimelike Metal Counter by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-oven.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_gjs6uq339gc3/v/1/",
+      "credit": "Crimelike Oven by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-pool-table-east.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_6wmrprnvgc3c/v/1/",
+      "credit": "Crimelike Pool Table East by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-pool-table-north.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_468hen3x98dg/v/1/",
+      "credit": "Crimelike Pool Table North by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-pool-table-south.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_zqxss6fn6ymw/v/1/",
+      "credit": "Crimelike Pool Table South by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-pool-table-west.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_ymb3pjgwqx5c/v/1/",
+      "credit": "Crimelike Pool Table West by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-red-wooden-counter.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_zams8jcdb3kg/v/1/",
+      "credit": "Crimelike Red Wooden Counter by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-red-wooden-counter-2.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_xgy8mkxj35pd/v/1/",
+      "credit": "Crimelike Red Wooden Counter 2 by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-sofa-down-1.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_9a87fns6qh7s/v/1/",
+      "credit": "Crimelike Sofa Down 1 by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-sofa-down-2.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_xz627wv3wxfh/v/1/",
+      "credit": "Crimelike Sofa Down 2 by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-sofa-left-1.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_zfkm89sxc7rh/v/1/",
+      "credit": "Crimelike Sofa Left 1 by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-sofa-left-2.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_gfs83pwz32ag/v/1/",
+      "credit": "Crimelike Sofa Left 2 by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-sofa-right-1.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_vkvsppp9feh8/v/1/",
+      "credit": "Crimelike Sofa Right 1 by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-sofa-right-2.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_s44nwskxfynq/v/1/",
+      "credit": "Crimelike Sofa Right 2 by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-sofa-up-1.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_9k2jx8us7hsn/v/1/",
+      "credit": "Crimelike Sofa Up 1 by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-sofa-up-2.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_vusgz7y24u7e/v/1/",
+      "credit": "Crimelike Sofa Up 2 by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-speaker.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_cx3mskdefzx8/v/1/",
+      "credit": "Crimelike Speaker by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-teller-counter.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_pqb3b2kyvmkj/v/1/",
+      "credit": "Crimelike Teller Counter by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-wooden-bed-east.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_33pueazwp4bn/v/1/",
+      "credit": "Crimelike Wooden Bed East by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-wooden-bed-north.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_pexmfba8a7rg/v/1/",
+      "credit": "Crimelike Wooden Bed North by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-wooden-bed-south.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_ra3etbbu4ts8/v/1/",
+      "credit": "Crimelike Wooden Bed South by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/crimelike-wooden-bed-west.png": {
+      "by": "extradave",
+      "from": "https://opengameart.org/content/crimelike-furniture",
+      "via": "https://spritefetch.com/assets/asset_n96kk5s7t6ze/v/1/",
+      "credit": "Crimelike Wooden Bed West by extradave, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "food-and-plants/crops-cc0-sheet-1px-outline.png": {
+      "by": "SnoopethDuckDuck",
+      "from": "https://opengameart.org/content/crops-cc0",
+      "via": "https://spritefetch.com/assets/asset_rh6x8mc939hp/v/1/",
+      "credit": "Crops CC0 Sheet (1px Outline) by SnoopethDuckDuck, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "food-and-plants/crops-cc0-sheet-2px-outline.png": {
+      "by": "SnoopethDuckDuck",
+      "from": "https://opengameart.org/content/crops-cc0",
+      "via": "https://spritefetch.com/assets/asset_6dt86nxjcgp9/v/1/",
+      "credit": "Crops CC0 Sheet (2px Outline) by SnoopethDuckDuck, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "food-and-plants/crops-cc0-sheet-gold.png": {
+      "by": "SnoopethDuckDuck",
+      "from": "https://opengameart.org/content/crops-cc0",
+      "via": "https://spritefetch.com/assets/asset_x6ww5kc8nv9g/v/1/",
+      "credit": "Crops CC0 Sheet (Gold) by SnoopethDuckDuck, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "food-and-plants/crops-cc0-sheet-grey.png": {
+      "by": "SnoopethDuckDuck",
+      "from": "https://opengameart.org/content/crops-cc0",
+      "via": "https://spritefetch.com/assets/asset_xe54vdcwuscb/v/1/",
+      "credit": "Crops CC0 Sheet (Grey) by SnoopethDuckDuck, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "food-and-plants/crops-cc0-sheet-no-outline.png": {
+      "by": "SnoopethDuckDuck",
+      "from": "https://opengameart.org/content/crops-cc0",
+      "via": "https://spritefetch.com/assets/asset_maxa6pa52kz4/v/1/",
+      "credit": "Crops CC0 Sheet (No Outline) by SnoopethDuckDuck, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "food-and-plants/crops-cc0-sheet-shader-for-recolouring.png": {
+      "by": "SnoopethDuckDuck",
+      "from": "https://opengameart.org/content/crops-cc0",
+      "via": "https://spritefetch.com/assets/asset_sxf5vttefea5/v/1/",
+      "credit": "Crops CC0 Sheet (Shader (for Recolouring)) by SnoopethDuckDuck, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/crossbow.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/weapons/crossbow.png",
+      "via": "https://spritefetch.com/assets/asset_rjnmfjag37q5/v/1/",
+      "credit": "Crossbow from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/crowbar.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/weapons/crowbar.png",
+      "via": "https://spritefetch.com/assets/asset_qg4jc45wvb95/v/2/",
+      "credit": "Crowbar from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/dagger.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/weapons/dagger.png",
+      "via": "https://spritefetch.com/assets/asset_d5jf8vyf24dt/v/1/",
+      "credit": "Dagger from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/dagger-icon.png": {
+      "by": "Blarumyrran",
+      "from": "https://opengameart.org/content/osare-weapon-icons",
+      "via": "https://spritefetch.com/assets/asset_dkbhb33jqgbq/v/1/",
+      "credit": "Dagger Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/dark-fantasy-book-01.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_x8vv7qhygg2h/v/1/",
+      "credit": "Dark Fantasy Book 01 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/dark-fantasy-book-02.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_5cfmyg2cr75t/v/1/",
+      "credit": "Dark Fantasy Book 02 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "halloween/demon-mask.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/aa879085c1cd3aea647bf4acb85f7953bc9373cd/sprites/armors/demon-mask.png",
+      "via": "https://spritefetch.com/assets/asset_kzuw7bf6t7kv/v/1/",
+      "credit": "Demon Mask from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "food-and-plants/desert-cactus.png": {
+      "by": "Andrea Abellera (andreaabellera)",
+      "from": "https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/items/cactus1.png",
+      "via": "https://spritefetch.com/assets/asset_zz4jp8cqgyep/v/1/",
+      "credit": "Desert Cactus by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)"
+    },
+    "treasure/dragon-head-coin-emblem.png": {
+      "by": "Oyasumi",
+      "from": "https://opengameart.org/content/dragon-head-symbol",
+      "via": "https://spritefetch.com/assets/asset_sk2r49zmrn9g/v/1/",
+      "credit": "Dragon Head Coin Emblem by Oyasumi, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "more/dragon-head-symbol.png": {
+      "by": "Oyasumi",
+      "from": "https://opengameart.org/content/dragon-head-symbol",
+      "via": "https://spritefetch.com/assets/asset_pgd55e57tuq8/v/1/",
+      "credit": "Dragon Head Symbol by Oyasumi, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "treasure/eight-gold-coin-stacks.png": {
+      "by": "Bonsaiheldin",
+      "from": "https://opengameart.org/content/gold-treasure-icons-16x16",
+      "via": "https://spritefetch.com/assets/asset_xf5wf5thm8ku/v/1/",
+      "credit": "Eight Gold Coin Stacks by Bonsaiheldin, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "halloween/fallen-skeleton.png": {
+      "by": "pzUH",
+      "from": "https://opengameart.org/content/free-graveyard-platformer-tileset",
+      "via": "https://spritefetch.com/assets/asset_9n8a7hd6sx56/v/1/",
+      "credit": "Fallen Skeleton by pzUH, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "food-and-plants/farming-crops-16x16.png": {
+      "by": "josehzz",
+      "from": "https://opengameart.org/content/farming-crops-16x16",
+      "via": "https://spritefetch.com/assets/asset_4r82gskyb36g/v/1/",
+      "credit": "Farming Crops 16x16 by josehzz, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/fire-axe.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/weapons/fireaxe.png",
+      "via": "https://spritefetch.com/assets/asset_kuz2jpbcj9hp/v/1/",
+      "credit": "Fire Axe from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "traps/fire-trap-animation.png": {
+      "by": "stealthix",
+      "from": "https://opengameart.org/content/animated-traps",
+      "via": "https://spritefetch.com/assets/asset_sugv76hhj6xs/v/1/",
+      "credit": "Fire Trap Animation by stealthix, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "traps/floor-spike-trap-animation.png": {
+      "by": "stealthix",
+      "from": "https://opengameart.org/content/animated-traps",
+      "via": "https://spritefetch.com/assets/asset_54q6vfqdyx77/v/1/",
+      "credit": "Floor Spike Trap Animation by stealthix, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "food-and-plants/frying-pan.png": {
+      "by": "Osmic",
+      "from": "https://opengameart.org/content/pan",
+      "via": "https://spritefetch.com/assets/asset_3pu6nj64ymnt/v/1/",
+      "credit": "Frying Pan by Osmic, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "more/gas-mask.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/armors/gasmask.png",
+      "via": "https://spritefetch.com/assets/asset_38zw9fwtjeqv/v/1/",
+      "credit": "Gas Mask from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "books/generic-fantasy-book.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_j2v93fn8uwmf/v/1/",
+      "credit": "Generic Fantasy Book by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "treasure/gold-chalice.png": {
+      "by": "Bonsaiheldin",
+      "from": "https://opengameart.org/content/gold-treasure-icons-16x16",
+      "via": "https://spritefetch.com/assets/asset_7ktaf4384pwm/v/1/",
+      "credit": "Gold Chalice by Bonsaiheldin, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "treasure/gold-crown.png": {
+      "by": "Bonsaiheldin",
+      "from": "https://opengameart.org/content/gold-treasure-icons-16x16",
+      "via": "https://spritefetch.com/assets/asset_xrqswt68qje2/v/1/",
+      "credit": "Gold Crown by Bonsaiheldin, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/gold-sword-in-coins.png": {
+      "by": "Bonsaiheldin",
+      "from": "https://opengameart.org/content/gold-treasure-icons-16x16",
+      "via": "https://spritefetch.com/assets/asset_yqrwqh7t3vhj/v/1/",
+      "credit": "Gold Sword in Coins by Bonsaiheldin, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "treasure/gold-treasure-chest.png": {
+      "by": "Bonsaiheldin",
+      "from": "https://opengameart.org/content/gold-treasure-icons-16x16",
+      "via": "https://spritefetch.com/assets/asset_jjc5et6fcxxc/v/1/",
+      "credit": "Gold Treasure Chest by Bonsaiheldin, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "more/grafxkid-items-and-elements.png": {
+      "by": "GrafxKid",
+      "from": "https://opengameart.org/content/items-and-elements",
+      "via": "https://spritefetch.com/assets/asset_c8hvybptghyb/v/1/",
+      "credit": "GrafxKid Items and Elements by GrafxKid, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "halloween/grave-digger-shovel.png": {
+      "by": "CTatz",
+      "from": "https://opengameart.org/content/free-platformer-asset-pack-spooky",
+      "via": "https://spritefetch.com/assets/asset_qbns6eck79ew/v/1/",
+      "credit": "Grave Digger Shovel by CTatz, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/greatbow-icon.png": {
+      "by": "Blarumyrran",
+      "from": "https://opengameart.org/content/osare-weapon-icons",
+      "via": "https://spritefetch.com/assets/asset_69zne67e7m9r/v/1/",
+      "credit": "Greatbow Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/greatstaff-icon.png": {
+      "by": "Blarumyrran",
+      "from": "https://opengameart.org/content/osare-weapon-icons",
+      "via": "https://spritefetch.com/assets/asset_qm45kv26vbdu/v/1/",
+      "credit": "Greatstaff Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/greatsword-icon.png": {
+      "by": "Blarumyrran",
+      "from": "https://opengameart.org/content/osare-weapon-icons",
+      "via": "https://spritefetch.com/assets/asset_zffeu2hbf8t8/v/1/",
+      "credit": "Greatsword Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "more/hard-hat.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/armors/hard-hat.png",
+      "via": "https://spritefetch.com/assets/asset_wap4asya6tbn/v/2/",
+      "credit": "Hard Hat from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "vehicles/helicopter-player-sheet.png": {
+      "by": "CptDrunkBear",
+      "from": "https://opengameart.org/content/jet-plane-sprites-effects-and-tilesets",
+      "via": "https://spritefetch.com/assets/asset_7jy7da3qr2fv/v/1/",
+      "credit": "Helicopter Player Sheet by CptDrunkBear, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "vehicles/helicopter-world-sheet.png": {
+      "by": "CptDrunkBear",
+      "from": "https://opengameart.org/content/jet-plane-sprites-effects-and-tilesets",
+      "via": "https://spritefetch.com/assets/asset_unmzj7t3gwqc/v/1/",
+      "credit": "Helicopter World Sheet by CptDrunkBear, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/home-objects.png": {
+      "by": "Jannax",
+      "from": "https://opengameart.org/content/home-objects",
+      "via": "https://spritefetch.com/assets/asset_z4v77kbhtyk8/v/1/",
+      "credit": "Home Objects by Jannax, from OpenGameArt.org (CC0, no credit required; optional: credit as Janna or Lilius)"
+    },
+    "furniture/home-objects-revised.png": {
+      "by": "Jannax",
+      "from": "https://opengameart.org/content/home-objects",
+      "via": "https://spritefetch.com/assets/asset_jyptv7hztp2p/v/1/",
+      "credit": "Home Objects Revised by Jannax, from OpenGameArt.org (CC0, no credit required; optional: credit as Janna or Lilius)"
+    },
+    "traps/industrial-traps-2d.png": {
+      "by": "LarryIRL",
+      "from": "https://opengameart.org/content/industrial-traps-2d-sidescroller",
+      "via": "https://spritefetch.com/assets/asset_f7qspffgvgnk/v/1/",
+      "credit": "Industrial Traps 2D by LarryIRL, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "vehicles/interceptor-jet-player-sheet.png": {
+      "by": "CptDrunkBear",
+      "from": "https://opengameart.org/content/jet-plane-sprites-effects-and-tilesets",
+      "via": "https://spritefetch.com/assets/asset_d7qguwstf5bt/v/1/",
+      "credit": "Interceptor Jet Player Sheet by CptDrunkBear, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "vehicles/interceptor-jet-world-sheet.png": {
+      "by": "CptDrunkBear",
+      "from": "https://opengameart.org/content/jet-plane-sprites-effects-and-tilesets",
+      "via": "https://spritefetch.com/assets/asset_bst8tegxz8pk/v/1/",
+      "credit": "Interceptor Jet World Sheet by CptDrunkBear, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isaiah658-blue-bed.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_fk8gea758ymw/v/1/",
+      "credit": "Isaiah658 Blue Bed by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isaiah658-blue-sofa-front.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_6nta75c7ah7z/v/1/",
+      "credit": "Isaiah658 Blue Sofa Front by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isaiah658-blue-sofa-side.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_6cuh69bunqet/v/1/",
+      "credit": "Isaiah658 Blue Sofa Side by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isaiah658-green-bed.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_cnzf6jfrrd3c/v/1/",
+      "credit": "Isaiah658 Green Bed by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isaiah658-green-sofa-front.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_ddyjtwbckkxu/v/1/",
+      "credit": "Isaiah658 Green Sofa Front by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isaiah658-green-sofa-side-1.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_we79qakfkw2x/v/1/",
+      "credit": "Isaiah658 Green Sofa Side 1 by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isaiah658-green-sofa-side-2.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_rh5dj3hs4wat/v/1/",
+      "credit": "Isaiah658 Green Sofa Side 2 by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isaiah658-large-table.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_hy357v75t2bs/v/1/",
+      "credit": "Isaiah658 Large Table by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isaiah658-red-bed.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_29qdc34mbwfa/v/1/",
+      "credit": "Isaiah658 Red Bed by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isaiah658-red-sofa-front.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_c3vghm9aw8zu/v/1/",
+      "credit": "Isaiah658 Red Sofa Front by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isaiah658-red-sofa-side-1.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_53q7ujwevxrx/v/1/",
+      "credit": "Isaiah658 Red Sofa Side 1 by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isaiah658-red-sofa-side-2.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_uqasdva4c9sv/v/1/",
+      "credit": "Isaiah658 Red Sofa Side 2 by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isaiah658-small-table.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_fd4vje353qdr/v/1/",
+      "credit": "Isaiah658 Small Table by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isaiah658-yellow-bed.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_vqw4x3guqj2u/v/1/",
+      "credit": "Isaiah658 Yellow Bed by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isaiah658-yellow-sofa-front.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_gmj7a5rmbr3z/v/1/",
+      "credit": "Isaiah658 Yellow Sofa Front by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isaiah658-yellow-sofa-side-1.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_uj8srwkcbrf4/v/1/",
+      "credit": "Isaiah658 Yellow Sofa Side 1 by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isaiah658-yellow-sofa-side-2.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_kqwpqkbv8qw7/v/1/",
+      "credit": "Isaiah658 Yellow Sofa Side 2 by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isometric-bed-0.png": {
+      "by": "RatMoleRat",
+      "from": "https://opengameart.org/content/isometric-furniture",
+      "via": "https://spritefetch.com/assets/asset_w6zzhrbxgh73/v/1/",
+      "credit": "Isometric Bed 0 by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isometric-bed-1.png": {
+      "by": "RatMoleRat",
+      "from": "https://opengameart.org/content/isometric-furniture",
+      "via": "https://spritefetch.com/assets/asset_nhuppa9ycu3s/v/1/",
+      "credit": "Isometric Bed 1 by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isometric-bed-2.png": {
+      "by": "RatMoleRat",
+      "from": "https://opengameart.org/content/isometric-furniture",
+      "via": "https://spritefetch.com/assets/asset_t5hupvvn739k/v/1/",
+      "credit": "Isometric Bed 2 by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isometric-bed-3.png": {
+      "by": "RatMoleRat",
+      "from": "https://opengameart.org/content/isometric-furniture",
+      "via": "https://spritefetch.com/assets/asset_w84v77ejsf9j/v/1/",
+      "credit": "Isometric Bed 3 by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isometric-cabinet-0.png": {
+      "by": "RatMoleRat",
+      "from": "https://opengameart.org/content/isometric-furniture",
+      "via": "https://spritefetch.com/assets/asset_hdpr2qgpzth8/v/1/",
+      "credit": "Isometric Cabinet 0 by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isometric-cabinet-1.png": {
+      "by": "RatMoleRat",
+      "from": "https://opengameart.org/content/isometric-furniture",
+      "via": "https://spritefetch.com/assets/asset_xxfx8sbnpjnm/v/1/",
+      "credit": "Isometric Cabinet 1 by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isometric-cabinet-2.png": {
+      "by": "RatMoleRat",
+      "from": "https://opengameart.org/content/isometric-furniture",
+      "via": "https://spritefetch.com/assets/asset_t7wngsk49h8z/v/1/",
+      "credit": "Isometric Cabinet 2 by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isometric-cabinet-3.png": {
+      "by": "RatMoleRat",
+      "from": "https://opengameart.org/content/isometric-furniture",
+      "via": "https://spritefetch.com/assets/asset_pwvtfgzejbcu/v/1/",
+      "credit": "Isometric Cabinet 3 by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isometric-chair-0.png": {
+      "by": "RatMoleRat",
+      "from": "https://opengameart.org/content/isometric-furniture",
+      "via": "https://spritefetch.com/assets/asset_sbnhyz6g7rty/v/1/",
+      "credit": "Isometric Chair 0 by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isometric-chair-1.png": {
+      "by": "RatMoleRat",
+      "from": "https://opengameart.org/content/isometric-furniture",
+      "via": "https://spritefetch.com/assets/asset_rs5myw2mc6gf/v/1/",
+      "credit": "Isometric Chair 1 by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isometric-chair-2.png": {
+      "by": "RatMoleRat",
+      "from": "https://opengameart.org/content/isometric-furniture",
+      "via": "https://spritefetch.com/assets/asset_mrakc5wqc8dt/v/1/",
+      "credit": "Isometric Chair 2 by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isometric-chair-3.png": {
+      "by": "RatMoleRat",
+      "from": "https://opengameart.org/content/isometric-furniture",
+      "via": "https://spritefetch.com/assets/asset_cfp46tnnn5eq/v/1/",
+      "credit": "Isometric Chair 3 by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/isometric-table.png": {
+      "by": "RatMoleRat",
+      "from": "https://opengameart.org/content/isometric-furniture",
+      "via": "https://spritefetch.com/assets/asset_56gjtsgpym96/v/1/",
+      "credit": "Isometric Table by RatMoleRat, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "vehicles/isometric-vehicles-black.png": {
+      "by": "eracoon",
+      "from": "https://opengameart.org/content/isometric-vehicles",
+      "via": "https://spritefetch.com/assets/asset_nvj3vuu2acr7/v/1/",
+      "credit": "Isometric Vehicles (Black) by eracoon, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "vehicles/isometric-vehicles-blue.png": {
+      "by": "eracoon",
+      "from": "https://opengameart.org/content/isometric-vehicles",
+      "via": "https://spritefetch.com/assets/asset_znx6bf69bxsm/v/1/",
+      "credit": "Isometric Vehicles (Blue) by eracoon, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "vehicles/isometric-vehicles-green.png": {
+      "by": "eracoon",
+      "from": "https://opengameart.org/content/isometric-vehicles",
+      "via": "https://spritefetch.com/assets/asset_wxjyansprdup/v/1/",
+      "credit": "Isometric Vehicles (Green) by eracoon, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "vehicles/isometric-vehicles-grey.png": {
+      "by": "eracoon",
+      "from": "https://opengameart.org/content/isometric-vehicles",
+      "via": "https://spritefetch.com/assets/asset_b69c3c64hcrb/v/1/",
+      "credit": "Isometric Vehicles (Grey) by eracoon, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "vehicles/isometric-vehicles-orange.png": {
+      "by": "eracoon",
+      "from": "https://opengameart.org/content/isometric-vehicles",
+      "via": "https://spritefetch.com/assets/asset_t2zq3ek3f3ke/v/1/",
+      "credit": "Isometric Vehicles (Orange) by eracoon, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "vehicles/isometric-vehicles-red.png": {
+      "by": "eracoon",
+      "from": "https://opengameart.org/content/isometric-vehicles",
+      "via": "https://spritefetch.com/assets/asset_7u3thehmcybk/v/1/",
+      "credit": "Isometric Vehicles (Red) by eracoon, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "vehicles/isometric-vehicles-white.png": {
+      "by": "eracoon",
+      "from": "https://opengameart.org/content/isometric-vehicles",
+      "via": "https://spritefetch.com/assets/asset_6ybhn69r7y49/v/1/",
+      "credit": "Isometric Vehicles (White) by eracoon, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "vehicles/isometric-vehicles-yellow.png": {
+      "by": "eracoon",
+      "from": "https://opengameart.org/content/isometric-vehicles",
+      "via": "https://spritefetch.com/assets/asset_vbbux7f2636h/v/1/",
+      "credit": "Isometric Vehicles (Yellow) by eracoon, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "halloween/jack-o-lantern-animation.png": {
+      "by": "MELLE",
+      "from": "https://opengameart.org/content/halloween-animation-pumpkin",
+      "via": "https://spritefetch.com/assets/asset_a2g7mufp6xxc/v/1/",
+      "credit": "Jack-o'-Lantern Animation by MELLE, from OpenGameArt.org (CC0, credit appreciated)",
+      "frames": {
+        "frame_width": 150,
+        "frame_height": 150,
+        "grid_cols": 4,
+        "grid_rows": 4,
+        "margin": 0,
+        "spacing": 0,
+        "pivot": {
+          "x": 75,
+          "y": 75
+        },
+        "animations": [
+          {
+            "name": "flicker",
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "fps": 8,
+            "loop": true
+          }
+        ],
+        "frame_count": 16
+      }
+    },
+    "halloween/jack-o-lantern-mask.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/aa879085c1cd3aea647bf4acb85f7953bc9373cd/sprites/armors/jack-o-lantern-mask.png",
+      "via": "https://spritefetch.com/assets/asset_wryvfbthnzwd/v/1/",
+      "credit": "Jack-o'-Lantern Mask from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "halloween/jack-o-lantern-dark-eyes.png": {
+      "by": "GreyFrogGames",
+      "from": "https://opengameart.org/content/halloween-pumpkin-1",
+      "via": "https://spritefetch.com/assets/asset_cbkgt742b274/v/1/",
+      "credit": "Jack-o'-Lantern, Dark Eyes by GreyFrogGames, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "halloween/jack-o-lantern-glowing-eyes.png": {
+      "by": "GreyFrogGames",
+      "from": "https://opengameart.org/content/halloween-pumpkin-1",
+      "via": "https://spritefetch.com/assets/asset_p2922wt329jw/v/1/",
+      "credit": "Jack-o'-Lantern, Glowing Eyes by GreyFrogGames, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "vehicles/jet-fighter-banking-32x32.png": {
+      "by": "knekko",
+      "from": "https://opengameart.org/content/jet-fighter-concept",
+      "via": "https://spritefetch.com/assets/asset_wh2fgp39j47t/v/1/",
+      "credit": "Jet Fighter Banking 32x32 by knekko, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "vehicles/jet-fighter-banking-32x39.png": {
+      "by": "knekko",
+      "from": "https://opengameart.org/content/jet-fighter-concept",
+      "via": "https://spritefetch.com/assets/asset_c8fjr99d4577/v/1/",
+      "credit": "Jet Fighter Banking 32x39 by knekko, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "vehicles/jet-fighter-high-resolution.png": {
+      "by": "knekko",
+      "from": "https://opengameart.org/content/jet-fighter-concept",
+      "via": "https://spritefetch.com/assets/asset_53wj3vs5b8cy/v/1/",
+      "credit": "Jet Fighter High Resolution by knekko, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/katana.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/weapons/katana.png",
+      "via": "https://spritefetch.com/assets/asset_wfj6cdb5amns/v/1/",
+      "credit": "Katana from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/kite-shield-icon.png": {
+      "by": "Blarumyrran",
+      "from": "https://opengameart.org/content/osare-weapon-icons",
+      "via": "https://spritefetch.com/assets/asset_929dqmnqs2xj/v/1/",
+      "credit": "Kite Shield Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/leather-armor-icon.png": {
+      "by": "Blarumyrran",
+      "from": "https://opengameart.org/content/osare-weapon-icons",
+      "via": "https://spritefetch.com/assets/asset_xhbf3zqyxjx7/v/1/",
+      "credit": "Leather Armor Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "more/leather-boots.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/armors/boots.png",
+      "via": "https://spritefetch.com/assets/asset_khgze36m9xgx/v/1/",
+      "credit": "Leather Boots from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/longbow-icon.png": {
+      "by": "Blarumyrran",
+      "from": "https://opengameart.org/content/osare-weapon-icons",
+      "via": "https://spritefetch.com/assets/asset_ttjueje3ycg4/v/1/",
+      "credit": "Longbow Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/longsword.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/weapons/longsword.png",
+      "via": "https://spritefetch.com/assets/asset_4ryhgn5w67uv/v/1/",
+      "credit": "Longsword from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/longsword-icon.png": {
+      "by": "Blarumyrran",
+      "from": "https://opengameart.org/content/osare-weapon-icons",
+      "via": "https://spritefetch.com/assets/asset_6pdm97jr92ev/v/1/",
+      "credit": "Longsword Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/magic-book-blue.png": {
+      "by": "Rafaelchm",
+      "from": "https://opengameart.org/content/magic-books",
+      "via": "https://spritefetch.com/assets/asset_5dmacrb4c53k/v/1/",
+      "credit": "Magic Book Blue by Rafaelchm, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/magic-book-brown.png": {
+      "by": "Rafaelchm",
+      "from": "https://opengameart.org/content/magic-books",
+      "via": "https://spritefetch.com/assets/asset_p9vv2c2srfpx/v/1/",
+      "credit": "Magic Book Brown by Rafaelchm, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/magic-book-green.png": {
+      "by": "Rafaelchm",
+      "from": "https://opengameart.org/content/magic-books",
+      "via": "https://spritefetch.com/assets/asset_mexjmzn9s4rb/v/1/",
+      "credit": "Magic Book Green by Rafaelchm, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/magic-book-red.png": {
+      "by": "Rafaelchm",
+      "from": "https://opengameart.org/content/magic-books",
+      "via": "https://spritefetch.com/assets/asset_feyq7ekpj4ua/v/1/",
+      "credit": "Magic Book Red by Rafaelchm, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/magic-rod-icon.png": {
+      "by": "Blarumyrran",
+      "from": "https://opengameart.org/content/osare-weapon-icons",
+      "via": "https://spritefetch.com/assets/asset_y7cb26xgfdta/v/1/",
+      "credit": "Magic Rod Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/magic-wand-icon.png": {
+      "by": "Blarumyrran",
+      "from": "https://opengameart.org/content/osare-weapon-icons",
+      "via": "https://spritefetch.com/assets/asset_bahw8nu9gmjv/v/1/",
+      "credit": "Magic Wand Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "more/medkit.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/consumables/medkit.png",
+      "via": "https://spritefetch.com/assets/asset_r8j3msned7m4/v/1/",
+      "credit": "Medkit from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "halloween/melting-candle.png": {
+      "by": "CTatz",
+      "from": "https://opengameart.org/content/free-platformer-asset-pack-spooky",
+      "via": "https://spritefetch.com/assets/asset_m8jth7g5bprn/v/1/",
+      "credit": "Melting Candle by CTatz, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "treasure/metal-ingot.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/materials/ingot.png",
+      "via": "https://spritefetch.com/assets/asset_7h4d9q4r9zdg/v/1/",
+      "credit": "Metal Ingot from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "more/mini-power-up-icons.png": {
+      "by": "The Open Bundle contributors (Bombermine set)",
+      "from": "https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Bombermine/items_mini.png",
+      "via": "https://spritefetch.com/assets/asset_svqbpvgntkzx/v/1/",
+      "credit": "Mini Power-Up Icons from The Open Bundle (Bombermine set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)",
+      "frames": {
+        "frame_width": 16,
+        "frame_height": 16,
+        "grid_cols": 3,
+        "grid_rows": 5,
+        "margin": 0,
+        "spacing": 0,
+        "pivot": {
+          "x": 8,
+          "y": 8
+        },
+        "animations": [],
+        "frame_count": 14,
+        "empty_frames": [
+          11
+        ]
+      }
+    },
+    "more/minimalist-block-tile.png": {
+      "by": "bart",
+      "from": "https://opengameart.org/content/man",
+      "via": "https://spritefetch.com/assets/asset_tbct36x6bkcw/v/1/",
+      "credit": "Minimalist Block Tile by bart, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "more/minimalist-brick-tile.png": {
+      "by": "bart",
+      "from": "https://opengameart.org/content/man",
+      "via": "https://spritefetch.com/assets/asset_zp8yuxaq42as/v/1/",
+      "credit": "Minimalist Brick Tile by bart, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "more/minimalist-filled-block-tile.png": {
+      "by": "bart",
+      "from": "https://opengameart.org/content/man",
+      "via": "https://spritefetch.com/assets/asset_kn7k83ajt8xf/v/1/",
+      "credit": "Minimalist Filled Block Tile by bart, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "traps/minimalist-spike-tile.png": {
+      "by": "bart",
+      "from": "https://opengameart.org/content/man",
+      "via": "https://spritefetch.com/assets/asset_2pygyjywgu8e/v/1/",
+      "credit": "Minimalist Spike Tile by bart, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "more/minimalist-water-tile.png": {
+      "by": "bart",
+      "from": "https://opengameart.org/content/man",
+      "via": "https://spritefetch.com/assets/asset_afrmnh4x6euh/v/1/",
+      "credit": "Minimalist Water Tile by bart, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "more/minimalist-water-wave-tile.png": {
+      "by": "bart",
+      "from": "https://opengameart.org/content/man",
+      "via": "https://spritefetch.com/assets/asset_srxmsx2y63te/v/1/",
+      "credit": "Minimalist Water Wave Tile by bart, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "halloween/mummy-mask.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/aa879085c1cd3aea647bf4acb85f7953bc9373cd/sprites/armors/mummy-mask.png",
+      "via": "https://spritefetch.com/assets/asset_casxkzk6kf6c/v/1/",
+      "credit": "Mummy Mask from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "books/openclipart-book-01.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_6ecuj3kfkw6p/v/1/",
+      "credit": "OpenClipart Book 01 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/openclipart-book-02.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_wda58aw7v4y2/v/1/",
+      "credit": "OpenClipart Book 02 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/openclipart-book-03.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_5gbhjkfahu4h/v/1/",
+      "credit": "OpenClipart Book 03 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/openclipart-book-04.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_n8gxpfkrnxtu/v/1/",
+      "credit": "OpenClipart Book 04 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/openclipart-book-05.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_dc5c2j47h9cv/v/1/",
+      "credit": "OpenClipart Book 05 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/openclipart-book-06.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_gbua3482swun/v/1/",
+      "credit": "OpenClipart Book 06 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/openclipart-book-07.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_gk4k8pg2yxx4/v/1/",
+      "credit": "OpenClipart Book 07 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/openclipart-book-08.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_u8gf8gy6qnjy/v/1/",
+      "credit": "OpenClipart Book 08 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/openclipart-book-09.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_f7kf9mgm22ey/v/1/",
+      "credit": "OpenClipart Book 09 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/openclipart-book-10.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_ea8vev2w979r/v/1/",
+      "credit": "OpenClipart Book 10 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/openclipart-book-11.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_grcj2h55u9tj/v/1/",
+      "credit": "OpenClipart Book 11 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/openclipart-book-12.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_4znxp75qkcsv/v/1/",
+      "credit": "OpenClipart Book 12 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/openclipart-book-13.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_jpr7x656d6ua/v/1/",
+      "credit": "OpenClipart Book 13 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/openclipart-book-14.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_ffg3g5u2ddfh/v/1/",
+      "credit": "OpenClipart Book 14 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/openclipart-book-15.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_9yvxsbbzsen5/v/1/",
+      "credit": "OpenClipart Book 15 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/openclipart-holy-book-01.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_h5df4e4y3zr4/v/1/",
+      "credit": "OpenClipart Holy Book 01 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/openclipart-holy-book-02.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_cmrk59hz4usy/v/1/",
+      "credit": "OpenClipart Holy Book 02 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/openclipart-notebook.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_r9bzzrvwfzz7/v/1/",
+      "credit": "OpenClipart Notebook by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/openclipart-open-book-01.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_grrawsck4b5p/v/1/",
+      "credit": "OpenClipart Open Book 01 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/openclipart-open-book-02.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_22zh6aj32p64/v/1/",
+      "credit": "OpenClipart Open Book 02 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/openclipart-open-book-03.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_udnvk8ykxsyh/v/1/",
+      "credit": "OpenClipart Open Book 03 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/openclipart-open-book-04.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_9t72m4fejhae/v/1/",
+      "credit": "OpenClipart Open Book 04 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/openclipart-open-book-05.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_rfdusju76enb/v/1/",
+      "credit": "OpenClipart Open Book 05 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/openclipart-open-book-06.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_n3fbpp2x952n/v/1/",
+      "credit": "OpenClipart Open Book 06 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/openclipart-open-book-07.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_npym2ets2uhq/v/1/",
+      "credit": "OpenClipart Open Book 07 by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "halloween/pale-pumpkin.png": {
+      "by": "CTatz",
+      "from": "https://opengameart.org/content/free-platformer-asset-pack-spooky",
+      "via": "https://spritefetch.com/assets/asset_fb6srnjjbhhz/v/1/",
+      "credit": "Pale Pumpkin by CTatz, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "food-and-plants/palm-tree.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/trees/palm_tree.png",
+      "via": "https://spritefetch.com/assets/asset_3bfyp38f8gec/v/1/",
+      "credit": "Palm Tree from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/pickaxe.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/weapons/pickaxe.png",
+      "via": "https://spritefetch.com/assets/asset_8xv8tqmwkjbg/v/1/",
+      "credit": "Pickaxe from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "food-and-plants/pine-tree.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/trees/pine.png",
+      "via": "https://spritefetch.com/assets/asset_3ybbn83f32hq/v/1/",
+      "credit": "Pine Tree from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "more/pirate-hat.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/armors/pirate-hat.png",
+      "via": "https://spritefetch.com/assets/asset_mnjw9y523tr7/v/1/",
+      "credit": "Pirate Hat from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "traps/pit-trap-spikes.png": {
+      "by": "stealthix",
+      "from": "https://opengameart.org/content/animated-traps",
+      "via": "https://spritefetch.com/assets/asset_v7ecnpz7h3bg/v/1/",
+      "credit": "Pit Trap Spikes by stealthix, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/pixel-art-bed.png": {
+      "by": "ArlanTR",
+      "from": "https://opengameart.org/content/bed-pixel-art",
+      "via": "https://spritefetch.com/assets/asset_63nzteyrgbmf/v/1/",
+      "credit": "Pixel Art Bed by ArlanTR, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/pixel-art-bookcase.png": {
+      "by": "bonzille",
+      "from": "https://opengameart.org/content/pixel-art-bookcase",
+      "via": "https://spritefetch.com/assets/asset_p2uzf8sk2mhg/v/1/",
+      "credit": "Pixel Art Bookcase by bonzille, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "vehicles/pixel-art-drone.png": {
+      "by": "RUOK",
+      "from": "https://opengameart.org/content/pixel-art-drone",
+      "via": "https://spritefetch.com/assets/asset_qs35ygc3ud7w/v/1/",
+      "credit": "Pixel Art Drone by RUOK, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/pixel-book-flower.png": {
+      "by": "Blue",
+      "from": "https://opengameart.org/content/pixel-books",
+      "via": "https://spritefetch.com/assets/asset_gjtg974yjmhy/v/1/",
+      "credit": "Pixel Book Flower by Blue, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/pixel-book-globe.png": {
+      "by": "Blue",
+      "from": "https://opengameart.org/content/pixel-books",
+      "via": "https://spritefetch.com/assets/asset_36szs6wap76f/v/1/",
+      "credit": "Pixel Book Globe by Blue, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "furniture/pixel-couches.png": {
+      "by": "iletzy",
+      "from": "https://opengameart.org/content/pixel-couches",
+      "via": "https://spritefetch.com/assets/asset_p6h5uppk868n/v/1/",
+      "credit": "Pixel Couches by iletzy, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "halloween/plague-doctor-mask.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/aa879085c1cd3aea647bf4acb85f7953bc9373cd/sprites/armors/plague-doctor-mask.png",
+      "via": "https://spritefetch.com/assets/asset_y8y4qwcft4cv/v/1/",
+      "credit": "Plague Doctor Mask from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "food-and-plants/potato.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/consumables/potato.png",
+      "via": "https://spritefetch.com/assets/asset_48e7g9kx9mwf/v/1/",
+      "credit": "Potato from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "traps/push-trap-front-animation.png": {
+      "by": "stealthix",
+      "from": "https://opengameart.org/content/animated-traps",
+      "via": "https://spritefetch.com/assets/asset_xxrxwzmfw5d8/v/1/",
+      "credit": "Push Trap Front Animation by stealthix, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "traps/push-trap-right-animation.png": {
+      "by": "stealthix",
+      "from": "https://opengameart.org/content/animated-traps",
+      "via": "https://spritefetch.com/assets/asset_pg392gqybbjr/v/1/",
+      "credit": "Push Trap Right Animation by stealthix, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "vehicles/quadcopter-drone.png": {
+      "by": "NettySvit",
+      "from": "https://opengameart.org/content/drone-48x48px",
+      "via": "https://spritefetch.com/assets/asset_8bqw72kkx42f/v/1/",
+      "credit": "Quadcopter Drone by NettySvit, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/rpg-item-book-closed.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_tkg3pva6trt8/v/1/",
+      "credit": "RPG Item Book Closed by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/rpg-item-book-face-down.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_er73rnz5jwkb/v/1/",
+      "credit": "RPG Item Book Face Down by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/rpg-item-book-open.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_98dgn5d79esq/v/1/",
+      "credit": "RPG Item Book Open by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "books/rpg-item-parchment.png": {
+      "by": "AntumDeluge",
+      "from": "https://opengameart.org/content/cc0-book-icons",
+      "via": "https://spritefetch.com/assets/asset_bgj9zfnxmdvp/v/1/",
+      "credit": "RPG Item Parchment by AntumDeluge, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "traps/red-spikes.png": {
+      "by": "MrOnion",
+      "from": "https://opengameart.org/content/red-spikes",
+      "via": "https://spritefetch.com/assets/asset_8hg8dpe7fmgr/v/1/",
+      "credit": "Red Spikes by MrOnion, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "food-and-plants/ripe-tomato-plant.png": {
+      "by": "Monklet80",
+      "from": "https://opengameart.org/content/32-pixels-tomato-plants",
+      "via": "https://spritefetch.com/assets/asset_e6tduy5abyh2/v/1/",
+      "credit": "Ripe Tomato Plant by Monklet80, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "food-and-plants/round-maple-tree.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/trees/maple.png",
+      "via": "https://spritefetch.com/assets/asset_zjxweypkde57/v/1/",
+      "credit": "Round Maple Tree from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "halloween/scarecrow-mask.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/aa879085c1cd3aea647bf4acb85f7953bc9373cd/sprites/armors/scarecrow-mask.png",
+      "via": "https://spritefetch.com/assets/asset_wt968uek9q6c/v/1/",
+      "credit": "Scarecrow Mask from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "treasure/shiny-3d-spinning-coin.png": {
+      "by": "Dominical",
+      "from": "https://opengameart.org/content/3d-spinning-gold-coin-sprite",
+      "via": "https://spritefetch.com/assets/asset_bkh2m8xbvxgg/v/1/",
+      "credit": "Shiny 3D Spinning Coin by Dominical, from OpenGameArt.org (CC0, credit appreciated)",
+      "frames": {
+        "frame_width": 40,
+        "frame_height": 40,
+        "grid_cols": 6,
+        "grid_rows": 1,
+        "margin": 1,
+        "spacing": 0,
+        "pivot": {
+          "x": 20,
+          "y": 20
+        },
+        "animations": [
+          {
+            "name": "spin",
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "fps": 10,
+            "loop": true
+          }
+        ],
+        "frame_count": 6
+      }
+    },
+    "weapons-and-armor/shortbow-icon.png": {
+      "by": "Blarumyrran",
+      "from": "https://opengameart.org/content/osare-weapon-icons",
+      "via": "https://spritefetch.com/assets/asset_2uwsvd45kbnw/v/1/",
+      "credit": "Shortbow Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/shortsword-icon.png": {
+      "by": "Blarumyrran",
+      "from": "https://opengameart.org/content/osare-weapon-icons",
+      "via": "https://spritefetch.com/assets/asset_7pkmsnrr9xa5/v/1/",
+      "credit": "Shortsword Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "more/shrine-headstone.png": {
+      "by": "Andrea Abellera (andreaabellera)",
+      "from": "https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/items/headstone.png",
+      "via": "https://spritefetch.com/assets/asset_8dx7tbea34ww/v/1/",
+      "credit": "Shrine Headstone by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)"
+    },
+    "vehicles/side-view-bus.png": {
+      "by": "knik1985",
+      "from": "https://opengameart.org/content/bus",
+      "via": "https://spritefetch.com/assets/asset_wpczx4u63ua4/v/1/",
+      "credit": "Side-View Bus by knik1985, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "treasure/single-gold-coin.png": {
+      "by": "Bonsaiheldin",
+      "from": "https://opengameart.org/content/gold-treasure-icons-16x16",
+      "via": "https://spritefetch.com/assets/asset_sdvu5z8cj5g8/v/1/",
+      "credit": "Single Gold Coin by Bonsaiheldin, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "traps/single-spike-trap.png": {
+      "by": "mr_eze",
+      "from": "https://opengameart.org/content/spike-trap",
+      "via": "https://spritefetch.com/assets/asset_bfpd3c6xhpp8/v/1/",
+      "credit": "Single Spike Trap by mr_eze, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "treasure/sixteen-gold-coin-stacks.png": {
+      "by": "Bonsaiheldin",
+      "from": "https://opengameart.org/content/gold-treasure-icons-16x16",
+      "via": "https://spritefetch.com/assets/asset_zgc3d9g8s2p7/v/1/",
+      "credit": "Sixteen Gold Coin Stacks by Bonsaiheldin, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/sledgehammer.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/weapons/sledgehammer.png",
+      "via": "https://spritefetch.com/assets/asset_huujpwf3s2y3/v/1/",
+      "credit": "Sledgehammer from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/slingshot-icon.png": {
+      "by": "Blarumyrran",
+      "from": "https://opengameart.org/content/osare-weapon-icons",
+      "via": "https://spritefetch.com/assets/asset_s825a2q9kw4m/v/1/",
+      "credit": "Slingshot Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "food-and-plants/snowy-pine-tree.png": {
+      "by": "Andrea Abellera (andreaabellera)",
+      "from": "https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/items/tree.png",
+      "via": "https://spritefetch.com/assets/asset_a3kxbss23z4m/v/1/",
+      "credit": "Snowy Pine Tree by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/spear.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/weapons/spear.png",
+      "via": "https://spritefetch.com/assets/asset_mfkncr4s5g8f/v/1/",
+      "credit": "Spear from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "traps/spike-trap-base.png": {
+      "by": "mr_eze",
+      "from": "https://opengameart.org/content/spike-trap",
+      "via": "https://spritefetch.com/assets/asset_28f5ez73gr3a/v/1/",
+      "credit": "Spike Trap Base by mr_eze, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "traps/spike-trap-clean-40px-4-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/dungeon/spike-trap/",
+      "via": "https://spritefetch.com/assets/asset_y3bbtgnpn9b7/v/1/",
+      "credit": "Spike Trap Clean 40px 4 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "traps/spike-trap-clean-40px-8-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/dungeon/spike-trap/",
+      "via": "https://spritefetch.com/assets/asset_r6544dtr8wgk/v/1/",
+      "credit": "Spike Trap Clean 40px 8 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "traps/spike-trap-flat-40px-4-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/dungeon/spike-trap/",
+      "via": "https://spritefetch.com/assets/asset_gedsqknnjn8j/v/1/",
+      "credit": "Spike Trap Flat 40px 4 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "traps/spike-trap-flat-40px-8-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/dungeon/spike-trap/",
+      "via": "https://spritefetch.com/assets/asset_cm77fv3eqy7w/v/1/",
+      "credit": "Spike Trap Flat 40px 8 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "traps/spike-trap-height-strip.png": {
+      "by": "mr_eze",
+      "from": "https://opengameart.org/content/spike-trap",
+      "via": "https://spritefetch.com/assets/asset_r52ew8hm8n56/v/1/",
+      "credit": "Spike Trap Height Strip by mr_eze, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "traps/spike-trap-retro-40px-4-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/dungeon/spike-trap/",
+      "via": "https://spritefetch.com/assets/asset_yred7bqbp5gq/v/1/",
+      "credit": "Spike Trap Retro 40px 4 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "traps/spike-trap-retro-40px-8-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/dungeon/spike-trap/",
+      "via": "https://spritefetch.com/assets/asset_fcmzgpebur5v/v/1/",
+      "credit": "Spike Trap Retro 40px 8 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "traps/spike-trap-selout-32px-4-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/dungeon/spike-trap/",
+      "via": "https://spritefetch.com/assets/asset_gyx3xkwdcp84/v/1/",
+      "credit": "Spike Trap Selout 32px 4 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "traps/spike-trap-selout-32px-8-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/dungeon/spike-trap/",
+      "via": "https://spritefetch.com/assets/asset_ap8fqn3uep34/v/1/",
+      "credit": "Spike Trap Selout 32px 8 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "traps/spike-trap-selout-40px-4-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/dungeon/spike-trap/",
+      "via": "https://spritefetch.com/assets/asset_tdzqr6k5z4r7/v/1/",
+      "credit": "Spike Trap Selout 40px 4 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "traps/spike-trap-selout-40px-8-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/dungeon/spike-trap/",
+      "via": "https://spritefetch.com/assets/asset_c7fd3qyam5m7/v/1/",
+      "credit": "Spike Trap Selout 40px 8 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "traps/spike-trap-selout-48px-4-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/dungeon/spike-trap/",
+      "via": "https://spritefetch.com/assets/asset_zy3vjza949h3/v/1/",
+      "credit": "Spike Trap Selout 48px 4 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "traps/spike-trap-selout-48px-8-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/dungeon/spike-trap/",
+      "via": "https://spritefetch.com/assets/asset_t7bk65ur2q38/v/1/",
+      "credit": "Spike Trap Selout 48px 8 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "traps/spike-trap-selout-64px-4-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/dungeon/spike-trap/",
+      "via": "https://spritefetch.com/assets/asset_bbxj7b685bdk/v/1/",
+      "credit": "Spike Trap Selout 64px 4 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "traps/spike-trap-selout-64px-8-sides.png": {
+      "by": "Pixor",
+      "from": "https://pixor.art/library/dungeon/spike-trap/",
+      "via": "https://spritefetch.com/assets/asset_mvcgvsydatte/v/1/",
+      "credit": "Spike Trap Selout 64px 8 Sides from the Pixor library (CC0, credit appreciated)"
+    },
+    "treasure/spinning-gold-coin.png": {
+      "by": "Pixel-boy (Sparklin Labs)",
+      "from": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/master/ninja-adventure/items/coin-2.png",
+      "via": "https://spritefetch.com/assets/asset_nkd9yt55wpm8/v/1/",
+      "credit": "Spinning Gold Coin by Pixel-boy for Sparklin Labs (CC0, credit appreciated)",
+      "frames": {
+        "frame_width": 10,
+        "frame_height": 10,
+        "grid_cols": 4,
+        "grid_rows": 1,
+        "margin": 0,
+        "spacing": 0,
+        "pivot": {
+          "x": 5,
+          "y": 5
+        },
+        "animations": [
+          {
+            "name": "spin",
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 10,
+            "loop": true
+          }
+        ],
+        "frame_count": 4
+      }
+    },
+    "treasure/stack-of-four-gold-coins.png": {
+      "by": "Bonsaiheldin",
+      "from": "https://opengameart.org/content/gold-treasure-icons-16x16",
+      "via": "https://spritefetch.com/assets/asset_u64y5rdhm35v/v/1/",
+      "credit": "Stack of Four Gold Coins by Bonsaiheldin, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/steel-plate-armor-icon.png": {
+      "by": "Blarumyrran",
+      "from": "https://opengameart.org/content/osare-weapon-icons",
+      "via": "https://spritefetch.com/assets/asset_5x2mnhrrr44s/v/1/",
+      "credit": "Steel Plate Armor Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "more/stone-fountain.png": {
+      "by": "Andrea Abellera (andreaabellera)",
+      "from": "https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/items/fountain.png",
+      "via": "https://spritefetch.com/assets/asset_awxjguxesywq/v/1/",
+      "credit": "Stone Fountain by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)"
+    },
+    "more/stone-well.png": {
+      "by": "Andrea Abellera (andreaabellera)",
+      "from": "https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/items/well.png",
+      "via": "https://spritefetch.com/assets/asset_y35uh7hjbw9h/v/1/",
+      "credit": "Stone Well by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)"
+    },
+    "more/street-lamppost.png": {
+      "by": "Andrea Abellera (andreaabellera)",
+      "from": "https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/items/lamppost.png",
+      "via": "https://spritefetch.com/assets/asset_8fg58sgrqcy6/v/1/",
+      "credit": "Street Lamppost by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)"
+    },
+    "vehicles/supply-plane-player-sheet.png": {
+      "by": "CptDrunkBear",
+      "from": "https://opengameart.org/content/jet-plane-sprites-effects-and-tilesets",
+      "via": "https://spritefetch.com/assets/asset_urt6q5tnfmjm/v/1/",
+      "credit": "Supply Plane Player Sheet by CptDrunkBear, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "vehicles/supply-plane-world-sheet.png": {
+      "by": "CptDrunkBear",
+      "from": "https://opengameart.org/content/jet-plane-sprites-effects-and-tilesets",
+      "via": "https://spritefetch.com/assets/asset_xvygs964f7ys/v/1/",
+      "credit": "Supply Plane World Sheet by CptDrunkBear, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "vehicles/the-boat.png": {
+      "by": "shangri-la",
+      "from": "https://opengameart.org/content/the-boat",
+      "via": "https://spritefetch.com/assets/asset_k8gdg8yvhbz7/v/1/",
+      "credit": "The Boat by shangri-la, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "treasure/three-gold-ingots.png": {
+      "by": "Bonsaiheldin",
+      "from": "https://opengameart.org/content/gold-treasure-icons-16x16",
+      "via": "https://spritefetch.com/assets/asset_vjuxkhfg3ecf/v/1/",
+      "credit": "Three Gold Ingots by Bonsaiheldin, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "traps/three-spike-traps.png": {
+      "by": "mr_eze",
+      "from": "https://opengameart.org/content/spike-trap",
+      "via": "https://spritefetch.com/assets/asset_8as5fdshnffx/v/1/",
+      "credit": "Three Spike Traps by mr_eze, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "food-and-plants/tomato-plant.png": {
+      "by": "Monklet80",
+      "from": "https://opengameart.org/content/32-pixels-tomato-plants",
+      "via": "https://spritefetch.com/assets/asset_xnny35zuj4jp/v/1/",
+      "credit": "Tomato Plant by Monklet80, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "more/top-down-dumpster.png": {
+      "by": "An_On_JP",
+      "from": "https://opengameart.org/content/top-down-dumpster",
+      "via": "https://spritefetch.com/assets/asset_fdtbw53tuard/v/1/",
+      "credit": "Top-Down Dumpster by An_On_JP, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "more/trash-can.png": {
+      "by": "dant-e",
+      "from": "https://opengameart.org/content/trash-can",
+      "via": "https://spritefetch.com/assets/asset_vprgzqm7nb92/v/1/",
+      "credit": "Trash Can by dant-e, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "food-and-plants/trees-and-bushes.png": {
+      "by": "ansimuz",
+      "from": "https://opengameart.org/content/trees-bushes",
+      "via": "https://spritefetch.com/assets/asset_aykhsez3mrwn/v/1/",
+      "credit": "Trees and Bushes by ansimuz, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "treasure/two-gold-coins.png": {
+      "by": "Bonsaiheldin",
+      "from": "https://opengameart.org/content/gold-treasure-icons-16x16",
+      "via": "https://spritefetch.com/assets/asset_5xsbjdrjd6ha/v/1/",
+      "credit": "Two Gold Coins by Bonsaiheldin, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "halloween/uncarved-pixel-pumpkin.png": {
+      "by": "GreyFrogGames",
+      "from": "https://opengameart.org/content/halloween-pumpkin-1",
+      "via": "https://spritefetch.com/assets/asset_3p73ktjwa8uu/v/1/",
+      "credit": "Uncarved Pixel Pumpkin by GreyFrogGames, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "halloween/werewolf-mask.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/aa879085c1cd3aea647bf4acb85f7953bc9373cd/sprites/armors/werewolf-mask.png",
+      "via": "https://spritefetch.com/assets/asset_mphy4atjgu3c/v/1/",
+      "credit": "Werewolf Mask from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "food-and-plants/willow-tree.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/trees/willow.png",
+      "via": "https://spritefetch.com/assets/asset_g5e2husn64kx/v/1/",
+      "credit": "Willow Tree from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "more/wood-log.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/materials/log.png",
+      "via": "https://spritefetch.com/assets/asset_ybg5s3sqpjgt/v/1/",
+      "credit": "Wood Log from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "more/wooden-barrel.png": {
+      "by": "Andrea Abellera (andreaabellera)",
+      "from": "https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/items/barrel.png",
+      "via": "https://spritefetch.com/assets/asset_5jnds6akdmru/v/1/",
+      "credit": "Wooden Barrel by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/wooden-staff-icon.png": {
+      "by": "Blarumyrran",
+      "from": "https://opengameart.org/content/osare-weapon-icons",
+      "via": "https://spritefetch.com/assets/asset_fb4c4b56uuyz/v/1/",
+      "credit": "Wooden Staff Icon by Blarumyrran, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "weapons-and-armor/wrench.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/weapons/wrench.png",
+      "via": "https://spritefetch.com/assets/asset_e3926txydmq4/v/1/",
+      "credit": "Wrench from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    },
+    "halloween/zombie-mask.png": {
+      "by": "Project Cordon contributors",
+      "from": "https://github.com/doficia/project-cordon-sprites/blob/master/sprites/armors/zombie-mask.png",
+      "via": "https://spritefetch.com/assets/asset_km3j5znf7nry/v/1/",
+      "credit": "Zombie Mask from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)"
+    }
+  }
+}

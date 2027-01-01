@@ -1,0 +1,535 @@
+2D Characters and Creatures
+by Many makers
+https://spritefetch.com/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank a maker, the line for each file is below.
+
+Changed for this copy:
+- Each picture got a readable name and a folder.
+- crypt-monster-sprites-and-bricks-nes-style.png: took away the solid background.
+- orange-cat-run-cycle.png: took away the solid background.
+
+Who made what:
+
+8x8-platformer-enemies.png
+  8x8 Platformer Enemies by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)
+  by UnholyMoly: https://opengameart.org/content/8x8-platformer-set
+  found through https://spritefetch.com/assets/asset_t6qxt76tqjjy/v/1/
+bandit-walk.png
+  Bandit Walk by Tiny Speck, from Glitch (glitchthegame.com) (CC0, credit appreciated)
+  by Tiny Speck: https://github.com/RobertBlackhart/coUspritesheets/blob/master/spritesheets/npc_juju_bandit_bandana_black_variant_green/npc_juju_bandit_bandana_black_variant_green_x1_walk_png_1354834021.png
+  found through https://spritefetch.com/assets/asset_wh3x274umrb4/v/1/
+big-pink-blob-squish.png
+  Big Pink Blob Squish from The Open Bundle (Pixel Tower Defense set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Pixel Tower Defense set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Pixel%20Tower%20Defense/PixelTD%20Assets/Enemies/BigBlob/bigBlob.png
+  found through https://spritefetch.com/assets/asset_jzds7v9gw2k9/v/1/
+black-bear-stand.png
+  Black Bear Stand from The Open Bundle (Sprite set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Sprite set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Sprite/Vahiy/bearsprite.png
+  found through https://spritefetch.com/assets/asset_gqad96z2pp38/v/1/
+black-cat-idle.png
+  Black Cat Idle by shangri-la, from OpenGameArt.org (CC0, credit appreciated)
+  by shangri-la: https://opengameart.org/content/a-cat
+  found through https://spritefetch.com/assets/asset_trrvg8ter3nr/v/1/
+black-dog-sprite-sheet.png
+  Black Dog Sprite Sheet by Jason of GDN, from OpenGameArt.org (CC0, credit appreciated)
+  by Jason of GDN: https://opengameart.org/content/dog-spritesheets
+  found through https://spritefetch.com/assets/asset_8n3j64xdcekf/v/1/
+black-spider.png
+  Black Spider by CTatz, from OpenGameArt.org (CC0, credit appreciated)
+  by CTatz: https://opengameart.org/content/free-platformer-asset-pack-spooky
+  found through https://spritefetch.com/assets/asset_n3hz5uhz9pqt/v/1/
+blue-butterfly-flight.png
+  Blue Butterfly Flight by Tiny Speck, from Glitch (glitchthegame.com) (CC0, credit appreciated)
+  by Tiny Speck: https://github.com/RobertBlackhart/coUspritesheets/blob/master/spritesheets/npc_butterfly/npc_butterfly__x1_fly-side_png_1354829525.png
+  found through https://spritefetch.com/assets/asset_t9uf9a6fpkpd/v/1/
+blue-octopus-walk.png
+  Blue Octopus Walk from The Open Bundle (Pixel Tower Defense set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Pixel Tower Defense set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Pixel%20Tower%20Defense/PixelTD%20Assets/Enemies/Enemy2/enemy2.png
+  found through https://spritefetch.com/assets/asset_m94ufq4aqtmp/v/1/
+bomber-hero-walk-cycle.png
+  Bomber Hero Walk Cycle from The Open Bundle (Bombermine set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Bombermine set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Bombermine/character.png
+  found through https://spritefetch.com/assets/asset_frypghu45nm8/v/1/
+bone-fish-swim.png
+  Bone Fish Swim from The Open Bundle (Sprite set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Sprite set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Sprite/Vahiy/feesh.png
+  found through https://spritefetch.com/assets/asset_n2bwqe5g4chy/v/1/
+brown-dog-sprite-sheet.png
+  Brown Dog Sprite Sheet by Jason of GDN, from OpenGameArt.org (CC0, credit appreciated)
+  by Jason of GDN: https://opengameart.org/content/dog-spritesheets
+  found through https://spritefetch.com/assets/asset_mnfj6eh6fjxq/v/1/
+brown-grub-crawl.png
+  Brown Grub Crawl from The Open Bundle (Pixel Tower Defense set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Pixel Tower Defense set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Pixel%20Tower%20Defense/PixelTD%20Assets/Enemies/Enemy6/enemy6.png
+  found through https://spritefetch.com/assets/asset_9jcp69gcr73v/v/1/
+brown-saddled-horse.png
+  Brown Saddled Horse by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)
+  by Andrea Abellera (andreaabellera): https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/characters/horse-w114xh75.png
+  found through https://spritefetch.com/assets/asset_tjgu52275aeq/v/1/
+butterfly-clean-32px-4-sides.png
+  Butterfly Clean 32px 4 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/creatures/butterfly/
+  found through https://spritefetch.com/assets/asset_rcw7hpjgadu3/v/1/
+butterfly-clean-32px-8-sides.png
+  Butterfly Clean 32px 8 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/creatures/butterfly/
+  found through https://spritefetch.com/assets/asset_fspg36xx3r2z/v/1/
+butterfly-flat-32px-4-sides.png
+  Butterfly Flat 32px 4 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/creatures/butterfly/
+  found through https://spritefetch.com/assets/asset_x5gdkv6u2nz5/v/1/
+butterfly-flat-32px-8-sides.png
+  Butterfly Flat 32px 8 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/creatures/butterfly/
+  found through https://spritefetch.com/assets/asset_eejw3jtfygbc/v/1/
+butterfly-retro-32px-4-sides.png
+  Butterfly Retro 32px 4 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/creatures/butterfly/
+  found through https://spritefetch.com/assets/asset_ns2dhjk64zdv/v/1/
+butterfly-retro-32px-8-sides.png
+  Butterfly Retro 32px 8 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/creatures/butterfly/
+  found through https://spritefetch.com/assets/asset_295xzfhff3vq/v/1/
+butterfly-selout-32px-4-sides.png
+  Butterfly Selout 32px 4 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/creatures/butterfly/
+  found through https://spritefetch.com/assets/asset_mdkcvwgza4tm/v/1/
+butterfly-selout-32px-8-sides.png
+  Butterfly Selout 32px 8 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/creatures/butterfly/
+  found through https://spritefetch.com/assets/asset_kxreygmve3yb/v/1/
+butterfly-selout-48px-4-sides.png
+  Butterfly Selout 48px 4 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/creatures/butterfly/
+  found through https://spritefetch.com/assets/asset_z2ty94sp5v6k/v/1/
+butterfly-selout-48px-8-sides.png
+  Butterfly Selout 48px 8 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/creatures/butterfly/
+  found through https://spritefetch.com/assets/asset_5vk43cjtfg8z/v/1/
+butterfly-selout-64px-4-sides.png
+  Butterfly Selout 64px 4 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/creatures/butterfly/
+  found through https://spritefetch.com/assets/asset_596e3mun8zpm/v/1/
+butterfly-selout-64px-8-sides.png
+  Butterfly Selout 64px 8 Sides from the Pixor library (CC0, credit appreciated)
+  by Pixor: https://pixor.art/library/creatures/butterfly/
+  found through https://spritefetch.com/assets/asset_w2vqe69wwr85/v/1/
+chestnut-horse-charge.png
+  Chestnut Horse Charge by Pixel-boy for Sparklin Labs (CC0, credit appreciated)
+  by Pixel-boy (Sparklin Labs): https://github.com/sparklinlabs/superpowers-asset-packs/blob/master/western-fps-2d/animals/5.png
+  found through https://spritefetch.com/assets/asset_rhbd3ku39cw4/v/1/
+chicken-flapping.png
+  Chicken Flapping by Tiny Speck, from Glitch (glitchthegame.com) (CC0, credit appreciated)
+  by Tiny Speck: https://github.com/RobertBlackhart/coUspritesheets/blob/master/spritesheets/npc_chicken/npc_chicken__x1_flying_png_1354830387.png
+  found through https://spritefetch.com/assets/asset_xhnpmfkyn7wd/v/1/
+chicken-idle.png
+  Chicken Idle by Tiny Speck, from Glitch (glitchthegame.com) (CC0, credit appreciated)
+  by Tiny Speck: https://github.com/RobertBlackhart/coUspritesheets/blob/master/spritesheets/npc_chicken/npc_chicken__x1_idle1_png_1354830404.png
+  found through https://spritefetch.com/assets/asset_dsf5huxpq2ec/v/1/
+chicken-pecking.png
+  Chicken Pecking by Tiny Speck, from Glitch (glitchthegame.com) (CC0, credit appreciated)
+  by Tiny Speck: https://github.com/RobertBlackhart/coUspritesheets/blob/master/spritesheets/npc_chicken/npc_chicken__x1_pecking_twice_png_1354830400.png
+  found through https://spritefetch.com/assets/asset_x2przgxsfazk/v/1/
+chinese-green-dragon.png
+  Chinese Green Dragon by Pixel Archer, from OpenGameArt.org (CC0, credit appreciated)
+  by Pixel Archer: https://opengameart.org/content/chinese-green-dragon
+  found through https://spritefetch.com/assets/asset_ymtmz8vb7exh/v/1/
+chomping-ball-monster.png
+  Chomping Ball Monster from The Open Bundle (Bombermine set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Bombermine set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Bombermine/langolier.png
+  found through https://spritefetch.com/assets/asset_8dw297g2eyn3/v/1/
+cowboy-ghost.png
+  Cowboy Ghost from The Open Bundle (Sprite set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Sprite set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Sprite/Vahiy/boo.png
+  found through https://spritefetch.com/assets/asset_ssqajrydxksc/v/1/
+crafty-robot-walk.png
+  Crafty Robot Walk by Tiny Speck, from Glitch (glitchthegame.com) (CC0, credit appreciated)
+  by Tiny Speck: https://github.com/RobertBlackhart/coUspritesheets/blob/master/spritesheets/npc_crafty_bot/npc_crafty_bot__x1_walk_png_1354839496.png
+  found through https://spritefetch.com/assets/asset_8cux9k5ezvh4/v/1/
+crypt-monster-sprites-and-bricks-nes-style.png
+  Crypt Monster Sprites and Bricks (NES-style) by dannorder, from OpenGameArt.org (CC0, no credit required; optional: Dan Norder)
+  by dannorder: https://opengameart.org/content/crypt-of-dracula-nes
+  found through https://spritefetch.com/assets/asset_cd9s772gup8x/v/1/
+dark-ghost-attack.png
+  Dark Ghost Attack by ZaninDevelopers, from OpenGameArt.org (CC0, credit appreciated)
+  by ZaninDevelopers: https://opengameart.org/content/animated-creepy-ghost-sprite
+  found through https://spritefetch.com/assets/asset_qqp94gmfk77g/v/1/
+dark-ghost-death.png
+  Dark Ghost Death by ZaninDevelopers, from OpenGameArt.org (CC0, credit appreciated)
+  by ZaninDevelopers: https://opengameart.org/content/animated-creepy-ghost-sprite
+  found through https://spritefetch.com/assets/asset_2xsqnhjfjmvd/v/1/
+dark-ghost-fly.png
+  Dark Ghost Fly by ZaninDevelopers, from OpenGameArt.org (CC0, credit appreciated)
+  by ZaninDevelopers: https://opengameart.org/content/animated-creepy-ghost-sprite
+  found through https://spritefetch.com/assets/asset_34rn9dsqjz3g/v/1/
+dark-ghost-idle.png
+  Dark Ghost Idle by ZaninDevelopers, from OpenGameArt.org (CC0, credit appreciated)
+  by ZaninDevelopers: https://opengameart.org/content/animated-creepy-ghost-sprite
+  found through https://spritefetch.com/assets/asset_r8ycms8tqffc/v/1/
+dark-ghost-portrait.png
+  Dark Ghost Portrait by ZaninDevelopers, from OpenGameArt.org (CC0, credit appreciated)
+  by ZaninDevelopers: https://opengameart.org/content/animated-creepy-ghost-sprite
+  found through https://spritefetch.com/assets/asset_w42s3948hham/v/1/
+dripping-gloober.png
+  Dripping Gloober from The Open Bundle (Sprite set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Sprite set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Sprite/Vahiy/gloober.png
+  found through https://spritefetch.com/assets/asset_w6mkrr7qr32u/v/1/
+dust-bunny-walk.png
+  Dust Bunny Walk by Tiny Speck, from Glitch (glitchthegame.com) (CC0, credit appreciated)
+  by Tiny Speck: https://github.com/RobertBlackhart/coUspritesheets/blob/master/spritesheets/npc_dustbunny/npc_dustbunny__x1_walk_png_1354831139.png
+  found through https://spritefetch.com/assets/asset_hnhugncv3ry9/v/1/
+eagle-flight.png
+  Eagle Flight by CatVSLove2d, from OpenGameArt.org (CC0, credit appreciated)
+  by CatVSLove2d: https://opengameart.org/content/eagle
+  found through https://spritefetch.com/assets/asset_mcrm8xgvw2em/v/1/
+fat-zombie-walk.png
+  Fat Zombie Walk by DudeMan, from OpenGameArt.org (CC0, credit appreciated)
+  by DudeMan: https://opengameart.org/content/walking-fat-zombie
+  found through https://spritefetch.com/assets/asset_47hrd2mxkhxk/v/1/
+garden-gnome-hop.png
+  Garden Gnome Hop by Tiny Speck, from Glitch (glitchthegame.com) (CC0, credit appreciated)
+  by Tiny Speck: https://github.com/RobertBlackhart/coUspritesheets/blob/master/spritesheets/npc_garden_gnome/npc_garden_gnome__x1_hopLoop_png_1354832665.png
+  found through https://spritefetch.com/assets/asset_eg3wym3dpdv7/v/1/
+garden-gnome-talk.png
+  Garden Gnome Talk by Tiny Speck, from Glitch (glitchthegame.com) (CC0, credit appreciated)
+  by Tiny Speck: https://github.com/RobertBlackhart/coUspritesheets/blob/master/spritesheets/npc_garden_gnome/npc_garden_gnome__x1_talk_png_1354832667.png
+  found through https://spritefetch.com/assets/asset_4vzrkhn56x9g/v/1/
+ghost-animation.png
+  Ghost Animation by Balmer, from OpenGameArt.org (CC0, credit appreciated)
+  by Balmer: https://opengameart.org/content/skeleton-and-ghost-spritesheets-ars-notoria
+  found through https://spritefetch.com/assets/asset_sdevfwua8p7m/v/1/
+girl-run-idle-and-jump.png
+  Girl Run, Idle, and Jump from The Open Bundle (Sprite set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Sprite set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Sprite/Vahiy/fullCharacterSheet.png
+  found through https://spritefetch.com/assets/asset_ttfhjksaquaz/v/1/
+granny-walk-cycle.png
+  Granny Walk Cycle by congusbongus, from OpenGameArt.org (CC0, credit appreciated)
+  by congusbongus: https://opengameart.org/content/grannys-house
+  found through https://spritefetch.com/assets/asset_zgv4dp8bw2us/v/1/
+green-ghost-animation.png
+  Green Ghost Animation by Balmer, from OpenGameArt.org (CC0, credit appreciated)
+  by Balmer: https://opengameart.org/content/skeleton-and-ghost-spritesheets-ars-notoria
+  found through https://spritefetch.com/assets/asset_d5dw8tyh8fpk/v/1/
+green-skeleton-animation.png
+  Green Skeleton Animation by Balmer, from OpenGameArt.org (CC0, credit appreciated)
+  by Balmer: https://opengameart.org/content/skeleton-and-ghost-spritesheets-ars-notoria
+  found through https://spritefetch.com/assets/asset_y33dhzzpatk5/v/1/
+grey-pixel-cat.png
+  Grey Pixel Cat by scofanogd, from OpenGameArt.org (CC0, credit appreciated)
+  by scofanogd: https://opengameart.org/content/pixel-cat
+  found through https://spritefetch.com/assets/asset_ukst4mba4h3g/v/1/
+halo-ghost.png
+  Halo Ghost from The Open Bundle (Pixel Tower Defense set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Pixel Tower Defense set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Pixel%20Tower%20Defense/PixelTD%20Assets/Enemies/pixelghost.png
+  found through https://spritefetch.com/assets/asset_dp6ktd735njs/v/1/
+han-dynasty-man.png
+  Han Dynasty Man by nessava, from OpenGameArt.org (CC0, credit appreciated)
+  by nessava: https://opengameart.org/content/ancient-chinese-character-pack-1
+  found through https://spritefetch.com/assets/asset_yqtsp9s6pq83/v/1/
+han-dynasty-man-accessories.png
+  Han Dynasty Man Accessories by nessava, from OpenGameArt.org (CC0, credit appreciated)
+  by nessava: https://opengameart.org/content/ancient-chinese-character-pack-1
+  found through https://spritefetch.com/assets/asset_9sbuvmja6gjk/v/1/
+han-dynasty-woman.png
+  Han Dynasty Woman by nessava, from OpenGameArt.org (CC0, credit appreciated)
+  by nessava: https://opengameart.org/content/ancient-chinese-character-pack-1
+  found through https://spritefetch.com/assets/asset_2hasyuz7w6vx/v/1/
+han-dynasty-woman-accessories.png
+  Han Dynasty Woman Accessories by nessava, from OpenGameArt.org (CC0, credit appreciated)
+  by nessava: https://opengameart.org/content/ancient-chinese-character-pack-1
+  found through https://spritefetch.com/assets/asset_gypgmdcjssdv/v/1/
+hanging-spider.png
+  Hanging Spider by CTatz, from OpenGameArt.org (CC0, credit appreciated)
+  by CTatz: https://opengameart.org/content/free-platformer-asset-pack-spooky
+  found through https://spritefetch.com/assets/asset_pxxgdxy66j4s/v/1/
+horned-knight-idle.png
+  Horned Knight Idle by utkdub, from OpenGameArt.org (CC0, credit appreciated)
+  by utkdub: https://opengameart.org/content/walking-knight-0
+  found through https://spritefetch.com/assets/asset_kqz8dzcjjvff/v/1/
+horned-knight-walk.png
+  Horned Knight Walk by utkdub, from OpenGameArt.org (CC0, credit appreciated)
+  by utkdub: https://opengameart.org/content/walking-knight-0
+  found through https://spritefetch.com/assets/asset_umgpzw8zxa7w/v/1/
+house-cat-walk-cycle.png
+  House Cat Walk Cycle by congusbongus, from OpenGameArt.org (CC0, credit appreciated)
+  by congusbongus: https://opengameart.org/content/grannys-house
+  found through https://spritefetch.com/assets/asset_zryts423t9nm/v/1/
+husky-style-dog-animations.png
+  Husky-Style Dog Animations by rmazanek, from OpenGameArt.org (CC0, credit appreciated)
+  by rmazanek: https://opengameart.org/content/dog-3
+  found through https://spritefetch.com/assets/asset_ajbr6bezpdmh/v/1/
+knight-squad-actions.png
+  Knight Squad Actions by zwonky, from OpenGameArt.org (CC0, credit appreciated)
+  by zwonky: https://opengameart.org/content/knights
+  found through https://spritefetch.com/assets/asset_u5ha69ctvmxm/v/1/
+leaf-shell-snail.png
+  Leaf Shell Snail from The Open Bundle (Pixel Tower Defense set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Pixel Tower Defense set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Pixel%20Tower%20Defense/PixelTD%20Assets/Enemies/Enemy9/enemy9.png
+  found through https://spritefetch.com/assets/asset_kjdh6pp5ues6/v/1/
+little-lamb.png
+  Little Lamb by megowhat, from OpenGameArt.org (CC0, credit appreciated)
+  by megowhat: https://opengameart.org/content/little-lamb
+  found through https://spritefetch.com/assets/asset_r4tfwqd27fne/v/1/
+little-red-slime.png
+  Little Red Slime from The Open Bundle (Pixel Tower Defense set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Pixel Tower Defense set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Pixel%20Tower%20Defense/PixelTD%20Assets/Enemies/littleBlob/littleBlob.png
+  found through https://spritefetch.com/assets/asset_h52fwcej8jyy/v/1/
+little-witch-broom-flight.png
+  Little Witch Broom Flight by sinh.png, from OpenGameArt.org (CC0, no credit required; optional: @kala_ixia)
+  by sinh.png: https://opengameart.org/content/little-witch-0
+  found through https://spritefetch.com/assets/asset_xppamczwyv3w/v/1/
+lizard-ranger-talk.png
+  Lizard Ranger Talk by Tiny Speck, from Glitch (glitchthegame.com) (CC0, credit appreciated)
+  by Tiny Speck: https://github.com/RobertBlackhart/coUspritesheets/blob/master/spritesheets/npc_fox_ranger/npc_fox_ranger__x1_talk_png_1354839639.png
+  found through https://spritefetch.com/assets/asset_q3h4uqcb9f7e/v/1/
+mage-idle-and-walk.png
+  Mage Idle and Walk by Sollision, from OpenGameArt.org (CC0, credit appreciated)
+  by Sollision: https://opengameart.org/content/mage-sprites-idle-and-walking
+  found through https://spritefetch.com/assets/asset_7yc58ybkgba4/v/1/
+militia-warrior.png
+  Militia Warrior by One Man Army, from OpenGameArt.org (CC0, credit appreciated)
+  by One Man Army: https://opengameart.org/content/milita-warrior-36x36
+  found through https://spritefetch.com/assets/asset_qztfadk23sdr/v/1/
+minimalist-stick-figure-sheet.png
+  Minimalist Stick Figure Sheet by bart, from OpenGameArt.org (CC0, credit appreciated)
+  by bart: https://opengameart.org/content/man
+  found through https://spritefetch.com/assets/asset_hzrnfqg983dx/v/1/
+minimalist-stick-figure-stand.png
+  Minimalist Stick Figure Stand by bart, from OpenGameArt.org (CC0, credit appreciated)
+  by bart: https://opengameart.org/content/man
+  found through https://spritefetch.com/assets/asset_877jg982q6z9/v/1/
+nes-zombie-attack-east.png
+  NES Zombie Attack (East) by Chasersgaming, from OpenGameArt.org (CC0, credit appreciated)
+  by Chasersgaming: https://opengameart.org/content/rpg-asset-character-zombie-nes
+  found through https://spritefetch.com/assets/asset_xx9dfaey2zqu/v/1/
+nes-zombie-death-east.png
+  NES Zombie Death (East) by Chasersgaming, from OpenGameArt.org (CC0, credit appreciated)
+  by Chasersgaming: https://opengameart.org/content/rpg-asset-character-zombie-nes
+  found through https://spritefetch.com/assets/asset_6t7zwaw3hqww/v/1/
+nes-zombie-idle-south.png
+  NES Zombie Idle (South) by Chasersgaming, from OpenGameArt.org (CC0, credit appreciated)
+  by Chasersgaming: https://opengameart.org/content/rpg-asset-character-zombie-nes
+  found through https://spritefetch.com/assets/asset_xj9q5ueufgrn/v/1/
+nes-zombie-run-east.png
+  NES Zombie Run (East) by Chasersgaming, from OpenGameArt.org (CC0, credit appreciated)
+  by Chasersgaming: https://opengameart.org/content/rpg-asset-character-zombie-nes
+  found through https://spritefetch.com/assets/asset_zasfy3h36kf4/v/1/
+nes-zombie-walk-east.png
+  NES Zombie Walk (East) by Chasersgaming, from OpenGameArt.org (CC0, credit appreciated)
+  by Chasersgaming: https://opengameart.org/content/rpg-asset-character-zombie-nes
+  found through https://spritefetch.com/assets/asset_xdsvh3svfjxb/v/1/
+nes-zombie-walk-south.png
+  NES Zombie Walk (South) by Chasersgaming, from OpenGameArt.org (CC0, credit appreciated)
+  by Chasersgaming: https://opengameart.org/content/rpg-asset-character-zombie-nes
+  found through https://spritefetch.com/assets/asset_2wnuuqgr94h6/v/1/
+orange-cat-run-cycle.png
+  Orange Cat Run Cycle by alizard, from OpenGameArt.org (CC0, credit appreciated)
+  by alizard: https://opengameart.org/content/pixel-cat-0
+  found through https://spritefetch.com/assets/asset_wtpag9md5x83/v/1/
+orange-fox-jump.png
+  Orange Fox Jump by Tiny Speck, from Glitch (glitchthegame.com) (CC0, credit appreciated)
+  by Tiny Speck: https://github.com/RobertBlackhart/coUspritesheets/blob/master/spritesheets/npc_fox/npc_fox_fox_orangeFox_x1_jump_png_1354839594.png
+  found through https://spritefetch.com/assets/asset_q53psvesf59j/v/1/
+orange-fox-run.png
+  Orange Fox Run by Tiny Speck, from Glitch (glitchthegame.com) (CC0, credit appreciated)
+  by Tiny Speck: https://github.com/RobertBlackhart/coUspritesheets/blob/master/spritesheets/npc_fox/npc_fox_fox_orangeFox_x1_run_png_1354839587.png
+  found through https://spritefetch.com/assets/asset_bbuxqf83kfeq/v/1/
+orange-fox-walk.png
+  Orange Fox Walk by Tiny Speck, from Glitch (glitchthegame.com) (CC0, credit appreciated)
+  by Tiny Speck: https://github.com/RobertBlackhart/coUspritesheets/blob/master/spritesheets/npc_fox/npc_fox_fox_orangeFox_x1_walk_png_1354839598.png
+  found through https://spritefetch.com/assets/asset_pg5k4ynvxygd/v/1/
+palomino-horse-charge.png
+  Palomino Horse Charge by Pixel-boy for Sparklin Labs (CC0, credit appreciated)
+  by Pixel-boy (Sparklin Labs): https://github.com/sparklinlabs/superpowers-asset-packs/blob/master/western-fps-2d/animals/6.png
+  found through https://spritefetch.com/assets/asset_a7jv5jgkqwbu/v/1/
+pig-chef.png
+  Pig Chef by One Man Army, from OpenGameArt.org (CC0, credit appreciated)
+  by One Man Army: https://opengameart.org/content/pig-chef-48x48
+  found through https://spritefetch.com/assets/asset_z73dtzrpkh7v/v/1/
+pig-chewing.png
+  Pig Chewing by Tiny Speck, from Glitch (glitchthegame.com) (CC0, credit appreciated)
+  by Tiny Speck: https://github.com/RobertBlackhart/coUspritesheets/blob/master/spritesheets/npc_piggy/npc_piggy__x1_chew_png_1354829433.png
+  found through https://spritefetch.com/assets/asset_gfrdkshntw29/v/1/
+pink-reaper-ghost.png
+  Pink Reaper Ghost from The Open Bundle (Pixel Tower Defense set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Pixel Tower Defense set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Pixel%20Tower%20Defense/PixelTD%20Assets/Enemies/Enemy7/enemy7.png
+  found through https://spritefetch.com/assets/asset_zf6v9fsqh5t9/v/1/
+pixel-animals-16x16.png
+  Pixel Animals 16x16 by GrumpyDiamond, from OpenGameArt.org (CC0, credit appreciated)
+  by GrumpyDiamond: https://opengameart.org/content/pixel-animals-16x16
+  found through https://spritefetch.com/assets/asset_bk7kqvzvkb3w/v/1/
+pixel-wizard.png
+  Pixel Wizard by Lyricsz, from OpenGameArt.org (CC0, credit appreciated)
+  by Lyricsz: https://opengameart.org/content/wizard-8
+  found through https://spritefetch.com/assets/asset_avd6w2kkt35s/v/1/
+puny-dungeon-characters.png
+  Puny Dungeon Characters by Shade, from OpenGameArt.org (CC0, credit appreciated)
+  by Shade: https://opengameart.org/content/16x16-puny-dungeon-tileset
+  found through https://spritefetch.com/assets/asset_eevqwfygqd7b/v/1/
+purple-imp-hop.png
+  Purple Imp Hop from The Open Bundle (Pixel Tower Defense set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Pixel Tower Defense set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Pixel%20Tower%20Defense/PixelTD%20Assets/Enemies/Enemy5/enemy5.png
+  found through https://spritefetch.com/assets/asset_djb2xgqaecxh/v/1/
+qing-dynasty-man.png
+  Qing Dynasty Man by nessava, from OpenGameArt.org (CC0, credit appreciated)
+  by nessava: https://opengameart.org/content/ancient-chinese-character-pack-1
+  found through https://spritefetch.com/assets/asset_tsmwum8j4e9c/v/1/
+qing-dynasty-man-accessories.png
+  Qing Dynasty Man Accessories by nessava, from OpenGameArt.org (CC0, credit appreciated)
+  by nessava: https://opengameart.org/content/ancient-chinese-character-pack-1
+  found through https://spritefetch.com/assets/asset_f5ags8ksc3u9/v/1/
+qing-dynasty-woman.png
+  Qing Dynasty Woman by nessava, from OpenGameArt.org (CC0, credit appreciated)
+  by nessava: https://opengameart.org/content/ancient-chinese-character-pack-1
+  found through https://spritefetch.com/assets/asset_gshpyxd2b5h3/v/1/
+qing-dynasty-woman-accessories.png
+  Qing Dynasty Woman Accessories by nessava, from OpenGameArt.org (CC0, credit appreciated)
+  by nessava: https://opengameart.org/content/ancient-chinese-character-pack-1
+  found through https://spritefetch.com/assets/asset_c6hcj6jfvypn/v/1/
+red-bomber-walk-cycle.png
+  Red Bomber Walk Cycle from The Open Bundle (Bombermine set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Bombermine set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Bombermine/character2.png
+  found through https://spritefetch.com/assets/asset_5495fzpmfmws/v/1/
+red-crab-idle.png
+  Red Crab Idle by Tiny Speck, from Glitch (glitchthegame.com) (CC0, credit appreciated)
+  by Tiny Speck: https://github.com/RobertBlackhart/coUspritesheets/blob/master/spritesheets/npc_crab/npc_crab__x1_idle0_png_1354831199.png
+  found through https://spritefetch.com/assets/asset_pwtqqbazcd3d/v/1/
+red-crab-walk.png
+  Red Crab Walk by Tiny Speck, from Glitch (glitchthegame.com) (CC0, credit appreciated)
+  by Tiny Speck: https://github.com/RobertBlackhart/coUspritesheets/blob/master/spritesheets/npc_crab/npc_crab__x1_walk_png_1354831183.png
+  found through https://spritefetch.com/assets/asset_aedkwqbskfhc/v/1/
+red-demon-skeleton-walk-cycle.png
+  Red Demon Skeleton Walk Cycle by AntumDeluge (Jordan Irwin), reworking artisticdude and LordNeo, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge (Jordan Irwin), artisticdude and LordNeo: https://opengameart.org/content/skeletons-rework
+  found through https://spritefetch.com/assets/asset_ut88fs9xnmbd/v/1/
+red-ghost-animation.png
+  Red Ghost Animation by Balmer, from OpenGameArt.org (CC0, credit appreciated)
+  by Balmer: https://opengameart.org/content/skeleton-and-ghost-spritesheets-ars-notoria
+  found through https://spritefetch.com/assets/asset_d95sq9qjhc7u/v/1/
+red-hooded-blob.png
+  Red Hooded Blob from The Open Bundle (Pixel Tower Defense set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Pixel Tower Defense set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Pixel%20Tower%20Defense/PixelTD%20Assets/Enemies/Enemy10/enemy10.png
+  found through https://spritefetch.com/assets/asset_4k2cxnmf8aqa/v/1/
+red-eyed-skeleton-walk-cycle.png
+  Red-Eyed Skeleton Walk Cycle by AntumDeluge (Jordan Irwin), reworking artisticdude and LordNeo, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge (Jordan Irwin), artisticdude and LordNeo: https://opengameart.org/content/skeletons-rework
+  found through https://spritefetch.com/assets/asset_ka4rfjgwynxb/v/1/
+remiel-idle.png
+  Remiel Idle from The Open Bundle (Sprite set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Sprite set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Sprite/Vahiy/Remiel.png
+  found through https://spritefetch.com/assets/asset_4hvqkk4uzu67/v/1/
+roguelike-monster-atlas.png
+  Roguelike Monster Atlas from The Open Bundle (Sprite set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Sprite set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Sprite/DoZ/monsters.png
+  found through https://spritefetch.com/assets/asset_gdr4tbd62y2d/v/1/
+shield-skeleton-warrior-walk-cycle.png
+  Shield Skeleton Warrior Walk Cycle by AntumDeluge (Jordan Irwin), reworking artisticdude and LordNeo, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge (Jordan Irwin), artisticdude and LordNeo: https://opengameart.org/content/skeletons-rework
+  found through https://spritefetch.com/assets/asset_6arq2dbwpcaq/v/1/
+side-scrolling-tank-strip.png
+  Side-Scrolling Tank Strip by 2D Tyrant, from OpenGameArt.org (CC0, credit appreciated)
+  by 2D Tyrant: https://opengameart.org/content/2d-side-scrolling-tank
+  found through https://spritefetch.com/assets/asset_5k8prnt2xgfa/v/1/
+skeleton-animation.png
+  Skeleton Animation by Balmer, from OpenGameArt.org (CC0, credit appreciated)
+  by Balmer: https://opengameart.org/content/skeleton-and-ghost-spritesheets-ars-notoria
+  found through https://spritefetch.com/assets/asset_rp83yfvt3ufb/v/1/
+skeleton-walk-cycle.png
+  Skeleton Walk Cycle by AntumDeluge (Jordan Irwin), reworking artisticdude and LordNeo, from OpenGameArt.org (CC0, credit appreciated)
+  by AntumDeluge (Jordan Irwin), artisticdude and LordNeo: https://opengameart.org/content/skeletons-rework
+  found through https://spritefetch.com/assets/asset_vtszsvqgxbz5/v/1/
+slime-blob-move.png
+  Slime Blob Move from The Open Bundle (Pixel Tower Defense set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Pixel Tower Defense set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Pixel%20Tower%20Defense/PixelTD%20Assets/Enemies/Blob/blob.png
+  found through https://spritefetch.com/assets/asset_c9jtk5wspwg7/v/1/
+spiky-green-critter.png
+  Spiky Green Critter from The Open Bundle (Pixel Tower Defense set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Pixel Tower Defense set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Pixel%20Tower%20Defense/PixelTD%20Assets/Enemies/Enemy4/enemy4.png
+  found through https://spritefetch.com/assets/asset_9qrhxhgbzgsy/v/1/
+spiky-shadow-beast.png
+  Spiky Shadow Beast from The Open Bundle (Sprite set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Sprite set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Sprite/Vahiy/meaniesprite.png
+  found through https://spritefetch.com/assets/asset_9845hp53fav4/v/1/
+stone-golem-walk.png
+  Stone Golem Walk by Tiny Speck, from Glitch (glitchthegame.com) (CC0, credit appreciated)
+  by Tiny Speck: https://github.com/RobertBlackhart/coUspritesheets/blob/master/spritesheets/npc_deimaginator/npc_deimaginator__x1_walk_png_1354836023.png
+  found through https://spritefetch.com/assets/asset_jdk2857kz8xt/v/1/
+swordsman.png
+  Swordsman by teasloth, from OpenGameArt.org (CC0, credit appreciated)
+  by teasloth: https://opengameart.org/content/swordsman
+  found through https://spritefetch.com/assets/asset_m8wu3y64a5jk/v/1/
+tang-dynasty-man.png
+  Tang Dynasty Man by nessava, from OpenGameArt.org (CC0, credit appreciated)
+  by nessava: https://opengameart.org/content/ancient-chinese-character-pack-1
+  found through https://spritefetch.com/assets/asset_bcfaj977wbnj/v/1/
+tang-dynasty-man-accessories.png
+  Tang Dynasty Man Accessories by nessava, from OpenGameArt.org (CC0, credit appreciated)
+  by nessava: https://opengameart.org/content/ancient-chinese-character-pack-1
+  found through https://spritefetch.com/assets/asset_hxhctndcfjev/v/1/
+tang-dynasty-woman.png
+  Tang Dynasty Woman by nessava, from OpenGameArt.org (CC0, credit appreciated)
+  by nessava: https://opengameart.org/content/ancient-chinese-character-pack-1
+  found through https://spritefetch.com/assets/asset_ckr34ns2d9de/v/1/
+tang-dynasty-woman-accessories.png
+  Tang Dynasty Woman Accessories by nessava, from OpenGameArt.org (CC0, credit appreciated)
+  by nessava: https://opengameart.org/content/ancient-chinese-character-pack-1
+  found through https://spritefetch.com/assets/asset_tb4f4sundr8g/v/1/
+teal-squid-idle.png
+  Teal Squid Idle by Tiny Speck, from Glitch (glitchthegame.com) (CC0, credit appreciated)
+  by Tiny Speck: https://github.com/RobertBlackhart/coUspritesheets/blob/master/spritesheets/npc_squid_variant_squidBlue/npc_squid_variant_squidBlue_x1_idle_png_1354833352.png
+  found through https://spritefetch.com/assets/asset_6ufv5rxy9dda/v/1/
+teal-squid-swim.png
+  Teal Squid Swim by Tiny Speck, from Glitch (glitchthegame.com) (CC0, credit appreciated)
+  by Tiny Speck: https://github.com/RobertBlackhart/coUspritesheets/blob/master/spritesheets/npc_squid_variant_squidBlue/npc_squid_variant_squidBlue_x1_move_png_1354833381.png
+  found through https://spritefetch.com/assets/asset_epvz2tn88euy/v/1/
+tien-idle.png
+  Tien Idle from The Open Bundle (Sprite set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Sprite set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Sprite/Vahiy/tien.png
+  found through https://spritefetch.com/assets/asset_7autmnwxfjvu/v/1/
+tiger-unit-icon.png
+  Tiger Unit Icon by Sketlux, from OpenGameArt.org (CC0, credit appreciated)
+  by Sketlux: https://opengameart.org/content/tiger-0
+  found through https://spritefetch.com/assets/asset_5frm5fjdm3v6/v/1/
+top-down-tanks.png
+  Top-Down Tanks by Aidan_Walker, from OpenGameArt.org (CC0, credit appreciated)
+  by Aidan_Walker: https://opengameart.org/content/tanks-3
+  found through https://spritefetch.com/assets/asset_24ccyapyww9j/v/1/
+white-dog-sprite-sheet.png
+  White Dog Sprite Sheet by Jason of GDN, from OpenGameArt.org (CC0, credit appreciated)
+  by Jason of GDN: https://opengameart.org/content/dog-spritesheets
+  found through https://spritefetch.com/assets/asset_f8tauhukyad6/v/1/
+yoga-frog-hop.png
+  Yoga Frog Hop by Tiny Speck, from Glitch (glitchthegame.com) (CC0, credit appreciated)
+  by Tiny Speck: https://github.com/RobertBlackhart/coUspritesheets/blob/master/spritesheets/npc_yoga_frog_box_none_variant_frogBlue/npc_yoga_frog_box_none_variant_frogBlue_x1_move_png_1354833593.png
+  found through https://spritefetch.com/assets/asset_jau5r8djdj4n/v/1/
+yuan-dynasty-man.png
+  Yuan Dynasty Man by nessava, from OpenGameArt.org (CC0, credit appreciated)
+  by nessava: https://opengameart.org/content/ancient-chinese-character-pack-1
+  found through https://spritefetch.com/assets/asset_ey4mx5vcpha2/v/1/
+yuan-dynasty-man-accessories.png
+  Yuan Dynasty Man Accessories by nessava, from OpenGameArt.org (CC0, credit appreciated)
+  by nessava: https://opengameart.org/content/ancient-chinese-character-pack-1
+  found through https://spritefetch.com/assets/asset_dumaqmvd2pxg/v/1/
+yuan-dynasty-woman.png
+  Yuan Dynasty Woman by nessava, from OpenGameArt.org (CC0, credit appreciated)
+  by nessava: https://opengameart.org/content/ancient-chinese-character-pack-1
+  found through https://spritefetch.com/assets/asset_h4zvc6z9smaq/v/1/
+yuan-dynasty-woman-accessories.png
+  Yuan Dynasty Woman Accessories by nessava, from OpenGameArt.org (CC0, credit appreciated)
+  by nessava: https://opengameart.org/content/ancient-chinese-character-pack-1
+  found through https://spritefetch.com/assets/asset_b4zrgvzgy99s/v/1/
+zombie-walk-type-a.png
+  Zombie Walk (Type A) by ashuuya, from OpenGameArt.org (CC0, credit appreciated)
+  by ashuuya: https://opengameart.org/content/128x128-2d-zombies-spritesheet
+  found through https://spritefetch.com/assets/asset_2wpb8kpufg88/v/1/
+zombie-and-skeleton-walk.png
+  Zombie and Skeleton Walk by Reemax (original art by artisticdude), from OpenGameArt.org (CC0, credit appreciated)
+  by Reemax (original art by artisticdude): https://opengameart.org/content/zombie-and-skeleton-32x48
+  found through https://spritefetch.com/assets/asset_a7ex4yxedwgx/v/1/
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

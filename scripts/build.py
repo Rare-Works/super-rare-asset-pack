@@ -46,21 +46,25 @@ def about(f):
     return d
 
 def build(folder, release="v1.0.0"):
-    d = json.loads((folder / "pack.json").read_text("utf-8")); name, lic = folder.name, d["license"]
+    d = json.loads((folder / "pack.json").read_text("utf-8")); pieces = d.pop("pieces", {})  # a pack by many makers: who made each file
+    name, lic = folder.name, d["license"]
     line = f"{d['title']} by {d['maker']}, {d['page']}, {lic} ({URL[lic]})"
     text = [d["title"], f"by {d['maker']}", d["page"], "", f"License: {FULL[lic]}", URL[lic], "",
-            f"Credit line for your game: {line}" if lic != "CC0" else f"No credit needed. If you want to thank the maker: {line}", ""]
+            f"Credit line for your game: {line}" if lic != "CC0" else "No credit needed. If you want to thank a maker, the line for each file is below." if pieces else f"No credit needed. If you want to thank the maker: {line}", ""]
     if d.get("asks"): text += [f"The maker asks (a wish, not a rule of the license): {d['asks']}", ""]
     if d.get("changes"): text += ["Changed for this copy:", *("- " + c for c in d["changes"]), ""]
+    if pieces: text += ["Who made what:", "", *(f"{f}\n  {p['credit']}\n  by {p['by']}: {p['from']}\n  found through {p['via']}" for f, p in pieces.items()), ""]
     text += ["This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.", "Your work, and you want it out? Write to alan@rare-works.com."]
     (folder / "LICENSE.txt").write_text("\n".join(text) + "\n", "utf-8", newline="\n")
     files = {f.relative_to(folder).as_posix(): f for f in sorted(folder.rglob("*")) if f.is_file()}
+    art = [p for p in files if p not in ("pack.json", "LICENSE.txt") and not p.startswith("from the maker/")]
+    if pieces: assert set(pieces) == set(art), f"{name}: every file needs its maker, and every maker a file"
     out = DIST / f"{name}.zip"
     with zipfile.ZipFile(out, "w") as z:
         for path, f in files.items(): z.writestr(zipfile.ZipInfo(path, (2027, 1, 1, 0, 0, 0)), f.read_bytes(), zipfile.ZIP_DEFLATED, 9)
     with zipfile.ZipFile(out) as z: assert z.testzip() is None
     return {"id": name} | d | {"zip": out.name, "url": f"{RELEASE}/{release}/{out.name}", "bytes": out.stat().st_size, "sha256": hashlib.sha256(out.read_bytes()).hexdigest(),
-                               "files": {p: about(f) for p, f in files.items() if p not in ("pack.json", "LICENSE.txt") and not p.startswith("from the maker/")}}
+                               "files": {p: about(files[p]) | pieces.get(p, {}) for p in art}}
 
 if __name__ == "__main__":
     DIST.mkdir(exist_ok=True); catalog = ROOT / "catalog.json"; known = {p["id"]: p for p in json.loads(catalog.read_text("utf-8"))["packs"]}
@@ -79,16 +83,23 @@ if __name__ == "__main__":
     def home(p):
         x = p["page"].split("/")
         return f"https://store.godotengine.org/publisher/{x[4]}/" if "store.godotengine.org" in p["page"] else "/".join(x[:3 if ".itch.io" in p["page"] else 4])
+    def many(p): return any("by" in f for f in p["files"].values())
     def where(p):
         if p["id"] in here: return f"[open](packs/{p['id']})"
         return f"[zip]({p['url']})" + (f", [look](more/{p['id']}/look.jpg)" if (MORE / p["id"] / "look.jpg").exists() else "")
-    lines = ["# Credits", "", f"{len(packs)} packs by {len({home(p) for p in packs})} makers, plus the textures of one more and the pixel sprites of another. Each of them put their work out for everyone to use. Thank you.", "",
+    lines = ["# Credits", "", f"{len(packs)} packs by {len({home(p) for p in packs if not many(p)} | {f["by"] for p in packs if many(p) for f in p["files"].values()})} makers, plus the textures of one more and the pixel sprites of another. Each of them put their work out for everyone to use. Thank you.", "",
              "- **CC0**: no credit needed.", "- **CC-BY 4.0**: name the maker in your game. The line to copy is in the pack's LICENSE.txt.", "",
              "Your work, and you want it out, or your name written another way? Write to alan@rare-works.com.", "", "| Pack | Maker | License | Files |", "|---|---|---|---|"]
     t = json.loads((ROOT / "textures" / "textures.json").read_text("utf-8")); every = t["textures"].values()
     lines += [f"| [{len(every)} textures]({t['page']}) | [{t['maker']}]({t['support']}) | [{t['license']}]({URL[t['license']]}) | [look](textures/looks) |",
               f"| [29,999 pixel sprites (AI-made)](https://goemon-labs.github.io/pixel-grove/) | [Goemon](https://github.com/goemon-labs) | [CC0]({URL['CC0']}) | [open](pixel-grove) |"]
     lines += [f"| [{esc(p['title'])}]({p['page']}) | [{esc(p['maker'].split(', http')[0])}]({home(p)}) | [{p['license']}]({URL[p['license']]}) | {where(p)} |" for p in sorted(packs, key=lambda p: p["title"].lower())]
+    for p in packs:
+        if not many(p): continue
+        by = {}
+        for name, f in p["files"].items(): by.setdefault(f["by"], []).append(f"[{esc(Path(name).stem)}]({f['from']}) ([Spritefetch]({f['via']}))")
+        lines += ["", f"## Who made what in {p['title']}", "", "The first link is the maker's own page, the second the page of the piece at Spritefetch, where we found it. Spritefetch also worked out the frame sizes. They don't endorse this project.", "",
+                  *(f"- **{esc(m)}**: {', '.join(x)}" for m, x in sorted(by.items(), key=lambda i: i[0].lower()))]
     (ROOT / "CREDITS.md").write_text("\n".join(lines) + "\n", "utf-8", newline="\n")
     lines = ["# What was changed", "", "The makers' own files are on their pages. These copies are cleaned up for use in a game. What was done to each pack:", ""]
     for p in packs:

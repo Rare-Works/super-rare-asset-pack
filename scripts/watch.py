@@ -3,7 +3,7 @@ the license, the word on AI, and every line about what is allowed. It only looks
 
 python scripts/watch.py               says what is new
 python scripts/watch.py --seen x y    keeps what the pages of these packs say now, after you dealt with it (--seen alone: of all packs)"""
-import html, json, re, sys, time, urllib.error, urllib.request
+import html, json, re, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -59,6 +59,29 @@ def textures():
     return out + ([] if "".join(ours["said"].split()) in "".join(plain(page).split()) else ["LICENSE changed: the page no longer says what it said"])
 
 
+def spritefetch(packs):
+    """The pieces we have from Spritefetch, with their permission: is each one still public there, unchanged, and CC0? Their list of CC0 pieces answers it in a few calls.
+    What they took away or put under another license has to leave our packs and the release files too."""
+    ours = {p["via"]: f"{name}/{f}" for name, pack in packs.items() for f, p in pack.get("pieces", {}).items()}
+    if not ours: return []
+    def get(path):
+        with urllib.request.urlopen(urllib.request.Request("https://api.spritefetch.dev" + path, headers={"User-Agent": NAME}), timeout=60) as r: return json.loads(r.read())
+    public = {(a["id"], str(a["version"])) for a in get("/catalog.json")["assets"]}; free, at = set(), ""
+    while True:
+        found = get("/v1/search?license_spdx=CC0-1.0&limit=50" + (f"&cursor={urllib.parse.quote(at)}" if at else ""))
+        free |= {a["id"] for a in found["results"]}; at = found.get("next_cursor")
+        if not at: break
+        time.sleep(3)
+    if not public or not free: raise ValueError("Spritefetch's list came back empty")
+    out = []
+    for via, name in ours.items():
+        _, piece, _, version = via.strip("/").rsplit("/", 3)
+        if not any(i == piece for i, _ in public): out.append(f"TAKE OUT {name}: no longer public at Spritefetch {via}")
+        elif piece not in free: out.append(f"TAKE OUT {name}: no longer listed as CC0 {via}")
+        elif (piece, version) not in public: out.append(f"new version of {name} {via}")
+    return out
+
+
 def main():
     file = ROOT / "watch.json"; keep = "--seen" in sys.argv; asked = [a for a in sys.argv[1:] if not a.startswith("--")]
     known = json.loads(file.read_text("utf-8")) if file.exists() else {}
@@ -82,6 +105,9 @@ def main():
         try:
             if changes := textures(): news += 1; print("the textures", *(f"  {c}" for c in changes), sep="\n")
         except (OSError, ValueError) as e: failed += 1; print(f"COULD NOT READ the textures: {e}")
+        try:
+            if changes := spritefetch(packs): news += 1; print("the pieces from Spritefetch", *(f"  {c}" for c in changes), sep="\n")
+        except (OSError, ValueError, KeyError) as e: failed += 1; print(f"COULD NOT READ Spritefetch: {e!r}")
     if keep: file.write_text(json.dumps(known, indent=1, ensure_ascii=False, sort_keys=True) + "\n", "utf-8", newline="\n")
     print(f"{len(asked or packs)} packs, {news} changed, {failed} could not be read.")
     sys.exit(1 if failed else 0)

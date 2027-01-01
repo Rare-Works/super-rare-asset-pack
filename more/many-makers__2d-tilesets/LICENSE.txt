@@ -1,0 +1,192 @@
+2D Tilesets
+by Many makers
+https://spritefetch.com/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank a maker, the line for each file is below.
+
+Changed for this copy:
+- Each picture got a readable name and a folder.
+- east-asian-building-tiles.png: took away the solid background.
+- isometric-asphalt-road-tiles.png: took away the solid background.
+- isometric-toon-road-tiles.png: took away the solid background.
+
+Who made what:
+
+16x16-interior-tiles.png
+  16x16 Interior Tiles by InThePixel, from OpenGameArt.org (CC0, credit appreciated)
+  by InThePixel: https://opengameart.org/content/interior-spritesheet-16x16-tiles
+  found through https://spritefetch.com/assets/asset_tcfjrpjvwe5e/v/1/
+4-colour-interior-tileset.png
+  4-Colour Interior Tileset by stealthix, from OpenGameArt.org (CC0, credit appreciated)
+  by stealthix: https://opengameart.org/content/4-colour-interior-tileset
+  found through https://spritefetch.com/assets/asset_z9m4n7u3a5a9/v/1/
+8x8-brick-autotiles.png
+  8x8 Brick Autotiles by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)
+  by UnholyMoly: https://opengameart.org/content/8x8-platformer-set
+  found through https://spritefetch.com/assets/asset_jphywypzctex/v/1/
+8x8-brick-tiles.png
+  8x8 Brick Tiles by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)
+  by UnholyMoly: https://opengameart.org/content/8x8-platformer-set
+  found through https://spritefetch.com/assets/asset_y5scfyxeb7ra/v/1/
+8x8-grass-autotiles.png
+  8x8 Grass Autotiles by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)
+  by UnholyMoly: https://opengameart.org/content/8x8-platformer-set
+  found through https://spritefetch.com/assets/asset_sp4wcm7cmenw/v/1/
+8x8-grass-tiles.png
+  8x8 Grass Tiles by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)
+  by UnholyMoly: https://opengameart.org/content/8x8-platformer-set
+  found through https://spritefetch.com/assets/asset_hfxf2yk8f23z/v/1/
+8x8-parallax-background.png
+  8x8 Parallax Background by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)
+  by UnholyMoly: https://opengameart.org/content/8x8-platformer-set
+  found through https://spritefetch.com/assets/asset_39nbk34k32ve/v/1/
+8x8-platformer-all-tiles.png
+  8x8 Platformer All Tiles by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)
+  by UnholyMoly: https://opengameart.org/content/8x8-platformer-set
+  found through https://spritefetch.com/assets/asset_asjvrfazzj8k/v/1/
+8x8-platformer-all-tiles-and-enemies.png
+  8x8 Platformer All Tiles and Enemies by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)
+  by UnholyMoly: https://opengameart.org/content/8x8-platformer-set
+  found through https://spritefetch.com/assets/asset_cp23apc9mxfk/v/1/
+8x8-rock-tiles.png
+  8x8 Rock Tiles by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)
+  by UnholyMoly: https://opengameart.org/content/8x8-platformer-set
+  found through https://spritefetch.com/assets/asset_c8c95u49eehz/v/1/
+8x8-rocky-autotiles.png
+  8x8 Rocky Autotiles by UnholyMoly, from OpenGameArt.org (CC0, credit appreciated)
+  by UnholyMoly: https://opengameart.org/content/8x8-platformer-set
+  found through https://spritefetch.com/assets/asset_cjr7rp7h4zch/v/1/
+8x8-stone-grass-spikes-tileset.png
+  8x8 Stone Grass Spikes Tileset by VluDs, from OpenGameArt.org (CC0, credit appreciated)
+  by VluDs: https://opengameart.org/content/platformer-tileset-5
+  found through https://spritefetch.com/assets/asset_6tmt87xqcf46/v/1/
+bad-kitchen-tileset.png
+  Bad Kitchen Tileset by adythewolf, from OpenGameArt.org (CC0, credit appreciated)
+  by adythewolf: https://opengameart.org/content/bad-kitchen-tileset
+  found through https://spritefetch.com/assets/asset_x96fbwgnv5j3/v/1/
+badlands-hex-tile.png
+  Badlands Hex Tile from vaarn-tilesets (CC0, credit appreciated)
+  by Vaults of Vaarn tileset contributors: https://github.com/vaarn/vaarn-tilesets/blob/master/tilesets/hex/ascii%20solid/badlands-hex.png
+  found through https://spritefetch.com/assets/asset_wt4rbfjm28er/v/1/
+bomber-arena-floor-and-wall-tileset.png
+  Bomber Arena Floor and Wall Tileset from The Open Bundle (Bombermine set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)
+  by The Open Bundle contributors (Bombermine set): https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Bombermine/tileset_02_03.png
+  found through https://spritefetch.com/assets/asset_2xjemxrczjmg/v/1/
+cavern-back-walls.png
+  Cavern Back Walls by ansimuz, from OpenGameArt.org (CC0, credit appreciated)
+  by ansimuz: https://opengameart.org/content/cavern-tile-set
+  found through https://spritefetch.com/assets/asset_qtdgq68yu6qb/v/1/
+cavern-background.png
+  Cavern Background by ansimuz, from OpenGameArt.org (CC0, credit appreciated)
+  by ansimuz: https://opengameart.org/content/cavern-tile-set
+  found through https://spritefetch.com/assets/asset_entv9e9app9f/v/1/
+cavern-tiles.png
+  Cavern Tiles by ansimuz, from OpenGameArt.org (CC0, credit appreciated)
+  by ansimuz: https://opengameart.org/content/cavern-tile-set
+  found through https://spritefetch.com/assets/asset_zyv4hdy37k3b/v/1/
+cemetery-tileset-sheet.png
+  Cemetery Tileset Sheet by mutantleg, from OpenGameArt.org (CC0, credit appreciated)
+  by mutantleg: https://opengameart.org/content/tileset-cemetery-16x16
+  found through https://spritefetch.com/assets/asset_8fndcj7mjyq6/v/1/
+cobblestone-texture.png
+  Cobblestone Texture by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)
+  by Andrea Abellera (andreaabellera): https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/textures/cobble.png
+  found through https://spritefetch.com/assets/asset_m47p32ftpyvz/v/1/
+db32-cave-tileset.png
+  DB32 Cave Tileset by Buch, from OpenGameArt.org (CC0, credit appreciated)
+  by Buch: https://opengameart.org/content/db32-cave-tileset
+  found through https://spritefetch.com/assets/asset_cevdy9e5hjz5/v/1/
+east-asian-building-tiles.png
+  East Asian Building Tiles by Talosaurus (credit as Talon), from OpenGameArt.org (CC0, credit appreciated)
+  by Talosaurus: https://opengameart.org/content/old-eastern-themed-building-tiles-tree
+  found through https://spritefetch.com/assets/asset_bgk54as6tj6v/v/1/
+gothic-graveyard-terrain-sheet.png
+  Gothic Graveyard Terrain Sheet by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)
+  by ansimuz (Luis Zuno): https://opengameart.org/content/gothicvania-cemetery-pack
+  found through https://spritefetch.com/assets/asset_2sjjggw65vtb/v/1/
+grafxkid-cave-tileset.png
+  GrafxKid Cave Tileset by GrafxKid, from OpenGameArt.org (CC0). Voluntary credit (optional, not required): GrafxKid
+  by GrafxKid: https://opengameart.org/content/cave-tileset-4
+  found through https://spritefetch.com/assets/asset_prw9useaf4cb/v/1/
+grass-ground-tile.png
+  Grass Ground Tile from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/tiles/grass.png
+  found through https://spritefetch.com/assets/asset_9jhn4d44bpyw/v/1/
+gravel-ground-tile.png
+  Gravel Ground Tile from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/tiles/gravel.png
+  found through https://spritefetch.com/assets/asset_waqg8c3y5g9v/v/1/
+hedge-maze-tiles.png
+  Hedge Maze Tiles by Spring Spring, from OpenGameArt.org (CC0). Voluntary credit (optional, not required): Produced by Julie Damsgaard/Spring Spring/Spring Enterprises @ https://spring-enterprises.neocities.org
+  by Spring Spring: https://opengameart.org/content/hedge-maze-and-ice-palace-tiles
+  found through https://spritefetch.com/assets/asset_8w5466z5gu9m/v/1/
+indoor-office-appliances.png
+  Indoor Office Appliances by semtex99, from OpenGameArt.org (CC0, credit appreciated)
+  by semtex99: https://opengameart.org/content/indoor-office-appliances
+  found through https://spritefetch.com/assets/asset_kc4ujrwgyc3t/v/1/
+isometric-asphalt-road-tiles.png
+  Isometric Asphalt Road Tiles by Screaming Brain Studios, from OpenGameArt.org (CC0, credit appreciated)
+  by Screaming Brain Studios: https://opengameart.org/content/700-isometric-road-tiles
+  found through https://spritefetch.com/assets/asset_ygpdjhzy5hbu/v/1/
+isometric-avenue-tiles.png
+  Isometric Avenue Tiles by psycho_666, from OpenGameArt.org (CC0, credit appreciated)
+  by psycho_666: https://opengameart.org/content/pixel-art-street-and-avenue
+  found through https://spritefetch.com/assets/asset_d6jcuh7nhhny/v/1/
+isometric-street-tiles.png
+  Isometric Street Tiles by psycho_666, from OpenGameArt.org (CC0, credit appreciated)
+  by psycho_666: https://opengameart.org/content/pixel-art-street-and-avenue
+  found through https://spritefetch.com/assets/asset_52j5jd2wbjzs/v/1/
+isometric-toon-road-tiles.png
+  Isometric Toon Road Tiles by Screaming Brain Studios, from OpenGameArt.org (CC0, credit appreciated)
+  by Screaming Brain Studios: https://opengameart.org/content/700-isometric-road-tiles
+  found through https://spritefetch.com/assets/asset_av2g6dd562az/v/1/
+meadow-grass-texture.png
+  Meadow Grass Texture by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)
+  by Andrea Abellera (andreaabellera): https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/textures/grass1.png
+  found through https://spritefetch.com/assets/asset_mmf2qgczbzjz/v/1/
+modern-houses-tileset-top-down.png
+  Modern Houses Tileset Top-Down by Ritpop, from OpenGameArt.org (CC0, credit appreciated)
+  by Ritpop: https://opengameart.org/content/modern-houses-tileset-topdown
+  found through https://spritefetch.com/assets/asset_6cf25qmt3umc/v/1/
+office-space-tileset.png
+  Office Space Tileset by no2games, from OpenGameArt.org (CC0, credit appreciated)
+  by no2games: https://opengameart.org/content/office-space-tileset
+  found through https://spritefetch.com/assets/asset_z2zqpnrvfc5s/v/1/
+puny-dungeon-tileset.png
+  Puny Dungeon Tileset by Shade, from OpenGameArt.org (CC0, credit appreciated)
+  by Shade: https://opengameart.org/content/16x16-puny-dungeon-tileset
+  found through https://spritefetch.com/assets/asset_hwem3sc9yjmk/v/1/
+rpg-town-tileset.png
+  RPG Town Tileset by ansimuz, from OpenGameArt.org (CC0, credit appreciated)
+  by ansimuz: https://opengameart.org/content/rpg-town-pixel-art-assets
+  found through https://spritefetch.com/assets/asset_afxdknjh6bn4/v/1/
+sand-texture.png
+  Sand Texture by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)
+  by Andrea Abellera (andreaabellera): https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/textures/sand1.png
+  found through https://spritefetch.com/assets/asset_pzrdch3j9mgd/v/1/
+shallow-water-texture.png
+  Shallow Water Texture by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)
+  by Andrea Abellera (andreaabellera): https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/textures/water.png
+  found through https://spritefetch.com/assets/asset_cwvg69q7xuvb/v/1/
+simple-farm-tiles.png
+  Simple Farm Tiles by ChikenwingJJA, from OpenGameArt.org (CC0, credit appreciated)
+  by ChikenwingJJA: https://opengameart.org/content/simple-farm-tiles
+  found through https://spritefetch.com/assets/asset_sgu3xpxads97/v/1/
+spooky-mansion-tiles-and-doors.png
+  Spooky Mansion Tiles and Doors by NeoCrazyGlouton, from OpenGameArt.org (CC0, no credit required; optional: neoglouton)
+  by NeoCrazyGlouton: https://opengameart.org/content/spooky-mansion-tiles
+  found through https://spritefetch.com/assets/asset_fv5zepx8vju5/v/1/
+water-ground-tile.png
+  Water Ground Tile from Project Cordon sprites by doficia and contributors (CC0, credit appreciated)
+  by Project Cordon contributors: https://github.com/doficia/project-cordon-sprites/blob/master/sprites/tiles/water.png
+  found through https://spritefetch.com/assets/asset_5ccbctfxak8p/v/1/
+water-hex-tile.png
+  Water Hex Tile from vaarn-tilesets (CC0, credit appreciated)
+  by Vaults of Vaarn tileset contributors: https://github.com/vaarn/vaarn-tilesets/blob/master/tilesets/hex/ascii%20solid/water-hex.png
+  found through https://spritefetch.com/assets/asset_q2thru78nw5k/v/1/
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

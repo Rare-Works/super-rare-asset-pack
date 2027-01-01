@@ -1,0 +1,160 @@
+{
+ "maker": "Many makers",
+ "page": "https://spritefetch.com/",
+ "ai": "No AI-made art, say the records at Spritefetch",
+ "left_out": {
+  "asset_59crpq3dxy6p": "already in merchant-shade__16x16-mixed-rpg-icons",
+  "asset_7tq2v89q4p8e": "already in merchant-shade__16x16-mixed-rpg-icons",
+  "asset_wwqx2uz9hvg6": "already in merchant-shade__16x16-mixed-rpg-icons",
+  "asset_7y4ek874kwka": "already in merchant-shade__16x16-mixed-rpg-icons",
+  "asset_er3swcagr88b": "already in merchant-shade__16x16-mixed-rpg-icons",
+  "asset_axpfbhu3ru4m": "already in merchant-shade__16x16-mixed-rpg-icons"
+ },
+ "see_through": {
+  "asset_wtpag9md5x83": "color",
+  "asset_cd9s772gup8x": "color",
+  "asset_bgk54as6tj6v": "color",
+  "asset_ygpdjhzy5hbu": "color",
+  "asset_av2g6dd562az": "color",
+  "asset_gjtg974yjmhy": "edge",
+  "asset_36szs6wap76f": "edge",
+  "asset_e6tduy5abyh2": "edge",
+  "asset_xnny35zuj4jp": "edge",
+  "asset_mspnfx6e4cku": "edge"
+ },
+ "packs": {
+  "characters": {
+   "id": "many-makers__2d-characters",
+   "title": "2D Characters and Creatures",
+   "kind": "Characters and items",
+   "about": "Heroes, monsters, animals and townsfolk in 2D, most of them as sheets with walk, run, idle or attack frames: skeletons, ghosts, zombies, slimes, cats, dogs, chickens, a fox, a granny and tanks. Frame sizes are in the catalog.",
+   "tags": [
+    "2d",
+    "pixel-art",
+    "characters",
+    "monsters",
+    "animals",
+    "undead",
+    "ghost",
+    "zombie",
+    "sprite-sheet",
+    "animated",
+    "walk",
+    "idle",
+    "npc"
+   ]
+  },
+  "effects": {
+   "id": "many-makers__2d-effects",
+   "title": "2D Effects",
+   "kind": "Effects",
+   "about": "Animated explosions, fire, smoke, magic, slashes, sparks and hits as sprite sheets, in small pixel sizes and as big smooth ones. Frame sizes and speed are in the catalog.",
+   "tags": [
+    "2d",
+    "effects",
+    "vfx",
+    "explosion",
+    "fire",
+    "smoke",
+    "magic",
+    "slash",
+    "hit",
+    "sprite-sheet",
+    "animated"
+   ]
+  },
+  "items": {
+   "id": "many-makers__2d-items-and-props",
+   "title": "2D Items and Props",
+   "kind": "Characters and items",
+   "about": "Single things for 2D games: weapons, books, gold, food and plants, furniture, vehicles, traps, pumpkins and masks for Halloween, chess pieces and more, sorted in folders. Most are pixel art.",
+   "tags": [
+    "2d",
+    "pixel-art",
+    "items",
+    "props",
+    "icons",
+    "weapons",
+    "books",
+    "furniture",
+    "vehicles",
+    "traps",
+    "food",
+    "halloween",
+    "inventory"
+   ],
+   "folders": {
+    "food-and-plants": "\\b(crops?|farming|trees?|tomato|carrot|potato|bread|cake|cactus|bushes|(?<!power-)plant|pan)\\b",
+    "furniture": "\\b(bed|sofa|couch(es)?|desk|table|nightstand|chair|cabinet|bookcase|bookshelf|oven|hi-fi|speakers?|television|bathtub|bank|counter|home-objects|crimelike|isaiah658)\\b",
+    "books": "\\b(book|books|notebook|parchment|bible)\\b",
+    "traps": "\\b(traps?|spikes?|cannon|tower)\\b",
+    "weapons-and-armor": "\\b(sword|longsword|shortsword|greatsword|dagger|bow|longbow|shortbow|greatbow|crossbow|axe|spear|katana|staff|greatstaff|wand|rod|shield|buckler|armor|tunic|slingshot|sledgehammer|pickaxe|crowbar|wrench)\\b",
+    "treasure": "\\b(gold|coins?|chalice|crown|ingots?|chest|gem)\\b",
+    "vehicles": "\\b(plane|helicopter|jet|interceptor|vehicles?|car|bus|boat|airplane|drones?|quadcopter)\\b",
+    "halloween": "\\b(pumpkin|lantern|(?<!gas-)mask|skull|coffin|candle|skeleton|grave)\\b"
+   },
+   "rest": "more"
+  },
+  "structures": {
+   "id": "many-makers__2d-buildings-and-graveyard",
+   "title": "2D Buildings and Graveyard",
+   "kind": "Tilesets and backgrounds",
+   "about": "Houses, shops and city blocks seen from the front and at an angle, and a whole graveyard: tombstones, crypts, gates, dead trees, spider webs, signs and moonlit backgrounds.",
+   "tags": [
+    "2d",
+    "buildings",
+    "houses",
+    "city",
+    "graveyard",
+    "cemetery",
+    "tombstone",
+    "spider-web",
+    "dead-tree",
+    "halloween",
+    "background",
+    "spooky"
+   ]
+  },
+  "tilesets": {
+   "id": "many-makers__2d-tilesets",
+   "title": "2D Tilesets",
+   "kind": "Tilesets and backgrounds",
+   "about": "Small tilesets and ground tiles for games seen from the side, from above or at an angle: caves, dungeons, towns, farms, offices, kitchens, roads, grass, sand, water and hexes.",
+   "tags": [
+    "2d",
+    "pixel-art",
+    "tileset",
+    "tiles",
+    "dungeon",
+    "cave",
+    "town",
+    "farm",
+    "road",
+    "ground",
+    "platformer",
+    "top-down",
+    "isometric",
+    "hex"
+   ]
+  },
+  "ui": {
+   "id": "many-makers__2d-icons-and-cursors",
+   "title": "2D Icons and Cursors",
+   "kind": "Icons and interface",
+   "about": "Pixel icons for menus and game screens: heart, star, coin, key, lock, potions, play and pause, save, home, warning. Also four spooky hands as mouse pointers, and a paper box for dialog.",
+   "tags": [
+    "2d",
+    "pixel-art",
+    "icons",
+    "ui",
+    "cursor",
+    "pointer",
+    "heart",
+    "key",
+    "potion",
+    "menu",
+    "dialog"
+   ]
+  }
+ }
+}

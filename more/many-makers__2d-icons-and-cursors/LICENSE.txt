@@ -1,0 +1,125 @@
+2D Icons and Cursors
+by Many makers
+https://spritefetch.com/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank a maker, the line for each file is below.
+
+Changed for this copy:
+- Each picture got a readable name and a folder.
+
+Who made what:
+
+blue-mana-potion-icon.png
+  Blue Mana Potion Icon by tstamborski, pixelart-icons (CC0, credit appreciated)
+  by tstamborski: https://github.com/tstamborski/pixelart-icons/blob/main/png/potion-blue32.png
+  found through https://spritefetch.com/assets/asset_9z6yq4ywgefn/v/1/
+dice-icon.png
+  Dice Icon by tstamborski, pixelart-icons (CC0, credit appreciated)
+  by tstamborski: https://github.com/tstamborski/pixelart-icons/blob/main/png/dices32.png
+  found through https://spritefetch.com/assets/asset_f6gxa8u7xkpn/v/1/
+gamepad-icon.png
+  Gamepad Icon by tstamborski, pixelart-icons (CC0, credit appreciated)
+  by tstamborski: https://github.com/tstamborski/pixelart-icons/blob/main/png/joypad16.png
+  found through https://spritefetch.com/assets/asset_ywxpgh6kgs55/v/1/
+ghost-icon.png
+  Ghost Icon by tstamborski, pixelart-icons (CC0, credit appreciated)
+  by tstamborski: https://github.com/tstamborski/pixelart-icons/blob/main/png/ghost32.png
+  found through https://spritefetch.com/assets/asset_6nyhqgm5tsdu/v/1/
+gold-coin-icon.png
+  Gold Coin Icon by tstamborski, pixelart-icons (CC0, credit appreciated)
+  by tstamborski: https://github.com/tstamborski/pixelart-icons/blob/main/png/coin16.png
+  found through https://spritefetch.com/assets/asset_jjkyggpfz9ge/v/1/
+gold-key-icon.png
+  Gold Key Icon by tstamborski, pixelart-icons (CC0, credit appreciated)
+  by tstamborski: https://github.com/tstamborski/pixelart-icons/blob/main/png/key16.png
+  found through https://spritefetch.com/assets/asset_fahrdwmgt9mj/v/1/
+green-poison-potion-icon.png
+  Green Poison Potion Icon by tstamborski, pixelart-icons (CC0, credit appreciated)
+  by tstamborski: https://github.com/tstamborski/pixelart-icons/blob/main/png/potion-green32.png
+  found through https://spritefetch.com/assets/asset_dd9tj8ppr5cx/v/1/
+heart-icon.png
+  Heart Icon by tstamborski, pixelart-icons (CC0, credit appreciated)
+  by tstamborski: https://github.com/tstamborski/pixelart-icons/blob/main/png/heart16.png
+  found through https://spritefetch.com/assets/asset_t7hsg8gc2ve2/v/1/
+home-icon.png
+  Home Icon by tstamborski, pixelart-icons (CC0, credit appreciated)
+  by tstamborski: https://github.com/tstamborski/pixelart-icons/blob/main/png/home16.png
+  found through https://spritefetch.com/assets/asset_tp3bea2k6h4t/v/1/
+info-icon.png
+  Info Icon by tstamborski, pixelart-icons (CC0, credit appreciated)
+  by tstamborski: https://github.com/tstamborski/pixelart-icons/blob/main/png/info32.png
+  found through https://spritefetch.com/assets/asset_34d5wc5te4vw/v/1/
+large-heart-icon.png
+  Large Heart Icon by tstamborski, pixelart-icons (CC0, credit appreciated)
+  by tstamborski: https://github.com/tstamborski/pixelart-icons/blob/main/png/heart32.png
+  found through https://spritefetch.com/assets/asset_65knkz79qck5/v/1/
+large-red-gem-icon.png
+  Large Red Gem Icon by tstamborski, pixelart-icons (CC0, credit appreciated)
+  by tstamborski: https://github.com/tstamborski/pixelart-icons/blob/main/png/gem32.png
+  found through https://spritefetch.com/assets/asset_6782zy97dwq3/v/1/
+padlock-icon.png
+  Padlock Icon by tstamborski, pixelart-icons (CC0, credit appreciated)
+  by tstamborski: https://github.com/tstamborski/pixelart-icons/blob/main/png/lock16.png
+  found through https://spritefetch.com/assets/asset_utykgkrjhdu3/v/1/
+paper-dialog-box.png
+  Paper Dialog Box by Andrea Abellera, Farmony Asset Pack (CC0, credit appreciated)
+  by Andrea Abellera (andreaabellera): https://github.com/andreaabellera/CC-Assets-and-Sprite-Packs/blob/main/Farmony-Asset-Pack/dialogbox/dialogboxpaper.png
+  found through https://spritefetch.com/assets/asset_7kfzkrydebpp/v/1/
+pause-button-icon.png
+  Pause Button Icon by tstamborski, pixelart-icons (CC0, credit appreciated)
+  by tstamborski: https://github.com/tstamborski/pixelart-icons/blob/main/png/pause16.png
+  found through https://spritefetch.com/assets/asset_psr66yvpc2zy/v/1/
+play-button-icon.png
+  Play Button Icon by tstamborski, pixelart-icons (CC0, credit appreciated)
+  by tstamborski: https://github.com/tstamborski/pixelart-icons/blob/main/png/play16.png
+  found through https://spritefetch.com/assets/asset_n2s78549442z/v/1/
+poison-bottle-icon.png
+  Poison Bottle Icon by tstamborski, pixelart-icons (CC0, credit appreciated)
+  by tstamborski: https://github.com/tstamborski/pixelart-icons/blob/main/png/poison32.png
+  found through https://spritefetch.com/assets/asset_nh9hh2f96q7p/v/1/
+red-gem-icon.png
+  Red Gem Icon by tstamborski, pixelart-icons (CC0, credit appreciated)
+  by tstamborski: https://github.com/tstamborski/pixelart-icons/blob/main/png/gem16.png
+  found through https://spritefetch.com/assets/asset_ff9p3xn5pmu7/v/1/
+red-health-potion-icon.png
+  Red Health Potion Icon by tstamborski, pixelart-icons (CC0, credit appreciated)
+  by tstamborski: https://github.com/tstamborski/pixelart-icons/blob/main/png/potion-red32.png
+  found through https://spritefetch.com/assets/asset_m5skj65rmzr3/v/1/
+save-disk-icon.png
+  Save Disk Icon by tstamborski, pixelart-icons (CC0, credit appreciated)
+  by tstamborski: https://github.com/tstamborski/pixelart-icons/blob/main/png/savefile16.png
+  found through https://spritefetch.com/assets/asset_37s59nxm6nt2/v/1/
+skeleton-hand-cursor.png
+  Skeleton Hand Cursor by Tisroc, from OpenGameArt.org (CC0, credit appreciated)
+  by Tisroc: https://opengameart.org/content/spooky-cursors-pack
+  found through https://spritefetch.com/assets/asset_xw95hgkxebm2/v/1/
+tnt-crate-icon.png
+  TNT Crate Icon by tstamborski, pixelart-icons (CC0, credit appreciated)
+  by tstamborski: https://github.com/tstamborski/pixelart-icons/blob/main/png/tnt32.png
+  found through https://spritefetch.com/assets/asset_dstyeh73p4vj/v/1/
+warning-sign-icon.png
+  Warning Sign Icon by tstamborski, pixelart-icons (CC0, credit appreciated)
+  by tstamborski: https://github.com/tstamborski/pixelart-icons/blob/main/png/warning32.png
+  found through https://spritefetch.com/assets/asset_73en57y7gbw7/v/1/
+werewolf-claw-cursor.png
+  Werewolf Claw Cursor by Tisroc, from OpenGameArt.org (CC0, credit appreciated)
+  by Tisroc: https://opengameart.org/content/spooky-cursors-pack
+  found through https://spritefetch.com/assets/asset_rwsfxy5qhktm/v/1/
+witch-hand-cursor.png
+  Witch Hand Cursor by Tisroc, from OpenGameArt.org (CC0, credit appreciated)
+  by Tisroc: https://opengameart.org/content/spooky-cursors-pack
+  found through https://spritefetch.com/assets/asset_8ydszjvenett/v/1/
+yellow-star-icon.png
+  Yellow Star Icon by tstamborski, pixelart-icons (CC0, credit appreciated)
+  by tstamborski: https://github.com/tstamborski/pixelart-icons/blob/main/png/star-yellow32.png
+  found through https://spritefetch.com/assets/asset_jd85d9uaea5g/v/1/
+zombie-hand-cursor.png
+  Zombie Hand Cursor by Tisroc, from OpenGameArt.org (CC0, credit appreciated)
+  by Tisroc: https://opengameart.org/content/spooky-cursors-pack
+  found through https://spritefetch.com/assets/asset_5tyvmvddynfe/v/1/
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

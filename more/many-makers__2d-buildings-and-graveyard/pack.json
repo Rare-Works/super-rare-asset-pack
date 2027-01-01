@@ -1,0 +1,496 @@
+{
+  "title": "2D Buildings and Graveyard",
+  "maker": "Many makers",
+  "page": "https://spritefetch.com/",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "Houses, shops and city blocks seen from the front and at an angle, and a whole graveyard: tombstones, crypts, gates, dead trees, spider webs, signs and moonlit backgrounds.",
+  "tags": [
+    "2d",
+    "buildings",
+    "houses",
+    "city",
+    "graveyard",
+    "cemetery",
+    "tombstone",
+    "spider-web",
+    "dead-tree",
+    "halloween",
+    "background",
+    "spooky"
+  ],
+  "ai": "No AI-made art, say the records at Spritefetch",
+  "changes": [
+    "Each picture got a readable name and a folder."
+  ],
+  "pieces": {
+    "1-bit-angel-statue.png": {
+      "by": "Fava Beans",
+      "from": "https://opengameart.org/content/1-bit-graveyard-pixel-art-asset-pack",
+      "via": "https://spritefetch.com/assets/asset_s2pf2rc7dhs9/v/1/",
+      "credit": "1-Bit Angel Statue by Fava Beans, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "1-bit-cemetery-gate-closed.png": {
+      "by": "Fava Beans",
+      "from": "https://opengameart.org/content/1-bit-graveyard-pixel-art-asset-pack",
+      "via": "https://spritefetch.com/assets/asset_kjtppjj6eu9b/v/1/",
+      "credit": "1-Bit Cemetery Gate (Closed) by Fava Beans, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "1-bit-cemetery-gate-open.png": {
+      "by": "Fava Beans",
+      "from": "https://opengameart.org/content/1-bit-graveyard-pixel-art-asset-pack",
+      "via": "https://spritefetch.com/assets/asset_brfscudur9bg/v/1/",
+      "credit": "1-Bit Cemetery Gate (Open) by Fava Beans, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "1-bit-crypt-building.png": {
+      "by": "Fava Beans",
+      "from": "https://opengameart.org/content/1-bit-graveyard-pixel-art-asset-pack",
+      "via": "https://spritefetch.com/assets/asset_5j2d4hmgwb5q/v/1/",
+      "credit": "1-Bit Crypt Building by Fava Beans, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "1-bit-mausoleum.png": {
+      "by": "Fava Beans",
+      "from": "https://opengameart.org/content/1-bit-graveyard-pixel-art-asset-pack",
+      "via": "https://spritefetch.com/assets/asset_nvafg7tp7896/v/1/",
+      "credit": "1-Bit Mausoleum by Fava Beans, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "1-bit-skull-gravestone.png": {
+      "by": "Fava Beans",
+      "from": "https://opengameart.org/content/1-bit-graveyard-pixel-art-asset-pack",
+      "via": "https://spritefetch.com/assets/asset_h82su7tyumzu/v/1/",
+      "credit": "1-Bit Skull Gravestone by Fava Beans, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "1-bit-skull-statue.png": {
+      "by": "Fava Beans",
+      "from": "https://opengameart.org/content/1-bit-graveyard-pixel-art-asset-pack",
+      "via": "https://spritefetch.com/assets/asset_efzduarzp3h6/v/1/",
+      "credit": "1-Bit Skull Statue by Fava Beans, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "brick-tombstone.png": {
+      "by": "CTatz",
+      "from": "https://opengameart.org/content/free-platformer-asset-pack-spooky",
+      "via": "https://spritefetch.com/assets/asset_wnuwe79yu8gh/v/1/",
+      "credit": "Brick Tombstone by CTatz, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "broken-tombstone.png": {
+      "by": "CTatz",
+      "from": "https://opengameart.org/content/free-platformer-asset-pack-spooky",
+      "via": "https://spritefetch.com/assets/asset_5z48tts2tr64/v/1/",
+      "credit": "Broken Tombstone by CTatz, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "chipped-tombstone.png": {
+      "by": "ansimuz (Luis Zuno)",
+      "from": "https://opengameart.org/content/gothicvania-cemetery-pack",
+      "via": "https://spritefetch.com/assets/asset_pyxd3xymcaqq/v/1/",
+      "credit": "Chipped Tombstone by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)"
+    },
+    "corner-spider-web-bottom-left.png": {
+      "by": "electronsandsuch",
+      "from": "https://opengameart.org/content/2d-spider-webs",
+      "via": "https://spritefetch.com/assets/asset_bu5sazpsawc5/v/1/",
+      "credit": "Corner Spider Web (Bottom Left) by electronsandsuch, from OpenGameArt.org (CC0, no credit required; optional: Christina Lee (https://electronsandsuch.com))"
+    },
+    "corner-spider-web-top-left.png": {
+      "by": "electronsandsuch",
+      "from": "https://opengameart.org/content/2d-spider-webs",
+      "via": "https://spritefetch.com/assets/asset_24hcm9tn2cf7/v/1/",
+      "credit": "Corner Spider Web (Top Left) by electronsandsuch, from OpenGameArt.org (CC0, no credit required; optional: Christina Lee (https://electronsandsuch.com))"
+    },
+    "cross-tombstone.png": {
+      "by": "CTatz",
+      "from": "https://opengameart.org/content/free-platformer-asset-pack-spooky",
+      "via": "https://spritefetch.com/assets/asset_vxh7tymk8yz2/v/1/",
+      "credit": "Cross Tombstone by CTatz, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "crowned-crystal-base.png": {
+      "by": "The Open Bundle contributors (Pixel Tower Defense set)",
+      "from": "https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Pixel%20Tower%20Defense/PixelTD%20Assets/Base/pixelBase.png",
+      "via": "https://spritefetch.com/assets/asset_bkja32gbzj9v/v/1/",
+      "credit": "Crowned Crystal Base from The Open Bundle (Pixel Tower Defense set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)",
+      "frames": {
+        "frame_width": 60,
+        "frame_height": 70,
+        "grid_cols": 4,
+        "grid_rows": 1,
+        "margin": 0,
+        "spacing": 0,
+        "pivot": {
+          "x": 30,
+          "y": 70
+        },
+        "animations": [
+          {
+            "name": "damage",
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 4,
+            "loop": false
+          }
+        ],
+        "frame_count": 4
+      }
+    },
+    "crystal-spire-tower.png": {
+      "by": "The Open Bundle contributors (Pixel Tower Defense set)",
+      "from": "https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Pixel%20Tower%20Defense/PixelTD%20Assets/Towers/Tower4/tower4.png",
+      "via": "https://spritefetch.com/assets/asset_2r2pb2a8pymk/v/1/",
+      "credit": "Crystal Spire Tower from The Open Bundle (Pixel Tower Defense set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)",
+      "frames": {
+        "frame_width": 55,
+        "frame_height": 40,
+        "grid_cols": 16,
+        "grid_rows": 1,
+        "margin": 0,
+        "spacing": 0,
+        "pivot": {
+          "x": 27.5,
+          "y": 40
+        },
+        "animations": [
+          {
+            "name": "shoot",
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "fps": 12,
+            "loop": true
+          }
+        ],
+        "frame_count": 16
+      }
+    },
+    "dark-jagged-mountains-layer.png": {
+      "by": "ansimuz (Luis Zuno)",
+      "from": "https://opengameart.org/content/gothicvania-cemetery-pack",
+      "via": "https://spritefetch.com/assets/asset_q6q6tgd2yupt/v/1/",
+      "credit": "Dark Jagged Mountains Layer by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)"
+    },
+    "dark-stone-column.png": {
+      "by": "CTatz",
+      "from": "https://opengameart.org/content/free-platformer-asset-pack-spooky",
+      "via": "https://spritefetch.com/assets/asset_n2npg8dspz69/v/1/",
+      "credit": "Dark Stone Column by CTatz, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "dead-bush.png": {
+      "by": "pzUH",
+      "from": "https://opengameart.org/content/free-graveyard-platformer-tileset",
+      "via": "https://spritefetch.com/assets/asset_bwwe5drcpsrg/v/1/",
+      "credit": "Dead Bush by pzUH, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "dead-skull-tree.png": {
+      "by": "ansimuz (Luis Zuno)",
+      "from": "https://opengameart.org/content/gothicvania-cemetery-pack",
+      "via": "https://spritefetch.com/assets/asset_58spcqxeryrk/v/1/",
+      "credit": "Dead Skull Tree by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)"
+    },
+    "dead-tree-graveyard-layers.png": {
+      "by": "LarryIRL",
+      "from": "https://opengameart.org/content/seamless-2d-graveyard-background",
+      "via": "https://spritefetch.com/assets/asset_39q3gq56ufa6/v/1/",
+      "credit": "Dead Tree Graveyard Layers by LarryIRL, from OpenGameArt.org (CC0, no credit required; optional: a mention is appreciated)"
+    },
+    "dead-tree-with-hanging-rags.png": {
+      "by": "ansimuz (Luis Zuno)",
+      "from": "https://opengameart.org/content/gothicvania-cemetery-pack",
+      "via": "https://spritefetch.com/assets/asset_gcbzk623agp8/v/1/",
+      "credit": "Dead Tree With Hanging Rags by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)"
+    },
+    "gnarled-dead-tree.png": {
+      "by": "pzUH",
+      "from": "https://opengameart.org/content/free-graveyard-platformer-tileset",
+      "via": "https://spritefetch.com/assets/asset_qnqw776txnwe/v/1/",
+      "credit": "Gnarled Dead Tree by pzUH, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "gothic-graveyard-hills-layer.png": {
+      "by": "ansimuz (Luis Zuno)",
+      "from": "https://opengameart.org/content/gothicvania-cemetery-pack",
+      "via": "https://spritefetch.com/assets/asset_vrw2jara3w4h/v/1/",
+      "credit": "Gothic Graveyard Hills Layer by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)"
+    },
+    "gothic-graveyard-objects-sheet.png": {
+      "by": "ansimuz (Luis Zuno)",
+      "from": "https://opengameart.org/content/gothicvania-cemetery-pack",
+      "via": "https://spritefetch.com/assets/asset_9vb8jcxb96fs/v/1/",
+      "credit": "Gothic Graveyard Objects Sheet by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)"
+    },
+    "gothic-night-sky-background.png": {
+      "by": "ansimuz (Luis Zuno)",
+      "from": "https://opengameart.org/content/gothicvania-cemetery-pack",
+      "via": "https://spritefetch.com/assets/asset_3pvjetygxwrt/v/1/",
+      "credit": "Gothic Night Sky Background by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)"
+    },
+    "grafxkid-city-mega-sheet.png": {
+      "by": "GrafxKid",
+      "from": "https://opengameart.org/content/city-mega-pack",
+      "via": "https://spritefetch.com/assets/asset_3e236rhx3g9n/v/1/",
+      "credit": "GrafxKid City Mega Sheet by GrafxKid, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "grafxkid-shipping-docks-area.png": {
+      "by": "GrafxKid",
+      "from": "https://opengameart.org/content/city-mega-pack",
+      "via": "https://spritefetch.com/assets/asset_37k7vkyetfkr/v/1/",
+      "credit": "GrafxKid Shipping Docks Area by GrafxKid, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "grannys-house-interior.png": {
+      "by": "congusbongus",
+      "from": "https://opengameart.org/content/grannys-house",
+      "via": "https://spritefetch.com/assets/asset_d6kx8yw4u7bq/v/1/",
+      "credit": "Granny's House Interior by congusbongus, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "graveyard-bush-with-crosses.png": {
+      "by": "ansimuz (Luis Zuno)",
+      "from": "https://opengameart.org/content/gothicvania-cemetery-pack",
+      "via": "https://spritefetch.com/assets/asset_xch94wdtstqw/v/1/",
+      "credit": "Graveyard Bush With Crosses by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)"
+    },
+    "graveyard-parallax-layers.png": {
+      "by": "LarryIRL",
+      "from": "https://opengameart.org/content/seamless-2d-graveyard-background",
+      "via": "https://spritefetch.com/assets/asset_gnm6dx2sd4gf/v/1/",
+      "credit": "Graveyard Parallax Layers by LarryIRL, from OpenGameArt.org (CC0, no credit required; optional: a mention is appreciated)"
+    },
+    "gray-cross-tombstone.png": {
+      "by": "pzUH",
+      "from": "https://opengameart.org/content/free-graveyard-platformer-tileset",
+      "via": "https://spritefetch.com/assets/asset_v9x2muztxexk/v/1/",
+      "credit": "Gray Cross Tombstone by pzUH, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "haunted-house-sheet.png": {
+      "by": "Chasersgaming",
+      "from": "https://opengameart.org/content/spooky-house",
+      "via": "https://spritefetch.com/assets/asset_yg62p4nsbgnn/v/1/",
+      "credit": "Haunted House Sheet by Chasersgaming, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "hooded-graveyard-statue.png": {
+      "by": "ansimuz (Luis Zuno)",
+      "from": "https://opengameart.org/content/gothicvania-cemetery-pack",
+      "via": "https://spritefetch.com/assets/asset_6jg6fq6yg5xc/v/1/",
+      "credit": "Hooded Graveyard Statue by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)"
+    },
+    "isaiah658-apartment-building.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_wkpsymtghzvm/v/1/",
+      "credit": "Isaiah658 Apartment Building by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "isaiah658-business-building.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_r7yg5kpvhwgm/v/1/",
+      "credit": "Isaiah658 Business Building by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "isaiah658-grocery-store.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_e84x6n6ee2y8/v/1/",
+      "credit": "Isaiah658 Grocery Store by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "isaiah658-house-1.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_sbeb2farezzf/v/1/",
+      "credit": "Isaiah658 House 1 by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "isaiah658-house-2.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_gpga8pzqm8rp/v/1/",
+      "credit": "Isaiah658 House 2 by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "isaiah658-house-3.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_fx2rwbefsj92/v/1/",
+      "credit": "Isaiah658 House 3 by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "isaiah658-house-4.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_gbkdqwgxtjpb/v/1/",
+      "credit": "Isaiah658 House 4 by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "isaiah658-house-5.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_aqq3wvpyhxub/v/1/",
+      "credit": "Isaiah658 House 5 by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "isaiah658-old-coffee-shop.png": {
+      "by": "isaiah658",
+      "from": "https://opengameart.org/content/isaiah658s-pixel-pack-1",
+      "via": "https://spritefetch.com/assets/asset_9trnftca7k2k/v/1/",
+      "credit": "Isaiah658 Old Coffee Shop by isaiah658, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "large-spider-web.png": {
+      "by": "electronsandsuch",
+      "from": "https://opengameart.org/content/2d-spider-webs",
+      "via": "https://spritefetch.com/assets/asset_g7ma67c5wtgd/v/1/",
+      "credit": "Large Spider Web by electronsandsuch, from OpenGameArt.org (CC0, no credit required; optional: Christina Lee (https://electronsandsuch.com))"
+    },
+    "moonlit-graveyard-background.png": {
+      "by": "pzUH",
+      "from": "https://opengameart.org/content/free-graveyard-platformer-tileset",
+      "via": "https://spritefetch.com/assets/asset_7x79xbn3677y/v/1/",
+      "credit": "Moonlit Graveyard Background by pzUH, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "mossy-arrow-signpost.png": {
+      "by": "pzUH",
+      "from": "https://opengameart.org/content/free-graveyard-platformer-tileset",
+      "via": "https://spritefetch.com/assets/asset_rj64p9d8m8qk/v/1/",
+      "credit": "Mossy Arrow Signpost by pzUH, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "mossy-tombstone.png": {
+      "by": "CTatz",
+      "from": "https://opengameart.org/content/free-platformer-asset-pack-spooky",
+      "via": "https://spritefetch.com/assets/asset_pjyvws67bagp/v/1/",
+      "credit": "Mossy Tombstone by CTatz, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "mossy-wooden-sign.png": {
+      "by": "pzUH",
+      "from": "https://opengameart.org/content/free-graveyard-platformer-tileset",
+      "via": "https://spritefetch.com/assets/asset_6jfvd5v2c97c/v/1/",
+      "credit": "Mossy Wooden Sign by pzUH, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "mushroom-cannon-tower.png": {
+      "by": "The Open Bundle contributors (Pixel Tower Defense set)",
+      "from": "https://github.com/redien/The-Open-Bundle-Sprite-Sheets/blob/master/output/Pixel%20Tower%20Defense/PixelTD%20Assets/Towers/Tower3/tower3.png",
+      "via": "https://spritefetch.com/assets/asset_atjwygu4vbvz/v/1/",
+      "credit": "Mushroom Cannon Tower from The Open Bundle (Pixel Tower Defense set), sheets compiled by Jesper Oskarsson (CC0, credit appreciated)",
+      "frames": {
+        "frame_width": 38,
+        "frame_height": 35,
+        "grid_cols": 16,
+        "grid_rows": 1,
+        "margin": 0,
+        "spacing": 0,
+        "pivot": {
+          "x": 19,
+          "y": 35
+        },
+        "animations": [
+          {
+            "name": "shoot",
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "fps": 12,
+            "loop": true
+          }
+        ],
+        "frame_count": 16
+      }
+    },
+    "narrow-tombstone.png": {
+      "by": "ansimuz (Luis Zuno)",
+      "from": "https://opengameart.org/content/gothicvania-cemetery-pack",
+      "via": "https://spritefetch.com/assets/asset_g86dvmk6dj4f/v/1/",
+      "credit": "Narrow Tombstone by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)"
+    },
+    "pixel-city-block.png": {
+      "by": "pixel32",
+      "from": "https://opengameart.org/content/pixel-city",
+      "via": "https://spritefetch.com/assets/asset_erkr4gxpkp38/v/1/",
+      "credit": "Pixel City Block by pixel32, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "pixel-city-brick-apartments.png": {
+      "by": "pixel32",
+      "from": "https://opengameart.org/content/pixel-city-brick-apartments",
+      "via": "https://spritefetch.com/assets/asset_76vxu8rw3ekt/v/1/",
+      "credit": "Pixel City Brick Apartments by pixel32, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "pixel-cross-tombstone.png": {
+      "by": "ansimuz (Luis Zuno)",
+      "from": "https://opengameart.org/content/gothicvania-cemetery-pack",
+      "via": "https://spritefetch.com/assets/asset_a72vse3qyn2p/v/1/",
+      "credit": "Pixel Cross Tombstone by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)"
+    },
+    "round-spider-web.png": {
+      "by": "CTatz",
+      "from": "https://opengameart.org/content/free-platformer-asset-pack-spooky",
+      "via": "https://spritefetch.com/assets/asset_qrctjwyehxjd/v/1/",
+      "credit": "Round Spider Web by CTatz, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "rounded-gray-tombstone.png": {
+      "by": "pzUH",
+      "from": "https://opengameart.org/content/free-graveyard-platformer-tileset",
+      "via": "https://spritefetch.com/assets/asset_fn5h9ht2rt5u/v/1/",
+      "credit": "Rounded Gray Tombstone by pzUH, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "rounded-tombstone.png": {
+      "by": "ansimuz (Luis Zuno)",
+      "from": "https://opengameart.org/content/gothicvania-cemetery-pack",
+      "via": "https://spritefetch.com/assets/asset_uevhgerm63zf/v/1/",
+      "credit": "Rounded Tombstone by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)"
+    },
+    "svg-apartment-interior.png": {
+      "by": "PINKCANNON",
+      "from": "https://opengameart.org/content/svg-apartment",
+      "via": "https://spritefetch.com/assets/asset_jpr2764anp6v/v/1/",
+      "credit": "SVG Apartment Interior by PINKCANNON, from OpenGameArt.org (CC0, credit appreciated)"
+    },
+    "small-graveyard-bush.png": {
+      "by": "ansimuz (Luis Zuno)",
+      "from": "https://opengameart.org/content/gothicvania-cemetery-pack",
+      "via": "https://spritefetch.com/assets/asset_7q52haf484ze/v/1/",
+      "credit": "Small Graveyard Bush by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)"
+    },
+    "tall-dead-tree.png": {
+      "by": "ansimuz (Luis Zuno)",
+      "from": "https://opengameart.org/content/gothicvania-cemetery-pack",
+      "via": "https://spritefetch.com/assets/asset_fwk44euq2ret/v/1/",
+      "credit": "Tall Dead Tree by ansimuz (Luis Zuno), from OpenGameArt.org (CC0, no credit required; optional: credit appreciated)"
+    },
+    "tombstone-silhouette-pattern.png": {
+      "by": "SpiderDave",
+      "from": "https://opengameart.org/content/tombstones",
+      "via": "https://spritefetch.com/assets/asset_q6vbfjtegbzf/v/1/",
+      "credit": "Tombstone Silhouette Pattern by SpiderDave, from OpenGameArt.org (CC0, no credit required; optional: SpiderDave)"
+    },
+    "triangle-spider-web.png": {
+      "by": "electronsandsuch",
+      "from": "https://opengameart.org/content/2d-spider-webs",
+      "via": "https://spritefetch.com/assets/asset_u97kmpw2s63d/v/1/",
+      "credit": "Triangle Spider Web by electronsandsuch, from OpenGameArt.org (CC0, no credit required; optional: Christina Lee (https://electronsandsuch.com))"
+    },
+    "wide-spider-web.png": {
+      "by": "electronsandsuch",
+      "from": "https://opengameart.org/content/2d-spider-webs",
+      "via": "https://spritefetch.com/assets/asset_22cuje3nafuh/v/1/",
+      "credit": "Wide Spider Web by electronsandsuch, from OpenGameArt.org (CC0, no credit required; optional: Christina Lee (https://electronsandsuch.com))"
+    }
+  }
+}
