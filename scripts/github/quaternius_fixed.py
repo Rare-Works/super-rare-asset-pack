@@ -62,13 +62,15 @@ def sized(b, long):
 
 if __name__ == "__main__":
     for name, (page, title, kind, count, repo, about, tags, more) in PACKS.items():
-        src = Path(sys.argv[1]) / ("quaternius__" + name.replace("textured", "texture")); out = ROOT / "clean" / f"quaternius__{name}"; shutil.rmtree(out, ignore_errors=True); did = collections.Counter(); models = 0
+        src = Path(sys.argv[1]) / ("quaternius__" + name.replace("textured", "texture")); out = ROOT / "clean" / f"quaternius__{name}"; did = collections.Counter(); models = len(list(src.rglob("*.glb")))
+        assert models == count, (src, models)  # before the old folder goes
+        shutil.rmtree(out, ignore_errors=True)
         for f in sorted(src.rglob("*")):
             if f.suffix not in (".glb", ".png") or f.name in ("ClothedLightSkin2.png", "ClothedDarkSkin1.png", "LightSkin.png"): continue  # these are inside the models
             to = out / f.relative_to(src).with_name("Flag.glb" if f.name == "Banner.glb" else f.name); to.parent.mkdir(parents=True, exist_ok=True)
             if f.suffix == ".png": shutil.copyfile(f, to); continue
-            b = clean(f.read_bytes(), did); models += 1; to.write_bytes(sized(b, LONG[f.stem]) if f.stem in LONG else b)
-        assert models == count, (name, models); url = f"https://quaternius.com/packs/{page}.html"; kept = "glTF" if repo != BEEP else ".blend"
+            b = clean(f.read_bytes(), did); to.write_bytes(sized(b, LONG[f.stem]) if f.stem in LONG else b)
+        url = f"https://quaternius.com/packs/{page}.html"; kept = "glTF" if repo != BEEP else ".blend"
         changes = [f"The .glb files were made new from Quaternius' own {kept} files, as kept on GitHub ({repo}), with colors, pictures and clips inside.", *more]
         if not {"animated-guns", "public-transport"} & {name}: changes.append("The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.")
         card = {"title": title, "maker": "Quaternius", "page": url, "license": "CC0", "kind": kind, "about": about, "tags": ["3d", "low-poly", *tags.split()], "ai": "The maker doesn't mention AI", "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius", "changes": changes}
