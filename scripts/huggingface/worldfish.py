@@ -22,8 +22,12 @@ CARDS = {
     "deep-sea-fish": ("Swimming Deep-Sea Fish", "{n} strange fish from the dark: an anglerfish with its lamp, fangtooth, viperfish, dragonfish, barreleyes, hatchetfish, lanternfish, blobfish, a long red oarfish and a coelacanth. " + CLIPS, ["deep sea", "fish", "ocean", "underwater", "monster", "anglerfish", "abyss", "animals", "animated", "rigged", "coelacanth", "horror", "realistic", "swimming"]),
     "ocean-fish": ("Swimming Ocean Fish of the World", "{n} fish of open seas, coasts and reefs: marlin, swordfish, sailfish, an ocean sunfish, flying fish, barracuda, cod, halibut, herring, a giant grouper, a seahorse and more. " + CLIPS, ["fish", "sea", "ocean", "underwater", "fishing", "swordfish", "marlin", "sunfish", "seahorse", "reef", "animals", "animated", "rigged", "realistic", "swimming"]),
     "freshwater-fish": ("Swimming River and Lake Fish of the World", "{n} fish of rivers and lakes: pike, perch, trout, salmon, catfish, sturgeon, paddlefish, gar, lungfish, tilapia, a gold arowana and an elephantnose fish. " + CLIPS, ["fish", "river", "lake", "freshwater", "fishing", "pike", "catfish", "trout", "salmon", "sturgeon", "underwater", "animals", "animated", "rigged", "realistic", "swimming"])}
-CHANGES = ["A skeleton and three clips that loop: swim, swim fast and idle. The maker's files have neither; they hold numbers for a program that bends the fish. The clips use these numbers.", "The fish look along +Z, in meters. Flat fish and rays lie flat, and the seahorse stands up.", "About 5,000 triangles each instead of 20,000, with the picture where it was.",
-    "PNG pictures, because many engines can't read WebP inside a model, and clear edges on the fins, so nothing is drawn in the wrong order.", "The anglerfish has the size of a female, the one with the lamp. The maker's list gives the size of the tiny male.", "Left out: kinds that Nachat's packs have already, a manta with half a wing, a folded frilled shark and a fighting fish with swollen fins."]
+CHANGES = ["A skeleton and three clips that loop: swim, swim fast and idle. The maker's files have neither; they hold numbers for a program that bends the fish. The clips use these numbers.", "The fish look along +Z, in meters.", "About 5,000 triangles each instead of 20,000, with the picture where it was.",
+    "PNG pictures, because many engines can't read WebP inside a model, and clear edges on the fins, so nothing is drawn in the wrong order."]
+ONLY = {"sharks-and-rays": ["The rays lie flat and flap.", "Left out: a manta with half a wing and a folded frilled shark."],
+    "deep-sea-fish": ["The anglerfish has the size of a female, the one with the lamp. The maker's list gives the size of the tiny male."],
+    "ocean-fish": ["Flat fish lie flat, and the seahorse stands up.", "Left out: kinds that Nachat's packs have already."],
+    "freshwater-fish": ["Left out: kinds that Nachat's packs have already, and a fighting fish with swollen fins."]}
 
 
 def group(r):
@@ -40,5 +44,5 @@ if __name__ == "__main__":
     print(len(done), sum(d[4] for d in done) >> 20, "MB", "see-through:", [d[0] for d in done if d[1] > .1], "triangles:", min(d[2] for d in done), max(d[2] for d in done)); assert only or len(done) == 121 - len(BROKEN | HAVE)
     for g, (title, about, tags) in ({} if only else CARDS).items():
         d = to / f"codepawl__{g}"; n = len(list(d.glob("*.glb")))
-        card = {"title": title, "maker": "CodePawl", "page": PAGE, "license": "CC0", "kind": "3D models", "about": about.format(n=n), "tags": tags, "ai": "Made with AI: the maker used the method of Nachat's fish kit, in which Codex, an AI agent, generates the pictures and scripts build the models in Blender", "changes": CHANGES}
+        card = {"title": title, "maker": "CodePawl", "page": PAGE, "license": "CC0", "kind": "3D models", "about": about.format(n=n), "tags": tags, "ai": "Made with AI: the maker used the method of Nachat's fish kit, in which Codex, an AI agent, generates the pictures and scripts build the models in Blender", "changes": CHANGES + ONLY[g]}
         (d / "pack.json").write_text(json.dumps(card, indent=2, ensure_ascii=False) + "\n", "utf-8"); (d / "LICENSE.txt").write_text(f"{title} by CodePawl, CC0 1.0\nhttps://creativecommons.org/publicdomain/zero/1.0/\n{PAGE}\n", "utf-8"); print(g, n, len(card["about"]), sorted(f.stem for f in d.glob("*.glb")))
