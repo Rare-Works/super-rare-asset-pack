@@ -1,0 +1,22 @@
+{
+  "title": "Parallax Backgrounds",
+  "maker": "Zuujis",
+  "page": "https://github.com/zuujis-cc0/free-game-assets-backgrounds",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "Six landscapes in five layers each, so the far hills move slower than the near ones: meadow, forest at dusk, desert, snowy mountains, a city at night and an alien planet. With eight loose clouds.",
+  "tags": [
+    "2d",
+    "background",
+    "parallax",
+    "side-scroller",
+    "landscape",
+    "clouds",
+    "sky"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "Made with AI: the credits say \"Created by Codex for Zuujis\"",
+  "changes": [
+    "The layers are called layer 1 to layer 5, from far to near. The maker's town views are in the Town Builder pack."
+  ]
+}

@@ -1,0 +1,16 @@
+Small Pixel Sheets
+by Zuujis
+https://github.com/zuujis-cc0/free-game-assets-game-pieces
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Small Pixel Sheets by Zuujis, https://github.com/zuujis-cc0/free-game-assets-game-pieces, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- Collected from five of the maker's repos: game-pieces, people, props, nature and buildings, plus the ships from space.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

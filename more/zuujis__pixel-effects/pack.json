@@ -1,0 +1,25 @@
+{
+  "title": "48 Pixel Effects",
+  "maker": "Zuujis",
+  "page": "https://github.com/zuujis-cc0/free-game-assets-effects",
+  "license": "CC0",
+  "kind": "Effects",
+  "about": "Animated pixel art effects as strips: fire, ice, lightning, magic, explosions, hits, smoke, science fiction and splatters. With a sheet of tiny ones, and painted smoke and sparks. Frame sizes and counts are in index.json.",
+  "tags": [
+    "2d",
+    "pixel-art",
+    "effects",
+    "explosion",
+    "magic",
+    "fire",
+    "lightning",
+    "smoke",
+    "animated"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "Made with AI: the credits say \"Created by Codex for Zuujis\"",
+  "changes": [
+    "Every strip was called spritesheet.png; now each has the name of its effect, in index.json too.",
+    "The pictures were .webp, which not every engine opens; now they are .png."
+  ]
+}

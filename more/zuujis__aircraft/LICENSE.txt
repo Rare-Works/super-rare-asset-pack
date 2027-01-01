@@ -1,0 +1,16 @@
+24 Aircraft
+by Zuujis
+https://github.com/zuujis-cc0/free-game-assets-aircraft
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: 24 Aircraft by Zuujis, https://github.com/zuujis-cc0/free-game-assets-aircraft, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- The files have the name of the plane instead of a short code.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

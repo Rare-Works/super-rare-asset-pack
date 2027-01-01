@@ -1,0 +1,17 @@
+Town Builder
+by Zuujis
+https://github.com/zuujis-cc0/free-game-assets-from-the-ground-up
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Town Builder by Zuujis, https://github.com/zuujis-cc0/free-game-assets-from-the-ground-up, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- The icon called test is called flask now. The game's own logo was left out. The windmill's frames come from the maker's buildings repo.
+- The pictures were .webp, which not every engine opens; now they are .png.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

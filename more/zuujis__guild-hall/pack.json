@@ -1,0 +1,23 @@
+{
+  "title": "Guild Hall in 30 Levels",
+  "maker": "Zuujis",
+  "page": "https://github.com/zuujis-cc0/free-game-assets-covenant-hall",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "One gothic guild hall that grows from a wooden hall to a dark castle in 30 painted steps, for a game where you upgrade your base.",
+  "tags": [
+    "2d",
+    "isometric",
+    "building",
+    "castle",
+    "upgrade",
+    "fantasy",
+    "gothic",
+    "painted"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "Made with AI: the credits say \"Created by Codex for Zuujis\"",
+  "changes": [
+    "Four large pictures with a green background, the sources of four steps, were left out."
+  ]
+}

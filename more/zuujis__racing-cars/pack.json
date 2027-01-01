@@ -1,0 +1,21 @@
+{
+  "title": "Six Racing Cars",
+  "maker": "Zuujis",
+  "page": "https://github.com/zuujis-cc0/free-game-assets-cars",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "Six made-up racing cars. The wheels are separate, and paint, glass, lamps and rims each have their own material, so a game can steer them, repaint them and switch the lights on. A file with driving numbers comes with each car.",
+  "tags": [
+    "3d",
+    "cars",
+    "racing",
+    "vehicles",
+    "wheels",
+    "sports-car"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "Made with AI: the credits say \"Created by Codex for Zuujis\"",
+  "changes": [
+    "Pictures that only show the cars were left out. The painted vehicles of the same repo are in the Town Builder pack."
+  ]
+}

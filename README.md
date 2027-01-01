@@ -1,6 +1,6 @@
 # super-rare-asset-pack
 
-Free game art, cleaned up and ready to drop into a game: 184 packs by about 210 makers, with 2,178 models, over 12,900 pictures and over 1,400 songs and sounds, plus 572 photo textures by [cgbookcase](https://www.cgbookcase.com/textures) and 30,000 animated pixel sprites by [Pixel Grove](https://github.com/goemon-labs/pixel-grove). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
+Free game art, cleaned up and ready to drop into a game: 204 packs by about 210 makers, with 3,111 models, over 13,600 pictures and over 1,400 songs and sounds, plus 572 photo textures by [cgbookcase](https://www.cgbookcase.com/textures) and 30,000 animated pixel sprites by [Pixel Grove](https://github.com/goemon-labs/pixel-grove). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
 
 ![One piece each from 60 of the packs: characters, monsters, houses, trees, cars, food, icons, tiles and textures.](docs/cover.jpg)
 
@@ -9,9 +9,11 @@ The art was made by the people in [CREDITS.md](CREDITS.md), not by us. They gave
 ## Get the art
 **Look and download:** [all packs with pictures, a search and a download button](https://rare-works.com/free-game-asset-packs.html), on our site.
 
-**One pack:** find it in [CREDITS.md](CREDITS.md), and take its zip from a release: the first 87 packs are in [v1.0.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.0.0), the 43 from Godot's Asset Store in [v1.1.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.1.0), 6 packs of 2D art by many makers in [v1.2.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.2.0), 18 more from itch.io in [v1.4.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.4.0), and 29 by one maker in [v1.5.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.5.0) and [v1.6.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.6.0).
+**One pack:** find it in [CREDITS.md](CREDITS.md), and take its zip from a release: the first 87 packs are in [v1.0.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.0.0), the 43 from Godot's Asset Store in [v1.1.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.1.0), 6 packs of 2D art by many makers in [v1.2.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.2.0), 18 more from itch.io in [v1.4.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.4.0), 29 by one maker in [v1.5.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.5.0) and [v1.6.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.6.0), and 20 from GitHub in [v1.7.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.7.0).
 
 **Cartoon characters, tilesets and menus that match:** the 29 packs of v1.5.0 and v1.6.0 are all by Zuhria Alfitra, who sells more in the same style at [GameArt2D.com](https://www.gameart2d.com/) and said yes to this copy of the free ones.
+
+**3D worlds that match:** ten KayKit packs by [Kay Lousberg](https://kaylousberg.com/), 903 low poly models in one style, from dungeon and city to kitchen and space base, with nine animated characters, are in [v1.7.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.7.0). Kay sells bigger versions on [itch.io](https://kaylousberg.itch.io/).
 
 **Music:** the chiptune album *Resistor Anthems* by [Eric Skiff](https://ericskiff.com/music/), 18 songs, is in [v1.3.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.3.0), shared here with a yes from the maker. Credit Eric in your game, and have a look at [ericskiff.com/music](https://ericskiff.com/music/).
 
@@ -53,7 +55,7 @@ Each pack has its own license. It is in the pack's `LICENSE.txt`, with the credi
 - **Every maker is named and linked**, also when the license doesn't ask for it.
 - **Every change is written down**, pack by pack, in [CHANGES.md](CHANGES.md).
 - **Nothing is hidden.** The scripts that cleaned the packs are in [scripts](scripts), and the check every pack has to pass is [one file](scripts/check.py).
-- **AI is said out loud.** Each `pack.json` says whether AI was used, in the maker's own words. The makers of 172 packs state that no generative AI was used. The effects of Free Pixel Loops are drawn by code that its maker wrote with help from AI. The palettes of Paleto are marked as AI-assisted. The pixel sprites of Pixel Grove are made with AI, and their maker says so. We go by what they say; we can't look over their shoulder.
+- **AI is said out loud.** Each `pack.json` says whether AI was used, in the maker's own words. The makers of 182 packs state that no generative AI was used. The effects of Free Pixel Loops are drawn by code that its maker wrote with help from AI. The palettes of Paleto are marked as AI-assisted. The pixel sprites of Pixel Grove are made with AI, and their maker says so. Seven of the ten packs by Zuujis were made by Codex, an AI agent, as their credits say; the credits of the other three don't say. We go by what they say; we can't look over their shoulder.
 - **Out means out.** Your work, and you don't want it here? Write to alan@rare-works.com or [open an issue](https://github.com/Rare-Works/super-rare-asset-pack/issues/new?template=remove.yml), and we take it out. You don't have to say why.
 
 ## What it isn't

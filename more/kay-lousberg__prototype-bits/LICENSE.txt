@@ -1,0 +1,16 @@
+KayKit Prototype Bits
+by Kay Lousberg (KayKit)
+https://kaylousberg.itch.io/prototype-bits
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: KayKit Prototype Bits by Kay Lousberg (KayKit), https://kaylousberg.itch.io/prototype-bits, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed. Kay Lousberg likes a mention, "Kay Lousberg, www.kaylousberg.com", and sells bigger versions of the packs.
+
+Changed for this copy:
+- Each model is one .glb with its picture inside. The same models as OBJ and the files for Godot were left out; they are in the maker's GitHub repo.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

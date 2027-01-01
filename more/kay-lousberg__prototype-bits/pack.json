@@ -1,0 +1,22 @@
+{
+  "title": "KayKit Prototype Bits",
+  "maker": "Kay Lousberg (KayKit)",
+  "page": "https://kaylousberg.itch.io/prototype-bits",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "Plain pieces to try out a level: walls, floors, slopes, stairs, doors, boxes, barrels, targets and a dummy.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "cartoon",
+    "prototype",
+    "level-design",
+    "blockout",
+    "modular"
+  ],
+  "asks": "Credit isn't needed. Kay Lousberg likes a mention, \"Kay Lousberg, www.kaylousberg.com\", and sells bigger versions of the packs.",
+  "ai": "No generative AI",
+  "changes": [
+    "Each model is one .glb with its picture inside. The same models as OBJ and the files for Godot were left out; they are in the maker's GitHub repo."
+  ]
+}

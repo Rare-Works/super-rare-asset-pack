@@ -1,0 +1,26 @@
+{
+  "title": "KayKit Adventurers",
+  "maker": "Kay Lousberg (KayKit)",
+  "page": "https://kaylousberg.itch.io/kaykit-adventurers",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "A barbarian, a knight, a mage and a rogue (with and without hood) in chunky low poly style, each with a skeleton and 76 moves, plus their weapons, shields, mugs and spell books.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "cartoon",
+    "characters",
+    "animated",
+    "rigged",
+    "fantasy",
+    "rpg",
+    "weapons",
+    "knight",
+    "mage"
+  ],
+  "asks": "Credit isn't needed. Kay Lousberg likes a mention, \"Kay Lousberg, www.kaylousberg.com\", and sells bigger versions of the packs.",
+  "ai": "No generative AI",
+  "changes": [
+    "Each model is one .glb with its picture inside. The same models as OBJ and the files for Godot were left out; they are in the maker's GitHub repo."
+  ]
+}

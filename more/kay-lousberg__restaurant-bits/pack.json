@@ -1,0 +1,23 @@
+{
+  "title": "KayKit Restaurant Bits",
+  "maker": "Kay Lousberg (KayKit)",
+  "page": "https://kaylousberg.itch.io/restaurant-bits",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "A restaurant kitchen in parts: counters, stoves, ovens, fridges, pans, plates, and ingredients from raw to cooked, with burgers, steak and stew.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "cartoon",
+    "food",
+    "kitchen",
+    "restaurant",
+    "cooking",
+    "props"
+  ],
+  "asks": "Credit isn't needed. Kay Lousberg likes a mention, \"Kay Lousberg, www.kaylousberg.com\", and sells bigger versions of the packs.",
+  "ai": "No generative AI",
+  "changes": [
+    "Each model is one .glb with its picture inside. The same models as OBJ and the files for Godot were left out; they are in the maker's GitHub repo."
+  ]
+}

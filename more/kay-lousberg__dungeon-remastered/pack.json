@@ -1,0 +1,24 @@
+{
+  "title": "KayKit Dungeon Remastered",
+  "maker": "Kay Lousberg (KayKit)",
+  "page": "https://kaylousberg.itch.io/kaykit-dungeon-remastered",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "Over 200 pieces to build a dungeon: walls, floors, stairs and pillars that snap together, with barrels, chests, tables, banners, torches, coins and food.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "cartoon",
+    "dungeon",
+    "fantasy",
+    "rpg",
+    "modular",
+    "medieval",
+    "props"
+  ],
+  "asks": "Credit isn't needed. Kay Lousberg likes a mention, \"Kay Lousberg, www.kaylousberg.com\", and sells bigger versions of the packs.",
+  "ai": "No generative AI",
+  "changes": [
+    "Each model is one .glb with its picture inside. The same models as OBJ and the files for Godot were left out; they are in the maker's GitHub repo."
+  ]
+}

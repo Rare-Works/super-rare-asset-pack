@@ -1,0 +1,25 @@
+{
+  "title": "Space Battle Sprites",
+  "maker": "Zuujis",
+  "page": "https://github.com/zuujis-cc0/free-game-assets-space",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "For two kinds of space games: a shooter with ships, bosses, shots, explosions, nebulas and planets, and a strategy game with three factions, machines, insects and crystals, each with buildings and units.",
+  "tags": [
+    "2d",
+    "space",
+    "sci-fi",
+    "shooter",
+    "strategy",
+    "rts",
+    "ships",
+    "planets",
+    "units"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The credits of this art don't say. Other packs by Zuujis were made by Codex, an AI agent",
+  "changes": [
+    "The maker's small pixel ships are in the Small Pixel Sheets pack. The pictures called crater and ground were empty and were left out.",
+    "The pictures were .webp, which not every engine opens; now they are .png."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "KayKit Halloween Bits",
+  "maker": "Kay Lousberg (KayKit)",
+  "page": "https://kaylousberg.itch.io/halloween-bits",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "A spooky graveyard in parts: graves, a crypt, coffins, fences, dead trees, pumpkins, candles, bones and lanterns.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "cartoon",
+    "halloween",
+    "graveyard",
+    "spooky",
+    "horror",
+    "pumpkin"
+  ],
+  "asks": "Credit isn't needed. Kay Lousberg likes a mention, \"Kay Lousberg, www.kaylousberg.com\", and sells bigger versions of the packs.",
+  "ai": "No generative AI",
+  "changes": [
+    "Each model is one .glb with its picture inside. The same models as OBJ and the files for Godot were left out; they are in the maker's GitHub repo."
+  ]
+}

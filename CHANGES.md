@@ -485,6 +485,46 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - 31 models were turned into glb files with their pictures inside.
 - Left out: 31 x the same model as an FBX (glb is there, with its pictures inside).
 
+## KayKit Adventurers
+
+- Each model is one .glb with its picture inside. The same models as OBJ and the files for Godot were left out; they are in the maker's GitHub repo.
+
+## KayKit City Builder Bits
+
+- Each model is one .glb with its picture inside. The same models as OBJ and the files for Godot were left out; they are in the maker's GitHub repo.
+
+## KayKit Dungeon Remastered
+
+- Each model is one .glb with its picture inside. The same models as OBJ and the files for Godot were left out; they are in the maker's GitHub repo.
+
+## KayKit Furniture Bits
+
+- Each model is one .glb with its picture inside. The same models as OBJ and the files for Godot were left out; they are in the maker's GitHub repo.
+
+## KayKit Halloween Bits
+
+- Each model is one .glb with its picture inside. The same models as OBJ and the files for Godot were left out; they are in the maker's GitHub repo.
+
+## KayKit Medieval Hexagon Pack
+
+- Each model is one .glb with its picture inside. The same models as OBJ and the files for Godot were left out; they are in the maker's GitHub repo.
+
+## KayKit Prototype Bits
+
+- Each model is one .glb with its picture inside. The same models as OBJ and the files for Godot were left out; they are in the maker's GitHub repo.
+
+## KayKit Restaurant Bits
+
+- Each model is one .glb with its picture inside. The same models as OBJ and the files for Godot were left out; they are in the maker's GitHub repo.
+
+## KayKit Skeletons
+
+- Each model is one .glb with its picture inside. The same models as OBJ and the files for Godot were left out; they are in the maker's GitHub repo.
+
+## KayKit Space Base Bits
+
+- Each model is one .glb with its picture inside. The same models as OBJ and the files for Godot were left out; they are in the maker's GitHub repo.
+
 ## Forest Model Pack
 
 - 20 models were turned into glb files with their pictures inside.
@@ -841,6 +881,45 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Turned from .fbx into .glb, one thing in each file, at a likely real size.
 - The names are in English now; they were in Chinese.
 - Left out: pictures of the UV layouts, which only help when painting.
+
+## 24 Aircraft
+
+- The files have the name of the plane instead of a short code.
+
+## Guild Hall in 30 Levels
+
+- Four large pictures with a green background, the sources of four steps, were left out.
+
+## 128 Item Icons
+
+- The maker's 60 town icons are in the Town Builder pack.
+
+## Parallax Backgrounds
+
+- The layers are called layer 1 to layer 5, from far to near. The maker's town views are in the Town Builder pack.
+
+## 48 Pixel Effects
+
+- Every strip was called spritesheet.png; now each has the name of its effect, in index.json too.
+- The pictures were .webp, which not every engine opens; now they are .png.
+
+## Small Pixel Sheets
+
+- Collected from five of the maker's repos: game-pieces, people, props, nature and buildings, plus the ships from space.
+
+## Six Racing Cars
+
+- Pictures that only show the cars were left out. The painted vehicles of the same repo are in the Town Builder pack.
+
+## Space Battle Sprites
+
+- The maker's small pixel ships are in the Small Pixel Sheets pack. The pictures called crater and ground were empty and were left out.
+- The pictures were .webp, which not every engine opens; now they are .png.
+
+## Town Builder
+
+- The icon called test is called flask now. The game's own logo was left out. The windmill's frames come from the maker's buildings repo.
+- The pictures were .webp, which not every engine opens; now they are .png.
 
 ## The textures of cgbookcase
 

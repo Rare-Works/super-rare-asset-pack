@@ -1,0 +1,24 @@
+{
+  "title": "24 Aircraft",
+  "maker": "Zuujis",
+  "page": "https://github.com/zuujis-cc0/free-game-assets-aircraft",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "Jets, airliners and small planes as light 3D models, from the Spitfire and the Concorde to the F-22, for flight games and scenery.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "aircraft",
+    "plane",
+    "jet",
+    "airliner",
+    "flight",
+    "vehicles",
+    "military"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "Made with AI: the credits say \"Created by Codex for Zuujis\"",
+  "changes": [
+    "The files have the name of the plane instead of a short code."
+  ]
+}

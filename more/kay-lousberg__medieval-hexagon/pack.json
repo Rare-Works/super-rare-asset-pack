@@ -1,0 +1,24 @@
+{
+  "title": "KayKit Medieval Hexagon Pack",
+  "maker": "Kay Lousberg (KayKit)",
+  "page": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "Hexagon tiles for a medieval strategy game: land, coast, rivers and roads, with buildings in four team colors, mountains, trees and small props.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "cartoon",
+    "hexagon",
+    "tiles",
+    "medieval",
+    "strategy",
+    "buildings",
+    "board-game"
+  ],
+  "asks": "Credit isn't needed. Kay Lousberg likes a mention, \"Kay Lousberg, www.kaylousberg.com\", and sells bigger versions of the packs.",
+  "ai": "No generative AI",
+  "changes": [
+    "Each model is one .glb with its picture inside. The same models as OBJ and the files for Godot were left out; they are in the maker's GitHub repo."
+  ]
+}

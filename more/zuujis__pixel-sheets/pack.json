@@ -1,0 +1,25 @@
+{
+  "title": "Small Pixel Sheets",
+  "maker": "Zuujis",
+  "page": "https://github.com/zuujis-cc0/free-game-assets-game-pieces",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "Sheets in tiny pixel art for many kinds of small games: characters, monsters, items, ground tiles, towers, ships, board and number games, bricks and paddles, mahjong tiles, menu parts and a font. A file beside each sheet names every sprite.",
+  "tags": [
+    "2d",
+    "pixel-art",
+    "16x16",
+    "characters",
+    "monsters",
+    "items",
+    "tiles",
+    "board-game",
+    "puzzle",
+    "interface"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The credits of this art don't say. Other packs by Zuujis were made by Codex, an AI agent",
+  "changes": [
+    "Collected from five of the maker's repos: game-pieces, people, props, nature and buildings, plus the ships from space."
+  ]
+}

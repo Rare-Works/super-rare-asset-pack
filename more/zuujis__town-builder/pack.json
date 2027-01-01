@@ -1,0 +1,27 @@
+{
+  "title": "Town Builder",
+  "maker": "Zuujis",
+  "page": "https://github.com/zuujis-cc0/free-game-assets-from-the-ground-up",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "A whole painted town seen from above at an angle: homes, shops, farms and works at several levels, a tower that stacks floor by floor, trees in four seasons, vehicles, townspeople at work, 60 icons, a windmill that turns and three big town views.",
+  "tags": [
+    "2d",
+    "isometric",
+    "city",
+    "builder",
+    "buildings",
+    "town",
+    "farm",
+    "painted",
+    "vehicles",
+    "trees",
+    "icons"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "Made with AI: the credits say \"Created by Codex for Zuujis\"",
+  "changes": [
+    "The icon called test is called flask now. The game's own logo was left out. The windmill's frames come from the maker's buildings repo.",
+    "The pictures were .webp, which not every engine opens; now they are .png."
+  ]
+}

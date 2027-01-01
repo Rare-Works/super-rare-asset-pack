@@ -1,0 +1,16 @@
+Parallax Backgrounds
+by Zuujis
+https://github.com/zuujis-cc0/free-game-assets-backgrounds
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Parallax Backgrounds by Zuujis, https://github.com/zuujis-cc0/free-game-assets-backgrounds, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- The layers are called layer 1 to layer 5, from far to near. The maker's town views are in the Town Builder pack.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.
