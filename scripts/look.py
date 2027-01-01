@@ -1,7 +1,7 @@
 """Draws look.jpg, one picture with up to 24 pieces of a pack, for packs whose files are only in a release. Needs Blender for models.
 uv run --with pillow,fonttools,numpy python -X utf8 scripts/look.py "C:/path/to/blender.exe" clean/<pack> ...     (-> more/<pack>/look.jpg)
 --only="whole lamps/" draws only files with that in their path, for a pack with many small parts."""
-import json, math, subprocess, sys, tempfile
+import json, math, re, subprocess, sys, tempfile
 from pathlib import Path
 
 
@@ -42,7 +42,7 @@ def sheet(blender, pack, only=""):
     import hdr
     to = Path(__file__).resolve().parent.parent / "more" / pack.name; to.mkdir(parents=True, exist_ok=True)
     if json.loads((pack / "pack.json").read_text("utf-8"))["kind"] == "Fonts": letters(pack).save(to / "look.jpg", quality=90); return print(pack.name)
-    models, pictures = sorted(pack.rglob("*.glb")), [f for f in sorted([*pack.rglob("*.png"), *pack.rglob("*.jpg"), *(f for f in pack.rglob("*_1k.hdr"))]) if "textures" not in f.parts]
+    models, pictures = sorted(pack.rglob("*.glb")), [f for f in sorted([*pack.rglob("*.png"), *pack.rglob("*.jpg"), *(f for f in pack.rglob("*.hdr") if f.stem.endswith("_1k") or not f.with_name(re.sub(r"_\dk$", "_1k", f.stem) + ".hdr").exists())]) if "textures" not in f.parts]
     some = [f for f in models or pictures if only in f.relative_to(pack).as_posix()]; some = [some[i * len(some) // min(24, len(some))] for i in range(min(24, len(some)))]
     if not some: return print("nothing to draw", pack.name)
     with tempfile.TemporaryDirectory() as t:
