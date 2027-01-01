@@ -1,6 +1,6 @@
 # Credits
 
-292 packs by 305 makers, plus the textures of one more and the pixel sprites of another. Each of them put their work out for everyone to use. Thank you.
+292 packs by 274 makers, plus the textures of one more and the pixel sprites of another. Each of them put their work out for everyone to use. Thank you.
 
 - **CC0**: no credit needed.
 - **CC-BY 4.0**: name the maker in your game. The line to copy is in the pack's LICENSE.txt.

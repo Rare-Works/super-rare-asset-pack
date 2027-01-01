@@ -826,6 +826,7 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+- Each animation is called after its move now, like "Walk" in place of "AnimalArmature|Walk".
 
 ## Animated Dinosaurs
 
@@ -1015,6 +1016,7 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 - Each animation is called after its move now, like "Walk" in place of "AnimalArmature|Walk".
+- The copies were compressed (Draco); they are plain .glb files now, which any engine can read.
 
 ## Ultimate Spaceships
 

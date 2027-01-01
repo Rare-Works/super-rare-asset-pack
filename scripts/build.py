@@ -104,7 +104,7 @@ if __name__ == "__main__":
     def where(p):
         if p["id"] in here: return f"[open](packs/{p['id']})"
         return f"[zip]({p['url']})" + (f", [look](more/{p['id']}/look.jpg)" if (MORE / p["id"] / "look.jpg").exists() else "")
-    lines = ["# Credits", "", f"{len(packs)} packs by {len({home(p) for p in packs if not many(p)} | {f["by"] for p in packs if many(p) for f in p["files"].values()})} makers, plus the textures of one more and the pixel sprites of another. Each of them put their work out for everyone to use. Thank you.", "",
+    lines = ["# Credits", "", f"{len(packs)} packs by {len({p["maker"].split(", http")[0].lower() for p in packs if not many(p)} | {f["by"].lower() for p in packs if many(p) for f in p["files"].values()})} makers, plus the textures of one more and the pixel sprites of another. Each of them put their work out for everyone to use. Thank you.", "",
              "- **CC0**: no credit needed.", "- **CC-BY 4.0**: name the maker in your game. The line to copy is in the pack's LICENSE.txt.", "",
              "Your work, and you want it out, or your name written another way? Write to alan@rare-works.com.", "", "| Pack | Maker | License | Files |", "|---|---|---|---|"]
     t = json.loads((ROOT / "textures" / "textures.json").read_text("utf-8")); every = t["textures"].values()

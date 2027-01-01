@@ -39,7 +39,7 @@ PACKS = {
     "street_pack": ("modularstreets", "Modular Streets", "3D models", "24 parts for a road: straight pieces, curves, crossings, dead ends, raised roads and bridges, with street lights, traffic lights and signs.", "streets road city modular bridge traffic-light street-light sign town"),
     "survival_pack": ("survival", "Survival Pack", "3D models", "53 things to stay alive with: tools, weapons, a tent, campfire, raft, cans, bandages, batteries, radio, phone, compass, matches and pots.", "survival camping tools weapons tent campfire raft food first-aid radio apocalypse"),
     "tank_pack": ("animatedtanks", "Animated Tanks", "3D models", "Four tanks with animations.", "tank vehicles military war army animated"),
-    "ultimate_space_pack": ("ultimatespacekit", "Ultimate Space Kit", "3D models", "92 models for a cute space game: four animal astronauts, each with a mech and a spaceship, enemies, houses and a base, rovers, solar panels, planets, strange trees and things to pick up.", "space sci-fi planets astronaut mech spaceship base rover enemies alien trees cute animated"),
+    "ultimate_space_pack": ("ultimatespacekit", "Ultimate Space Kit", "3D models", "92 models for a cute space game: four animal astronauts, each with a mech and a spaceship, enemies, houses and a base, rovers, solar panels, planets, strange trees and things to pick up.", "space sci-fi planets astronaut mech spaceship base rover enemies alien trees cute animated", "The copies were compressed (Draco); they are plain .glb files now, which any engine can read."),
 }
 
 def name(f): return {"Banner": "Hanging_Banner"}.get(f, re.sub(r"-transformed$|_Mat$", "", f).replace("_Leve3", "_Level3"))
@@ -58,8 +58,8 @@ def clips(b, stem):
 if __name__ == "__main__":
     files, z = zipped(REPO)
     for d in sys.argv[2:] or PACKS:
-        page, title, kind, about, tags, *more = PACKS[d]; out = start("quaternius__" + re.sub(r"[^a-z0-9]+", "-", title.lower()))
+        page, title, kind, about, tags, *more = PACKS[d]; out = start("quaternius__" + re.sub(r"[^a-z0-9]+", "-", title.lower())); renamed = False
         for p, i in files.items():
-            if p.startswith(f"public/glb/{d}/") and not p.endswith("/Streets_all.glb"): to = out / (name(p.rsplit("/", 1)[1].removesuffix(".glb")) + ".glb"); assert not to.exists(), to; to.write_bytes(clips(z.read(i), to.stem))
+            if p.startswith(f"public/glb/{d}/") and not p.endswith("/Streets_all.glb"): to = out / (name(p.rsplit("/", 1)[1].removesuffix(".glb")) + ".glb"); assert not to.exists(), to; b = z.read(i); c = clips(b, to.stem); renamed |= c != b; to.write_bytes(c)
         card(out, title=title, maker="Quaternius", page=f"https://quaternius.com/packs/{page}.html", license="CC0", kind=kind, about=about, tags=["3d", "low-poly", *tags.split()], asks="Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius", ai=SILENT,
-             changes=["The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.", "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.", *(["Each animation is called after its move now, like \"Walk\" in place of \"AnimalArmature|Walk\"."] if "anim" in about else []), *more])
+             changes=["The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.", "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.", *(["Each animation is called after its move now, like \"Walk\" in place of \"AnimalArmature|Walk\"."] if renamed else []), *more])
