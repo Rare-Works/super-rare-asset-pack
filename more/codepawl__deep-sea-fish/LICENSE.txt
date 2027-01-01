@@ -1,0 +1,18 @@
+Swimming Deep-Sea Fish
+by CodePawl
+https://huggingface.co/datasets/codepawl/world-fish-glb
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Swimming Deep-Sea Fish by CodePawl, https://huggingface.co/datasets/codepawl/world-fish-glb, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- A skeleton and three clips that loop: swim, swim fast and idle. The maker's files have neither; they hold numbers for a program that bends the fish. The clips use these numbers.
+- The fish look along +Z, in meters.
+- About 5,000 triangles each instead of 20,000, with the picture where it was.
+- PNG pictures, because many engines can't read WebP inside a model, and clear edges on the fins, so nothing is drawn in the wrong order.
+- The anglerfish has the size of a female, the one with the lamp. The maker's list gives the size of the tiny male.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

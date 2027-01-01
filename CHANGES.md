@@ -178,6 +178,40 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: 22 x the same sound in a second format (wav stays, and ogg for whole songs).
 
+## Swimming Deep-Sea Fish
+
+- A skeleton and three clips that loop: swim, swim fast and idle. The maker's files have neither; they hold numbers for a program that bends the fish. The clips use these numbers.
+- The fish look along +Z, in meters.
+- About 5,000 triangles each instead of 20,000, with the picture where it was.
+- PNG pictures, because many engines can't read WebP inside a model, and clear edges on the fins, so nothing is drawn in the wrong order.
+- The anglerfish has the size of a female, the one with the lamp. The maker's list gives the size of the tiny male.
+
+## Swimming River and Lake Fish of the World
+
+- A skeleton and three clips that loop: swim, swim fast and idle. The maker's files have neither; they hold numbers for a program that bends the fish. The clips use these numbers.
+- The fish look along +Z, in meters.
+- About 5,000 triangles each instead of 20,000, with the picture where it was.
+- PNG pictures, because many engines can't read WebP inside a model, and clear edges on the fins, so nothing is drawn in the wrong order.
+- Left out: kinds that Nachat's packs have already, and a fighting fish with swollen fins.
+
+## Swimming Ocean Fish of the World
+
+- A skeleton and three clips that loop: swim, swim fast and idle. The maker's files have neither; they hold numbers for a program that bends the fish. The clips use these numbers.
+- The fish look along +Z, in meters.
+- About 5,000 triangles each instead of 20,000, with the picture where it was.
+- PNG pictures, because many engines can't read WebP inside a model, and clear edges on the fins, so nothing is drawn in the wrong order.
+- Flat fish lie flat, and the seahorse stands up.
+- Left out: kinds that Nachat's packs have already.
+
+## Swimming Sharks and Rays
+
+- A skeleton and three clips that loop: swim, swim fast and idle. The maker's files have neither; they hold numbers for a program that bends the fish. The clips use these numbers.
+- The fish look along +Z, in meters.
+- About 5,000 triangles each instead of 20,000, with the picture where it was.
+- PNG pictures, because many engines can't read WebP inside a model, and clear edges on the fins, so nothing is drawn in the wrong order.
+- The rays lie flat and flap.
+- Left out: a manta with half a wing and a folded frilled shark.
+
 ## 50 Menu Interface SFX
 
 - Left out: 50 x leftover of a program (Unity, Ableton, Paint.NET and so on).

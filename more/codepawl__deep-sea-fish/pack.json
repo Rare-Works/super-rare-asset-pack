@@ -1,0 +1,32 @@
+{
+  "title": "Swimming Deep-Sea Fish",
+  "maker": "CodePawl",
+  "page": "https://huggingface.co/datasets/codepawl/world-fish-glb",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "21 strange fish from the dark: an anglerfish with its lamp, fangtooth, viperfish, dragonfish, barreleyes, hatchetfish, lanternfish, blobfish, a long red oarfish and a coelacanth. Each swims: a skeleton and the clips swim, swim fast and idle.",
+  "tags": [
+    "deep sea",
+    "fish",
+    "ocean",
+    "underwater",
+    "monster",
+    "anglerfish",
+    "abyss",
+    "animals",
+    "animated",
+    "rigged",
+    "coelacanth",
+    "horror",
+    "realistic",
+    "swimming"
+  ],
+  "ai": "Made with AI: the maker used the method of Nachat's fish kit, in which Codex, an AI agent, generates the pictures and scripts build the models in Blender",
+  "changes": [
+    "A skeleton and three clips that loop: swim, swim fast and idle. The maker's files have neither; they hold numbers for a program that bends the fish. The clips use these numbers.",
+    "The fish look along +Z, in meters.",
+    "About 5,000 triangles each instead of 20,000, with the picture where it was.",
+    "PNG pictures, because many engines can't read WebP inside a model, and clear edges on the fins, so nothing is drawn in the wrong order.",
+    "The anglerfish has the size of a female, the one with the lamp. The maker's list gives the size of the tiny male."
+  ]
+}
