@@ -1,0 +1,18 @@
+Pixel Piano
+by Raphael Hatencia, RagnaPixel Studio
+https://ragnapixel.itch.io/pixel-piano
+
+License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Credit line for your game: Pixel Piano by Raphael Hatencia, RagnaPixel Studio, https://ragnapixel.itch.io/pixel-piano, CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+The maker asks (a wish, not a rule of the license): Credit is needed: the maker's name and a link to the pack's page. Raphael Hatencia agreed on January 1, 2027 that the pack is here, under CC-BY 4.0.
+
+Changed for this copy:
+- Names that say the color, the shape of the key and whether it is pressed; they were numbers such as Blue3 and PianoB4.
+- The drawing program's own file is left out; it is on the maker's page.
+- A strip of felt that was there twice is there once.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

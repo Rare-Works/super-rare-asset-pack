@@ -1,0 +1,20 @@
+Chess Set
+by MaterialX Project and Ed Mackey
+https://github.com/KhronosGroup/glTF-Sample-Assets
+
+License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Credit line for your game: A Beautiful Game by the MaterialX Project (ASWF), converted to glTF by Ed Mackey, https://github.com/KhronosGroup/glTF-Sample-Assets, CC BY 4.0, CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+The maker asks (a wish, not a rule of the license): Credit is needed: the makers' names and a link to the page.
+
+Changed for this copy:
+- Each model is one .glb at a likely real size, standing on the ground, with its pictures inside at 1024 px. The repo has them larger, from 2 centimeters to 25 meters in size.
+- Heavy models have fewer triangles.
+- Glass is plain see-through, so that every engine shows it.
+- The pieces are single models; in the repo the whole game is one scene of 1.5 million triangles.
+- Models of the repo with another license or with a logo are left out.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

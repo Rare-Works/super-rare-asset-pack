@@ -1,0 +1,18 @@
+Cartoon Action Art
+by loochlabs
+https://github.com/loochlabs/vector_art
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Cartoon Action Art by loochlabs, https://github.com/loochlabs/vector_art, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Each character and monster is one sheet with its moves, and a frame list with their names; the repo has every frame as its own file.
+- Cells are 256 pixels at most.
+- Names that say what a picture shows, such as plant-girl-meditates in place of prognosis.
+- Stand-ins with a letter on them, pictures with words and the rooms, which only fit the maker's game, are left out.
+- The speed in the frame lists, 24 a second, is our guess.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

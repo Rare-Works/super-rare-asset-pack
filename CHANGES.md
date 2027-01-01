@@ -104,6 +104,14 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 4 x advert, banner, preview or screenshot.
 - Left out: 3 x a game engine can't open it (the drawing program's own file).
 
+## Chess Set
+
+- Each model is one .glb at a likely real size, standing on the ground, with its pictures inside at 1024 px. The repo has them larger, from 2 centimeters to 25 meters in size.
+- Heavy models have fewer triangles.
+- Glass is plain see-through, so that every engine shows it.
+- The pieces are single models; in the repo the whole game is one scene of 1.5 million triangles.
+- Models of the repo with another license or with a logo are left out.
+
 ## Classic Playing Cards
 
 - Only the .png files are here. The maker's page has every card as .svg too.
@@ -293,6 +301,13 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: 126 x the same sound in another format (wav or ogg is there).
 - Left out: 126 x the same sound in a second format (wav stays, and ogg for whole songs).
+
+## Realistic Furniture and Lamps
+
+- Each model is one .glb at a likely real size, standing on the ground, with its pictures inside at 1024 px. The repo has them larger, from 2 centimeters to 25 meters in size.
+- Heavy models have fewer triangles.
+- Glass is plain see-through, so that every engine shows it.
+- Models of the repo with another license or with a logo are left out.
 
 ## Resistor Anthems
 
@@ -722,6 +737,14 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The skid sound is by Landeplage, also CC0, as the maker's readme says.
 - Left out: the Godot project with its code, its font, the title pictures and the screenshot. They are in the maker's repo.
 
+## Realistic Props
+
+- Each model is one .glb at a likely real size, standing on the ground, with its pictures inside at 1024 px. The repo has them larger, from 2 centimeters to 25 meters in size.
+- Heavy models have fewer triangles.
+- Glass is plain see-through, so that every engine shows it.
+- The skull has the color of bone; it was glowing blue wax.
+- Models of the repo with another license or with a logo are left out.
+
 ## Forest Model Pack
 
 - 20 models were turned into glb files with their pictures inside.
@@ -780,6 +803,14 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## Linea Iconset
 
 - Each icon is there twice: as .svg, and as the maker's .png of 64 pixels.
+
+## Cartoon Action Art
+
+- Each character and monster is one sheet with its moves, and a frame list with their names; the repo has every frame as its own file.
+- Cells are 256 pixels at most.
+- Names that say what a picture shows, such as plant-girl-meditates in place of prognosis.
+- Stand-ins with a letter on them, pictures with words and the rooms, which only fit the maker's game, are left out.
+- The speed in the frame lists, 24 a second, is our guess.
 
 ## Monsters Creatures Fantasy
 
@@ -1262,6 +1293,12 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## Particle and VFX Textures
 
 - The same pictures in 256 and 64 pixels were left out.
+
+## Pixel Piano
+
+- Names that say the color, the shape of the key and whether it is pressed; they were numbers such as Blue3 and PianoB4.
+- The drawing program's own file is left out; it is on the maker's page.
+- A strip of felt that was there twice is there once.
 
 ## Fresh Water Tiles and Music
 
