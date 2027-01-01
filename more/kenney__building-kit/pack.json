@@ -1,0 +1,29 @@
+{
+  "title": "Building Kit",
+  "maker": "Kenney",
+  "page": "https://huggingface.co/datasets/codepawl/kenney-glb",
+  "home": "https://kenney.nl/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "79 parts to build a house with rooms: walls with doors and windows, floors, stairs, columns, borders, plating, pipes, barricades and doors that turn.",
+  "tags": [
+    "low-poly",
+    "kenney",
+    "building",
+    "house",
+    "modular",
+    "wall",
+    "floor",
+    "stairs",
+    "door",
+    "window",
+    "interior",
+    "construction"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "asks": "Credit isn't needed. If you want to give it: Kenney (kenney.nl).",
+  "changes": [
+    "The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.",
+    "The files asked for a glTF extension that they don't use, which some programs can't read. That is gone."
+  ]
+}

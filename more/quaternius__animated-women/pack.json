@@ -1,0 +1,28 @@
+{
+  "title": "Animated Women",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com/packs/animatedwomen.html",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "Four women in everyday clothes and a dress, each with hard and with smooth edges, with 12 clips like walk, run, jump, roll, punch, sit and clap.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "characters",
+    "people",
+    "women",
+    "humanoid",
+    "rigged",
+    "animated",
+    "npc",
+    "dress",
+    "casual"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius",
+  "changes": [
+    "The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.",
+    "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.",
+    "Each animation is called after its move now, like \"Walk\" in place of \"Alien_Walk\"."
+  ]
+}

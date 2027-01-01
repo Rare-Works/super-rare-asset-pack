@@ -1,0 +1,30 @@
+{
+  "title": "Mini Dungeon",
+  "maker": "Kenney",
+  "page": "https://huggingface.co/datasets/codepawl/kenney-glb",
+  "home": "https://kenney.nl/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "30 models for a small dungeon: walls, floors, stairs, a gate, a trap, a chest, a key, a potion, coins, weapons, and a human and an orc with clips.",
+  "tags": [
+    "low-poly",
+    "kenney",
+    "dungeon",
+    "fantasy",
+    "rpg",
+    "orc",
+    "chest",
+    "trap",
+    "potion",
+    "key",
+    "animated",
+    "roguelike",
+    "modular"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "asks": "Credit isn't needed. If you want to give it: Kenney (kenney.nl).",
+  "changes": [
+    "The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.",
+    "The files asked for a glTF extension that they don't use, which some programs can't read. That is gone."
+  ]
+}

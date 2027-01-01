@@ -1,0 +1,31 @@
+{
+  "title": "Pirate Kit",
+  "maker": "Kenney",
+  "page": "https://huggingface.co/datasets/codepawl/kenney-glb",
+  "home": "https://kenney.nl/",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "72 models for pirates: ships big and small, a ghost ship and a wreck, cannons, chests, barrels, palms, sand, a fort with towers, docks, flags, a shovel and bottles.",
+  "tags": [
+    "low-poly",
+    "kenney",
+    "pirate",
+    "ship",
+    "boat",
+    "cannon",
+    "treasure",
+    "island",
+    "palm",
+    "beach",
+    "fort",
+    "sea",
+    "flag",
+    "barrel"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "asks": "Credit isn't needed. If you want to give it: Kenney (kenney.nl).",
+  "changes": [
+    "The files are the plain .glb models from CodePawl's copy of the kit, with the colors inside each file.",
+    "The files asked for a glTF extension that they don't use, which some programs can't read. That is gone."
+  ]
+}

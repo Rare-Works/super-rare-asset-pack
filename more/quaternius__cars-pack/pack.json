@@ -1,0 +1,27 @@
+{
+  "title": "Cars Pack",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com/packs/cars.html",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "Seven cars: a police car, a taxi, an SUV, two everyday cars and two sports cars.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "car",
+    "vehicle",
+    "police",
+    "taxi",
+    "suv",
+    "sports-car",
+    "city",
+    "traffic",
+    "racing"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius",
+  "changes": [
+    "The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.",
+    "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each."
+  ]
+}

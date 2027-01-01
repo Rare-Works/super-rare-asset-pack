@@ -1,0 +1,27 @@
+{
+  "title": "Farm Buildings",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com/packs/farmbuildings.html",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "13 buildings and parts of a farm: barns, a chicken coop, silos, two windmills, a water tower, a well and fences.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "farm",
+    "barn",
+    "silo",
+    "windmill",
+    "fence",
+    "well",
+    "chicken-coop",
+    "building",
+    "country"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius",
+  "changes": [
+    "The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.",
+    "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each."
+  ]
+}
