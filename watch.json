@@ -855,6 +855,28 @@
    "License"
   ]
  },
+ "gameart2d__red-hat-boy": {
+  "ai": "",
+  "files": {
+   "red-hat-boy-free-sprites": "linked"
+  },
+  "license": "",
+  "terms": [
+   "Assets License",
+   "License"
+  ]
+ },
+ "gameart2d__santa-claus": {
+  "ai": "",
+  "files": {
+   "santa-claus-free-christmas-game-sprite": "linked"
+  },
+  "license": "",
+  "terms": [
+   "Assets License",
+   "License"
+  ]
+ },
  "gameart2d__sci-fi-tileset": {
   "ai": "",
   "files": {
