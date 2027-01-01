@@ -1,6 +1,6 @@
 # super-rare-asset-pack
 
-Free game art, cleaned up and ready to drop into a game: 230 packs by about 240 makers, with 3,111 models, over 24,000 pictures and icons, over 2,300 songs and sounds and 118 fonts, plus 572 photo textures by [cgbookcase](https://www.cgbookcase.com/textures) and 30,000 animated pixel sprites by [Pixel Grove](https://github.com/goemon-labs/pixel-grove). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
+Free game art, cleaned up and ready to drop into a game: 230 packs by about 250 makers, with 3,111 models, over 24,000 pictures and icons, over 2,300 songs and sounds and 118 fonts, plus 572 photo textures by [cgbookcase](https://www.cgbookcase.com/textures) and 30,000 animated pixel sprites by [Pixel Grove](https://github.com/goemon-labs/pixel-grove). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
 
 ![One piece each from 60 of the packs: characters, monsters, houses, trees, cars, food, icons, tiles and textures.](docs/cover.jpg)
 
