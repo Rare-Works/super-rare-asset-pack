@@ -29,6 +29,14 @@ class Watch(unittest.TestCase):
             self.assertEqual(watch.read("https://store.godotengine.org/asset/me/cats/"), {"files": {"last change": "2026-08-06"}, "license": "CC0 1.0 Universal", "ai": "no AI", "terms": ["License", "No credit required"]})
             self.assertEqual(get.call_args[0][0].full_url, "https://store.godotengine.org/api/v1/assets/me/cats/")
 
+    def test_reads_a_makers_own_site(self):
+        text = '<p>All songs: <a href="https://creativecommons.org/licenses/by/4.0/">CC-BY</a>.</p><a href="./My%20Songs/01%20It\'s%20Late.mp3">play</a><a href="./all.zip">get</a>'
+        with mock.patch("urllib.request.urlopen") as get:
+            get.return_value.__enter__.return_value.read.return_value = text.encode()
+            self.assertEqual(watch.read("https://ann.com/music/"), {"files": {"01 It's Late.mp3": "linked", "all.zip": "linked"}, "license": "creativecommons.org/licenses/by/4.0", "ai": "", "terms": []})
+            get.return_value.__enter__.return_value.read.return_value = b"<p>Hello</p>"
+            self.assertRaises(ValueError, watch.read, "https://ann.com/music/")
+
     def test_nothing_new(self):
         self.assertEqual(watch.differs(page(), page(words="Other words.")), [])
 

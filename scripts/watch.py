@@ -1,5 +1,4 @@
-"""Did a maker change a pack since we took it? Reads each pack's own page and compares it with what the page said then (watch.json): the files and their sizes (in Godot's store: the version),
-the license, the word on AI, and every line about what is allowed. It only looks: a person decides, gets the new files and writes down what changed.
+"""Did a maker change a pack since we took it? Reads each pack's own page and compares it with what the page said then (watch.json): the files and their sizes (in Godot's store: the version; on a maker's own site: the files it links to), the license, the word on AI, and every line about what is allowed. It only looks: a person decides, gets the new files and writes down what changed.
 
 python scripts/watch.py               says what is new
 python scripts/watch.py --seen x y    keeps what the pages of these packs say now, after you dealt with it (--seen alone: of all packs)"""
@@ -32,6 +31,10 @@ def read(url):
     if store:
         a = json.loads(page)
         return {"files": {"last change": a["last_updated"][:10]}, "license": a["license_type"], "ai": f"{'AI' if a['uses_ai'] else 'no AI'} {a['uses_ai_reason'] or ''}".strip(), "terms": said(a["body_html"])}
+    if ".itch.io/" not in url:  # a maker's own site: the files it links to
+        files = {urllib.parse.unquote(f).rsplit("/", 1)[-1]: "linked" for f in re.findall(r'href="([^"]+\.(?:zip|mp3|wav|ogg))"', page)}; free = re.search(r"creativecommons\.org/(?:licenses|publicdomain)/[\w-]+/[\d.]+", page)
+        if not files: raise ValueError("no files on the page")
+        return {"files": files, "license": free[0] if free else "", "ai": "", "terms": said(page)}
     if 'data-page_name="view_game"' not in page: raise ValueError("this is not a pack's page")
     rows = {plain(k): plain(v) for k, v in re.findall(r"<tr><td>(.*?)</td><td>(.*?)</td></tr>", page, re.S)}
     files = {plain(n): plain(s) for n, s in re.findall(r'class="upload_name"><strong[^>]*>(.*?)</strong>.*?class="file_size"[^>]*>(.*?</span>)', page, re.S)}
@@ -90,7 +93,7 @@ def main():
     if unknown := set(asked) - set(packs): raise SystemExit(f"no such pack: {', '.join(unknown)}")
     known = {k: v for k, v in known.items() if k in packs}; news = failed = 0
     for name, pack in packs.items():
-        if asked and name not in asked or not (".itch.io/" in pack["page"] or "store.godotengine.org/" in pack["page"]): continue
+        if asked and name not in asked or pack.get("pieces"): continue  # those are asked about in spritefetch()
         try:
             now = read(pack["page"])
         except (OSError, ValueError) as e:

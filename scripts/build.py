@@ -48,7 +48,7 @@ def about(f):
 def build(folder, release="v1.0.0"):
     d = json.loads((folder / "pack.json").read_text("utf-8")); pieces = d.pop("pieces", {})  # a pack by many makers: who made each file
     name, lic = folder.name, d["license"]
-    line = f"{d['title']} by {d['maker']}, {d['page']}, {lic} ({URL[lic]})"
+    line = f"{d['credit'] if 'credit' in d else ', '.join((d['title'] + ' by ' + d['maker'], d['page']))}, {lic} ({URL[lic]})"  # the maker's own words, if they gave any
     text = [d["title"], f"by {d['maker']}", d["page"], "", f"License: {FULL[lic]}", URL[lic], "",
             f"Credit line for your game: {line}" if lic != "CC0" else "No credit needed. If you want to thank a maker, the line for each file is below." if pieces else f"No credit needed. If you want to thank the maker: {line}", ""]
     if d.get("asks"): text += [f"The maker asks (a wish, not a rule of the license): {d['asks']}", ""]

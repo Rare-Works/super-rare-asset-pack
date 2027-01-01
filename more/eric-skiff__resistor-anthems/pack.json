@@ -1,0 +1,29 @@
+{
+  "title": "Resistor Anthems",
+  "maker": "Eric Skiff",
+  "page": "https://ericskiff.com/music/",
+  "license": "CC-BY 4.0",
+  "kind": "Music",
+  "credit": "Music: Eric Skiff - Song Name - Resistor Anthems - Available at http://EricSkiff.com/music",
+  "about": "18 chiptune songs for games, one to four and a half minutes long: upbeat 8-bit tracks for platformers, racers and arcade games, calmer ones for menus and endings, and an intro with its own main theme (HHavok).",
+  "tags": [
+    "music",
+    "chiptune",
+    "8-bit",
+    "retro",
+    "soundtrack",
+    "arcade",
+    "platformer",
+    "racing",
+    "upbeat",
+    "electronic",
+    "menu",
+    "song"
+  ],
+  "asks": "Link back to https://ericskiff.com/music/ where you can, so other game makers find the music, and tell Eric about your game: eric+music@ericskiff.com.",
+  "ai": "The maker's page doesn't mention AI",
+  "changes": [
+    "Took the track numbers off the file names. The songs themselves are untouched.",
+    "Added the 18th song, There's a Power Here, which is on the maker's page but not in the album's zip."
+  ]
+}

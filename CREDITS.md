@@ -1,6 +1,6 @@
 # Credits
 
-136 packs by 203 makers, plus the textures of one more and the pixel sprites of another. Each of them put their work out for everyone to use. Thank you.
+137 packs by 204 makers, plus the textures of one more and the pixel sprites of another. Each of them put their work out for everyone to use. Thank you.
 
 - **CC0**: no credit needed.
 - **CC-BY 4.0**: name the maker in your game. The line to copy is in the pack's LICENSE.txt.
@@ -118,6 +118,7 @@ Your work, and you want it out, or your name written another way? Write to alan@
 | [PSX Style Modular Low Poly Graveyard](https://blendervoyage.itch.io/psx-style-low-poly-modular-graveyard) | [BlenderVoyage](https://blendervoyage.itch.io) | [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [open](packs/blendervoyage__psx-style-low-poly-modular-graveyard) |
 | [Quake-like Sci-Fi 64x64 Texture Pack](https://level-eleven-games.itch.io/quake-like-texture-pack) | [Level Eleven Games](https://level-eleven-games.itch.io) | [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [open](packs/level-eleven-games__quake-like-texture-pack) |
 | [Realistic Wheelchair](https://store.godotengine.org/asset/ak-studio-art/realistic-wheelchair-3d-model/) | [AK STUDIO ART](https://store.godotengine.org/publisher/ak-studio-art/) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [zip](https://github.com/Rare-Works/super-rare-asset-pack/releases/download/v1.1.0/ak-studio-art__realistic-wheelchair-3d-model.zip), [look](more/ak-studio-art__realistic-wheelchair-3d-model/look.jpg) |
+| [Resistor Anthems](https://ericskiff.com/music/) | [Eric Skiff](https://ericskiff.com/music) | [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [zip](https://github.com/Rare-Works/super-rare-asset-pack/releases/download/v1.3.0/eric-skiff__resistor-anthems.zip) |
 | [Retro Lines](https://store.godotengine.org/asset/vexed/retro-lines/) | [VEXED](https://store.godotengine.org/publisher/vexed/) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [zip](https://github.com/Rare-Works/super-rare-asset-pack/releases/download/v1.1.0/vexed__retro-lines.zip), [look](more/vexed__retro-lines/look.jpg) |
 | [Retro Model Pack  Interior](https://kkryy.itch.io/retro-interior-pack) | [Kkryy](https://kkryy.itch.io) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [open](packs/kkryy__retro-interior-pack) |
 | [Rocks Pack](https://store.godotengine.org/asset/shimon-ayalon/rocks-pack/) | [Shimon ayalon](https://store.godotengine.org/publisher/shimon-ayalon/) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [zip](https://github.com/Rare-Works/super-rare-asset-pack/releases/download/v1.1.0/shimon-ayalon__rocks-pack.zip), [look](more/shimon-ayalon__rocks-pack/look.jpg) |

@@ -1,6 +1,6 @@
 # super-rare-asset-pack
 
-Free game art, cleaned up and ready to drop into a game: 136 packs by about 200 makers, with 2,084 models, over 7,100 pictures and over 1,100 sounds, plus 572 photo textures by [cgbookcase](https://www.cgbookcase.com/textures) and 30,000 animated pixel sprites by [Pixel Grove](https://github.com/goemon-labs/pixel-grove). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
+Free game art, cleaned up and ready to drop into a game: 137 packs by about 200 makers, with 2,084 models, over 7,100 pictures and over 1,100 sounds, plus 572 photo textures by [cgbookcase](https://www.cgbookcase.com/textures) and 30,000 animated pixel sprites by [Pixel Grove](https://github.com/goemon-labs/pixel-grove). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
 
 ![One piece each from 60 of the packs: characters, monsters, houses, trees, cars, food, icons, tiles and textures.](docs/cover.jpg)
 
@@ -8,6 +8,8 @@ The art was made by the people in [CREDITS.md](CREDITS.md), not by us. They gave
 
 ## Get the art
 **One pack:** find it in [CREDITS.md](CREDITS.md), and take its zip from a release: the first 87 packs are in [v1.0.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.0.0), the 43 from Godot's Asset Store in [v1.1.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.1.0), and 6 packs of 2D art by many makers in [v1.2.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.2.0).
+
+**Music:** the chiptune album *Resistor Anthems* by [Eric Skiff](https://ericskiff.com/music/), 18 songs, is in [v1.3.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.3.0), shared here with a yes from the maker. Credit Eric in your game, and have a look at [ericskiff.com/music](https://ericskiff.com/music/).
 
 We found the 618 pieces in those six through [Spritefetch](https://spritefetch.com/), which checked their licenses and worked out the frame sizes, and allowed us to host a copy. Each piece is credited to its own maker in [CREDITS.md](CREDITS.md). Spritefetch doesn't endorse this project.
 

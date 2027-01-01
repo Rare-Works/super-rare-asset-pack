@@ -46,6 +46,7 @@ The folder is called `yourname__name-of-the-pack`: small letters, digits and das
 | `kind` | `3D models`, `Characters and items`, `Tilesets and backgrounds`, `Icons and interface`, `Textures and skies`, `Effects`, `Music`, `Sounds and voices` or `Fonts` |
 | `about` | One or two sentences, 15 to 300 characters: **what is in it, how many, which style.** "24 low poly trees, rocks and logs" is found. "My best pack yet!!" isn't |
 | `tags` | Up to 20 words people would type, in small letters: the style, the view (`top-down`, `side-scroller`), the size (`16x16`), the things in it |
+| `credit` | Not needed. The credit line you want in a game, in your own words. Without it we write title, maker and page |
 | `asks` | Not needed. A wish your license doesn't demand: `Please don't use these voices to train AI.` It goes into the pack's LICENSE.txt |
 | `ai` | `No generative AI`, or what AI was used for: `Textures made with AI`, `Sounds made with AI` |
 

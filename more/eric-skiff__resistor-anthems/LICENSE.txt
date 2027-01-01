@@ -1,0 +1,17 @@
+Resistor Anthems
+by Eric Skiff
+https://ericskiff.com/music/
+
+License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Credit line for your game: Music: Eric Skiff - Song Name - Resistor Anthems - Available at http://EricSkiff.com/music, CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+The maker asks (a wish, not a rule of the license): Link back to https://ericskiff.com/music/ where you can, so other game makers find the music, and tell Eric about your game: eric+music@ericskiff.com.
+
+Changed for this copy:
+- Took the track numbers off the file names. The songs themselves are untouched.
+- Added the 18th song, There's a Power Here, which is on the maker's page but not in the album's zip.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

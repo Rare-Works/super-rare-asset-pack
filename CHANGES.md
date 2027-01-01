@@ -181,6 +181,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 126 x the same sound in another format (wav or ogg is there).
 - Left out: 126 x the same sound in a second format (wav stays, and ogg for whole songs).
 
+## Resistor Anthems
+
+- Took the track numbers off the file names. The songs themselves are untouched.
+- Added the 18th song, There's a Power Here, which is on the maker's page but not in the album's zip.
+
 ## FREE Music: Heart Of Sin | DARK & EPIC Soundtrack
 
 - Left out: 1 x advert, banner, preview or screenshot.
