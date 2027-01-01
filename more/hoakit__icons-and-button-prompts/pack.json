@@ -1,0 +1,27 @@
+{
+  "title": "Icons, Button Prompts and Pixel Interface",
+  "maker": "HoaKit",
+  "page": "https://hoakit.itch.io/game-ui-icons-pack",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "Icons for a whole game: 169 plain ones for menus, 76 pixel items like weapons, potions and food, pixel pictures of keyboard, mouse and the buttons of PlayStation, Xbox and Switch gamepads, and a small pixel interface in wood, stone and candy with its own font.",
+  "tags": [
+    "2d",
+    "icons",
+    "ui",
+    "hud",
+    "pixel-art",
+    "items",
+    "weapons",
+    "potions",
+    "food",
+    "keyboard",
+    "mouse",
+    "gamepad",
+    "buttons",
+    "font"
+  ],
+  "asks": "Credit isn't needed. The maker sells bigger packs on itch.io.",
+  "ai": "The maker says their own Python scripts make the pictures, not an AI model; the scripts were written with an AI coding assistant",
+  "changes": []
+}

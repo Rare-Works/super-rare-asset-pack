@@ -1,0 +1,26 @@
+{
+  "title": "Orc Cook and War Boar",
+  "maker": "Almighty",
+  "page": "https://github.com/founden-bot/free-rigged-game-characters",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "Two fantasy creatures with skeletons: a big orc cook who walks, stands, runs, attacks and gets hurt, and a tusked war boar that walks.",
+  "tags": [
+    "3d",
+    "characters",
+    "rigged",
+    "animated",
+    "orc",
+    "cook",
+    "boar",
+    "fantasy",
+    "monster",
+    "animal",
+    "enemy"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "Made with AI: each started as one picture, and the maker's own AI tool made the model, skeleton and animations",
+  "changes": [
+    "Left out: the same two as FBX."
+  ]
+}

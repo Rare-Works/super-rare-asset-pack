@@ -1,0 +1,27 @@
+{
+  "title": "Pixel Effects and Spells",
+  "maker": "HoaKit",
+  "page": "https://hoakit.itch.io/pixel-vfx-pack",
+  "license": "CC0",
+  "kind": "Effects",
+  "about": "138 animated pixel effects as strips: explosions, hits, slashes, smoke, water, healing and pickups, and spells of ten elements from fire and ice to shadow. A small .json beside each says how big its frames are and how fast they play.",
+  "tags": [
+    "2d",
+    "effects",
+    "vfx",
+    "pixel-art",
+    "animated",
+    "spells",
+    "magic",
+    "explosion",
+    "fire",
+    "smoke",
+    "hit",
+    "sparks"
+  ],
+  "asks": "Credit isn't needed. The maker sells bigger packs on itch.io.",
+  "ai": "The maker says their own Python scripts make the pictures, not an AI model; the scripts were written with an AI coding assistant",
+  "changes": [
+    "Left out: the same effects as .gif."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Pixel Parallax Backgrounds",
+  "maker": "HoaKit",
+  "page": "https://hoakit.itch.io/pixel-parallax-backgrounds",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "Pixel art landscapes in layers, so the far ones move slower than the near ones: a pine valley at dawn, day, sunset and night, a desert with pyramids, a crystal cave, a neon city, hills with cherry trees, and islands in the sky. Each also as one flat picture.",
+  "tags": [
+    "2d",
+    "pixel-art",
+    "background",
+    "parallax",
+    "side-scroller",
+    "landscape",
+    "sky",
+    "layers",
+    "forest",
+    "mountains",
+    "desert",
+    "cave",
+    "city"
+  ],
+  "asks": "Credit isn't needed. The maker sells bigger packs on itch.io.",
+  "ai": "The maker says their own Python scripts make the pictures, not an AI model; the scripts were written with an AI coding assistant",
+  "changes": []
+}

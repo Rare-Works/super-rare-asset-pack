@@ -1,0 +1,28 @@
+{
+  "title": "House and Space Station Parts",
+  "maker": "DJ Kuhleb",
+  "page": "https://github.com/DJKuhleb/LowPolyModels",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "8 parts of a house, like walls, a door, a window and stairs, and 32 of a space station: wall, floor and ceiling panels, doors, railings, columns, computers, a bed, a capsule and a tube to float up in.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "modular",
+    "house",
+    "walls",
+    "door",
+    "stairs",
+    "sci-fi",
+    "space-station",
+    "panels",
+    "computer",
+    "bed",
+    "interior"
+  ],
+  "asks": "Credit isn't needed.",
+  "changes": [
+    "The .fbx files were turned into .glb, and glass is half see-through: the .fbx files don't say how much. Left out: the files for Unity. Two parts that were there twice are there once."
+  ],
+  "ai": "The maker doesn't mention AI; the files are from 2021, before AI picture makers"
+}

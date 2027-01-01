@@ -1,0 +1,32 @@
+{
+  "title": "Low Poly City Kit",
+  "maker": "Kayque Rotondo",
+  "page": "https://github.com/kayquer/kit-cidade-lowpoly",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "207 flat-colored models for a city builder: homes from simple to rich, shops, schools, hospitals, farms, factories, water works, power plants, recycling, parks, vehicles, Brazilian trees, and road, rail, river and hill tiles that fit together.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "city",
+    "city-builder",
+    "buildings",
+    "houses",
+    "roads",
+    "rails",
+    "vehicles",
+    "trees",
+    "farm",
+    "industry",
+    "water",
+    "energy",
+    "tiles",
+    "brazil"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker says the models and their scripts were made with Blender, with Claude, an AI, as an assistant",
+  "changes": [
+    "The files have the maker's English names instead of the Portuguese ones, without accents, in folders by theme.",
+    "Left out: the maker's scripts for Blender and the small pictures of each model."
+  ]
+}

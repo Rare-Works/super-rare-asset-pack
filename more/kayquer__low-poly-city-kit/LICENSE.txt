@@ -1,0 +1,17 @@
+Low Poly City Kit
+by Kayque Rotondo
+https://github.com/kayquer/kit-cidade-lowpoly
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Low Poly City Kit by Kayque Rotondo, https://github.com/kayquer/kit-cidade-lowpoly, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- The files have the maker's English names instead of the Portuguese ones, without accents, in folders by theme.
+- Left out: the maker's scripts for Blender and the small pictures of each model.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

@@ -1,0 +1,29 @@
+{
+  "title": "Eight Blocky Characters",
+  "maker": "Vuena",
+  "page": "https://github.com/Vuena/free-low-poly-characters-cc0",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "Eight blocky people on one shared skeleton: hero, knight, wizard, pirate, astronaut, robot, zombie and princess. Each stands, walks, runs, jumps, falls, waves, punches, cheers, dances and dies.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "characters",
+    "rigged",
+    "animated",
+    "hero",
+    "knight",
+    "wizard",
+    "pirate",
+    "astronaut",
+    "robot",
+    "zombie",
+    "princess",
+    "humanoid"
+  ],
+  "asks": "Credit isn't needed. The maker sells 40 more characters for the same skeleton on itch.io.",
+  "ai": "The maker says the meshes and pictures aren't AI-generated: their own code builds them in Blender, and that code was written with AI help",
+  "changes": [
+    "Left out: the same characters as FBX and the sample project for Godot. The numbers are gone from the names."
+  ]
+}

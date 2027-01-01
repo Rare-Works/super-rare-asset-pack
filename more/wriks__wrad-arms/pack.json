@@ -1,0 +1,26 @@
+{
+  "title": "WRAD Arms",
+  "maker": "wriks",
+  "page": "https://github.com/wwwriks/wrad-arms",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "A pair of low poly arms for a first-person game in the look of late 1990s shooters, with a skeleton to pose and animate. A second picture gives darker skin.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "first-person",
+    "fps",
+    "arms",
+    "hands",
+    "viewmodel",
+    "rigged",
+    "retro",
+    "psx",
+    "shooter"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "Left out: the same arms as FBX, OBJ and for Blender. The .glb has the pale skin inside; put \"skin dark.png\" on it for the other. The arms were about nine times too big for a game that counts in meters, and were made as long as real ones."
+  ]
+}

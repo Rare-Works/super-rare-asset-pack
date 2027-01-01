@@ -29,8 +29,11 @@ class Check(unittest.TestCase):
     def test_a_good_pack(self):
         self.assertEqual(self.found({"barrel.glb": glb(), "icon.png": Image.new("RGBA", (8, 8), "red"), "from the maker/readme.txt": b"For commercial and non-commercial games."}), ("", ""))
 
+    def test_a_word_inside_a_name_is_fine(self):
+        self.assertEqual(self.found({"social housing blocks.glb": glb()}), ("", ""))
+
     def test_files_that_do_not_belong(self):
-        for f, why in {"barrel.blend": "working file", "barrel.fbx": "as one .glb", "all.zip": "unpack", "a.png.meta": "game engine", "run.exe": "programs", "preview.png": "own page", "Previews/a.png": "own page",
+        for f, why in {"barrel.blend": "working file", "barrel.fbx": "as one .glb", "all.zip": "unpack", "a.png.meta": "game engine", "run.exe": "programs", "preview.png": "own page", "socials_01.png": "own page", "social-media-banner.png": "own page", "social_media01.png": "own page", "Previews/a.png": "own page",
                        "untitled 2.png": "name that says", "walk/2.png": "name that says", "__MACOSX/a.png": "left behind", ".DS_Store": "left behind", "readme.txt": "from the maker"}.items():
             with self.subTest(f): self.assertIn(why, self.found({"barrel.glb": glb(), f: Image.new("RGB", (4, 4)) if f.endswith(".png") else b"x"})[0])
 

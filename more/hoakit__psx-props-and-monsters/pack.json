@@ -1,0 +1,31 @@
+{
+  "title": "PSX Props and Monsters",
+  "maker": "HoaKit",
+  "page": "https://hoakit.itch.io/low-poly-psx-props-pack",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "142 props in the look of early PlayStation games: furniture, food, weapons, graves, trees and building parts for a fantasy village, and a run-down hospital for horror. Also two monsters that move: a hound and a patient.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "psx",
+    "ps1",
+    "retro",
+    "horror",
+    "hospital",
+    "fantasy",
+    "village",
+    "dungeon",
+    "furniture",
+    "weapons",
+    "food",
+    "trees",
+    "monsters",
+    "animated"
+  ],
+  "asks": "Credit isn't needed. The maker sells bigger packs in the same style on itch.io.",
+  "ai": "The maker says their own Python scripts make the models, not an AI model; the scripts were written with an AI coding assistant",
+  "changes": [
+    "Left out: the small pictures of each model."
+  ]
+}
