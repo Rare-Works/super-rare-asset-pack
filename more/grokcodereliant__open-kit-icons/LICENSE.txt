@@ -1,0 +1,17 @@
+Open Kit Icons
+by GrokCodeReliant
+https://github.com/GrokCodeReliant/OpenKit
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Open Kit Icons by GrokCodeReliant, https://github.com/GrokCodeReliant/OpenKit, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- The repo also has most of them as .svg files.
+- Words such as icon, tile or prop in front of the names are gone; the folders say what it is.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

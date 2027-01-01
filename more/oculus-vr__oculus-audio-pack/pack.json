@@ -1,0 +1,32 @@
+{
+  "title": "Oculus Audio Pack",
+  "maker": "Oculus VR",
+  "page": "https://github.com/facebookincubator/Meta-open-sound",
+  "license": "CC-BY 4.0",
+  "credit": "\"Oculus Audio Pack 01\" by Oculus VR, LLC (https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/), licensed under CC BY 4.0. Files renamed.",
+  "kind": "Sounds and voices",
+  "about": "508 recorded sounds from Oculus for games and VR: footsteps on six kinds of ground, punches, drops, doors, machines, weather, cities and forests, horror, seven sets for menus, short tunes for winning and losing, and the cries and laughs of people, a giant, an ogre and a troll.",
+  "tags": [
+    "sounds",
+    "sfx",
+    "footsteps",
+    "ui",
+    "doors",
+    "ambience",
+    "weather",
+    "horror",
+    "voices",
+    "monsters",
+    "music-stings",
+    "impact",
+    "vr",
+    "realistic"
+  ],
+  "asks": "Credit, with the line above.",
+  "ai": "The maker doesn't mention AI; the files are from 2015, before AI sound makers",
+  "changes": [
+    "The repo named them by a code for sound libraries, such as FEETHmn_ShoeSnowWalk_OS_03; they have their first names of 2015 again, a little plainer, in ten folders by use.",
+    "These are the maker's .ogg files. The full .wav files are on the releases page of the repo.",
+    "A name that ends in loop plays round and round without a gap."
+  ]
+}

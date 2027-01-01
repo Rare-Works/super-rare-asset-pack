@@ -1,0 +1,32 @@
+{
+  "title": "Open Kit Tabletop Grounds",
+  "maker": "GrokCodeReliant",
+  "page": "https://github.com/GrokCodeReliant/OpenKit",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "160 painted grounds seen from above for battle maps: dungeons, caves, towns, workshops, temples, woods, deserts, ice, swamps, battlefields, ships, heaven and hell.",
+  "tags": [
+    "2d",
+    "painted",
+    "fantasy",
+    "ground",
+    "floor",
+    "battlemap",
+    "map",
+    "top-down",
+    "dungeon",
+    "town",
+    "forest",
+    "desert",
+    "ice",
+    "lava",
+    "tabletop",
+    "realistic"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "Made with AI: the maker says it was made with Grok and Grok Imagine",
+  "changes": [
+    "The cut-outs had a thin line of their pink backdrop at the edges; that is gone, except from a few that are purple themselves.",
+    "They are single pictures of different sizes; not all of them repeat without a seam."
+  ]
+}

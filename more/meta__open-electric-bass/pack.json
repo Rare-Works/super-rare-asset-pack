@@ -1,0 +1,29 @@
+{
+  "title": "Open Electric Bass",
+  "maker": "Meta",
+  "page": "https://github.com/facebookincubator/Meta-open-sound",
+  "license": "CC0",
+  "kind": "Sounds and voices",
+  "about": "An electric bass with four strings, note by note from the open string to the 12th fret, played with the finger, with a pick and with the tone turned down for an old mellow sound: 156 long notes for a bass the player can play, or for music that a game makes as it goes.",
+  "tags": [
+    "sounds",
+    "music",
+    "instrument",
+    "notes",
+    "samples",
+    "sampler",
+    "acoustic",
+    "realistic",
+    "bass",
+    "guitar",
+    "strings",
+    "rock"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "Each file says its note now, such as c-sharp-2, and its string, in a folder for how it is played.",
+    "These are the maker's .ogg files. The full .wav files are on the releases page of the repo.",
+    "The maker's .sfz list for music programs stayed out, because it goes by the old names; it is on the same page."
+  ]
+}

@@ -29,6 +29,7 @@ def seconds(f):
             i += 8 + size + size % 2
         return data / rate
     if f.suffix == ".ogg":
+        if b"OpusHead" in b[:200]: sys.exit(f"{f}: Opus inside an .ogg file, which Unity and Godot cannot read; make it Vorbis")
         at = b.index(b"\x01vorbis"); rate = struct.unpack("<I", b[at + 12:at + 16])[0]; last = b.rindex(b"OggS")
         return struct.unpack("<q", b[last + 6:last + 14])[0] / rate
     return None

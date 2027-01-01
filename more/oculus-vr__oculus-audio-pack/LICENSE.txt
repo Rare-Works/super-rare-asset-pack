@@ -1,0 +1,18 @@
+Oculus Audio Pack
+by Oculus VR
+https://github.com/facebookincubator/Meta-open-sound
+
+License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Credit line for your game: "Oculus Audio Pack 01" by Oculus VR, LLC (https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/), licensed under CC BY 4.0. Files renamed., CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+The maker asks (a wish, not a rule of the license): Credit, with the line above.
+
+Changed for this copy:
+- The repo named them by a code for sound libraries, such as FEETHmn_ShoeSnowWalk_OS_03; they have their first names of 2015 again, a little plainer, in ten folders by use.
+- These are the maker's .ogg files. The full .wav files are on the releases page of the repo.
+- A name that ends in loop plays round and round without a gap.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

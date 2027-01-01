@@ -1,0 +1,28 @@
+{
+  "title": "Open Nylon Guitar",
+  "maker": "Meta",
+  "page": "https://github.com/facebookincubator/Meta-open-sound",
+  "license": "CC0",
+  "kind": "Sounds and voices",
+  "about": "A classical guitar with nylon strings, note by note on all six strings, played with the finger, with a light pick and with a firm pick: 348 notes for a guitar the player can play, or for music that a game makes as it goes.",
+  "tags": [
+    "sounds",
+    "music",
+    "instrument",
+    "notes",
+    "samples",
+    "sampler",
+    "acoustic",
+    "realistic",
+    "guitar",
+    "strings",
+    "classical"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "Each file says its note now, such as c-sharp-4, in a folder for how hard it is played.",
+    "These are the maker's .ogg files. The full .wav files are on the releases page of the repo.",
+    "The maker's .sfz list for music programs stayed out, because it goes by the old names; it is in the repo."
+  ]
+}

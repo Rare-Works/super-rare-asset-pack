@@ -1,0 +1,31 @@
+{
+  "title": "Open Kit Tiles",
+  "maker": "GrokCodeReliant",
+  "page": "https://github.com/GrokCodeReliant/OpenKit",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "568 square ground and wall tiles of 256 pixels for 46 kinds of places, such as an autumn orchard, a sewer, a coral reef, a volcano, the moon, a snowy plain, a castle dungeon, roofs and the inside of a house.",
+  "tags": [
+    "2d",
+    "tiles",
+    "tileset",
+    "ground",
+    "floor",
+    "wall",
+    "roof",
+    "water",
+    "dungeon",
+    "forest",
+    "desert",
+    "snow",
+    "lava",
+    "space",
+    "top-down"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "Made with AI: the maker says it was made with Grok and Grok Imagine",
+  "changes": [
+    "The repo also has most of them as .svg files.",
+    "Words such as icon, tile or prop in front of the names are gone; the folders say what it is."
+  ]
+}
