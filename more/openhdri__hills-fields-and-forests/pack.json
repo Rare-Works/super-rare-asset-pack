@@ -1,0 +1,38 @@
+{
+  "title": "HDRI: Hills, Fields and Forests",
+  "maker": "Open HDRI",
+  "page": "https://openhdri.org/",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "25 places in nature: meadows, farmland, a snowy pine forest, rocks, a quarry and an airfield, in clear sun, under clouds, at golden hour and sunset. Light maps to light a scene and to see behind it, 2048x1024 and 1024x512.",
+  "tags": [
+    "hdri",
+    "hdr",
+    "sky",
+    "skybox",
+    "environment-map",
+    "lighting",
+    "panorama",
+    "outdoor",
+    "nature",
+    "meadow",
+    "field",
+    "mountain",
+    "forest",
+    "sunset",
+    "sunny",
+    "cloudy",
+    "overcast",
+    "rocks"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "asks": "Credit isn't needed, but don't call them your own. The full file of each sky, up to 29K, is on its page: openhdri.org/h/ and the name, like https://openhdri.org/h/egg-hill-cloudy. Not meant for training AI. Open HDRI is the work of one person, and lives from support: https://ko-fi.com/openhdri",
+  "changes": [
+    "Open HDRI gives .exr files. These are .hdr files made from the 4K ones, because every engine reads those as a sky.",
+    "The sun is as bright as in the original, so it throws real shadows.",
+    "egg-hill-autumn-noon: a few specks were darker than black, and are black now.",
+    "egg-hill-cloud-break: a few specks were darker than black, and are black now.",
+    "egg-hill-cloudy: a few specks were darker than black, and are black now.",
+    "wlodyka-bunker-entrance: a few specks were darker than black, and are black now."
+  ]
+}

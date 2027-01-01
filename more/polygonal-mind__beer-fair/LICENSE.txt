@@ -13,7 +13,8 @@ Changed for this copy:
 - 23 models had their collision box inside as a white block that hid the art. It is taken out.
 - Plain names that say what each model is.
 - Pictures inside the models are 1024 pixels at most.
-- Left out: 2 models with logos or other brands, copies, and broken ones.
+- Left out: 1 model with logos or other brands, copies, and broken ones.
+- The beer stand was black in the maker's file, because of wrong colors in its corners. It shows its own picture now.
 
 This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
 Your work, and you want it out? Write to alan@rare-works.com.

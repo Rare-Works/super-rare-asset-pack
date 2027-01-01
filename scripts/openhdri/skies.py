@@ -14,6 +14,8 @@ THEMES = {
     "towns-and-castles": ("Towns and Castles", "21 places in Polish and Czech towns: castle yards, churches, squares with fountains, village roads, old factories, a schoolyard and a frozen river, in sun, snow and shade", "outdoor urban city town street castle church winter snow sunny overcast ruins", """autumn-bridge-arch brick-wall-alley calvary-hill-chapels factory-road-turnaround jugow-glowna-overcast jugow-jana-overcast molke-sunny-road neogothic-church-exterior overcast-frozen-river polanica-bandshell-morning polanica-fountain-square polanica-fountain-terrace rubinkowo-sandbox-overcast scharfeneck-winter schoolyard-winter stairway-to-basilica sunlit-castle-fountain sunny-industrial-yard west-basilica-courtyard winter-urban-decay zum-bergkeller-ruins"""),
 }
 
+DARK = "abandoned-factory-interior egg-hill-autumn-noon egg-hill-cloud-break egg-hill-cloudy wlodyka-bunker-entrance".split()
+
 
 def get(skies, out):
     import cv2, numpy as np, OpenEXR
@@ -24,7 +26,7 @@ def get(skies, out):
         d = next(x for x in s["downloads"] if x["resolution"] == "4K"); assert d["url"].startswith(FROM), d["url"]
         subprocess.run(["curl", "-sSfL", "--retry", "2", "--retry-delay", "20", "--limit-rate", "12M", "-o", str(tmp), d["url"]], check=True); assert tmp.stat().st_size == d["size"], n
         with OpenEXR.File(str(tmp)) as f: c = f.channels(); p = (c["RGB"] if "RGB" in c else c["RGBA"]).pixels[..., :3].astype("f4") if {"RGB", "RGBA"} & set(c) else np.dstack([c[k].pixels for k in "RGB"]).astype("f4")
-        assert p.shape == (2048, 4096, 3) and np.isfinite(p).all() and p.min() >= 0, n; info = {"max": float(p.max()), "mean": float(p.mean())}
+        assert p.shape == (2048, 4096, 3) and np.isfinite(p).all(), n; p = np.clip(p, 0, None); info = {"max": float(p.max()), "mean": float(p.mean())}
         for name, w in (("4k", 4096), ("2k", 2048), ("1k", 1024)):
             q = p if w == 4096 else cv2.resize(p, (w, w // 2), interpolation=cv2.INTER_AREA); assert cv2.imwrite(str(out / f"{n}_{name}.hdr"), q[..., ::-1])
         q = cv2.resize(p, (1024, 512), interpolation=cv2.INTER_AREA); q = q * .35 / max(float(np.median(q)), 1e-6); q = np.clip(q / (1 + q * .6), 0, 1) ** (1 / 2.2); cv2.imwrite(str(out / f"{n}.jpg"), (q[..., ::-1] * 255).astype("u1"), [cv2.IMWRITE_JPEG_QUALITY, 90])
@@ -41,7 +43,7 @@ def pack(skies, src):
             card = {"title": f"HDRI{' in 4K' if big else ''}: {title}", "maker": "Open HDRI", "page": "https://openhdri.org/", "license": "CC0", "kind": "Textures and skies",
                     "about": f"{about}. Light maps to light a scene and to see behind it, {'4096x2048' if big else '2048x1024 and 1024x512'}.", "tags": ["hdri", "hdr", "sky", "skybox", "environment-map", "lighting", "panorama", *(["4k"] if big else []), *tags.split()], "ai": "The maker doesn't mention AI",
                     "asks": "Credit isn't needed, but don't call them your own. The full file of each sky, up to 29K, is on its page: openhdri.org/h/ and the name, like https://openhdri.org/h/egg-hill-cloudy. Not meant for training AI. Open HDRI is the work of one person, and lives from support: https://ko-fi.com/openhdri",
-                    "changes": ["Open HDRI gives .exr files. These are .hdr files made from the 4K ones, because every engine reads those as a sky.", "The sun is as bright as in the original, so it throws real shadows."]}
+                    "changes": ["Open HDRI gives .exr files. These are .hdr files made from the 4K ones, because every engine reads those as a sky.", "The sun is as bright as in the original, so it throws real shadows."] + [f"{n}: a few specks were darker than black, and are black now." for n in names.split() if n in DARK]}
             (out / "pack.json").write_text(json.dumps(card, indent=2, ensure_ascii=False) + "\n", "utf-8"); print(out.name, len(list(out.glob("*.hdr"))), len(card["about"]), sum(f.stat().st_size for f in out.iterdir()) // 10**6, "MB")
 
 

@@ -1,0 +1,36 @@
+{
+  "title": "HDRI in 4K: Towns and Castles",
+  "maker": "Open HDRI",
+  "page": "https://openhdri.org/",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "21 places in Polish and Czech towns: castle yards, churches, squares with fountains, village roads, old factories, a schoolyard and a frozen river, in sun, snow and shade. Light maps to light a scene and to see behind it, 4096x2048.",
+  "tags": [
+    "hdri",
+    "hdr",
+    "sky",
+    "skybox",
+    "environment-map",
+    "lighting",
+    "panorama",
+    "4k",
+    "outdoor",
+    "urban",
+    "city",
+    "town",
+    "street",
+    "castle",
+    "church",
+    "winter",
+    "snow",
+    "sunny",
+    "overcast",
+    "ruins"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "asks": "Credit isn't needed, but don't call them your own. The full file of each sky, up to 29K, is on its page: openhdri.org/h/ and the name, like https://openhdri.org/h/egg-hill-cloudy. Not meant for training AI. Open HDRI is the work of one person, and lives from support: https://ko-fi.com/openhdri",
+  "changes": [
+    "Open HDRI gives .exr files. These are .hdr files made from the 4K ones, because every engine reads those as a sky.",
+    "The sun is as bright as in the original, so it throws real shadows."
+  ]
+}

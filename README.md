@@ -1,6 +1,6 @@
 # super-rare-asset-pack
 
-Free game art, cleaned up and ready to drop into a game: 470 packs by about 303 makers, with 15,765 models, over 36,000 pictures and icons, 9,700 songs and sounds and 120 fonts, plus 580 photo textures by [cgbookcase](https://www.cgbookcase.com/textures) and 30,000 animated pixel sprites by [Pixel Grove](https://github.com/goemon-labs/pixel-grove). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
+Free game art, cleaned up and ready to drop into a game: 478 packs by about 304 makers, with 15,773 models, 66 skies, over 36,000 pictures and icons, 9,700 songs and sounds and 120 fonts, plus 580 photo textures by [cgbookcase](https://www.cgbookcase.com/textures) and 30,000 animated pixel sprites by [Pixel Grove](https://github.com/goemon-labs/pixel-grove). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
 
 ![One piece each from 60 of the packs: characters, monsters, houses, trees, cars, food, icons, tiles and textures.](docs/cover.jpg)
 
@@ -50,6 +50,8 @@ The art was made by the people in [CREDITS.md](CREDITS.md), not by us. They gave
 **Buildings, characters, cards and stickers:** the 16 packs of [v1.9.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.9.0) are 2D art, also from GitHub: 600 pixel-art buildings in summer and winter, each from eight sides, farm and fantasy characters, survival gear, a full deck of cards, 375 stickers and 200 soft icons. Four of the packs were made with AI, and say so on their card.
 
 **A city, building parts, characters and a horror hospital:** the 14 packs of [v1.10.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.10.0) are mostly 3D: 207 models for a city builder, parts that snap together for a warehouse, a house and a space station, eight blocky characters with ten animations each, and 142 props in the look of early PlayStation games. HoaKit's sounds, textures, icons, effects and backgrounds in the same release go with them. Jony of Kalponic Studio said yes to having the 2D effects here.
+
+**Skies:** the 66 HDRI skies of [Open HDRI](https://openhdri.org/) are in [v1.28.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.28.0), shared here with a yes from the maker, Grzegorz Wronkowski. They light a scene and stand behind it: photo studios, old halls, hills and forests, towns and castles, as `.hdr` files in 1K, 2K and 4K. The full files, up to 29K, are on [openhdri.org](https://openhdri.org/). Like them? [Support Open HDRI](https://ko-fi.com/openhdri).
 
 **Music:** the chiptune album *Resistor Anthems* by [Eric Skiff](https://ericskiff.com/music/), 18 songs, is in [v1.3.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.3.0), shared here with a yes from the maker. Credit Eric in your game, and have a look at [ericskiff.com/music](https://ericskiff.com/music/).
 

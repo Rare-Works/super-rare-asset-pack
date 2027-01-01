@@ -1385,6 +1385,56 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: the Platformer Pack, which is by Kenney and can be had from Kenney's own site.
 - The .json beside a sheet says where each frame is.
 
+## HDRI: Old Halls and Rooms
+
+- Open HDRI gives .exr files. These are .hdr files made from the 4K ones, because every engine reads those as a sky.
+- The sun is as bright as in the original, so it throws real shadows.
+- abandoned-factory-interior: a few specks were darker than black, and are black now.
+
+## HDRI in 4K: Old Halls and Rooms
+
+- Open HDRI gives .exr files. These are .hdr files made from the 4K ones, because every engine reads those as a sky.
+- The sun is as bright as in the original, so it throws real shadows.
+- abandoned-factory-interior: a few specks were darker than black, and are black now.
+
+## HDRI: Hills, Fields and Forests
+
+- Open HDRI gives .exr files. These are .hdr files made from the 4K ones, because every engine reads those as a sky.
+- The sun is as bright as in the original, so it throws real shadows.
+- egg-hill-autumn-noon: a few specks were darker than black, and are black now.
+- egg-hill-cloud-break: a few specks were darker than black, and are black now.
+- egg-hill-cloudy: a few specks were darker than black, and are black now.
+- wlodyka-bunker-entrance: a few specks were darker than black, and are black now.
+
+## HDRI in 4K: Hills, Fields and Forests
+
+- Open HDRI gives .exr files. These are .hdr files made from the 4K ones, because every engine reads those as a sky.
+- The sun is as bright as in the original, so it throws real shadows.
+- egg-hill-autumn-noon: a few specks were darker than black, and are black now.
+- egg-hill-cloud-break: a few specks were darker than black, and are black now.
+- egg-hill-cloudy: a few specks were darker than black, and are black now.
+- wlodyka-bunker-entrance: a few specks were darker than black, and are black now.
+
+## HDRI: Studio Lights
+
+- Open HDRI gives .exr files. These are .hdr files made from the 4K ones, because every engine reads those as a sky.
+- The sun is as bright as in the original, so it throws real shadows.
+
+## HDRI in 4K: Studio Lights
+
+- Open HDRI gives .exr files. These are .hdr files made from the 4K ones, because every engine reads those as a sky.
+- The sun is as bright as in the original, so it throws real shadows.
+
+## HDRI: Towns and Castles
+
+- Open HDRI gives .exr files. These are .hdr files made from the 4K ones, because every engine reads those as a sky.
+- The sun is as bright as in the original, so it throws real shadows.
+
+## HDRI in 4K: Towns and Castles
+
+- Open HDRI gives .exr files. These are .hdr files made from the 4K ones, because every engine reads those as a sky.
+- The sun is as bright as in the original, so it throws real shadows.
+
 ## Coffee Mug
 
 - Left out: the Blender file.
@@ -1434,7 +1484,8 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - 23 models had their collision box inside as a white block that hid the art. It is taken out.
 - Plain names that say what each model is.
 - Pictures inside the models are 1024 pixels at most.
-- Left out: 2 models with logos or other brands, copies, and broken ones.
+- Left out: 1 model with logos or other brands, copies, and broken ones.
+- The beer stand was black in the maker's file, because of wrong colors in its corners. It shows its own picture now.
 
 ## Christmas Toy Shop
 
@@ -1479,7 +1530,8 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - 25 models had their collision box inside as a white block that hid the art. It is taken out.
 - Plain names that say what each model is.
 - Pictures inside the models are 1024 pixels at most.
-- Left out: 13 models with logos or other brands, copies, and broken ones.
+- Left out: 8 models with logos or other brands, copies, and broken ones.
+- The green tree and the four clouds had lost their pictures in the .glb files. They have the maker's own ones again, from the first files. The clouds are flat and faint, as they were painted.
 
 ## Purple Park
 
@@ -1545,6 +1597,7 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The files had names such as deco_4x6x4_magebuoy or just model; now each says what it is, and moves are called idle, attack, walk and so on.
 - Out went repeats, older versions that the maker had set aside, and everything with the logo of the game, of its tokens or of another brand.
 - Each model is one small .glb file; the maker's .gltf files were about four times as big.
+- The fishing poles had an empty part that kept programs from opening them, and the move of the new year dj deck began before time zero. Both are mended.
 
 ## Pirate Nation People
 
@@ -2339,13 +2392,13 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 ## The textures of cgbookcase
 
-- The maps have plain names, and grey ones are saved as grey. (572 of 572)
-- The normal map was turned: its green pointed down. (535 of 572)
-- Saved again by a browser on the way here: the same picture, but not the maker's own file. (24 of 572)
-- Left out: the metallic map, which was all black. (16 of 572)
-- A see-through map was added, made of the height map: without it the marking can't lie on a road. (6 of 572)
-- A see-through layer was taken off the color map: only a few stray pixels were see-through. (5 of 572)
-- Made 2K: there was only a bigger one. (3 of 572)
+- The maps have plain names, and grey ones are saved as grey. (580 of 580)
+- The normal map was turned: its green pointed down. (543 of 580)
+- Saved again by a browser on the way here: the same picture, but not the maker's own file. (24 of 580)
+- Left out: the metallic map, which was all black. (16 of 580)
+- A see-through map was added, made of the height map: without it the marking can't lie on a road. (6 of 580)
+- A see-through layer was taken off the color map: only a few stray pixels were see-through. (5 of 580)
+- Made 2K: there was only a bigger one. (3 of 580)
 - Every texture was made in two sizes, with the bigger pictures scaled down.
 
 What was done to each one is in [textures.json](textures/textures.json).

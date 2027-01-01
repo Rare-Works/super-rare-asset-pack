@@ -1,0 +1,21 @@
+HDRI in 4K: Hills, Fields and Forests
+by Open HDRI
+https://openhdri.org/
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: HDRI in 4K: Hills, Fields and Forests by Open HDRI, https://openhdri.org/, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed, but don't call them your own. The full file of each sky, up to 29K, is on its page: openhdri.org/h/ and the name, like https://openhdri.org/h/egg-hill-cloudy. Not meant for training AI. Open HDRI is the work of one person, and lives from support: https://ko-fi.com/openhdri
+
+Changed for this copy:
+- Open HDRI gives .exr files. These are .hdr files made from the 4K ones, because every engine reads those as a sky.
+- The sun is as bright as in the original, so it throws real shadows.
+- egg-hill-autumn-noon: a few specks were darker than black, and are black now.
+- egg-hill-cloud-break: a few specks were darker than black, and are black now.
+- egg-hill-cloudy: a few specks were darker than black, and are black now.
+- wlodyka-bunker-entrance: a few specks were darker than black, and are black now.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

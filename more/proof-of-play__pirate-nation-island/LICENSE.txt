@@ -14,6 +14,7 @@ Changed for this copy:
 - The files had names such as deco_4x6x4_magebuoy or just model; now each says what it is, and moves are called idle, attack, walk and so on.
 - Out went repeats, older versions that the maker had set aside, and everything with the logo of the game, of its tokens or of another brand.
 - Each model is one small .glb file; the maker's .gltf files were about four times as big.
+- The fishing poles had an empty part that kept programs from opening them, and the move of the new year dj deck began before time zero. Both are mended.
 
 This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
 Your work, and you want it out? Write to alan@rare-works.com.
