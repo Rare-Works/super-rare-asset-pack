@@ -1,0 +1,38 @@
+{
+  "title": "Scandinavian Living Room",
+  "maker": "Tao",
+  "page": "https://huggingface.co/datasets/TuTao/scandi-home-lowpoly",
+  "license": "CC-BY 4.0",
+  "kind": "3D models",
+  "about": "100 low-poly models in light wood and beige: sofas, armchairs, tables, shelves, a fireplace, stove, piano, record player and TV things, 17 lamps, and decoration such as vases, books, mirrors, a chess set, clocks and plants.",
+  "tags": [
+    "living room",
+    "furniture",
+    "sofa",
+    "couch",
+    "armchair",
+    "chair",
+    "coffee table",
+    "shelf",
+    "bookshelf",
+    "fireplace",
+    "lamp",
+    "vase",
+    "books",
+    "piano",
+    "mirror",
+    "decoration",
+    "interior",
+    "house",
+    "low poly",
+    "scandinavian"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "credit": "Scandinavian Living Room (part of Scandi Home Low-Poly) by Tao / Low Poly Builder, CC-BY 4.0, https://huggingface.co/datasets/TuTao/scandi-home-lowpoly",
+  "asks": "Credit is needed: use the line above.",
+  "changes": [
+    "Each model is one mesh with one part for each color, instead of up to 67 parts, so a room full of them draws about three times as fast. The maker's page has the models with separate parts.",
+    "Plain names, sorted by room.",
+    "The colors keep the maker's names, such as wood_light and fabric_main: change one color in your game and all the furniture changes with it."
+  ]
+}

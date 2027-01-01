@@ -144,6 +144,12 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 1 x the same model as an FBX (glb is there, with its pictures inside).
 - Left out: 5 x a picture that is inside the models already.
 
+## Matching Menu and Game Sounds
+
+- Only the original of each sound. The maker's seven other versions of each are the same sound lower, softer or shorter, and they are on the page.
+- The .wav files are .ogg now, and the silence after a sound is cut.
+- What the maker made each set for: accordion: village market; bamboo tiles: tile matching game; bass thumb: groove sequencer; bead chain: jewelry crafting; bit stairs: pixel platformer; bottle notes: potion crafting; bowl: meditation timer; brass switch: analog mixer; brush: soft editorial interface; chime: glass dashboard; clay pot: pottery studio; clockwork: clockwork puzzle; coin cabinet: token arcade; cork desk: minimal desktop; crystal: crystal puzzle; digital radio: packet terminal; dulcimer: folk adventure; felt: quiet productivity; flute cloud: weather app; frame drum: tabletop adventure; liquid cursor: fluid interface; log drum: forest puzzle; magnetic tape: tape workstation; metal brush: percussion workstation; nylon keys: cozy crafting; orbital pad: space map; pluck: handheld platformer; prism drops: reflective puzzle; pulse: classic arcade menu; ratchet wheel: workshop simulator; reed pipe: garden builder; reed zither: storybook inventory; relay panel: industrial control panel; rim duet: calm reading app; ripple: modulated arcade console; rubber pad: exercise timer; sand shaker: rhythm game; sonar desk: exploration console; steam valve: steampunk dashboard; steel spring: pinball controls; stone table: ruins exploration; talking keys: robot companion; tine box: music box puzzle; typebar: typing trainer; vector racer: vector racing game; whistle post: transit map; wire harp: celestial map; woodblock: wooden puzzle board.
+
 ## Frequency Static Sound Effects
 
 - Saved as .ogg: 525 MB of .wav for noise is a lot for a game.
@@ -1490,6 +1496,48 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - 73 models were turned into glb files with their pictures inside.
 - Left out: 1 x everything in one scene; its pieces are there one by one.
 - Left out: 73 x the same model as an FBX (glb is there, with its pictures inside).
+
+## Scandinavian Bedroom and Bathroom
+
+- Each model is one mesh with one part for each color, instead of up to 67 parts, so a room full of them draws about three times as fast. The maker's page has the models with separate parts.
+- Plain names, sorted by room.
+- The colors keep the maker's names, such as wood_light and fabric_main: change one color in your game and all the furniture changes with it.
+
+## Scandinavian Garden and Garage
+
+- Each model is one mesh with one part for each color, instead of up to 67 parts, so a room full of them draws about three times as fast. The maker's page has the models with separate parts.
+- Plain names, sorted by room.
+- The colors keep the maker's names, such as wood_light and fabric_main: change one color in your game and all the furniture changes with it.
+
+## Scandinavian Kids Room
+
+- Each model is one mesh with one part for each color, instead of up to 67 parts, so a room full of them draws about three times as fast. The maker's page has the models with separate parts.
+- Plain names, sorted by room.
+- The colors keep the maker's names, such as wood_light and fabric_main: change one color in your game and all the furniture changes with it.
+
+## Scandinavian Kitchen and Dining Room
+
+- Each model is one mesh with one part for each color, instead of up to 67 parts, so a room full of them draws about three times as fast. The maker's page has the models with separate parts.
+- Plain names, sorted by room.
+- The colors keep the maker's names, such as wood_light and fabric_main: change one color in your game and all the furniture changes with it.
+
+## Scandinavian Laundry Room and Hallway
+
+- Each model is one mesh with one part for each color, instead of up to 67 parts, so a room full of them draws about three times as fast. The maker's page has the models with separate parts.
+- Plain names, sorted by room.
+- The colors keep the maker's names, such as wood_light and fabric_main: change one color in your game and all the furniture changes with it.
+
+## Scandinavian Living Room
+
+- Each model is one mesh with one part for each color, instead of up to 67 parts, so a room full of them draws about three times as fast. The maker's page has the models with separate parts.
+- Plain names, sorted by room.
+- The colors keep the maker's names, such as wood_light and fabric_main: change one color in your game and all the furniture changes with it.
+
+## Scandinavian Home Office
+
+- Each model is one mesh with one part for each color, instead of up to 67 parts, so a room full of them draws about three times as fast. The maker's page has the models with separate parts.
+- Plain names, sorted by room.
+- The colors keep the maker's names, such as wood_light and fabric_main: change one color in your game and all the furniture changes with it.
 
 ## Swords & Blades Sound Pack
 
