@@ -37,6 +37,12 @@ class Watch(unittest.TestCase):
             get.return_value.__enter__.return_value.read.return_value = b"<p>Hello</p>"
             self.assertRaises(ValueError, watch.read, "https://ann.com/music/")
 
+    def test_reads_quaternius(self):
+        page = b'<div class="infoitem">Models<div class="text-right">6</div></div><a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a><button onclick="window.open(\'https://drive.google.com/drive/folders/1Qf-x?usp=sharing\')">'
+        with mock.patch("urllib.request.urlopen") as get:
+            get.return_value.__enter__.return_value.read.return_value = page
+            self.assertEqual(watch.read("https://quaternius.com/packs/ships.html"), {"files": {"Google Drive folder 1Qf-x": "linked", "models": "6"}, "license": "creativecommons.org/publicdomain/zero/1.0", "ai": "", "terms": []})
+
     def test_nothing_new(self):
         self.assertEqual(watch.differs(page(), page(words="Other words.")), [])
 
