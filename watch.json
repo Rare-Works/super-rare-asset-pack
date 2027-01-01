@@ -1,4 +1,32 @@
 {
+ "0x72__16x16-dungeon-tileset": {
+  "ai": "No generative AI was used",
+  "files": {
+   "0x72_16x16DungeonTileset.v5.zip": "150 kB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "- you can use this tileset in both private and commercial projects",
+   "- you are not required to credit me, (although I'll appreciate if you do)",
+   "Credit is not necessary, but if you create something using this tileset I'd be happy to see your work (you can comment with a link)",
+   "That being said, you can still credit me if you feel like :)"
+  ]
+ },
+ "0x72__dungeontileset-ii": {
+  "ai": "No generative AI was used",
+  "files": {
+   "0x72_DungeonTilesetII_v1.7.zip": "406 kB",
+   "doc.png": "1 kB",
+   "pumpkin_dude.png (halloween character)": "1.1 kB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "Credit is not necessary, but if you create something using this tileset I'd be happy to see your work (you can comment with a link)",
+   "That being said, you can still credit me if you feel like :)",
+   "There was a couple \"extension packs\" or their versions made by other people (random order):",
+   "io/dungeon-tileset-assets (unity pack made by wizard)"
+  ]
+ },
  "0x72__microfantasy": {
   "ai": "No generative AI was used",
   "files": {
@@ -11,6 +39,36 @@
   "license": "Creative Commons Zero v1.0 Universal",
   "terms": [
    "CC0 license"
+  ]
+ },
+ "3dmodelscc0__city-environment-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "CityEnvPack1.rar": "130 MB"
+  },
+  "license": "",
+  "terms": [
+   "Collection of 11 unique 3D city environment props, all offered under a CC0 public domain license"
+  ]
+ },
+ "3dmodelscc0__free-cc0-guns-explosives-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "Guns&Explosives.rar": "154 MB"
+  },
+  "license": "",
+  "terms": [
+   "Collection of 19 unique 3D firearms and explosives, all offered under a CC0 public domain license"
+  ]
+ },
+ "3dmodelscc0__free-cc0-melee-weapons-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "MeleeWeaponsPack.rar": "190 MB"
+  },
+  "license": "",
+  "terms": [
+   "Collection of 21 unique 3D melee weapons, all offered under a CC0 public domain license"
   ]
  },
  "ahmedamirdev__amir-low-poly-modular-characters": {
@@ -67,6 +125,34 @@
   "license": "Creative Commons Zero v1.0 Universal",
   "terms": []
  },
+ "ansimuz__sunny-land-music": {
+  "ai": "No generative AI was used",
+  "files": {
+   "Coupon codes.txt": "154 bytes",
+   "GodotProject.zip": "8.9 MB",
+   "Music by Pascal Belisle.zip": "3.3 MB",
+   "Sunny Land Plus Files.zip": "2.2 MB",
+   "Sunny-land-files.zip": "3.3 MB",
+   "SunnyLand Music.zip": "32 MB",
+   "sunny-land-phaser-project.zip": "2.1 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": []
+ },
+ "ansimuz__sunny-land-pixel-game-art": {
+  "ai": "No generative AI was used",
+  "files": {
+   "Coupon codes.txt": "154 bytes",
+   "GodotProject.zip": "8.9 MB",
+   "Music by Pascal Belisle.zip": "3.3 MB",
+   "Sunny Land Plus Files.zip": "2.2 MB",
+   "Sunny-land-files.zip": "3.3 MB",
+   "SunnyLand Music.zip": "32 MB",
+   "sunny-land-phaser-project.zip": "2.1 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": []
+ },
  "arishdev__fire-extenguiser": {
   "ai": "no AI",
   "files": {
@@ -99,6 +185,40 @@
   "license": "Creative Commons Zero v1.0 Universal",
   "terms": [
    "LICENCE: CC0"
+  ]
+ },
+ "barnabe-wild__low-poly-rigged-character": {
+  "ai": "No generative AI was used",
+  "files": {
+   "Two_Chars_rigged.zip": "1.4 MB",
+   "mocap_preview.zip": "6 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "CC0 licence"
+  ]
+ },
+ "bigshadex__pulselite-ui-sfx-free": {
+  "ai": "",
+  "files": {
+   "Free sample OGG (RPG Maker / web)": "130 kB",
+   "Godot 4 demo project": "559 kB",
+   "Preview (MP3)": "336 kB",
+   "PulseLite-UI-SFX-Free-Sample-with-extras.zip": "557 kB"
+  },
+  "license": "",
+  "terms": [
+   "0 audio (attribution required)",
+   "0 covers only these 20 sounds; the other 180 in the full kit stay under the paid license",
+   "0 licence here covers only these 20 free sounds",
+   "0: use, edit and share them in commercial and non-commercial games, apps and videos",
+   "Attribution is required",
+   "Credit them as: PulseLite UI SFX by Bigshadex (https://bigshadex",
+   "License",
+   "No recorded samples, sample libraries or AI-generated audio",
+   "The 20 sounds are licensed under CC BY 4",
+   "The sounds are procedural DSP, not AI-generated audio; scripts and page text were AI-assisted",
+   "The text and the helper script were written with AI assistance"
   ]
  },
  "blendervoyage__psx-style-low-poly-modular-graveyard": {
@@ -539,6 +659,32 @@
    "No credit required"
   ]
  },
+ "ggbot__ggbotnet-fonts-cc0": {
+  "ai": "No generative AI was used",
+  "files": {
+   "GGBotNet_Fonts_CC0_2025_Dec.zip": "21 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "0 Universal license",
+   "Credits:",
+   "License:",
+   "The fonts included in this zip archive are licensed under the Creative Commons Zero v1",
+   "This project features a collection of my fonts licensed under the Creative Commons Zero (CC0) v1"
+  ]
+ },
+ "ggbot__psx-style-cars": {
+  "ai": "No generative AI was used",
+  "files": {
+   "PSX_Style_Cars_by_GGBot_(August2023).zip": "2.4 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "License",
+   "This game assets is licensed under a CC0 1",
+   "This license is available with a FAQ at: https://creativecommons"
+  ]
+ },
  "ghostpixxells__pixelfood": {
   "ai": "No generative AI was used",
   "files": {
@@ -864,10 +1010,32 @@
    "License:"
   ]
  },
+ "luizmelo__evil-wizard": {
+  "ai": "No generative AI was used",
+  "files": {
+   "Evil Wizard.zip": "24 kB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "Credits are not required but I would appreciate it",
+   "This package can be used freely and commercially - CC0(creative commons zero)"
+  ]
+ },
  "luizmelo__evil-wizard-2": {
   "ai": "No generative AI was used",
   "files": {
    "EVil Wizard 2.zip": "71 kB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "Credits are not required but I would appreciate it",
+   "This package can be used freely and commercially - CC0(creative commons zero)"
+  ]
+ },
+ "luizmelo__martial-hero": {
+  "ai": "No generative AI was used",
+  "files": {
+   "Martial Hero.zip": "32 kB"
   },
   "license": "Creative Commons Zero v1.0 Universal",
   "terms": [
@@ -885,6 +1053,21 @@
   "terms": [
    "Credits are not required but I would appreciate it",
    "This package can be used freely and commercially - CC0(creative commons zero)"
+  ]
+ },
+ "luizmelo__monsters-creatures-fantasy": {
+  "ai": "No generative AI was used",
+  "files": {
+   "Monster_Creatures_Fantasy(Version 1.2).zip": "17 kB",
+   "Monster_Creatures_Fantasy(Version 1.3).zip": "25 kB",
+   "Monsters_Creatures_Fantasy.zip": "66 kB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "Credits are not required, but greatly appreciated",
+   "License Details:",
+   "License: CC0 (Creative Commons Zero)",
+   "This package can be used in commercial and non-commercial projects"
   ]
  },
  "luizmelo__pet-cat-pack": {
@@ -1061,6 +1244,18 @@
   "license": "CC0 1.0 Universal",
   "terms": []
  },
+ "paleto__paleto-vol01": {
+  "ai": "",
+  "files": {
+   "paleto-vol01.zip": "31 kB"
+  },
+  "license": "",
+  "terms": [
+   "CC0 — free commercial use, no attribution required",
+   "No restrictions, no attribution",
+   "🔓 LICENSE — CC0"
+  ]
+ },
  "paperhatlizard__cryos-mini-gui": {
   "ai": "No generative AI was used",
   "files": {
@@ -1083,6 +1278,21 @@
   "license": "Creative Commons Attribution v4.0 International",
   "terms": []
  },
+ "pixel-boy__ninja-adventure-asset-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "Godot Project V4.zip": "30 MB",
+   "Godot project V3 (old).zip": "8.5 MB",
+   "Ninja Adventure - Asset Pack.zip": "90 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "Attribution is not required but appreciated",
+   "Made by Pixel-Boy and AAA",
+   "They are released under the Creative Commons Zero (CC0) license",
+   "even commercial ones"
+  ]
+ },
  "pknm__ui-buttons-sound-effects-pack": {
   "ai": "No generative AI was used",
   "files": {
@@ -1093,6 +1303,21 @@
   "license": "Creative Commons Attribution v4.0 International",
   "terms": [
    "License: Creative Commons Attribution International 4"
+  ]
+ },
+ "playpug__simple-vector-ui-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "Simple Vector UI Pack DEMO": "1.1 MB",
+   "Simple Vector UI Pack v1.0": "2.2 MB"
+  },
+  "license": "",
+  "terms": [
+   "License",
+   "Redistribute within your own project",
+   "Use in commercial and non-commercial projects",
+   "⚡ CC0 License — Free for personal and commercial projects, no attribution required",
+   "💡 Attribution is appreciated but not required — if you do, please link to PlayPug on Itch"
   ]
  },
  "poohcom1__soldier-girl-sprite-pack": {
@@ -1375,6 +1600,19 @@
    "No attribution required, but if you'd like to credit me, just mention: Jonas Voland",
    "You can use, modify, and share the textures freely – even for commercial projects",
    "🧾 License:"
+  ]
+ },
+ "vurmux__urizen-onebit-tileset": {
+  "ai": "No generative AI was used",
+  "files": {
+   "urizen__2bit__free.png": "6.8 kB",
+   "urizen_onebit_tileset__v2d0.png": "307 kB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "Credits are not required, but highly appreciated :)",
+   "License:",
+   "Without any AI slop"
   ]
  },
  "vvaytoyek__abilityicon-free": {
