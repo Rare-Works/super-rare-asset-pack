@@ -349,6 +349,14 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
 - The tiles had only a number for a name; now they are called Tile 1, Tile 2 and so on.
 
+## Red Hat Boy
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator, Spriter and DragonBones are on the maker's page.
+
+## Santa Claus
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator, Spriter and DragonBones are on the maker's page.
+
 ## Free Sci-fi Platformer Tileset
 
 - Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.

@@ -1,6 +1,6 @@
 """GameArt2D's free art (https://www.gameart2d.com/freebies.html, CC0), one pack for each download. Copies the PNG and SVG files, gives numbered tiles a name,
 cuts the sheets of buttons and windows into single pictures with a name, and writes pack.json in our own words.
-Run: uv run --with pillow,numpy,scipy python -X utf8 clean.py <folder with the unpacked downloads>"""
+Run: uv run --with pillow,numpy,scipy python -X utf8 clean.py <folder with the unpacked downloads, each in its own folder named as in PACKS>"""
 import json, re, shutil, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -48,6 +48,8 @@ PACKS = {  # download: (folder, title, page, kind, about, tags)
     "freeknight": ("the-knight", "The Knight", "the-knight-free-sprites", "Characters and items", "A small knight with a big plumed helmet, sword and shield, seen from the side: stands, walks, runs, jumps, attacks, attacks in the air and falls down.", SIDE + ["knight", "fantasy", "medieval"]),
     "ninjaadventurenew": ("ninja-boy", "Ninja Adventure: Ninja Boy", "ninja-adventure---free-sprites", "Characters and items", "A ninja in dark purple, seen from the side: runs, jumps, slides, climbs, glides, strikes and throws his kunai, also in the air, and falls down. The kunai is a picture too.", SIDE + ["ninja", "japan"]),
     "ninjagirlnew": ("ninja-girl", "Ninja Girl", "ninja-girl---free-sprites", "Characters and items", "A ninja girl in red and brown, seen from the side: runs, jumps, slides, climbs, glides, strikes and throws her kunai, also in the air, and falls down. The kunai is a picture too.", SIDE + ["ninja", "japan", "girl"]),
+    "redhatboy": ("red-hat-boy", "Red Hat Boy", "red-hat-boy-free-sprites", "Characters and items", "A boy in a big red cap and blue overalls, seen from the side: stands, runs, jumps, slides, gets hurt and falls down.", SIDE + ["boy", "cute"]),
+    "santasprites": ("santa-claus", "Santa Claus", "santa-claus-free-sprites", "Characters and items", "Santa Claus with a long white beard, seen from the side: stands, walks, runs, jumps, slides and falls down.", SIDE + ["christmas", "santa", "winter"]),
     "robotfree": ("the-robot", "The Robot", "the-robot---free-sprites", "Characters and items", "A yellow robot with a blade and a gun, seen from the side: runs, jumps, slides, strikes and shoots, also on the move, and falls down. With its bullet and muzzle flash.", SIDE + ["robot", "sci-fi"]),
     "zombiefiles": ("the-zombies", "The Zombies", "the-zombies-free-sprites", "Characters and items", "A zombie boy and a zombie girl, seen from the side: each stands, walks, attacks and falls down.", SIDE + ["zombie", "halloween", "horror", "monsters"]),
     "free_plane_sprite": ("plane", "Plane", "free-plane-sprite", "Characters and items", "A chubby green plane with a pilot that flies, shoots and crashes, with its bullets and a sky to fly in.", "2d cartoon plane shooter side-scroller animated frames sky".split()),
@@ -103,13 +105,13 @@ def buttons(sheet, name, out):
 def one(job):
     name, src = job; folder, title, page, kind, about, tags = PACKS[name]; out = CLEAN / f"gameart2d__{folder}"; shutil.rmtree(out, ignore_errors=True); did = ""
     for f in sorted((src / name).rglob("*")):
-        if f.suffix.lower() not in (".png", ".svg") or "dragonbones" in f.as_posix().lower() or "__MACOSX" in f.as_posix(): continue
+        if f.suffix.lower() not in (".png", ".svg") or "dragonbones" in f.as_posix().lower() or {"db", "spriter"} & set(f.relative_to(src / name).parts) or "__MACOSX" in f.as_posix(): continue
         rel = [p for p in f.relative_to(src / name).parts if p.lower() not in ("png", "svg", "templerun")]
         if re.fullmatch(r"\d+", f.stem): rel[-1] = f"Tile {f.name}"
         if f.suffix == ".svg": rel = ["vector", rel[-1]]
         t = out / Path(*rel); t.parent.mkdir(parents=True, exist_ok=True); shutil.copyfile(f, t)
         if name in BUTTONS and f.name == "Button.png": did = buttons(f, name, out / "buttons")
-    changes = ["Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page."]
+    changes = ["Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator, Spriter and DragonBones are on the maker's page."]
     if name in BUTTONS: changes.append("The buttons were on one big sheet. Each is its own picture now, too, named after its icon; the sheet is still there. The logos of Facebook, Twitter and Google+ weren't cut out.")
     if name in WINDOWS:
         sheet, pieces = WINDOWS[name]; image = Image.open(src / name / sheet).convert("RGBA"); every = boxes(image, 24); (out / "windows").mkdir()
@@ -117,10 +119,10 @@ def one(job):
         changes.append("The windows and their parts were cut out of their sheet the same way.")
     if name in ("freetileset", "wintertileset", "deserttileset"): changes.append("The tiles had only a number for a name; now they are called Tile 1, Tile 2 and so on.")
     card = {"title": title, "maker": "Zuhria Alfitra (pzUH), GameArt2D", "page": f"https://www.gameart2d.com/{page}.html", "license": "CC0", "kind": kind, "about": about, "tags": tags,
-            "asks": "Credit isn't needed, but a link to GameArt2D.com is welcome. The maker sells more art in the same style there.", "ai": "No generative AI" if name != "hillclimb" else "The maker's page doesn't mention AI", "changes": changes}
+            "asks": "Credit isn't needed, but a link to GameArt2D.com is welcome. The maker sells more art in the same style there.", "ai": "No generative AI" if name not in ("hillclimb", "redhatboy") else "The maker's page doesn't mention AI", "changes": changes}
     (out / "pack.json").write_text(json.dumps(card, ensure_ascii=False, indent=2) + "\n", "utf-8")
     return out.name, sum(1 for f in out.rglob("*") if f.is_file()), did
 
 if __name__ == "__main__":
     with ProcessPoolExecutor(6) as pool:
-        for r in pool.map(one, [(n, Path(sys.argv[1]).resolve()) for n in PACKS]): print(*r)
+        for r in pool.map(one, [(n, Path(sys.argv[1]).resolve()) for n in PACKS if (Path(sys.argv[1]) / n).exists()]): print(*r)
