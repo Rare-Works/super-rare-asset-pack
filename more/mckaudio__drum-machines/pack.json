@@ -1,0 +1,31 @@
+{
+  "title": "Drum Machines",
+  "maker": "MckAudio",
+  "page": "https://github.com/MckAudio/MckSamplePacks",
+  "license": "CC0",
+  "kind": "Sounds and voices",
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "about": "189 single drum sounds recorded from two drum machines: bass drums, snares, hi-hats, cymbals, toms, claps, bongos, cowbells and whistles in the electronic styles of the 1980s, for rhythm games and for music a game makes as it goes.",
+  "tags": [
+    "sounds",
+    "drums",
+    "percussion",
+    "electronic",
+    "retro",
+    "80s",
+    "beat",
+    "rhythm",
+    "music",
+    "samples",
+    "sampler",
+    "kick",
+    "snare",
+    "hi-hat",
+    "clap"
+  ],
+  "changes": [
+    "The numbers at the end, such as 808 and 909, are the styles the machine calls them by.",
+    "The repo's other two machines stayed out: they play recordings of their manufacturer, and a copy of those is not the repo owner's to give away."
+  ]
+}

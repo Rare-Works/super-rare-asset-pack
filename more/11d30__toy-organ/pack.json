@@ -1,0 +1,29 @@
+{
+  "title": "Toy Organ",
+  "maker": "11d30",
+  "page": "https://github.com/quedayone/Bontempi-X201",
+  "license": "CC0",
+  "kind": "Sounds and voices",
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "about": "92 sounds of a small Italian home keyboard: its horn, oboe, organ, piano and strings, four notes in each of three octaves, bass with chords, and six rhythms such as tango, waltz and disco, whole and as single drums.",
+  "tags": [
+    "sounds",
+    "music",
+    "instrument",
+    "organ",
+    "keyboard",
+    "toy",
+    "retro",
+    "lo-fi",
+    "notes",
+    "samples",
+    "sampler",
+    "drums",
+    "loops"
+  ],
+  "changes": [
+    "Only the plain sounds are here; the copies for music programs are in the repo.",
+    "The notes have plain names, such as organ-d-sharp-2."
+  ]
+}

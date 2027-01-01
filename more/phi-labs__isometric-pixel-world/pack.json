@@ -1,0 +1,33 @@
+{
+  "title": "Isometric Pixel World",
+  "maker": "Phi Labs",
+  "page": "https://github.com/PHI-LABS-INC/phi-objects",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "about": "280 isometric pixel pieces by the studio eBoy and others for Phi's online world: a dungeon, streets, a building site, a factory, a beach, space and neon city, with people, robots, vehicles, board games and two sets of ground.",
+  "tags": [
+    "isometric",
+    "pixel-art",
+    "city",
+    "dungeon",
+    "street",
+    "factory",
+    "beach",
+    "space",
+    "cyberpunk",
+    "tiles",
+    "buildings",
+    "characters",
+    "vehicles",
+    "robots",
+    "aliens",
+    "construction"
+  ],
+  "changes": [
+    "Most pieces that show the logo of a company or of Phi stayed out; the maker's CC0 does not cover other companies' logos.",
+    "New plain names, in folders by theme.",
+    "Only the original size is here; for a larger one, scale by whole numbers without smoothing."
+  ]
+}

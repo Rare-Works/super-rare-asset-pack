@@ -1,0 +1,32 @@
+{
+  "title": "Duelyst Fighters",
+  "maker": "Counterplay Games",
+  "page": "https://github.com/open-duelyst/duelyst",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "687 animated pixel fighters and creatures from the strategy game Duelyst, seen from the side: knights, ninjas, demons, dinosaurs, golems, dragons and mechs that idle, run, attack, get hit and die, 54583 frames in all.",
+  "tags": [
+    "pixel art",
+    "animated",
+    "character",
+    "side view",
+    "fantasy",
+    "monster",
+    "knight",
+    "ninja",
+    "demon",
+    "dragon",
+    "dinosaur",
+    "golem",
+    "robot",
+    "mage",
+    "warrior",
+    "strategy",
+    "card game",
+    "enemy",
+    "boss",
+    "sprite sheet"
+  ],
+  "ai": "no",
+  "changes": "Every piece is one sheet with cells of one size and a row for each move, with a frame list that holds the game's own timing. Names that say what it shows."
+}

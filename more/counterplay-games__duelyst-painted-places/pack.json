@@ -1,0 +1,32 @@
+{
+  "title": "Duelyst Painted Places",
+  "maker": "Counterplay Games",
+  "page": "https://github.com/open-duelyst/duelyst",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "163 large painted pictures of fantasy places from the strategy game Duelyst: canyons, caves, ruins, deserts, ice and jungles, tall ones for phones and menus, 12 battle boards and 6 scenes in layers that can move at their own speed.",
+  "tags": [
+    "background",
+    "painted",
+    "fantasy",
+    "landscape",
+    "parallax",
+    "layers",
+    "battle",
+    "board",
+    "desert",
+    "ice",
+    "jungle",
+    "cave",
+    "canyon",
+    "ruins",
+    "gate",
+    "city",
+    "menu",
+    "loading screen",
+    "concept art",
+    "strategy"
+  ],
+  "ai": "no",
+  "changes": "The large version of each picture, with a name that says what it shows. Full figures are cut to what is painted, and the loot crates put together from their parts."
+}

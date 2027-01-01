@@ -1,0 +1,17 @@
+Decay Textures
+by darriagada
+https://github.com/darriagada/Decay-Textures
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Decay Textures by darriagada, https://github.com/darriagada/Decay-Textures, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- The pictures were up to 4,272 pixels wide and are 2,048 now.
+- Stains that were all but empty stayed out. The repo also has them for Adobe Illustrator.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

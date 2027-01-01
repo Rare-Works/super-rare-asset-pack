@@ -1,0 +1,17 @@
+Drum Machines
+by MckAudio
+https://github.com/MckAudio/MckSamplePacks
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Drum Machines by MckAudio, https://github.com/MckAudio/MckSamplePacks, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- The numbers at the end, such as 808 and 909, are the styles the machine calls them by.
+- The repo's other two machines stayed out: they play recordings of their manufacturer, and a copy of those is not the repo owner's to give away.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

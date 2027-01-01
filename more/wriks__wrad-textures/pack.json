@@ -1,0 +1,33 @@
+{
+  "title": "Wrad Textures",
+  "maker": "wriks",
+  "page": "https://github.com/wwwriks/wrad-textures",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "about": "149 textures from photos for first-person shooters and horror games in the style of the 1990s: 83 that repeat without a seam, such as brick, concrete, rust, wood and grass, and 66 photos of doors, windows, machines, rubble and animals.",
+  "tags": [
+    "textures",
+    "photo",
+    "seamless",
+    "retro",
+    "horror",
+    "fps",
+    "industrial",
+    "urban",
+    "brick",
+    "concrete",
+    "rust",
+    "metal",
+    "wood",
+    "doors",
+    "windows",
+    "grunge"
+  ],
+  "changes": [
+    "Photos larger than 2,048 pixels were made smaller.",
+    "Pictures without see-through parts are .jpg files now.",
+    "Left out: graffiti by others, a sign, two photos put together, and two with a company's name on them."
+  ]
+}

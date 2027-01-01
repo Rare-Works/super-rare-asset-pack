@@ -1,0 +1,29 @@
+{
+  "title": "Duelyst Spell Icons",
+  "maker": "Counterplay Games",
+  "page": "https://github.com/open-duelyst/duelyst",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "372 animated pixel icons for spells and magic items from the strategy game Duelyst: fire, ice, light, shadow, nature, weapons and armor, most with a calm loop and a livelier one for when it is picked.",
+  "tags": [
+    "pixel art",
+    "icon",
+    "spell",
+    "skill",
+    "ability",
+    "magic",
+    "animated",
+    "fantasy",
+    "rpg",
+    "card game",
+    "artifact",
+    "item",
+    "weapon",
+    "armor",
+    "fire",
+    "ice",
+    "sprite sheet"
+  ],
+  "ai": "no",
+  "changes": "Every piece is one sheet with cells of one size and a row for each move, with a frame list that holds the game's own timing. Names that say what it shows."
+}

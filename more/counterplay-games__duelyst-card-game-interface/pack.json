@@ -1,0 +1,32 @@
+{
+  "title": "Duelyst Card Game Interface",
+  "maker": "Counterplay Games",
+  "page": "https://github.com/open-duelyst/duelyst",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "440 pieces of the interface of the card game Duelyst: card frames and backs in many colors, glowing buttons, panels, rings, crests, ranks, loot crates with keys, orbs, gems, rune signs, cursors, board markers and soft particles.",
+  "tags": [
+    "interface",
+    "ui",
+    "card game",
+    "card",
+    "card back",
+    "card frame",
+    "button",
+    "panel",
+    "crest",
+    "rank",
+    "badge",
+    "loot box",
+    "key",
+    "gem",
+    "orb",
+    "rune",
+    "cursor",
+    "particle",
+    "fantasy",
+    "sci-fi"
+  ],
+  "ai": "no",
+  "changes": "The large version of each picture, with a name that says what it shows. Full figures are cut to what is painted, and the loot crates put together from their parts."
+}

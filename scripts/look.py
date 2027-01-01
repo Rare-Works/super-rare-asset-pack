@@ -41,7 +41,7 @@ def sheet(blender, pack, only=""):
     from PIL import Image, ImageDraw
     to = Path(__file__).resolve().parent.parent / "more" / pack.name; to.mkdir(parents=True, exist_ok=True)
     if json.loads((pack / "pack.json").read_text("utf-8"))["kind"] == "Fonts": letters(pack).save(to / "look.jpg", quality=90); return print(pack.name)
-    models, pictures = sorted(pack.rglob("*.glb")), [f for f in sorted(pack.rglob("*.png")) if "textures" not in f.parts]
+    models, pictures = sorted(pack.rglob("*.glb")), [f for f in sorted([*pack.rglob("*.png"), *pack.rglob("*.jpg")]) if "textures" not in f.parts]
     some = [f for f in models or pictures if only in f.relative_to(pack).as_posix()]; some = [some[i * len(some) // min(24, len(some))] for i in range(min(24, len(some)))]
     if not some: return print("nothing to draw", pack.name)
     with tempfile.TemporaryDirectory() as t:
@@ -53,6 +53,8 @@ def sheet(blender, pack, only=""):
             a = Image.open(d).convert("RGBA")
             views = json.loads(f.with_suffix(".json").read_text("utf-8")) if f.with_suffix(".json").exists() else {}
             if isinstance(views, dict) and "frame_size" in views: a = a.crop((0, 0, *views["frame_size"]))   # a column of views: show the first
+            elif isinstance(views, dict) and views.get("meta", {}).get("frameTags"):   # moves in one sheet: the middle of the first one, cut to what is drawn
+                move = views["meta"]["frameTags"][0]; c = views["frames"][(move["from"] + move["to"]) // 2]["frame"]; a = a.crop((c["x"], c["y"], c["x"] + c["w"], c["y"] + c["h"])); a = a.crop(a.getbbox())
             if max(a.size) <= 90: a = a.resize([s * (180 // max(a.size)) for s in a.size], Image.NEAREST)
             a.thumbnail((180, 180)); x, y = i % across * 184, i // across * 200; im.paste(a, (x + 2 + (180 - a.width) // 2, y + 2 + (180 - a.height) // 2), a); text.text((x + 4, y + 184), (f.stem if [g.stem for g in some].count(f.stem) == 1 else f.parent.name)[:30], fill="white" if not models else "black")
     im.save(to / "look.jpg", quality=86); print(pack.name, len(some))

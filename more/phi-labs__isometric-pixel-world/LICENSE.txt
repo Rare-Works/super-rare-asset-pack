@@ -1,0 +1,18 @@
+Isometric Pixel World
+by Phi Labs
+https://github.com/PHI-LABS-INC/phi-objects
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Isometric Pixel World by Phi Labs, https://github.com/PHI-LABS-INC/phi-objects, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- Most pieces that show the logo of a company or of Phi stayed out; the maker's CC0 does not cover other companies' logos.
+- New plain names, in folders by theme.
+- Only the original size is here; for a larger one, scale by whole numbers without smoothing.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

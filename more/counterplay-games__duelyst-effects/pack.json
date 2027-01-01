@@ -1,0 +1,28 @@
+{
+  "title": "Duelyst Effects",
+  "maker": "Counterplay Games",
+  "page": "https://github.com/open-duelyst/duelyst",
+  "license": "CC0",
+  "kind": "Effects",
+  "about": "207 animated pixel effects from the strategy game Duelyst: explosions, slashes, beams, lightning, fire, ice, portals, shields, smoke and big summoning signs.",
+  "tags": [
+    "pixel art",
+    "effect",
+    "vfx",
+    "animated",
+    "explosion",
+    "slash",
+    "magic",
+    "spell",
+    "lightning",
+    "fire",
+    "ice",
+    "portal",
+    "smoke",
+    "impact",
+    "beam",
+    "sprite sheet"
+  ],
+  "ai": "no",
+  "changes": "Every piece is one sheet with cells of one size and a row for each move, with a frame list that holds the game's own timing. Names that say what it shows."
+}

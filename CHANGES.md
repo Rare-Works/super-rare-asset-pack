@@ -6,6 +6,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: 62 x an animated picture of what is there as a sheet or frames.
 
+## Toy Organ
+
+- Only the plain sounds are here; the copies for music programs are in the repo.
+- The notes have plain names, such as organ-d-sharp-2.
+
 ## City Environment Pack
 
 - These models were on 3DModelsCC0, a site that has closed. The maker put them on itch.io.
@@ -164,6 +169,975 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 50 x leftover of a program (Unity, Ableton, Paint.NET and so on).
 - Left out: 100 x the same sound in another format (wav or ogg is there).
 
+## Duelyst Card Game Interface
+
+- T
+- h
+- e
+-  
+- l
+- a
+- r
+- g
+- e
+-  
+- v
+- e
+- r
+- s
+- i
+- o
+- n
+-  
+- o
+- f
+-  
+- e
+- a
+- c
+- h
+-  
+- p
+- i
+- c
+- t
+- u
+- r
+- e
+- ,
+-  
+- w
+- i
+- t
+- h
+-  
+- a
+-  
+- n
+- a
+- m
+- e
+-  
+- t
+- h
+- a
+- t
+-  
+- s
+- a
+- y
+- s
+-  
+- w
+- h
+- a
+- t
+-  
+- i
+- t
+-  
+- s
+- h
+- o
+- w
+- s
+- .
+-  
+- F
+- u
+- l
+- l
+-  
+- f
+- i
+- g
+- u
+- r
+- e
+- s
+-  
+- a
+- r
+- e
+-  
+- c
+- u
+- t
+-  
+- t
+- o
+-  
+- w
+- h
+- a
+- t
+-  
+- i
+- s
+-  
+- p
+- a
+- i
+- n
+- t
+- e
+- d
+- ,
+-  
+- a
+- n
+- d
+-  
+- t
+- h
+- e
+-  
+- l
+- o
+- o
+- t
+-  
+- c
+- r
+- a
+- t
+- e
+- s
+-  
+- p
+- u
+- t
+-  
+- t
+- o
+- g
+- e
+- t
+- h
+- e
+- r
+-  
+- f
+- r
+- o
+- m
+-  
+- t
+- h
+- e
+- i
+- r
+-  
+- p
+- a
+- r
+- t
+- s
+- .
+
+## Duelyst Effects
+
+- E
+- v
+- e
+- r
+- y
+-  
+- p
+- i
+- e
+- c
+- e
+-  
+- i
+- s
+-  
+- o
+- n
+- e
+-  
+- s
+- h
+- e
+- e
+- t
+-  
+- w
+- i
+- t
+- h
+-  
+- c
+- e
+- l
+- l
+- s
+-  
+- o
+- f
+-  
+- o
+- n
+- e
+-  
+- s
+- i
+- z
+- e
+-  
+- a
+- n
+- d
+-  
+- a
+-  
+- r
+- o
+- w
+-  
+- f
+- o
+- r
+-  
+- e
+- a
+- c
+- h
+-  
+- m
+- o
+- v
+- e
+- ,
+-  
+- w
+- i
+- t
+- h
+-  
+- a
+-  
+- f
+- r
+- a
+- m
+- e
+-  
+- l
+- i
+- s
+- t
+-  
+- t
+- h
+- a
+- t
+-  
+- h
+- o
+- l
+- d
+- s
+-  
+- t
+- h
+- e
+-  
+- g
+- a
+- m
+- e
+- '
+- s
+-  
+- o
+- w
+- n
+-  
+- t
+- i
+- m
+- i
+- n
+- g
+- .
+-  
+- N
+- a
+- m
+- e
+- s
+-  
+- t
+- h
+- a
+- t
+-  
+- s
+- a
+- y
+-  
+- w
+- h
+- a
+- t
+-  
+- i
+- t
+-  
+- s
+- h
+- o
+- w
+- s
+- .
+
+## Duelyst Fighters
+
+- E
+- v
+- e
+- r
+- y
+-  
+- p
+- i
+- e
+- c
+- e
+-  
+- i
+- s
+-  
+- o
+- n
+- e
+-  
+- s
+- h
+- e
+- e
+- t
+-  
+- w
+- i
+- t
+- h
+-  
+- c
+- e
+- l
+- l
+- s
+-  
+- o
+- f
+-  
+- o
+- n
+- e
+-  
+- s
+- i
+- z
+- e
+-  
+- a
+- n
+- d
+-  
+- a
+-  
+- r
+- o
+- w
+-  
+- f
+- o
+- r
+-  
+- e
+- a
+- c
+- h
+-  
+- m
+- o
+- v
+- e
+- ,
+-  
+- w
+- i
+- t
+- h
+-  
+- a
+-  
+- f
+- r
+- a
+- m
+- e
+-  
+- l
+- i
+- s
+- t
+-  
+- t
+- h
+- a
+- t
+-  
+- h
+- o
+- l
+- d
+- s
+-  
+- t
+- h
+- e
+-  
+- g
+- a
+- m
+- e
+- '
+- s
+-  
+- o
+- w
+- n
+-  
+- t
+- i
+- m
+- i
+- n
+- g
+- .
+-  
+- N
+- a
+- m
+- e
+- s
+-  
+- t
+- h
+- a
+- t
+-  
+- s
+- a
+- y
+-  
+- w
+- h
+- a
+- t
+-  
+- i
+- t
+-  
+- s
+- h
+- o
+- w
+- s
+- .
+
+## Duelyst Heroes
+
+- T
+- h
+- e
+-  
+- l
+- a
+- r
+- g
+- e
+-  
+- v
+- e
+- r
+- s
+- i
+- o
+- n
+-  
+- o
+- f
+-  
+- e
+- a
+- c
+- h
+-  
+- p
+- i
+- c
+- t
+- u
+- r
+- e
+- ,
+-  
+- w
+- i
+- t
+- h
+-  
+- a
+-  
+- n
+- a
+- m
+- e
+-  
+- t
+- h
+- a
+- t
+-  
+- s
+- a
+- y
+- s
+-  
+- w
+- h
+- a
+- t
+-  
+- i
+- t
+-  
+- s
+- h
+- o
+- w
+- s
+- .
+-  
+- F
+- u
+- l
+- l
+-  
+- f
+- i
+- g
+- u
+- r
+- e
+- s
+-  
+- a
+- r
+- e
+-  
+- c
+- u
+- t
+-  
+- t
+- o
+-  
+- w
+- h
+- a
+- t
+-  
+- i
+- s
+-  
+- p
+- a
+- i
+- n
+- t
+- e
+- d
+- ,
+-  
+- a
+- n
+- d
+-  
+- t
+- h
+- e
+-  
+- l
+- o
+- o
+- t
+-  
+- c
+- r
+- a
+- t
+- e
+- s
+-  
+- p
+- u
+- t
+-  
+- t
+- o
+- g
+- e
+- t
+- h
+- e
+- r
+-  
+- f
+- r
+- o
+- m
+-  
+- t
+- h
+- e
+- i
+- r
+-  
+- p
+- a
+- r
+- t
+- s
+- .
+
+## Duelyst Painted Places
+
+- T
+- h
+- e
+-  
+- l
+- a
+- r
+- g
+- e
+-  
+- v
+- e
+- r
+- s
+- i
+- o
+- n
+-  
+- o
+- f
+-  
+- e
+- a
+- c
+- h
+-  
+- p
+- i
+- c
+- t
+- u
+- r
+- e
+- ,
+-  
+- w
+- i
+- t
+- h
+-  
+- a
+-  
+- n
+- a
+- m
+- e
+-  
+- t
+- h
+- a
+- t
+-  
+- s
+- a
+- y
+- s
+-  
+- w
+- h
+- a
+- t
+-  
+- i
+- t
+-  
+- s
+- h
+- o
+- w
+- s
+- .
+-  
+- F
+- u
+- l
+- l
+-  
+- f
+- i
+- g
+- u
+- r
+- e
+- s
+-  
+- a
+- r
+- e
+-  
+- c
+- u
+- t
+-  
+- t
+- o
+-  
+- w
+- h
+- a
+- t
+-  
+- i
+- s
+-  
+- p
+- a
+- i
+- n
+- t
+- e
+- d
+- ,
+-  
+- a
+- n
+- d
+-  
+- t
+- h
+- e
+-  
+- l
+- o
+- o
+- t
+-  
+- c
+- r
+- a
+- t
+- e
+- s
+-  
+- p
+- u
+- t
+-  
+- t
+- o
+- g
+- e
+- t
+- h
+- e
+- r
+-  
+- f
+- r
+- o
+- m
+-  
+- t
+- h
+- e
+- i
+- r
+-  
+- p
+- a
+- r
+- t
+- s
+- .
+
+## Duelyst Spell Icons
+
+- E
+- v
+- e
+- r
+- y
+-  
+- p
+- i
+- e
+- c
+- e
+-  
+- i
+- s
+-  
+- o
+- n
+- e
+-  
+- s
+- h
+- e
+- e
+- t
+-  
+- w
+- i
+- t
+- h
+-  
+- c
+- e
+- l
+- l
+- s
+-  
+- o
+- f
+-  
+- o
+- n
+- e
+-  
+- s
+- i
+- z
+- e
+-  
+- a
+- n
+- d
+-  
+- a
+-  
+- r
+- o
+- w
+-  
+- f
+- o
+- r
+-  
+- e
+- a
+- c
+- h
+-  
+- m
+- o
+- v
+- e
+- ,
+-  
+- w
+- i
+- t
+- h
+-  
+- a
+-  
+- f
+- r
+- a
+- m
+- e
+-  
+- l
+- i
+- s
+- t
+-  
+- t
+- h
+- a
+- t
+-  
+- h
+- o
+- l
+- d
+- s
+-  
+- t
+- h
+- e
+-  
+- g
+- a
+- m
+- e
+- '
+- s
+-  
+- o
+- w
+- n
+-  
+- t
+- i
+- m
+- i
+- n
+- g
+- .
+-  
+- N
+- a
+- m
+- e
+- s
+-  
+- t
+- h
+- a
+- t
+-  
+- s
+- a
+- y
+-  
+- w
+- h
+- a
+- t
+-  
+- i
+- t
+-  
+- s
+- h
+- o
+- w
+- s
+- .
+
 ## Icons Essential Pack [80 FREE ICONS]
 
 - Left out: 1 x a game engine can't open it (the drawing program's own file).
@@ -185,6 +1159,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 6 x the same model in another format (glb is there).
 - Left out: 6 x the same model as an FBX (glb is there, with its pictures inside).
 - Left out: 6 x a picture that is inside the models already.
+
+## Decay Textures
+
+- The pictures were up to 4,272 pixels wide and are 2,048 now.
+- Stains that were all but empty stayed out. The repo also has them for Adobe Illustrator.
 
 ## monogram
 
@@ -244,6 +1223,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - The numbered pictures have names now that say what they show.
 - Left out: the 64 px copies of the same pictures.
+
+## Royalty Free Music
+
+- The cover picture inside each file is gone, which saves space; the sound is the same.
 
 ## Free VN Fem Voice Pack
 
@@ -789,6 +1772,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Fonts of 12 makers, put together here, each in its own folder with its license.
 - Each font is there once, as .ttf, or as .otf where there is no .ttf.
 
+## Drum Machines
+
+- The numbers at the end, such as 808 and 909, are the styles the machine calls them by.
+- The repo's other two machines stayed out: they play recordings of their manufacturer, and a copy of those is not the repo owner's to give away.
+
 ## Free 16x16 Assorted RPG Icons
 
 - Left out: 1 x advert, banner, preview or screenshot.
@@ -899,6 +1887,12 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 36 x the same model in another format (glb is there).
 - Left out: 12 x the same model as an FBX (glb is there, with its pictures inside).
 - Left out: 45 x a picture that is inside the models already.
+
+## Isometric Pixel World
+
+- Most pieces that show the logo of a company or of Phi stayed out; the maker's CC0 does not cover other companies' logos.
+- New plain names, in folders by theme.
+- Only the original size is here; for a larger one, scale by whole numbers without smoothing.
 
 ## Ninja Adventure
 
@@ -1413,6 +2407,12 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## WRAD Arms
 
 - Left out: the same arms as FBX, OBJ and for Blender. The .glb has the pale skin inside; put "skin dark.png" on it for the other. The arms were about nine times too big for a game that counts in meters, and were made as long as real ones.
+
+## Wrad Textures
+
+- Photos larger than 2,048 pixels were made smaller.
+- Pictures without see-through parts are .jpg files now.
+- Left out: graffiti by others, a sign, two photos put together, and two with a company's name on them.
 
 ## SFX Kit
 

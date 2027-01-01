@@ -1,0 +1,31 @@
+{
+  "title": "Duelyst Heroes",
+  "maker": "Counterplay Games",
+  "page": "https://github.com/open-duelyst/duelyst",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "463 painted pictures of the heroes of the strategy game Duelyst: full figures, portraits and badges of 18 heroes, their faces in 11 moods from happy to asleep for dialogs and chat, and square faces of other fighters and monsters.",
+  "tags": [
+    "character",
+    "portrait",
+    "face",
+    "emote",
+    "expression",
+    "dialog",
+    "avatar",
+    "fantasy",
+    "hero",
+    "knight",
+    "ninja",
+    "demon",
+    "monster",
+    "villain",
+    "boss",
+    "painted",
+    "card game",
+    "visual novel",
+    "profile picture"
+  ],
+  "ai": "no",
+  "changes": "The large version of each picture, with a name that says what it shows. Full figures are cut to what is painted, and the loot crates put together from their parts."
+}
