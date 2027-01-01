@@ -34,6 +34,7 @@ def blender():
         for o in objects: o.matrix_world = move @ o.matrix_world
         to.parent.mkdir(parents=True, exist_ok=True); bpy.ops.export_scene.gltf(filepath=str(to), export_format="GLB", use_selection=True, export_animations=False, export_apply=False, export_cameras=False, export_lights=False)
         print("SIZE", to.stem, [round(x * by, 3) for x in hi - lo], sum(len(p.vertices) - 2 for o in objects for p in o.data.polygons), flush=True)
+    shutil.rmtree(WORK / "blend", ignore_errors=True)  # so that nothing of an earlier run stays
     for model, (pack, name, by, most, out) in MODELS.items():
         bpy.ops.wm.read_factory_settings(use_empty=True); bpy.ops.import_scene.gltf(filepath=str(next((WORK / model).glob("*.gltf")))); M = [o for o in bpy.data.objects if o.type == "MESH" and o.name not in out and "Icosphere" not in o.name]
         if model != "ABeautifulGame": save(M, WORK / "blend" / pack / (name + ".glb"), by, most); continue
