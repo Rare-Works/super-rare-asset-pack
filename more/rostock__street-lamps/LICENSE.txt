@@ -1,0 +1,21 @@
+Street Lamps
+by Hanse- und Universitätsstadt Rostock
+https://github.com/rostock/3DModels
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Street Lamps by Hanse- und Universitätsstadt Rostock, https://github.com/rostock/3DModels, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- The whole lamps were put together by us from the city's poles, arms and heads, at the places its file names give.
+- The files were called by product names or numbers; now each says what it looks like. The list names.txt has both.
+- Poles and arms were only there as .obj; now they are .glb. Arms and heads all point the same way.
+- Pictures whose origin the repo doesn't tell were replaced by their plain color. The city's own photos stayed.
+- The glass of the round white lamp faced inward, so a game would not draw it; now both sides are drawn.
+- Models that were there twice are there once.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

@@ -1,0 +1,529 @@
+# number | English name | words on the sign, in German
+== warnings
+101|danger
+101-10|low planes, placed right
+101-11|pedestrian crossing ahead, placed right
+101-12|cattle, placed right
+101-13|horse riders, placed right
+101-14|toads crossing, placed right
+101-15|falling rocks, placed right
+101-20|low planes, placed left
+101-21|pedestrian crossing ahead, placed left
+101-22|cattle, placed left
+101-23|horse riders, placed left
+101-24|toads crossing, placed left
+101-25|falling rocks, placed left
+101-51|snow or ice
+101-52|loose gravel
+101-53|river bank or quay
+101-54|low trees
+101-55|drawbridge
+102|crossroads, give way to the right
+103-10|curve left
+103-20|curve right
+105-10|double curve, first left
+105-20|double curve, first right
+108-*|steep hill down * percent
+110-*|steep hill up * percent
+112|bumpy road
+114|slippery road
+117-10|side wind from the right
+117-20|side wind from the left
+120|road narrows on both sides
+121-10|road narrows on the right
+121-20|road narrows on the left
+123|road works
+124|traffic jam
+125|two-way traffic
+131|traffic lights
+133-10|pedestrians, placed right
+133-20|pedestrians, placed left
+136-10|children, placed right
+136-20|children, placed left
+138-10|cyclists, placed right
+138-20|cyclists, placed left
+142-10|deer, placed right
+142-20|deer, placed left
+151|railway crossing
+301|right of way at the next crossing
+== railway crossings
+157-10|marker three stripes, placed right
+157-11|marker three stripes 150 m, placed right
+157-20|marker three stripes, placed left
+157-21|marker three stripes 150 m, placed left
+159-10|marker two stripes, placed right
+159-11|marker two stripes 100 m, placed right
+159-20|marker two stripes, placed left
+159-21|marker two stripes 100 m, placed left
+162-10|marker one stripe, placed right
+162-11|marker one stripe 50 m, placed right
+162-20|marker one stripe, placed left
+162-21|marker one stripe 50 m, placed left
+201-50|railway cross, upright
+201-51|railway cross with power line, upright
+201-52|railway cross, lying
+201-53|railway cross with power line, lying
+== right of way and directions
+205|give way
+206|stop
+208|give way to oncoming traffic
+308|priority over oncoming traffic
+306|priority road
+307|priority road ends
+209|turn right
+209-10|turn left
+209-30|straight ahead only
+211|turn right here
+211-10|turn left here
+214|straight ahead or right
+214-10|straight ahead or left
+214-30|left or right
+215|roundabout
+220-10|one-way street left|Einbahnstraße
+220-20|one-way street right|Einbahnstraße
+222|pass on the right
+222-10|pass on the left
+267|no entry
+272|no u-turn
+== ways and zones
+237|bicycle path
+238|bridle path
+239|footpath
+240|shared path for walkers and cyclists
+241-30|split path, cyclists left and walkers right
+241-31|split path, walkers left and cyclists right
+242.1|pedestrian zone|ZONE
+242.2|pedestrian zone ends|ZONE
+244.1|bicycle street|Fahrradstraße
+244.2|bicycle street ends|Fahrradstraße
+245|bus lane
+270.1|low emission zone|Umwelt ZONE
+270.2|low emission zone ends|Umwelt ZONE
+274.1|30 zone|ZONE
+274.1-20|20 zone|ZONE
+274.2|30 zone ends|ZONE
+274.2-20|20 zone ends|ZONE
+290.1|no parking zone|ZONE
+290.2|no parking zone ends|ZONE
+314.1|paid parking zone|ZONE
+314.2|paid parking zone ends|ZONE
+325.1|home zone
+325.2|home zone ends
+== bans
+250|no vehicles
+251|no cars
+253|no trucks
+254|no bicycles
+255|no motorcycles
+257-50|no mopeds
+257-51|no horse riders
+257-52|no horse carriages
+257-53|no cattle
+257-54|no buses
+257-55|no passenger cars
+257-56|no cars with trailers
+257-57|no trucks with trailers
+257-58|no tractors
+259|no pedestrians
+260|no motorcycles or cars
+261|no dangerous goods
+262|weight limit 5.5 t
+263|axle load limit 8 t
+264-2|width limit 2 m
+264-2,3|width limit 2.3 m
+265|height limit 3.8 m
+265-4,2|height limit 4.2 m
+266|length limit 10 m
+268|snow chains required
+269|no loads that endanger water
+273|keep 70 m distance
+276|no overtaking
+277|no overtaking for trucks
+280|no overtaking ends
+281|no overtaking for trucks ends
+282|all limits end
+390|truck toll|MAUT
+390.2|truck toll ends|MAUT
+391|toll road|MAUT
+== speed
+274-*|speed limit *
+278-*|speed limit * ends
+275|minimum speed 30
+279|minimum speed 30 ends
+== stopping and parking
+283|no stopping
+283-10|no stopping, begins, placed right
+283-11|no stopping, begins, placed left
+283-20|no stopping, ends, placed right
+283-21|no stopping, ends, placed left
+283-30|no stopping, middle, placed right
+283-31|no stopping, middle, placed left
+286|no parking
+286-10|no parking, begins, placed right
+286-11|no parking, begins, placed left
+286-20|no parking, ends, placed right
+286-21|no parking, ends, placed left
+286-30|no parking, middle, placed right
+286-31|no parking, middle, placed left
+229|taxi stand|TAXI
+229-10|taxi stand, begins, placed right|TAXI
+229-11|taxi stand, begins, placed left|TAXI
+229-20|taxi stand, ends, placed right|TAXI
+229-21|taxi stand, ends, placed left|TAXI
+229-30|taxi stand, middle, placed right|TAXI
+229-31|taxi stand, middle, placed left|TAXI
+314|parking
+314-10|parking, arrow left
+314-20|parking, arrow right
+314-30|parking, arrows both ways
+314-50|parking garage
+315-55|parking on the sidewalk, straight in
+315-66|parking on the sidewalk, straight in, arrow left
+315-71|parking on the sidewalk, along the road, arrow left
+315-88|parking on the sidewalk, along the road, arrows both ways
+316|park and ride|P+R
+316-50|park and share a ride|P+M
+317|parking for hikers
+224|bus or tram stop
+224-51|school bus stop|Schulbus werktags 7-9h 11-13h außer samstags
+== information
+327|tunnel
+327-50|tunnel 800 m
+327-51|tunnel 5 km
+328|emergency bay
+330.1|motorway begins
+330.2|motorway ends
+331.1|expressway begins
+331.2|expressway ends
+350-10|pedestrian crossing, placed right
+350-20|pedestrian crossing, placed left
+354|water protection area|Wasserschutzgebiet
+356|school crossing guard|Verkehrshelfer
+357|dead end
+357-50|dead end, open for walkers and cyclists
+357-51|dead end, open for walkers
+357-52|dead end, open for cyclists
+358|first aid
+363|police|Polizei
+365-50|telephone
+365-51|emergency telephone|SOS
+365-52|gas station
+365-52alt|emergency call|Notruf
+365-53|gas station, autogas|LPG
+365-54|gas station, natural gas|CNG
+365-55|hotel
+365-56|restaurant
+365-57|snack bar or cafe
+365-58|toilets|WC
+365-59|church
+365-60|campsite for tents and caravans
+365-60alt|campsite for tents and caravans, tall
+365-61|information
+365-62|car repair
+365-63|stairs up
+365-64|stairs down
+365-65|charging station
+365-66|gas station, hydrogen|H2
+365-67|motorhome park
+365-68|motorhome and caravan park
+385|village name|Weiler
+386.1-53|river name|Neckar
+== detours
+422-10|trucks, arrow left
+422-12|dangerous goods, arrow left
+422-13|dangerous goods, arrow ahead left
+422-14|water endangering loads, arrow left
+422-15|water endangering loads, arrow ahead left
+422-16|bicycles, arrow left
+422-17|bicycles, arrow ahead left
+422-30|trucks, arrow ahead
+422-32|dangerous goods, arrow ahead
+422-34|water endangering loads, arrow ahead
+422-36|bicycles, arrow ahead
+442-10|trucks, left turn ahead
+442-11|dangerous goods, left turn ahead
+442-12|water endangering loads, left turn ahead
+442-13|bicycles, left turn ahead
+442-50|trucks
+442-51|dangerous goods
+442-52|water endangering loads
+442-53|bicycles
+455.1|detour, arrow ahead|U
+455.1-10|detour, left turn ahead|U
+455.1-11|detour, arrow left|U
+455.1-12|detour, arrow ahead left|U
+455.1-50|detour|U
+455.2|detour ends|U
+460-10|motorway detour, left turn ahead|U 22
+460-12|motorway detour, arrow ahead left|U 22
+460-30|motorway detour, arrow ahead|U 22
+460-50|motorway detour|U 22
+460-100|motorway detour, arrow left|U 22
+590-10|block drive instead of a left turn
+== exits
+450-50|motorway exit 100 m
+450-51|motorway exit 200 m
+450-52|motorway exit 300 m
+450-53|road exit 100 m
+450-54|road exit 200 m
+450-55|road exit 300 m
+== lanes
+501-11|two lanes cross to the other side, left
+501-14|three lanes split, one crosses left
+501-16|two lanes split, left one crosses left
+501-26|two lanes split, left one crosses right
+505-11|two lanes cross left, width limit 2 m
+505-12|three lanes cross left, width limit 2.2 m
+511-11|two lanes shift left
+511-26|two lanes shift right, divided
+513-10|one lane shifts left and back
+514-10|two-way road shifts left and back
+515-11|two lanes shift left, width limit 2 m
+521-30|two lanes
+522-31|two lanes and one oncoming
+523-30|two lanes, speed limit 80 on the right
+524|two lanes, no trucks on the left
+524-31|three lanes, no trucks on two
+525-31|three lanes with minimum speeds 80 and 50
+526-31|two lanes and one oncoming, minimum speed 50
+531-10|two lanes become one, right one ends
+532-10|right lane ends, oncoming traffic
+533-20|three lanes become two, right one joins another road
+535-11|three lanes become two, minimum speeds end
+536-20|left lane ends, oncoming traffic, minimum speed ends
+537-30|two lanes, speed limit 80 on the right ends
+541-11|third lane begins on the left
+542-10|second lane begins on the left, oncoming traffic
+545-11|third lane begins on the left, minimum speeds 80 and 50
+546-10|second lane begins on the left, oncoming traffic, minimum speed 50
+550-21|third lane begins on the right
+551-21|lane joins from the right
+== barriers
+605-10|beacon, stripes up to the right
+605-11|beacon, arrow left
+605-12|beacon narrow, stripes up to the right
+605-20|beacon, stripes up to the left
+605-21|beacon, arrow right
+605-22|beacon narrow, stripes up to the left
+625-10|curve board left, 1 arrow
+625-11|curve board left, 3 arrows
+625-12|curve board left, 4 arrows
+625-13|curve board left, 5 arrows
+625-20|curve board right, 1 arrow
+625-21|curve board right, 3 arrows
+625-22|curve board right, 4 arrows
+625-23|curve board right, 5 arrows
+626-10|obstacle board, stripes up to the right
+626-20|obstacle board, stripes up to the left
+626-30|obstacle board, pointing up
+== small plates, arrows and distances
+1000-10|arrow left
+1000-11|arrow turning left
+1000-12|walkers use the other side, left
+1000-13|turn left by a loop to the right
+1000-20|arrow right
+1000-21|arrow turning right
+1000-22|walkers use the other side, right
+1000-23|turn right by a side lane
+1000-30|arrows left and right
+1000-31|arrows up and down
+1000-32|cyclists from left and right
+1000-33|cyclists both ways
+1000-34|go around on the right
+1001-30|for 800 m
+1001-32|for another 500 m|noch 500m
+1001-33|for another 2 km|noch 2 km
+1001-34|over 800 m|auf 800m
+1001-35|over 24 km|auf 24km
+1002-10|priority road from below to left, four ways
+1002-11|priority road from above to left, four ways
+1002-12|priority road from below to left, road above
+1002-13|priority road from below to left, road right
+1002-14|priority road from above to left, road below
+1002-20|priority road from below to right, four ways
+1002-21|priority road from above to right, four ways
+1002-22|priority road from below to right, road above
+1002-23|priority road from below to right, road left
+1002-24|priority road from above to right, road below
+1004-30|in 100 m
+1004-31|in 2 km
+1004-32|stop in 100 m|STOP 100m
+1005-30|zipper merge in 200 m|Reißverschluss erst in 200m
+== small plates, warnings
+1006-30|risk of skidding with a caravan|Schleudergefahr
+1006-31|risk of accidents
+1007-30|oil on the road|Ölspur
+1007-31|smoke|Rauch
+1007-32|loose chippings|Rollsplitt
+1007-33|construction site exit|Baustellenausfahrt
+1007-34|road damage|Straßenschäden
+1007-35|dirty road|Verschmutzte Fahrbahn
+1007-36|blasting|Sprengarbeiten
+1007-37|exit|Ausfahrt
+1007-38|construction traffic|Baustellenverkehr
+1007-39|no road markings|fehlende Fahrbahnmarkierung
+1007-50|accident|Unfall
+1007-51|flood|Hochwasser
+1007-52|new road surface|neuer Fahrbahnbelag
+1007-53|ruts|Spurrinnen
+1007-54|traffic turning left|Linksabbieger
+1007-55|ski run crosses|Skiabfahrt kreuzt
+1007-56|ski trail crosses|Skiwanderweg kreuzt
+1007-57|hilltop|Kuppe
+1007-58|police check|Polizeikontrolle
+1007-59|hard shoulder ends in 200 m|Ende Seitenstreifen in 200m
+1007-60|soft shoulder|Seitenstreifen nicht befahrbar
+1007-61|fog|NEBEL
+1007-62|access road|Zufahrt
+1008-30|right of way changed|Vorfahrt geändert
+1008-31|traffic layout changed|Verkehrsführung geändert
+1008-32|industrial area, trains have priority|Industriegebiet Schienenfahrzeuge haben Vorrang
+1008-33|harbor area, trains have priority|Hafengebiet Schienenfahrzeuge haben Vorrang
+1008-34|no place to turn around|keine Wendemöglichkeit
+== small plates, for whom
+1010-10|children may play
+1010-11|winter sports
+1010-12|trailers
+1010-13|caravans
+1010-14|trucks on trains information
+1010-50|motor vehicles
+1010-51|trucks
+1010-52|bicycles
+1010-53|walkers
+1010-54|horse riders
+1010-55|cattle
+1010-56|trams
+1010-57|buses
+1010-58|cars
+1010-59|cars with trailers
+1010-60|trucks with trailers
+1010-61|tractors
+1010-62|motorcycles
+1010-63|mopeds
+1010-64|horse carriages
+1010-65|electric bicycles
+1010-66|electric cars
+1010-67|motorhomes
+1044-10|disabled people
+1044-11|disabled people with a parking permit|mit Parkausweis Nr.
+1044-12|parking spaces for disabled people|XX Parkstände
+1044-30|residents with a parking permit|Bewohner mit Parkausweis Nr.
+1048-14|semi-trailer trucks
+1048-15|semi-trailer trucks and trucks with trailers
+1048-18|trains
+1048-20|cars with trailers and trucks
+1049-11|tractors may be overtaken|dürfen überholt werden
+1049-12|military tracked vehicles
+1049-13|trucks, buses and cars with trailers
+1050-30|taxis|TAXI
+1050-31|five taxis|5 Taxen
+1050-32|electric cars while charging|Elektrofahrzeuge während des Ladevorgangs
+1050-33|electric cars only|Elektrofahrzeuge
+1052-30|dangerous goods
+1052-31|water endangering loads
+1060-32|also buses and cars with trailers|auch
+== small plates, places and orders
+1012-30a|begins|Anfang
+1012-30n|loading zone|Ladezone
+1012-31|ends|Ende
+1012-32|cyclists dismount|Radfahrer absteigen
+1012-33|no small mopeds|keine Mofas
+1012-34|green wave at a speed|Grüne Welle bei XX km/h
+1012-35|wait here at red|bei Rot hier halten
+1012-36|noise protection|Lärmschutz
+1012-37|ramp meter|Zuflussregelung
+1012-38|side route|Nebenstrecke
+1012-50|school|Schule
+1012-51|kindergarten|Kindergarten
+1012-52|home for the elderly|Altenheim
+1012-53|hospital|Krankenhaus
+1013-50|drive on the hard shoulder|Seitenstreifen befahren
+1013-51|clear the hard shoulder|Seitenstreifen räumen
+1013-52|ends in some meters|Ende in ... m
+1014-50|tunnel category B|B
+== small plates, free for
+1020-11|disabled people with a permit|mit Parkausweis Nr. frei
+1020-12|cyclists and residents|und Anlieger frei
+1020-13|inline skaters|frei
+1020-14|winter sports|frei
+1020-30|local access|Anlieger frei
+1020-31|local access or parking|Anlieger oder Parken frei
+1020-32|residents with a permit|Bewohner mit Parkausweis Nr. frei
+1022-10|bicycles|frei
+1022-11|mopeds|frei
+1022-12|motorcycles|frei
+1022-13|electric bicycles|frei
+1022-14|bicycles and mopeds|frei
+1022-15|electric bicycles and mopeds|frei
+1024-10|cars|frei
+1024-11|cars with trailers|frei
+1024-12|trucks|frei
+1024-13|trucks with trailers|frei
+1024-14|buses|frei
+1024-15|trains|frei
+1024-16|trams|frei
+1024-17|tractors|frei
+1024-18|horse carriages|frei
+1024-19|motorhomes up to 7.5 t|bis 7,5t ausgenommen
+1024-20|electric cars|frei
+1026-30|taxis|TAXI frei
+1026-31|tour buses|Kraftomnibusse im Gelegenheitsverkehr frei
+1026-31a|small mopeds|Mofas frei
+1026-32|scheduled buses|Linienverkehr frei
+1026-33|emergency vehicles|Einsatzfahrzeuge frei
+1026-34|ambulances|Krankenfahrzeuge frei
+1026-35|deliveries|Lieferverkehr frei
+1026-36|farm traffic|Landwirtschaftlicher Verkehr frei
+1026-37|forestry traffic|Forstwirtschaftlicher Verkehr frei
+1026-38|farm and forestry traffic|Land- und forstwirtsch. Verkehr frei
+1026-39|utility services|Betriebs- und Versorgungsdienst frei
+1026-60|electric cars while charging|Elektrofahrzeuge während des Ladevorgangs frei
+1026-61|electric cars, in words|Elektrofahrzeuge frei
+1026-62|manure transport|Gülletransport frei
+1026-63|electric bicycles, in words|E-Bikes frei
+1028-30|construction vehicles|Baustellenfahrzeuge frei
+1028-31|up to the construction site|bis Baustelle frei
+1028-32|local access up to the construction site|Anlieger bis Baustelle frei
+1028-33|access up to a place|Zufahrt bis ... frei
+1028-34|ferry users|Fährbenutzer frei
+1030-10a|vehicles with the old clean air badge|frei
+1031-50|red, yellow and green emission badges|frei
+1031-51|yellow and green emission badges|frei
+1031-52|green emission badge|frei
+== small plates, times
+1040-10|winter sports 10 to 16|10-16h
+1040-30|16 to 18|16-18h
+1040-31|8 to 11 and 16 to 18|8-11h 16-18h
+1040-32|parking disc 2 hours|2 Std.
+1040-33|parking disc 2 hours in marked spaces|Parken mit ... in gekennzeichneten Flächen 2 Std.
+1040-34|from a date and hour|ab 8.11. 18h
+1040-35|noise protection 22 to 6|22-6h Lärmschutz
+1040-36|way to school 7 to 15|7-15h Schulweg
+1042-30|workdays|werktags
+1042-31|workdays 18 to 19|werktags 18-19h
+1042-32|workdays 8.30 to 11.30 and 16 to 18|werktags 8.30-11.30h 16-18h
+1042-33|monday to friday 16 to 18|Mo-Fr 16-18h
+1042-34|tuesday, thursday, friday 16 to 18|Di,Do,Fr 16-18h
+1042-35|sundays and holidays 6 to 22|6-22h an Sonn- und Feiertagen
+1042-36|school bus times|Schulbus werktags 7-9h 11-13h außer samstags
+1042-37|parking allowed on weekends|Parken Sa und So erlaubt
+1042-38|workdays except saturdays|werktags außer samstags
+1042-50|street cleaning on a date|Straßenreinigung am 23.07. 16-18h
+1042-51|saturday and sunday|Sa und So
+1042-52|saturday, sunday and holidays|Sa, So und an Feiertagen
+1042-53|way to school on workdays 7 to 15|werktags 7-15 h Schulweg
+== small plates, parking and limits
+1053-30|parking in marked spaces allowed|Parken in gekennzeichneten Flächen erlaubt
+1053-31|with a parking ticket|mit Parkschein
+1053-32|fee required|gebührenpflichtig
+1053-33|7.5 t
+1053-34|on the hard shoulder|auf dem Seitenstreifen
+1053-35|when wet|bei Nässe
+1053-36|through traffic|Durchgangsverkehr
+1053-37|12 t
+1053-38|parking side by side
+1053-39|parking at an angle
+1053-52|only in marked parking spaces|nur innerhalb gekennzeichneter Parkflächen
+1053-53|parking with a ticket in marked spaces|Parken mit Parkschein in gekennzeichneten Flächen
+1060-31|no stopping on the shoulder
+1060-33|2.8 t

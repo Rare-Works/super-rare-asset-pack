@@ -1,0 +1,35 @@
+{
+  "title": "Traffic Lights, Billboards and Litter Bins",
+  "maker": "Hanse- und Universitätsstadt Rostock",
+  "page": "https://github.com/rostock/3DModels",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "15 traffic lights for cars, walkers, bicycles and trams with glowing lenses and a pole, 5 that stand ready on a pole, 9 empty billboards, advertising columns and information boards, and 7 litter bins, in real size.",
+  "tags": [
+    "3d",
+    "street",
+    "city",
+    "traffic-light",
+    "pedestrian",
+    "bicycle",
+    "tram",
+    "billboard",
+    "advertising",
+    "sign-board",
+    "trash-can",
+    "litter",
+    "bin",
+    "europe",
+    "props"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "We drew the lenses of the traffic lights anew, all but the bicycle light: two came from a stock photo, and for others the repo doesn't say where they are from.",
+    "Real posters and the names of two advertising companies were taken off. The empty surface has its own material called poster: put your picture there.",
+    "The bins were only there as .obj; now they are .glb.",
+    "We put some traffic lights on a pole.",
+    "Lights and boards now face forward (+Z).",
+    "Pictures whose origin the repo doesn't tell were replaced by their plain color. The city's own photos stayed."
+  ]
+}

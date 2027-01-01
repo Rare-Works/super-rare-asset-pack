@@ -1,5 +1,6 @@
 """Draws look.jpg, one picture with up to 24 pieces of a pack, for packs whose files are only in a release. Needs Blender for models.
-uv run --with pillow,fonttools python -X utf8 scripts/look.py "C:/path/to/blender.exe" clean/<pack> ...     (-> more/<pack>/look.jpg)"""
+uv run --with pillow,fonttools python -X utf8 scripts/look.py "C:/path/to/blender.exe" clean/<pack> ...     (-> more/<pack>/look.jpg)
+--only="whole lamps/" draws only files with that in their path, for a pack with many small parts."""
 import json, math, subprocess, sys, tempfile
 from pathlib import Path
 
@@ -36,12 +37,12 @@ def letters(pack):
     return im
 
 
-def sheet(blender, pack):
+def sheet(blender, pack, only=""):
     from PIL import Image, ImageDraw
     to = Path(__file__).resolve().parent.parent / "more" / pack.name; to.mkdir(parents=True, exist_ok=True)
     if json.loads((pack / "pack.json").read_text("utf-8"))["kind"] == "Fonts": letters(pack).save(to / "look.jpg", quality=90); return print(pack.name)
     models, pictures = sorted(pack.rglob("*.glb")), [f for f in sorted(pack.rglob("*.png")) if "textures" not in f.parts]
-    some = models or pictures; some = [some[i * len(some) // min(24, len(some))] for i in range(min(24, len(some)))]
+    some = [f for f in models or pictures if only in f.relative_to(pack).as_posix()]; some = [some[i * len(some) // min(24, len(some))] for i in range(min(24, len(some)))]
     if not some: return print("nothing to draw", pack.name)
     with tempfile.TemporaryDirectory() as t:
         if models:
@@ -61,4 +62,5 @@ if __name__ == "__main__":
     if "--" in sys.argv: out, *files = sys.argv[sys.argv.index("--") + 1:]; render(out, files)
     else:
         from concurrent.futures import ThreadPoolExecutor
-        with ThreadPoolExecutor(5) as pool: list(pool.map(lambda p: sheet(sys.argv[1], Path(p).resolve()), sys.argv[2:]))
+        only = next((a[7:] for a in sys.argv if a.startswith("--only=")), ""); packs = [a for a in sys.argv[2:] if not a.startswith("--only=")]
+        with ThreadPoolExecutor(5) as pool: list(pool.map(lambda p: sheet(sys.argv[1], Path(p).resolve(), only), packs))

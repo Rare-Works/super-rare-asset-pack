@@ -1,0 +1,18 @@
+German Road Signs
+by Hanse- und Universitätsstadt Rostock
+https://github.com/rostock/3DModels
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: German Road Signs by Hanse- und Universitätsstadt Rostock, https://github.com/rostock/3DModels, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- The files were called by their number, like 274-50; now each says what the sign means, like speed limit 50. The list sign numbers.txt has both.
+- Eight signs that were there twice are there once.
+- A sign stands with the middle of its lower edge at 0, 0, 0, and now faces forward (+Z); before, its back did. It is only the plate; poles are in the pack Street Lamps.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.
