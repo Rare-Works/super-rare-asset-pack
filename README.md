@@ -7,6 +7,8 @@ Free game art, cleaned up and ready to drop into a game: 182 packs by about 210 
 The art was made by the people in [CREDITS.md](CREDITS.md), not by us. They gave it away on their own pages. We checked each license, took out what a game can't use, repaired what was broken, and wrote down [what we changed](CHANGES.md).
 
 ## Get the art
+**Look and download:** [all packs with pictures, a search and a download button](https://rare-works.com/free-game-asset-packs.html), on our site.
+
 **One pack:** find it in [CREDITS.md](CREDITS.md), and take its zip from a release: the first 87 packs are in [v1.0.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.0.0), the 43 from Godot's Asset Store in [v1.1.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.1.0), 6 packs of 2D art by many makers in [v1.2.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.2.0), 18 more from itch.io in [v1.4.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.4.0), and 27 by one maker in [v1.5.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.5.0).
 
 **Cartoon characters, tilesets and menus that match:** the 27 packs of v1.5.0 are all by Zuhria Alfitra, who sells more in the same style at [GameArt2D.com](https://www.gameart2d.com/) and said yes to this copy of the free ones.
