@@ -1,6 +1,6 @@
 # super-rare-asset-pack
 
-Free game art, cleaned up and ready to drop into a game: 376 packs by about 297 makers, with 8,965 models, over 36,000 pictures and icons, 9,500 songs and sounds and 120 fonts, plus 572 photo textures by [cgbookcase](https://www.cgbookcase.com/textures) and 30,000 animated pixel sprites by [Pixel Grove](https://github.com/goemon-labs/pixel-grove). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
+Free game art, cleaned up and ready to drop into a game: 380 packs by about 298 makers, with 9,056 models, over 36,000 pictures and icons, 9,500 songs and sounds and 120 fonts, plus 572 photo textures by [cgbookcase](https://www.cgbookcase.com/textures) and 30,000 animated pixel sprites by [Pixel Grove](https://github.com/goemon-labs/pixel-grove). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
 
 ![One piece each from 60 of the packs: characters, monsters, houses, trees, cars, food, icons, tiles and textures.](docs/cover.jpg)
 
@@ -12,6 +12,8 @@ The art was made by the people in [CREDITS.md](CREDITS.md), not by us. They gave
 **One pack:** find it in [CREDITS.md](CREDITS.md), and take its zip from a release: the first 87 packs are in [v1.0.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.0.0), the 43 from Godot's Asset Store in [v1.1.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.1.0), 6 packs of 2D art by many makers in [v1.2.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.2.0), 18 more from itch.io in [v1.4.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.4.0), 29 by one maker in [v1.5.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.5.0) and [v1.6.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.6.0), and 20 from GitHub in [v1.7.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.7.0).
 
 **Cartoon characters, tilesets and menus that match:** the 29 packs of v1.5.0 and v1.6.0 are all by Zuhria Alfitra, who sells more in the same style at [GameArt2D.com](https://www.gameart2d.com/) and said yes to this copy of the free ones.
+
+**91 more fish that swim:** sharks and rays (great white, hammerhead, a 10 meter whale shark), strange fish of the deep sea (anglerfish, fangtooth, oarfish, coelacanth), ocean fish from marlin to sunfish, and river and lake fish from pike to paddlefish, by [CodePawl](https://huggingface.co/datasets/codepawl/world-fish-glb). Each has a skeleton and the same three clips as the fish below. CC0, made with AI, in [v1.22.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.22.0).
 
 **180 fish that swim:** sea fish, reef fish, river and pond fish and aquarium fish by [Nachat](https://cda-social.github.io/aquarium/models-gallery.html), from a neon tetra to a yellowfin tuna, in real sizes. The maker moves them with a program, made for web pages and Unity. Here each fish has a skeleton and three clips that loop (swim, swim fast and idle), so they swim in any engine. Water plants, stones and driftwood come with them. CC0, and the pictures on the fish are made with AI, in [v1.21.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.21.0).
 

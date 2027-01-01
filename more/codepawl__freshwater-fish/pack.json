@@ -1,0 +1,35 @@
+{
+  "title": "Swimming River and Lake Fish of the World",
+  "maker": "CodePawl",
+  "page": "https://huggingface.co/datasets/codepawl/world-fish-glb",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "28 fish of rivers and lakes: pike, perch, trout, salmon, catfish, sturgeon, paddlefish, gar, lungfish, tilapia, a gold arowana and an elephantnose fish. Each swims: a skeleton and the clips swim, swim fast and idle.",
+  "tags": [
+    "fish",
+    "river",
+    "lake",
+    "freshwater",
+    "fishing",
+    "pike",
+    "catfish",
+    "trout",
+    "salmon",
+    "sturgeon",
+    "underwater",
+    "animals",
+    "animated",
+    "rigged",
+    "realistic",
+    "swimming"
+  ],
+  "ai": "Made with AI: the maker used the method of Nachat's fish kit, in which Codex, an AI agent, generates the pictures and scripts build the models in Blender",
+  "changes": [
+    "A skeleton and three clips that loop: swim, swim fast and idle. The maker's files have neither; they hold numbers for a program that bends the fish. The clips use these numbers.",
+    "The fish look along +Z, in meters. Flat fish and rays lie flat, and the seahorse stands up.",
+    "About 5,000 triangles each instead of 20,000, with the picture where it was.",
+    "PNG pictures, because many engines can't read WebP inside a model, and clear edges on the fins, so nothing is drawn in the wrong order.",
+    "The anglerfish has the size of a female, the one with the lamp. The maker's list gives the size of the tiny male.",
+    "Left out: kinds that Nachat's packs have already, a manta with half a wing, a folded frilled shark and a fighting fish with swollen fins."
+  ]
+}

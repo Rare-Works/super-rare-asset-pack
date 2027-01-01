@@ -46,6 +46,14 @@ def read(file):
     return {k: get(i) for k, i in p[0]["attributes"].items()}, get(p[0]["indices"]).reshape(-1), Image.open(io.BytesIO(body[v.get("byteOffset", 0):][:v["byteLength"]])), doc["nodes"][0]["extras"]["swim"]
 
 
+def lighter(A, tri, goal):
+    """Fewer triangles with the points and the picture where they are. Needs the package meshoptimizer."""
+    import ctypes, meshoptimizer as m
+    P = A["POSITION"].astype(np.float32); more = np.concatenate([A["NORMAL"], A["TEXCOORD_0"]], 1).astype(np.float32); out = np.zeros(len(tri), np.uint32)
+    n = m.simplify_with_attributes(out, tri.astype(np.uint32), P, more, np.array([.4, .4, .4, 1.5, 1.5], np.float32), target_index_count=goal * 3, target_error=ctypes.c_float(.02)); n = n[0] if isinstance(n, tuple) else n
+    keep, new = np.unique(out[:n], return_inverse=True); return {k: v[keep] for k, v in A.items()}, new.reshape(-1)
+
+
 def quat(axis, angle):
     axis = np.asarray(axis, float) / np.linalg.norm(axis); return np.concatenate([np.outer(np.sin(angle / 2), axis), np.cos(angle / 2)[:, None]], 1)
 
@@ -61,20 +69,25 @@ def turn(q, v):
 
 def one(job):
     """One fish: the maker's file in, a .glb with a skeleton and clips out."""
-    file, out, s, title = job; A, tri, image, swim = read(file); L = swim["length"]; size = sum(s["lengthCm"]) / 200 if "lengthCm" in s else L; by = size / L; e0, e1, e2 = swim["env"]; lam, amp = swim["lambda"], swim["amp"]
+    file, out, s, title = job; A, tri, image, swim = read(file)
+    if s.get("triangles"): A, tri = lighter(A, tri, s["triangles"])
+    L = swim["length"]; size = sum(s["lengthCm"]) / 200 if "lengthCm" in s else L; by = size / L; e0, e1, e2 = swim["env"]; lam, amp = swim["lambda"], swim["amp"]
     P, N, F, V = A["POSITION"], A["NORMAL"], A["_FIN"], A["_PIV"]; pivot = np.stack([V[:, 0], V[:, 2], -V[:, 1]], 1); at = (swim["snout"] - P[:, 0]) / L
     spine = np.linspace(0, 1, BONES); rest = np.stack([swim["snout"] - spine * L, 0 * spine, 0 * spine], 1)
     def wave(t, much, fast):  # fishH of the kit: how far each place of the back is to the side
         h = lambda x: L * amp * much * ((e0 + e1 * x + e2 * x * x) * (1 - fast) + (e0 + e1 + e2) * (.25 + .75 * np.maximum(x, 0) ** 1.6) * fast) * np.sin(2 * np.pi * (x / lam - t[:, None]))
         return h
     # which bones move a point
-    x = np.clip(at, 0, 1) * (BONES - 1); low = np.minimum(x.astype(int), BONES - 2); part = np.round(F[:, 0]).astype(int); fin = (part == 4) * F[:, 1].clip(0, 1); joint = np.stack([low, low + 1, np.where(pivot[:, 2] > 0, BONES, BONES + 1), 0 * low], 1); weight = np.stack([(1 - x + low) * (1 - fin), (x - low) * (1 - fin), fin, 0 * fin], 1)
-    joint[weight == 0] = 0; roots = [pivot[(part == 4) & (np.sign(pivot[:, 2]) == d)] for d in (1, -1)]; fins = [r.mean(0) if len(r) else np.zeros(3) for r in roots]; rest = np.concatenate([rest, fins])
+    x = np.clip(at, 0, 1) * (BONES - 1); low = np.minimum(x.astype(int), BONES - 2); part = np.round(F[:, 0]).astype(int); fin = (part == 4) * F[:, 1].clip(0, 1) * (not s.get("still fins")); joint = np.stack([low, low + 1, np.where(pivot[:, 2] > 0, BONES, BONES + 1), 0 * low], 1); weight = np.stack([(1 - x + low) * (1 - fin), (x - low) * (1 - fin), fin, 0 * fin], 1)
+    if s.get("wings"):  # a ray: the two extra bones are its wings
+        wide = np.abs(P[:, 1]).max(); fin = np.clip((np.abs(P[:, 1]) / wide - .12) / .88, 0, 1); joint[:, 2] = np.where(P[:, 1] > 0, BONES, BONES + 1); weight = np.stack([(1 - x + low) * (1 - fin), (x - low) * (1 - fin), fin, 0 * fin], 1)
+    joint[weight == 0] = 0; roots = [pivot[(part == 4) & (np.sign(pivot[:, 2]) == d)] for d in (1, -1)]; fins = [r.mean(0) if len(r) else np.zeros(3) for r in roots]; fins = [np.array([P[np.abs(P[:, 1]).argmax(), 0], d * .12 * wide, 0]) for d in (1, -1)] if s.get("wings") else fins
+    rest = np.concatenate([rest, fins])
     # the fish looks along +Z; flatfish lie on the ground side; garden eels stand up with the tail at 0
     face = quat((0, 1, 0), np.array([-np.pi / 2]))
-    if swim.get("flat"): face = times(face, quat((1, 0, 0), np.array([-np.pi / 2 * FLAT.get(s["id"], 1)])))
-    if s["id"].endswith("chinanago") or s["id"] == "nishikianago": face = times(face, quat((0, 0, 1), np.array([np.pi / 2])))
-    turned = lambda v: turn(np.repeat(face, len(v), 0), np.asarray(v, float)); middle = (turned(P).min(0) + turned(P).max(0)) / 2; stands = s["id"].endswith("chinanago") or s["id"] == "nishikianago"; middle[1] = turned(P)[:, 1].min() if stands else middle[1]; put = lambda v: ((turned(v) - middle) * by).astype(np.float32); back = face * (-1, -1, -1, 1)
+    if swim.get("flat") or s.get("flat"): face = times(face, quat((1, 0, 0), np.array([-np.pi / 2])))
+    if s.get("stands"): face = times(face, quat((0, 0, 1), np.array([np.radians(s.get("tilt", 90))])))
+    turned = lambda v: turn(np.repeat(face, len(v), 0), np.asarray(v, float)); middle = (turned(P).min(0) + turned(P).max(0)) / 2; middle[1] = turned(P)[:, 1].min() if s.get("stands") == "on the ground" else middle[1]; put = lambda v: ((turned(v) - middle) * by).astype(np.float32); back = face * (-1, -1, -1, 1)
     clips = []
     for clip, much, fast, speed, beats, shut, beat in (("swim", 1, 0, 1, 1, .3, .22), ("swim fast", 1.15, 1, 1.9, 1, .06, .05), ("idle", .22, 0, .5, 2, .4, .5)):
         n = 16 * beats; u = np.linspace(0, 1, n + 1); seconds = 1 / (swim["freq"] * speed) * u; h = wave(u, much, fast); d = .002; slope = np.arctan((h(spine + d) - h(spine - d)) / (2 * d) / L); side = h(spine); moves = []
@@ -82,7 +95,7 @@ def one(job):
             if i < BONES: p, q = np.stack([0 * u + rest[i, 0], 0 * u, side[:, i]], 1), quat((0, 1, 0), slope[:, i])
             else:
                 sd = 1 if i == BONES else -1; r = rest[i]; f = np.array([(swim["snout"] - r[0]) / L]); hz = h(f)[:, 0]; yaw = np.arctan((h(f + d) - h(f - d))[:, 0] / (2 * d) / L); open_ = shut + beat * (.5 - .5 * np.cos(2 * np.pi * (u * beats + (.0 if sd > 0 or clip == "swim" else .12))))
-                body = quat((0, 1, 0), yaw); p = np.stack([0 * u + r[0], 0 * u, hz], 1) + turn(body, np.tile((0, r[1], r[2]), (len(u), 1))); q = times(body, quat((.2, 1, 0), sd * open_))
+                body = quat((0, 1, 0), yaw); flap = quat((1, 0, 0), sd * {"swim": .42, "swim fast": .6, "idle": .16}[clip] * np.sin(2 * np.pi * u)) if s.get("wings") else quat((.2, 1, 0), sd * open_); p = np.stack([0 * u + r[0], 0 * u, hz], 1) + turn(body, np.tile((0, r[1], r[2]), (len(u), 1))); q = times(body, flap)
             moves.append((put(p), times(times(np.repeat(face, len(q), 0), q), np.repeat(back, len(q), 0)).astype(np.float32)))
         clips.append((clip, seconds.astype(np.float32), moves))
     image = image.convert("RGBA"); uv = np.mod(A["TEXCOORD_0"], 1) * (np.array(image.size) - 1); glass = float(np.mean(np.array(image)[uv[:, 1].astype(int), uv[:, 0].astype(int), 3][part == 0] < 128)); image.thumbnail((1024, 1024)); png = io.BytesIO(); image.save(png, "PNG", optimize=True)
@@ -94,7 +107,7 @@ def one(job):
         return len(views) - 1
     where = put(P); start = put(rest); bind = np.tile(np.eye(4, dtype=np.float32), (BONES + 2, 1, 1)); bind[:, 3, :3] = -start
     prim = {"attributes": {"POSITION": add(where, "VEC3", 34962, True), "NORMAL": add(turned(N).astype(np.float32), "VEC3", 34962), "TEXCOORD_0": add(A["TEXCOORD_0"], "VEC2", 34962), "JOINTS_0": add(joint.astype(np.uint8), "VEC4", 34962), "WEIGHTS_0": add(weight.astype(np.float32), "VEC4", 34962)}, "indices": add(tri.astype(np.uint16), "SCALAR", 34963), "material": 0}
-    names = [f"spine {i + 1}" for i in range(BONES)] + ["fin left", "fin right"]; skin = {"name": "skeleton", "joints": list(range(2, BONES + 4)), "skeleton": 1, "inverseBindMatrices": add(bind.reshape(-1, 16), "MAT4")}; anim = []
+    names = [f"spine {i + 1}" for i in range(BONES)] + (["wing left", "wing right"] if s.get("wings") else ["fin left", "fin right"]); skin = {"name": "skeleton", "joints": list(range(2, BONES + 4)), "skeleton": 1, "inverseBindMatrices": add(bind.reshape(-1, 16), "MAT4")}; anim = []
     for clip, seconds, moves in clips:
         t = add(seconds, "SCALAR", box=True); samplers, channels = [], []
         for i, (p, q) in enumerate(moves):
@@ -106,9 +119,6 @@ def one(job):
         "textures": [{"source": 0, "sampler": 0}], "images": [{"name": title, "mimeType": "image/png", "bufferView": pic}], "samplers": [{"magFilter": 9729, "minFilter": 9987, "wrapS": 10497, "wrapT": 10497}], "accessors": acc, "bufferViews": views, "buffers": [{"byteLength": len(blob)}]}
     text = json.dumps(doc, separators=(",", ":")).encode(); text += b" " * (-len(text) % 4); out.parent.mkdir(parents=True, exist_ok=True); out.write_bytes(struct.pack("<4sIIII", b"glTF", 2, 28 + len(text) + len(blob), len(text), 0x4E4F534A) + text + struct.pack("<II", len(blob), 0x004E4942) + blob)
     return title, round(glass, 2), len(tri) // 3, [round(float(v), 3) for v in where.max(0) - where.min(0)], out.stat().st_size
-
-
-FLAT = {"hirame": 1, "makogarei": 1}  # which side is up
 
 
 def still(file, out, title):
@@ -132,7 +142,7 @@ KINDS = {"r": "stones", "k": "stones", "w": "driftwood"}
 
 if __name__ == "__main__":
     K = Path(sys.argv[1]); M = json.loads((K / "manifest.json").read_text("utf-8"))["items"]; S = {s["id"]: s for s in json.loads((K / "species.json").read_text("utf-8"))}; FILES = {i: next(f["path"] for f in v["files"] if f["path"].endswith(".glb") and not f["path"].endswith("_lo.glb")) for i, v in M.items() if v["kit"] == "fish"}
-    for i in FILES: S.setdefault(i, {"id": i, "en": M[i]["name"]["en"]})
+    for i in FILES: S.setdefault(i, {"id": i, "en": M[i]["name"]["en"]}).update({"stands": "on the ground"} if i.endswith("chinanago") or i == "nishikianago" else {})
     only = sys.argv[2:]; to = ROOT / ("work/fish-try" if only else "clean"); jobs = [(K / "fish-kit" / f, to / f"nachat__{group(i)}" / f"{name(S[i])}.glb", S[i], name(S[i])) for i, f in FILES.items() if i not in OUT and (not only or i in only)]
     assert len({j[1] for j in jobs}) == len(jobs), sorted(j[3] for j in jobs if [k[1] for k in jobs].count(j[1]) > 1)
     if not only: [shutil.rmtree(to / f"nachat__{g}", ignore_errors=True) for g in CARDS]  # a fish with a new name must not stay under the old one too
