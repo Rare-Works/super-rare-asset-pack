@@ -1,0 +1,28 @@
+{
+  "title": "Aquarium Plants, Stones and Driftwood",
+  "maker": "Nachat",
+  "page": "https://cda-social.github.io/aquarium/models-gallery.html",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "27 models for an aquarium or a river bed, in real sizes: 9 stones, 3 pieces of driftwood, 13 water plants from tall grass to carpets, and 2 sand tiles that fit side by side.",
+  "tags": [
+    "aquarium",
+    "underwater",
+    "plants",
+    "water plants",
+    "rocks",
+    "stones",
+    "driftwood",
+    "sand",
+    "river",
+    "moss",
+    "fern",
+    "nature",
+    "realistic"
+  ],
+  "ai": "The maker doesn't say for these models. The pictures of the same maker's fish were generated with AI",
+  "changes": [
+    "PNG and JPG pictures, because many engines can't read WebP inside a model.",
+    "The ground is at height 0: stones and driftwood go a little deeper, that part is meant to be under the sand."
+  ]
+}

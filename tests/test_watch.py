@@ -1,4 +1,5 @@
 """What the check for updated packs reads from a page, and what it calls a change."""
+import urllib.error
 import sys, unittest
 from pathlib import Path
 from unittest import mock
@@ -36,6 +37,25 @@ class Watch(unittest.TestCase):
             self.assertEqual(watch.read("https://ann.com/music/"), {"files": {"01 It's Late.mp3": "linked", "all.zip": "linked"}, "license": "creativecommons.org/licenses/by/4.0", "ai": "", "terms": []})
             get.return_value.__enter__.return_value.read.return_value = b"<p>Hello</p>"
             self.assertRaises(ValueError, watch.read, "https://ann.com/music/")
+
+    def test_reads_hugging_face(self):
+        with mock.patch("watch.page_at", side_effect=['{"lastModified": "2026-11-19T15:10:34.000Z", "tags": ["3d", "license:cc-by-4.0"]}', "Chairs.\n\nPlease credit Ann."]) as get:
+            self.assertEqual(watch.read("https://huggingface.co/datasets/ann/chairs"), {"files": {"last change": "2026-11-19"}, "license": "cc-by-4.0", "ai": "", "terms": ["Please credit Ann"]})
+            self.assertEqual([c[0][0] for c in get.call_args_list], ["https://huggingface.co/api/datasets/ann/chairs", "https://huggingface.co/datasets/ann/chairs/raw/main/README.md"])
+
+    def test_reads_nachats_list(self):
+        kit = '{"items": {"koi": {"name": {"en": "Koi"}, "files": [{"path": "fish/koi.glb", "size": 2048}, {"path": "fish/koi_head.webp", "size": 9000}]}}}'
+        with mock.patch("watch.page_at", side_effect=[kit, "CC0 1.0 Universal", "CC0 1.0 Universal"]):
+            self.assertEqual(watch.read("https://cda-social.github.io/aquarium/models-gallery.html"), {"files": {"koi": "2 kB"}, "license": "CC0 1.0", "ai": "", "terms": []})
+        with mock.patch("watch.page_at", side_effect=[kit, "CC0 1.0 Universal", "All rights reserved"]):
+            self.assertEqual(watch.read("https://cda-social.github.io/aquarium/models-gallery.html")["license"], "no longer CC0 1.0")
+        with mock.patch("watch.page_at", side_effect=[kit, "CC0 1.0 Universal", ""]):
+            self.assertEqual(watch.read("https://cda-social.github.io/aquarium/models-gallery.html")["license"], "a license file is gone")
+
+    def test_a_missing_page(self):
+        gone = urllib.error.HTTPError("https://a.com/README.md", 404, "Not Found", {}, None)
+        with mock.patch("urllib.request.urlopen", side_effect=gone):
+            self.assertEqual(watch.page_at("https://a.com/README.md", ""), ""); self.assertRaises(urllib.error.HTTPError, watch.page_at, "https://a.com/README.md")
 
     def test_reads_quaternius(self):
         page = b'<div class="infoitem">Models<div class="text-right">6</div></div><a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a><button onclick="window.open(\'https://drive.google.com/drive/folders/1Qf-x?usp=sharing\')">'
