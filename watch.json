@@ -2018,6 +2018,25 @@
   "license": "Creative Commons Attribution v4.0 International",
   "terms": []
  },
+ "tomasz-stamborski__pixel-art-icons": {
+  "ai": "",
+  "files": {
+   "pixelart-icons-2026-02.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "\",\"topics\":[{\"name\":\"cc0\"},{\"name\":\"cc0-license\"},{\"name\":\"icons\"},{\"name\":\"pixel-art\"},{\"name\":\"pixelart\"},{\"name\":\"public-domain\"}],\"showInsights\":true,\"canOpenStargazersAndWatchers\":false,\"stargaze",
+   "0 license",
+   "0\",\"canEdit\":false,\"refType\":\"branch\",\"currentOid\":\"aff260c021f9a8053719de0113cd59e428c87eca\"},\"tree\":{\"items\":[{\"name\":\"aseprite\",\"path\":\"aseprite\",\"contentType\":\"directory\"},{\"name\":\"ico\",\"path\":\"ic",
+   "Copilot for businessEnterprise-grade AI features",
+   "If you want them (you can find more pretty icons here) feel free to simply take them and use in your programs - credits are not necessary",
+   "LICENSE",
+   "cc0cc0-licenseiconspixel-artpixelartpublic-domain",
+   "com%2Ftstamborski%2Fpixelart-icons\"}},{\"displayName\":\"LICENSE\",\"repoName\":\"pixelart-icons\",\"refName\":\"main\",\"path\":\"LICENSE\",\"preferredFileType\":\"license\",\"tabName\":\"CC0-1",
+   "s=60\\u0026v=4\",\"ownerId\":30195684,\"isPrivate\":false,\"isTemplate\":false,\"isFork\":false,\"isMirror\":false,\"isArchived\":false,\"visibilityLabel\":\"Public\",\"license\":{\"spdxId\":\"CC0-1",
+   "{\"props\":{\"contextRegion\":{\"crumbs\":[{\"crumb_type\":\"user\",\"label\":\"tstamborski\",\"is_root\":false,\"href\":\"/tstamborski\"},{\"crumb_type\":\"repository\",\"label\":\"pixelart-icons\",\"is_root\":false,\"href\":\"/tsta"
+  ]
+ },
  "vairek__pbr-arming-sword": {
   "ai": "no AI",
   "files": {
