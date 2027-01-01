@@ -1,0 +1,21 @@
+Traffic Lights, Billboards and Litter Bins
+by Hanse- und Universitätsstadt Rostock
+https://github.com/rostock/3DModels
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Traffic Lights, Billboards and Litter Bins by Hanse- und Universitätsstadt Rostock, https://github.com/rostock/3DModels, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- We drew the lenses of the traffic lights anew, all but the bicycle light: two came from a stock photo, and for others the repo doesn't say where they are from.
+- Real posters and the names of two advertising companies were taken off. The empty surface has its own material called poster: put your picture there.
+- The bins were only there as .obj; now they are .glb.
+- We put some traffic lights on a pole.
+- Lights and boards now face forward (+Z).
+- Pictures whose origin the repo doesn't tell were replaced by their plain color. The city's own photos stayed.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

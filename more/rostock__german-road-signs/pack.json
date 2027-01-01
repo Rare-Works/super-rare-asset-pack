@@ -1,0 +1,35 @@
+{
+  "title": "German Road Signs",
+  "maker": "Hanse- und Universitätsstadt Rostock",
+  "page": "https://github.com/rostock/3DModels",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "577 road signs of Germany in real size: warnings, bans, speed limits, parking, zones, motorways, detours, lanes, barrier boards and the small plates below them. English names; a list gives the official numbers and the German words.",
+  "tags": [
+    "3d",
+    "road",
+    "signs",
+    "traffic",
+    "street",
+    "city",
+    "germany",
+    "europe",
+    "driving",
+    "racing",
+    "simulator",
+    "speed-limit",
+    "parking",
+    "stop",
+    "warning",
+    "detour",
+    "construction",
+    "props"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The files were called by their number, like 274-50; now each says what the sign means, like speed limit 50. The list sign numbers.txt has both.",
+    "Eight signs that were there twice are there once.",
+    "A sign stands with the middle of its lower edge at 0, 0, 0, and now faces forward (+Z); before, its back did. It is only the plate; poles are in the pack Street Lamps."
+  ]
+}

@@ -1053,6 +1053,30 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 1 x the same model as an FBX (glb is there, with its pictures inside).
 - Left out: 2 x a picture that is inside the models already.
 
+## German Road Signs
+
+- The files were called by their number, like 274-50; now each says what the sign means, like speed limit 50. The list sign numbers.txt has both.
+- Eight signs that were there twice are there once.
+- A sign stands with the middle of its lower edge at 0, 0, 0, and now faces forward (+Z); before, its back did. It is only the plate; poles are in the pack Street Lamps.
+
+## Street Lamps
+
+- The whole lamps were put together by us from the city's poles, arms and heads, at the places its file names give.
+- The files were called by product names or numbers; now each says what it looks like. The list names.txt has both.
+- Poles and arms were only there as .obj; now they are .glb. Arms and heads all point the same way.
+- Pictures whose origin the repo doesn't tell were replaced by their plain color. The city's own photos stayed.
+- The glass of the round white lamp faced inward, so a game would not draw it; now both sides are drawn.
+- Models that were there twice are there once.
+
+## Traffic Lights, Billboards and Litter Bins
+
+- We drew the lenses of the traffic lights anew, all but the bicycle light: two came from a stock photo, and for others the repo doesn't say where they are from.
+- Real posters and the names of two advertising companies were taken off. The empty surface has its own material called poster: put your picture there.
+- The bins were only there as .obj; now they are .glb.
+- We put some traffic lights on a pole.
+- Lights and boards now face forward (+Z).
+- Pictures whose origin the repo doesn't tell were replaced by their plain color. The city's own photos stayed.
+
 ## Poly Desert [FREE]
 
 - Its material said wholly see-through, so nothing showed in a game; it is solid now.

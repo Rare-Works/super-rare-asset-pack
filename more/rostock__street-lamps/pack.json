@@ -1,0 +1,35 @@
+{
+  "title": "Street Lamps",
+  "maker": "Hanse- und Universitätsstadt Rostock",
+  "page": "https://github.com/rostock/3DModels",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "26 whole street lamps in real size, from an old town lantern to modern LED road lamps, and the parts to build more: 53 lamp heads, 13 arms for poles and walls, and 44 poles from 3 to 25 meters.",
+  "tags": [
+    "3d",
+    "street",
+    "lamp",
+    "light",
+    "lantern",
+    "city",
+    "town",
+    "park",
+    "road",
+    "pole",
+    "lamppost",
+    "streetlight",
+    "europe",
+    "modular",
+    "props"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The whole lamps were put together by us from the city's poles, arms and heads, at the places its file names give.",
+    "The files were called by product names or numbers; now each says what it looks like. The list names.txt has both.",
+    "Poles and arms were only there as .obj; now they are .glb. Arms and heads all point the same way.",
+    "Pictures whose origin the repo doesn't tell were replaced by their plain color. The city's own photos stayed.",
+    "The glass of the round white lamp faced inward, so a game would not draw it; now both sides are drawn.",
+    "Models that were there twice are there once."
+  ]
+}

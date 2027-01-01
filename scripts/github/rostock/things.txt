@@ -1,0 +1,112 @@
+# file in the repo | name here. Doubles in the repo are left out (City-Light_Plus, Moritz_II, Strassenleuchte, VEB-Alt, 8949, Urbi 3 poles)
+== traffic-lights-boards-and-bins
+Ampeln/glb/Ampel_Standard_Mast.glb|traffic lights/cars
+Ampeln/glb/Ampel_Standard_Ausleger.glb|traffic lights/cars, with a white rim, for an arm over the road
+Ampeln/glb/Ampel_Abbieger_links_Mast.glb|traffic lights/cars, turn left
+Ampeln/glb/Ampel_Abbieger_links_geradeaus_Mast.glb|traffic lights/cars, straight or left
+Ampeln/glb/Ampel_Abbieger_rechts_geradeaus_Mast.glb|traffic lights/cars, straight or right
+Ampeln/glb/Ampel_Strassenbahn_1_Mast.glb|traffic lights/trams
+Ampeln/glb/Fahrradampel_rot_gelb_gruen_Mast.glb|traffic lights/bicycles
+Ampeln/glb/Fussgaenger_Fahrrad_Ampel_rot_gruen_Mast.glb|traffic lights/walkers and bicycles
+Ampeln/glb/Fussgaengerampel_rot_gruen_Mast.glb|traffic lights/walkers
+Ampeln/glb/Fussgaengerampel_rot_rot_gruen_Mast.glb|traffic lights/walkers, two reds
+Ampeln/glb/Fussgaengerampel_rot_gruen_Signal_Mast.glb|traffic lights/walkers, with a wait light
+Ampeln/glb/Fussgaengerampel_rot_Mast.glb|traffic lights/walkers, only red
+Ampeln/glb/Schutzblinker_Fussgaenger_Mast.glb|traffic lights/yellow warning light, walkers
+Ampeln/glb/Schutzblinker_Fussgaenger_Fahrrad_Mast.glb|traffic lights/yellow warning light, walkers and bicycles
+Ampeln/glb/Schutzblinker_Strassenbahn_Mast.glb|traffic lights/yellow warning light, tram
+Ampeln/glb/Stahl_3500.glb|traffic lights/steel pole 3.5 m
+Werbeanlagen/glb/Allgemeinanschlag_Litfasssaeule.glb|advertising/advertising column with a pointed roof
+Werbeanlagen/glb/Ganzstelle_Litfasssaeule.glb|advertising/advertising column
+Werbeanlagen/glb/Grossflaeche_Strasse.glb|advertising/billboard on two posts
+Werbeanlagen/glb/Grossflaeche_CityStar.glb|advertising/billboard on one post, gray
+Werbeanlagen/glb/Grossvitrine_Megalight_Qualitaetsstandort.glb|advertising/billboard on one post, blue
+Werbeanlagen/glb/Grossvitrine_Megalight_Strasse.glb|advertising/billboard on one post, silver
+Werbeanlagen/glb/JCDecaux_City_Light.glb|advertising/billboard on one post, black
+Werbeanlagen/glb/Werbetafel_eckig.glb|advertising/information board
+Werbeanlagen/glb/Werbetafel_rund.glb|advertising/city map board, rounded
+Abfallbehaelter/obj/Dinova.obj|litter bins/orange bin on a post
+Abfallbehaelter/obj/Drive_in_240L.obj|litter bins/large bin with side openings
+Abfallbehaelter/obj/Eisenjaeger_Primus.obj|litter bins/round bin in a frame with a hood
+Abfallbehaelter/obj/HuL_Cannes.obj|litter bins/angular bin in a frame with a roof
+Abfallbehaelter/obj/Mr_Fill.obj|litter bins/large bin with a flap
+Abfallbehaelter/obj/Punto.obj|litter bins/narrow round bin on a post
+Abfallbehaelter/obj/Wetz_Rostock_60.obj|litter bins/oval bin in a frame
+== street-lamps
+Beleuchtung_Lampen/glb/2020.glb|lamp heads for a pole top/flat hat, glass cone
+Beleuchtung_Lampen/glb/2310.glb|lamp heads for a pole top/flat hat, clear glass, three bars
+Beleuchtung_Lampen/glb/5450.glb|lamp heads for a pole top/hat, milk glass cone
+Beleuchtung_Lampen/glb/5460.glb|lamp heads for a pole top/hat, milk glass cone, tall
+Beleuchtung_Lampen/glb/9821.glb|lamp heads for a pole top/flat black hat, clear glass
+Beleuchtung_Lampen/glb/Albstadt.glb|lamp heads for a pole top/green bell in a fork
+Beleuchtung_Lampen/glb/Alte_Stadt.glb|lamp heads for a pole top/old town lantern
+Beleuchtung_Lampen/glb/Basket.glb|lamp heads for a pole top/glass bowl in a basket
+Beleuchtung_Lampen/glb/City-Light-Plus.glb|lamp heads for a pole top/flat red hat, clear glass
+Beleuchtung_Lampen/glb/DL20.glb|lamp heads for a pole top/light ring on a fork
+Beleuchtung_Lampen/glb/DL30.glb|lamp heads for a pole top/flat disc, black
+Beleuchtung_Lampen/glb/DL_302.glb|lamp heads for a pole top/light green bell in a fork
+Beleuchtung_Lampen/glb/DL_304.glb|lamp heads for a pole top/light green bell in a fork, low
+Beleuchtung_Lampen/glb/Globus.glb|lamp heads for a pole top/globe with hoops
+Beleuchtung_Lampen/glb/Laterne.glb|lamp heads for a pole top/flat hat, milk glass
+Beleuchtung_Lampen/glb/Lucas_VII.glb|lamp heads for a pole top/pointed hat, glass drop
+Beleuchtung_Lampen/glb/Pilz.glb|lamp heads for a pole top/mushroom
+Beleuchtung_Lampen/glb/RSL.glb|lamp heads for a pole top/wide hat, ribbed yellow glass
+Beleuchtung_Lampen/glb/Vista.glb|lamp heads for a pole top/green fork, clear glass
+Beleuchtung_Lampen/glb/Agora.glb|lamp heads that hang/silver dome, stepped glass
+Beleuchtung_Lampen/glb/Grosse_Glocke.glb|lamp heads that hang/bell, large
+Beleuchtung_Lampen/glb/Kleine_Glocke.glb|lamp heads that hang/bell, small
+Beleuchtung_Lampen/glb/Histo.glb|lamp heads that hang/black hat with a white band
+Beleuchtung_Lampen/glb/Jana.glb|lamp heads that hang/silver dome, round glass
+Beleuchtung_Lampen/glb/Park_Crown.glb|lamp heads that hang/park lantern
+Beleuchtung_Lampen/glb/Semaphor.glb|lamp heads that hang/white drop
+Beleuchtung_Lampen/glb/Sonderringleuchte_1400_mm.glb|lamp heads that hang/large ring
+Beleuchtung_Lampen/glb/Urbi_3.glb|lamp heads that hang/bowl in a bracket, long stem
+Beleuchtung_Lampen/glb/8904.glb|lamp heads for an arm/white wedge
+Beleuchtung_Lampen/glb/9081.glb|lamp heads for an arm/round, green
+Beleuchtung_Lampen/glb/9351.glb|lamp heads for an arm/round, black
+Beleuchtung_Lampen/glb/Convia.glb|lamp heads for an arm/flat oval, black
+Beleuchtung_Lampen/glb/Discera_600.glb|lamp heads for an arm/flat disc on a long arm
+Beleuchtung_Lampen/glb/DL_50_Midi.glb|lamp heads for an arm/flat gray disc
+Beleuchtung_Lampen/glb/DL_50_Mini.glb|lamp heads for an arm/flat gray disc, small
+Beleuchtung_Lampen/glb/Floodlight_FL_20.glb|lamp heads for an arm/floodlight
+Beleuchtung_Lampen/glb/Generisch.glb|lamp heads for an arm/black box
+Beleuchtung_Lampen/glb/Grosser_Klassiker.glb|lamp heads for an arm/long white box
+Beleuchtung_Lampen/glb/Kleine_Runde.glb|lamp heads for an arm/round, white
+Beleuchtung_Lampen/glb/Koffer_150.glb|lamp heads for an arm/long white case
+Beleuchtung_Lampen/glb/Lumega_IQ_70.glb|lamp heads for an arm/flat with cooling ribs
+Beleuchtung_Lampen/glb/Moritz_F_VIII.glb|lamp heads for an arm/angular hood, large
+Beleuchtung_Lampen/glb/Moritz_I.glb|lamp heads for an arm/angular hood, small
+Beleuchtung_Lampen/glb/SGS_203.glb|lamp heads for an arm/white with bowed glass
+Beleuchtung_Lampen/glb/SL_100.glb|lamp heads for an arm/beige box
+Beleuchtung_Lampen/glb/SR_50.glb|lamp heads for an arm/beige, small
+Beleuchtung_Lampen/glb/SR_100.glb|lamp heads for an arm/beige, large
+Beleuchtung_Lampen/glb/Stradasole_400.glb|lamp heads for an arm/spoon, small
+Beleuchtung_Lampen/glb/Stradasole_530.glb|lamp heads for an arm/spoon, large
+Beleuchtung_Lampen/glb/Streetlight_11_Micro.glb|lamp heads for an arm/flat modern, small
+Beleuchtung_Lampen/glb/Streetlight_11_Mini.glb|lamp heads for an arm/flat modern, middle
+Beleuchtung_Lampen/glb/Streetlight_11_Midi.glb|lamp heads for an arm/flat modern, large
+Beleuchtung_Lampen/glb/Viatana.glb|lamp heads for an arm/slim modern
+Beleuchtung_Ausleger/obj/Agora_x0_y706_ae_h0.obj|arms/ring
+Beleuchtung_Ausleger/obj/Basket_x700_y0_ae_h0.obj|arms/short arm with a cup
+Beleuchtung_Ausleger/obj/Grosse_Glocke_x670_y470_ae_h0.obj|arms/crook with a ball, large
+Beleuchtung_Ausleger/obj/Kleine_Glocke_x490_y400_ae_h0.obj|arms/crook with a ball, small
+Beleuchtung_Ausleger/obj/Histo_x550_y-340_ae_h0.obj|arms/crook, black
+Beleuchtung_Ausleger/obj/Jana_x700_y0_ae_h0.obj|arms/crook, light gray
+Beleuchtung_Ausleger/obj/Park_Crown_x650_y0_ae_h0.obj|arms/curved bracket
+Beleuchtung_Ausleger/obj/Semaphor_x1037_y546_ae_h0.obj|arms/tall rods with cables
+Beleuchtung_Ausleger/obj/Standard_x1500_y1000_ae_h0.obj|arms/plain road lamp arm
+Beleuchtung_Ausleger/obj/Urbi_3_x1250_y-1230_ae_h8000.obj|arms/black bow
+Beleuchtung_Ausleger/obj/Urbi_3_x2390_y-1051_ae_h11200.obj|arms/black bow, large
+Beleuchtung_Wandhalterung/obj/Alte_Stadt_x500_y0.obj|arms/wall arm, curved
+Beleuchtung_Wandhalterung/obj/Basket_x564_y0.obj|arms/wall arm with a cup
+Beleuchtung_Masten/obj/Albstadt_3500.obj|poles/green pole 3.5 m
+Beleuchtung_Masten/obj/Basket_4000.obj|poles/dark pole 4 m
+Beleuchtung_Masten/obj/Beton_*.obj|poles/concrete pole * m
+Beleuchtung_Masten/obj/Stahl_*.obj|poles/steel pole * m
+Beleuchtung_Masten/obj/Große Glocke_6000.obj|poles/pole for the large bell 6 m
+Beleuchtung_Masten/obj/Kleine Glocke_*.obj|poles/pole for the small bell * m
+Beleuchtung_Masten/obj/Histo_*.obj|poles/pole for the black crook * m
+Beleuchtung_Masten/obj/Jana_4800.obj|poles/pole for the gray crook 4.8 m
+Beleuchtung_Masten/obj/Semaphor_4500.obj|poles/pole for the tall rods 4.5 m
+Beleuchtung_Masten/obj/Urbi 3_8000.obj|poles/pole for the black bow 8 m
+Beleuchtung_Masten/obj/Urbi 3_11200.obj|poles/pole for the large black bow 11.2 m
