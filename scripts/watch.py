@@ -31,8 +31,8 @@ def read(url):
     if store:
         a = json.loads(page)
         return {"files": {"last change": a["last_updated"][:10]}, "license": a["license_type"], "ai": f"{'AI' if a['uses_ai'] else 'no AI'} {a['uses_ai_reason'] or ''}".strip(), "terms": said(a["body_html"])}
-    if ".itch.io/" not in url:  # a maker's own site: the files it links to
-        files = {urllib.parse.unquote(f).rsplit("/", 1)[-1]: "linked" for f in re.findall(r'href="([^"]+\.(?:zip|mp3|wav|ogg))"', page)}; free = re.search(r"creativecommons\.org/(?:licenses|publicdomain)/[\w-]+/[\d.]+", page)
+    if ".itch.io/" not in url:  # a maker's own site: the files it links to, also in a Sellfy shop
+        files = {urllib.parse.unquote(f).rsplit("/", 1)[-1]: "linked" for f in re.findall(r'href="([^"]+\.(?:zip|mp3|wav|ogg)|https://[\w.-]+\.sellfy\.store/p/[\w-]+)/?"', page)}; free = re.search(r"creativecommons\.org/(?:licenses|publicdomain)/[\w-]+/[\d.]+", page)
         if not files: raise ValueError("no files on the page")
         return {"files": files, "license": free[0] if free else "", "ai": "", "terms": said(page)}
     if 'data-page_name="view_game"' not in page: raise ValueError("this is not a pack's page")

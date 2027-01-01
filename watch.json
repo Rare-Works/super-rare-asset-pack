@@ -946,6 +946,18 @@
    "License"
   ]
  },
+ "gameart2d__winter-tileset": {
+  "ai": "",
+  "files": {
+   "free-winter-and-christmas-platformer-tileset-snowy-game-assets": "linked"
+  },
+  "license": "",
+  "terms": [
+   "AI",
+   "Assets License",
+   "License"
+  ]
+ },
  "gary__polyhedraldice": {
   "ai": "no AI",
   "files": {
