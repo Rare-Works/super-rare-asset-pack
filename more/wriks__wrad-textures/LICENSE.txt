@@ -1,0 +1,18 @@
+Wrad Textures
+by wriks
+https://github.com/wwwriks/wrad-textures
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Wrad Textures by wriks, https://github.com/wwwriks/wrad-textures, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- Photos larger than 2,048 pixels were made smaller.
+- Pictures without see-through parts are .jpg files now.
+- Left out: graffiti by others, a sign, two photos put together, and two with a company's name on them.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

@@ -112,6 +112,7 @@ def about(pack):
     if d.get("kind") and d["kind"] not in KINDS: bad.append(f"pack.json: kind has to be one of {', '.join(KINDS)}")
     if d.get("page") and not re.match(r"https://[^\s/]+\.\S+$", d["page"]): bad.append("pack.json: page has to be a https address")
     if d.get("about") and not 15 <= len(d["about"]) <= 300: bad.append("pack.json: about has to be 15 to 300 characters: what is in the pack")
+    if not isinstance(c := d.get("changes") or [], list) or not all(isinstance(x, str) for x in c): bad.append("pack.json: changes has to be a list, one sentence or two in each")
     tags = d.get("tags") or []
     if not isinstance(tags, list) or not all(isinstance(t, str) and re.fullmatch(r"[a-z0-9][a-z0-9 -]*", t) for t in tags): bad.append("pack.json: tags has to be a list of words in small letters")
     elif tags and len(tags) > 20: bad.append("pack.json: 20 tags at most")

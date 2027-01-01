@@ -1,0 +1,15 @@
+Duelyst Fighters
+by Counterplay Games
+https://github.com/open-duelyst/duelyst
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Duelyst Fighters by Counterplay Games, https://github.com/open-duelyst/duelyst, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Every piece is one sheet with cells of one size and a row for each move, with a frame list that holds the game's own timing.
+- Names that say what it shows.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

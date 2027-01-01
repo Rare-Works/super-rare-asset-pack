@@ -1,0 +1,15 @@
+Duelyst Card Game Interface
+by Counterplay Games
+https://github.com/open-duelyst/duelyst
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Duelyst Card Game Interface by Counterplay Games, https://github.com/open-duelyst/duelyst, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- The large version of each picture, with a name that says what it shows.
+- Full figures are cut to what is painted, and the loot crates put together from their parts.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

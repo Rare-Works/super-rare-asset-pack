@@ -1,0 +1,27 @@
+{
+  "title": "Decay Textures",
+  "maker": "darriagada",
+  "page": "https://github.com/darriagada/Decay-Textures",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "about": "36 black and white grunge textures made from photos of dirt, dust, cracked paint, mold, scratches, cardboard and plastic, and 12 black stains on a see-through ground, to lay over walls, screens and menus.",
+  "tags": [
+    "textures",
+    "grunge",
+    "dust",
+    "dirt",
+    "scratches",
+    "cracks",
+    "overlay",
+    "decal",
+    "masks",
+    "black-and-white",
+    "horror"
+  ],
+  "changes": [
+    "The pictures were up to 4,272 pixels wide and are 2,048 now.",
+    "Stains that were all but empty stayed out. The repo also has them for Adobe Illustrator."
+  ]
+}

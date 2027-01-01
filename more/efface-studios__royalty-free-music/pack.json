@@ -1,0 +1,26 @@
+{
+  "title": "Royalty Free Music",
+  "maker": "Efface Studios",
+  "page": "https://github.com/effacestudios/Royalty-Free-Music-Pack",
+  "license": "CC0",
+  "kind": "Music",
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI; the songs are from 2019, before AI music makers",
+  "about": "41 instrumental pieces of one and a half to two minutes, made on a computer, from calm and mysterious to fast: electronic, cinematic, hip-hop beats and dubstep.",
+  "tags": [
+    "music",
+    "electronic",
+    "beats",
+    "hip-hop",
+    "dubstep",
+    "cinematic",
+    "background",
+    "instrumental",
+    "menu",
+    "action",
+    "mystery"
+  ],
+  "changes": [
+    "The cover picture inside each file is gone, which saves space; the sound is the same."
+  ]
+}

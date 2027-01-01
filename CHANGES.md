@@ -6,6 +6,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: 62 x an animated picture of what is there as a sheet or frames.
 
+## Toy Organ
+
+- Only the plain sounds are here; the copies for music programs are in the repo.
+- The notes have plain names, such as organ-d-sharp-2.
+
 ## City Environment Pack
 
 - These models were on 3DModelsCC0, a site that has closed. The maker put them on itch.io.
@@ -164,6 +169,36 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 50 x leftover of a program (Unity, Ableton, Paint.NET and so on).
 - Left out: 100 x the same sound in another format (wav or ogg is there).
 
+## Duelyst Card Game Interface
+
+- The large version of each picture, with a name that says what it shows.
+- Full figures are cut to what is painted, and the loot crates put together from their parts.
+
+## Duelyst Effects
+
+- Every piece is one sheet with cells of one size and a row for each move, with a frame list that holds the game's own timing.
+- Names that say what it shows.
+
+## Duelyst Fighters
+
+- Every piece is one sheet with cells of one size and a row for each move, with a frame list that holds the game's own timing.
+- Names that say what it shows.
+
+## Duelyst Heroes
+
+- The large version of each picture, with a name that says what it shows.
+- Full figures are cut to what is painted, and the loot crates put together from their parts.
+
+## Duelyst Painted Places
+
+- The large version of each picture, with a name that says what it shows.
+- Full figures are cut to what is painted, and the loot crates put together from their parts.
+
+## Duelyst Spell Icons
+
+- Every piece is one sheet with cells of one size and a row for each move, with a frame list that holds the game's own timing.
+- Names that say what it shows.
+
 ## Icons Essential Pack [80 FREE ICONS]
 
 - Left out: 1 x a game engine can't open it (the drawing program's own file).
@@ -185,6 +220,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 6 x the same model in another format (glb is there).
 - Left out: 6 x the same model as an FBX (glb is there, with its pictures inside).
 - Left out: 6 x a picture that is inside the models already.
+
+## Decay Textures
+
+- The pictures were up to 4,272 pixels wide and are 2,048 now.
+- Stains that were all but empty stayed out. The repo also has them for Adobe Illustrator.
 
 ## monogram
 
@@ -244,6 +284,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - The numbered pictures have names now that say what they show.
 - Left out: the 64 px copies of the same pictures.
+
+## Royalty Free Music
+
+- The cover picture inside each file is gone, which saves space; the sound is the same.
 
 ## Free VN Fem Voice Pack
 
@@ -789,6 +833,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Fonts of 12 makers, put together here, each in its own folder with its license.
 - Each font is there once, as .ttf, or as .otf where there is no .ttf.
 
+## Drum Machines
+
+- The numbers at the end, such as 808 and 909, are the styles the machine calls them by.
+- The repo's other two machines stayed out: they play recordings of their manufacturer, and a copy of those is not the repo owner's to give away.
+
 ## Free 16x16 Assorted RPG Icons
 
 - Left out: 1 x advert, banner, preview or screenshot.
@@ -899,6 +948,12 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 36 x the same model in another format (glb is there).
 - Left out: 12 x the same model as an FBX (glb is there, with its pictures inside).
 - Left out: 45 x a picture that is inside the models already.
+
+## Isometric Pixel World
+
+- Most pieces that show the logo of a company or of Phi stayed out; the maker's CC0 does not cover other companies' logos.
+- New plain names, in folders by theme.
+- Only the original size is here; for a larger one, scale by whole numbers without smoothing.
 
 ## Ninja Adventure
 
@@ -1413,6 +1468,12 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## WRAD Arms
 
 - Left out: the same arms as FBX, OBJ and for Blender. The .glb has the pale skin inside; put "skin dark.png" on it for the other. The arms were about nine times too big for a game that counts in meters, and were made as long as real ones.
+
+## Wrad Textures
+
+- Photos larger than 2,048 pixels were made smaller.
+- Pictures without see-through parts are .jpg files now.
+- Left out: graffiti by others, a sign, two photos put together, and two with a company's name on them.
 
 ## SFX Kit
 
