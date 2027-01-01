@@ -268,6 +268,102 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 52 x the same sound in another format (wav or ogg is there).
 - Left out: 52 x the same sound in a second format (wav stays, and ogg for whole songs).
 
+## Animals from Ant to Elephant
+
+- Each model is one mesh now, with one part for each material: 1,138 parts in place of 6,729 loose pieces, so a game draws them much faster. The shapes are the same.
+- Names are the maker's English names.
+- Parts without normals have them now.
+- 90 models stood beside their own middle, or not on the ground. They stand in the middle and on the ground now.
+
+## Bathroom, Cleaning and Care
+
+- Each model is one mesh now, with one part for each material: 693 parts in place of 3,167 loose pieces, so a game draws them much faster. The shapes are the same.
+- Names are the maker's English names.
+- Glass is half see-through the plain way, which every engine can show.
+- Parts without normals have them now.
+
+## Building Parts of the World
+
+- 260 of the 265 models are one mesh now, with one part for each material: 1,312 parts in place of 11,377 loose pieces, so a game draws them much faster. The shapes are the same.
+- Names are the maker's English names.
+- Glass is half see-through the plain way, which every engine can show.
+- Parts without normals have them now.
+- 126 models stood beside their own middle, or not on the ground. They stand in the middle and on the ground now.
+- The models that move keep their loose pieces, so that they can move, and their clip has a short name.
+
+## Houses and City Buildings
+
+- Each model is one mesh now, with one part for each material: 746 parts in place of 815 loose pieces, so a game draws them much faster. The shapes are the same.
+- Names are the maker's English names.
+- Glass is half see-through the plain way, which every engine can show.
+- 5 models stood beside their own middle, or not on the ground. They stand in the middle and on the ground now.
+
+## Clothes, Shoes and Bags
+
+- Each model is one mesh now, with one part for each material: 745 parts in place of 1,263 loose pieces, so a game draws them much faster. The shapes are the same.
+- Names are the maker's English names.
+- Glass is half see-through the plain way, which every engine can show.
+- Parts without normals have them now.
+- 1 models stood beside their own middle, or not on the ground. They stand in the middle and on the ground now.
+
+## Food of the World
+
+- Each model is one mesh now, with one part for each material: 818 parts in place of 3,333 loose pieces, so a game draws them much faster. The shapes are the same.
+- Names are the maker's English names.
+- Glass is half see-through the plain way, which every engine can show.
+- Parts without normals have them now.
+- 71 models stood beside their own middle, or not on the ground. They stand in the middle and on the ground now.
+
+## Furniture and Lamps
+
+- 89 of the 90 models are one mesh now, with one part for each material: 269 parts in place of 2,135 loose pieces, so a game draws them much faster. The shapes are the same.
+- Names are the maker's English names.
+- Glass is half see-through the plain way, which every engine can show.
+- The models that move keep their loose pieces, so that they can move, and their clip has a short name.
+
+## Temples, Churches and Castles
+
+- Each model is one mesh now, with one part for each material: 386 parts in place of 386 loose pieces, so a game draws them much faster. The shapes are the same.
+- Names are the maker's English names.
+- 18 models stood beside their own middle, or not on the ground. They stand in the middle and on the ground now.
+
+## Kitchen and Tableware
+
+- Each model is one mesh now, with one part for each material: 471 parts in place of 2,481 loose pieces, so a game draws them much faster. The shapes are the same.
+- Names are the maker's English names.
+- Glass is half see-through the plain way, which every engine can show.
+- 14 models stood beside their own middle, or not on the ground. They stand in the middle and on the ground now.
+
+## Machines and Building Site
+
+- Each model is one mesh now, with one part for each material: 777 parts in place of 2,760 loose pieces, so a game draws them much faster. The shapes are the same.
+- Names are the maker's English names.
+- 78 models stood beside their own middle, or not on the ground. They stand in the middle and on the ground now.
+
+## Rocks, Water and Mushrooms
+
+- Each model is one mesh now, with one part for each material: 867 parts in place of 5,244 loose pieces, so a game draws them much faster. The shapes are the same.
+- Names are the maker's English names.
+- Glass is half see-through the plain way, which every engine can show.
+- Parts without normals have them now.
+- 70 models stood beside their own middle, or not on the ground. They stand in the middle and on the ground now.
+- Pictures larger than 2,048 pixels were made smaller.
+
+## Trees, Flowers and Plants
+
+- Each model is one mesh now, with one part for each material: 1,629 parts in place of 85,114 loose pieces, so a game draws them much faster. The shapes are the same.
+- Names are the maker's English names.
+- 88 models stood beside their own middle, or not on the ground. They stand in the middle and on the ground now.
+
+## Vehicles of Every Kind
+
+- Each model is one mesh now, with one part for each material: 1,768 parts in place of 18,912 loose pieces, so a game draws them much faster. The shapes are the same.
+- Names are the maker's English names.
+- 25 vehicles were 10 to 20 times too big, such as a sedan of 89 meters. They have real sizes now.
+- Glass is half see-through the plain way, which every engine can show.
+- Parts without normals have them now.
+- 74 models stood beside their own middle, or not on the ground. They stand in the middle and on the ground now.
+
 ## PSX Derelict Furniture
 
 - Left out: 6 x leftover of a program (Unity, Ableton, Paint.NET and so on).

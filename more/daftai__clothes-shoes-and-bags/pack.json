@@ -1,0 +1,34 @@
+{
+  "title": "Clothes, Shoes and Bags",
+  "maker": "daftAI",
+  "page": "https://huggingface.co/datasets/daftAI2026/lowpoly-world-assets",
+  "license": "CC-BY 4.0",
+  "credit": "\"Clothes, Shoes and Bags\" by daftAI / Lowpoly World (https://huggingface.co/datasets/daftAI2026/lowpoly-world-assets), CC-BY 4.0, changed by Rare Works",
+  "kind": "3D models",
+  "about": "197 things to wear and carry: shirts, jackets, coats, dresses, hats, belts, jewelry, sneakers, boots, sandals, backpacks, tote bags and suitcases. Loose pieces, without a skeleton.",
+  "tags": [
+    "low-poly",
+    "clothes",
+    "shoes",
+    "bag",
+    "fashion",
+    "shirt",
+    "jacket",
+    "boots",
+    "hat",
+    "backpack",
+    "jewelry",
+    "shop",
+    "wardrobe",
+    "prop"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "asks": "Credit is needed: copy the credit line.",
+  "changes": [
+    "Each model is one mesh now, with one part for each material: 745 parts in place of 1,263 loose pieces, so a game draws them much faster. The shapes are the same.",
+    "Names are the maker's English names.",
+    "Glass is half see-through the plain way, which every engine can show.",
+    "Parts without normals have them now.",
+    "1 models stood beside their own middle, or not on the ground. They stand in the middle and on the ground now."
+  ]
+}
