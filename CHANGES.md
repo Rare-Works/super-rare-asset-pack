@@ -613,6 +613,33 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The files have the maker's English names instead of the Portuguese ones, without accents, in folders by theme.
 - Left out: the maker's scripts for Blender and the small pictures of each model.
 
+## 3D Platformer Kit
+
+- The colors were a picture beside the models; now it is inside each .glb.
+- Left out: the Godot project with its code, its font, the title pictures and the screenshot. They are in the maker's repo.
+
+## City Builder Kit
+
+- The colors were a picture beside the models; now it is inside each .glb.
+- The picture with the keys of the example game was left out.
+- Left out: the Godot project with its code, its font, the title pictures and the screenshot. They are in the maker's repo.
+
+## First-Person Shooter Kit
+
+- The colors were a picture beside the models; now it is inside each .glb.
+- Left out: the Godot project with its code, its font, the title pictures and the screenshot. They are in the maker's repo.
+
+## Match-3 Kit
+
+- Two tiles were left out: they show the logos of Godot and Kenney.
+- Left out: the Godot project with its code, its font, the title pictures and the screenshot. They are in the maker's repo.
+
+## Racing Kit
+
+- The colors were a picture beside the models; now it is inside each .glb.
+- The skid sound is by Landeplage, also CC0, as the maker's readme says.
+- Left out: the Godot project with its code, its font, the title pictures and the screenshot. They are in the maker's repo.
+
 ## Forest Model Pack
 
 - 20 models were turned into glb files with their pictures inside.
@@ -821,6 +848,34 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## Project Cordon Sprites
 
 - Left out: four masks from well-known films, nine weapons from other makers' games, and a bottle that looks like a brand's.
+
+## Pixel Fantasy Characters
+
+- Every character has one folder with all its frames. Each frame is its own picture.
+- All five packs of this maker share one set of 32 colors, so they fit together.
+- The maker's pages are in Korean; the names were English already. Underscores became dashes.
+
+## Pixel Fantasy Effects
+
+- Each frame is its own picture, in a folder for each effect.
+- All five packs of this maker share one set of 32 colors, so they fit together.
+- The maker's pages are in Korean; the names were English already. Underscores became dashes.
+
+## Pixel Fantasy Icons and Interface
+
+- All five packs of this maker share one set of 32 colors, so they fit together.
+- The maker's pages are in Korean; the names were English already. Underscores became dashes.
+
+## Pixel Fantasy World
+
+- The edges of the ground tiles have names in words now, such as grass-corner-top-left, in place of letters.
+- All five packs of this maker share one set of 32 colors, so they fit together.
+- The maker's pages are in Korean; the names were English already. Underscores became dashes.
+
+## Retro Fantasy Sounds
+
+- Left out: 12 sounds the maker took from Kenney.
+- The maker's pages are in Korean; the names were English already. Underscores became dashes.
 
 ## Animated Cute Fish
 

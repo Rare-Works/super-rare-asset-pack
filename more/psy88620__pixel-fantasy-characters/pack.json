@@ -1,0 +1,37 @@
+{
+  "title": "Pixel Fantasy Characters",
+  "maker": "psy88620",
+  "page": "https://github.com/psy88620/game-assets",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "54 tiny heroes, villagers, animals and monsters that walk in four directions, 29 of them also attacking, getting hurt and dying, and three bigger bosses: a dragon, a lich and a slime king. With still pictures of everyone, and faces with moods for nine heroes.",
+  "tags": [
+    "2d",
+    "pixel-art",
+    "32x32",
+    "fantasy",
+    "rpg",
+    "characters",
+    "heroes",
+    "villagers",
+    "monsters",
+    "animals",
+    "boss",
+    "dragon",
+    "knight",
+    "wizard",
+    "skeleton",
+    "slime",
+    "top-down",
+    "animated",
+    "walk",
+    "portraits"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "Made with AI: the maker had the pictures made by AI image generators, Higgsfield and GPT Image, and then a script fitted them to the pixel grid and to one set of 32 colors.",
+  "changes": [
+    "Every character has one folder with all its frames. Each frame is its own picture.",
+    "All five packs of this maker share one set of 32 colors, so they fit together.",
+    "The maker's pages are in Korean; the names were English already. Underscores became dashes."
+  ]
+}

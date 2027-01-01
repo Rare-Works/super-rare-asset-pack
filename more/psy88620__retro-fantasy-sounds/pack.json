@@ -1,0 +1,32 @@
+{
+  "title": "Retro Fantasy Sounds",
+  "maker": "psy88620",
+  "page": "https://github.com/psy88620/game-assets",
+  "license": "CC0",
+  "kind": "Sounds and voices",
+  "about": "30 short retro sounds for a fantasy game, such as hits, arrows, spells, a boss roar, breaking pots, doors, chests, coins and a fanfare, and three loops of chiptune of 8 seconds: town, dungeon and boss.",
+  "tags": [
+    "sound",
+    "effects",
+    "retro",
+    "8-bit",
+    "chiptune",
+    "music",
+    "loop",
+    "fantasy",
+    "rpg",
+    "hit",
+    "sword",
+    "magic",
+    "door",
+    "chest",
+    "coin",
+    "boss"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker says code puts the sounds together, and doesn't mention an AI model. Their pictures are made with AI",
+  "changes": [
+    "Left out: 12 sounds the maker took from Kenney.",
+    "The maker's pages are in Korean; the names were English already. Underscores became dashes."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "First-Person Shooter Kit",
+  "maker": "Kenney",
+  "page": "https://github.com/KenneyNL/Starter-Kit-FPS",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "10 models for a friendly first-person shooter: two toy-like blasters, a flying enemy, platforms, walls, grass and a cloud. With 11 sounds of shots, hits, jumps and steps, two crosshairs, a muzzle flash and a sky.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "stylized",
+    "colorful",
+    "kenney",
+    "fps",
+    "shooter",
+    "first-person",
+    "weapon",
+    "blaster",
+    "enemy",
+    "flying",
+    "platform",
+    "wall",
+    "crosshair",
+    "sounds",
+    "sky"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The colors were a picture beside the models; now it is inside each .glb.",
+    "Left out: the Godot project with its code, its font, the title pictures and the screenshot. They are in the maker's repo."
+  ]
+}

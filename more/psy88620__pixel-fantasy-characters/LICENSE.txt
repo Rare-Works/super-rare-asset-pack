@@ -1,0 +1,18 @@
+Pixel Fantasy Characters
+by psy88620
+https://github.com/psy88620/game-assets
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Pixel Fantasy Characters by psy88620, https://github.com/psy88620/game-assets, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- Every character has one folder with all its frames. Each frame is its own picture.
+- All five packs of this maker share one set of 32 colors, so they fit together.
+- The maker's pages are in Korean; the names were English already. Underscores became dashes.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

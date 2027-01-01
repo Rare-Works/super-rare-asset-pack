@@ -1,0 +1,34 @@
+{
+  "title": "Racing Kit",
+  "maker": "Kenney",
+  "page": "https://github.com/KenneyNL/Starter-Kit-Racing",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "13 models for a small racing game: trucks in four colors and a motorcycle, each with its own wheels to turn, five pieces of track, and ground with forest or tents. With engine, skid and crash sounds and a puff of smoke.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "stylized",
+    "colorful",
+    "kenney",
+    "racing",
+    "vehicle",
+    "truck",
+    "car",
+    "motorcycle",
+    "track",
+    "road",
+    "forest",
+    "tents",
+    "engine",
+    "skid",
+    "sounds"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The colors were a picture beside the models; now it is inside each .glb.",
+    "The skid sound is by Landeplage, also CC0, as the maker's readme says.",
+    "Left out: the Godot project with its code, its font, the title pictures and the screenshot. They are in the maker's repo."
+  ]
+}

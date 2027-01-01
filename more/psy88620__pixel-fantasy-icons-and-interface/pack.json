@@ -1,0 +1,36 @@
+{
+  "title": "Pixel Fantasy Icons and Interface",
+  "maker": "psy88620",
+  "page": "https://github.com/psy88620/game-assets",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "Everything for the screen of a small fantasy game: icons of weapons, armor, potions, food, tools, ores, keys and 16 states such as burning or asleep, with windows, buttons, bars, hearts, speech bubbles, feelings, cursors and three sets of digits.",
+  "tags": [
+    "2d",
+    "pixel-art",
+    "32x32",
+    "fantasy",
+    "rpg",
+    "icons",
+    "items",
+    "ui",
+    "hud",
+    "inventory",
+    "weapons",
+    "potions",
+    "food",
+    "status",
+    "hearts",
+    "bars",
+    "buttons",
+    "windows",
+    "cursor",
+    "digits"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "Made with AI: the maker had the pictures made by AI image generators, Higgsfield and GPT Image, and then a script fitted them to the pixel grid and to one set of 32 colors. The windows, buttons, bars and digits were drawn by the maker's code without AI.",
+  "changes": [
+    "All five packs of this maker share one set of 32 colors, so they fit together.",
+    "The maker's pages are in Korean; the names were English already. Underscores became dashes."
+  ]
+}
