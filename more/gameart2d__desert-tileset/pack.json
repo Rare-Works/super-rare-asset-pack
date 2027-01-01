@@ -1,0 +1,26 @@
+{
+  "title": "Free Desert Platformer Tileset",
+  "maker": "Zuhria Alfitra (pzUH), GameArt2D",
+  "page": "https://www.gameart2d.com/free-desert-platformer-tileset.html",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "Sandy tiles of 128 pixels with cacti, dry grass, stones, a skeleton, signs, a crate and a desert background.",
+  "tags": [
+    "2d",
+    "cartoon",
+    "platformer",
+    "side-scroller",
+    "tileset",
+    "background",
+    "props",
+    "desert",
+    "sand",
+    "western"
+  ],
+  "asks": "Credit isn't needed, but a link to GameArt2D.com is welcome. The maker sells more art in the same style there.",
+  "ai": "No generative AI",
+  "changes": [
+    "Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.",
+    "The tiles had only a number for a name; now they are called Tile 1, Tile 2 and so on."
+  ]
+}

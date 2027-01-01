@@ -269,6 +269,125 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: 2 x advert, banner, preview or screenshot.
 
+## Adventurer Girl
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+
+## Free Bubble Game Button Pack
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+- The buttons were on one big sheet. Each is its own picture now, too, named after its icon; the sheet is still there. The logos of Facebook, Twitter and Google+ weren't cut out.
+
+## Free Candy Buttons
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+
+## Free Casual Game GUI
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+- The buttons were on one big sheet. Each is its own picture now, too, named after its icon; the sheet is still there. The logos of Facebook, Twitter and Google+ weren't cut out.
+- The windows and their parts were cut out of their sheet the same way.
+
+## Cat and Dog
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+
+## Cute Dinosaur
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+
+## Cute Girl
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+
+## Free Desert Platformer Tileset
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+- The tiles had only a number for a name; now they are called Tile 1, Tile 2 and so on.
+
+## Free Fantasy Game GUI
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+- The buttons were on one big sheet. Each is its own picture now, too, named after its icon; the sheet is still there. The logos of Facebook, Twitter and Google+ weren't cut out.
+- The windows and their parts were cut out of their sheet the same way.
+
+## Free Graveyard Platformer Tileset
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+
+## Hill Climb Cars
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+
+## Jack o' Lantern
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+
+## Jelly Squash
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+
+## Free Medieval Game Button Pack
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+- The buttons were on one big sheet. Each is its own picture now, too, named after its icon; the sheet is still there. The logos of Facebook, Twitter and Google+ weren't cut out.
+
+## Ninja Adventure: Ninja Boy
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+
+## Ninja Girl
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+
+## Plane
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+
+## Free Platformer Tileset
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+- The tiles had only a number for a name; now they are called Tile 1, Tile 2 and so on.
+
+## Free Sci-fi Platformer Tileset
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+
+## Free Casual Game Button Pack
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+- The buttons were on one big sheet. Each is its own picture now, too, named after its icon; the sheet is still there. The logos of Facebook, Twitter and Google+ weren't cut out.
+
+## Free Game Button Pack
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+- The buttons were on one big sheet. Each is its own picture now, too, named after its icon; the sheet is still there. The logos of Facebook, Twitter and Google+ weren't cut out.
+
+## Temple Run
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+
+## The Boy
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+
+## The Knight
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+
+## The Robot
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+
+## The Zombies
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+
+## Free Winter Platformer Tileset
+
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+- The tiles had only a number for a name; now they are called Tile 1, Tile 2 and so on.
+
 ## Polyhedral Dice
 
 - Turned from .gltf with loose pictures into one .glb each.

@@ -1,0 +1,17 @@
+Free Desert Platformer Tileset
+by Zuhria Alfitra (pzUH), GameArt2D
+https://www.gameart2d.com/free-desert-platformer-tileset.html
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Free Desert Platformer Tileset by Zuhria Alfitra (pzUH), GameArt2D, https://www.gameart2d.com/free-desert-platformer-tileset.html, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed, but a link to GameArt2D.com is welcome. The maker sells more art in the same style there.
+
+Changed for this copy:
+- Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page.
+- The tiles had only a number for a name; now they are called Tile 1, Tile 2 and so on.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

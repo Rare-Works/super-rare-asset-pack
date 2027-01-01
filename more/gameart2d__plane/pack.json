@@ -1,0 +1,23 @@
+{
+  "title": "Plane",
+  "maker": "Zuhria Alfitra (pzUH), GameArt2D",
+  "page": "https://www.gameart2d.com/free-plane-sprite.html",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "A chubby green plane with a pilot that flies, shoots and crashes, with its bullets and a sky to fly in.",
+  "tags": [
+    "2d",
+    "cartoon",
+    "plane",
+    "shooter",
+    "side-scroller",
+    "animated",
+    "frames",
+    "sky"
+  ],
+  "asks": "Credit isn't needed, but a link to GameArt2D.com is welcome. The maker sells more art in the same style there.",
+  "ai": "No generative AI",
+  "changes": [
+    "Only the PNG and SVG files are here. The files for CorelDRAW, Illustrator and DragonBones are on the maker's page."
+  ]
+}
