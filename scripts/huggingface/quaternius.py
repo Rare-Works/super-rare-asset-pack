@@ -1,5 +1,5 @@
-"""13 more of Quaternius' older packs, CC0 on their own pages, from CodePawl's copy (huggingface.co/datasets/codepawl/quaternius-glb, the "engine" files). scripts/github/quaternius.py has the others.
-Left out, because their copies there are gray or white: animatedguns, animatedman, animatedwoman, animatedzombie, furniture, junkfood, modularmedievalbuildings, publictransport, rpg, rpgcharacters, texturedfantasynature.
+"""12 more of Quaternius' older packs, CC0 on their own pages, from CodePawl's copy (huggingface.co/datasets/codepawl/quaternius-glb, the "engine" files). scripts/github/quaternius.py has the others.
+Left out, because their copies there are gray or white: animatedguns, animatedman, animatedwoman, animatedzombie, furniture, junkfood, modularmedievalbuildings, publictransport, rpg, rpgcharacters, texturedfantasynature. Those and animatedmen are in scripts/github/quaternius_fixed.py.
 uv run --with numpy --with pyarrow python -X utf8 scripts/huggingface/quaternius.py <data/train-00000-of-00001.parquet>"""
 import collections, json, re, shutil, struct, sys
 from kenney import ROOT, clean
@@ -7,7 +7,6 @@ from kenney import ROOT, clean
 CHARACTER, MODEL = "Characters and items", "3D models"
 PACKS = {  # page: title, kind, how many, about, tags
     "animatedalien": ("Animated Alien", CHARACTER, 2, "An alien with and without a helmet, with 15 clips: walk, run, jump, swim, roll, punch, strike with a sword, sit, clap, die and more.", "alien sci-fi space character rigged animated enemy"),
-    "animatedmen": ("Animated Men", CHARACTER, 8, "Four men in everyday clothes and a suit, each with hard and with smooth edges, with 12 clips like walk, run, jump, roll, punch, sit and clap.", "characters people men humanoid rigged animated npc suit casual"),
     "animatedwomen": ("Animated Women", CHARACTER, 8, "Four women in everyday clothes and a dress, each with hard and with smooth edges, with 12 clips like walk, run, jump, roll, punch, sit and clap.", "characters people women humanoid rigged animated npc dress casual"),
     "animatedmonster": ("Animated Monsters", CHARACTER, 4, "Four monsters with clips to move, attack and die: a bat, a dragon, a skeleton and a slime.", "monster enemy bat dragon skeleton slime fantasy rpg rigged animated"),
     "animatedrobot": ("Animated Robot", CHARACTER, 1, "A friendly robot with 14 clips: idle, walk, run, jump, dance, wave, punch, sit, nod, shake its head, thumbs up and die.", "robot sci-fi character rigged animated dance wave"),
@@ -47,6 +46,5 @@ if __name__ == "__main__":
         changes = ["The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.", "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each."]
         if c["clips"]: changes.append('Each animation is called after its move now, like "Walk" in place of "Alien_Walk".')
         if c["no light"]: changes.append("The models lay there fully bright, also at night, because the files said to ignore the light and had no normals. They have normals now, and take the light of your game.")
-        if k == "animatedmen": changes.append("The tie of the man in the suit is plain white: its pattern is not in this copy.")
         card = {"title": title, "maker": "Quaternius", "page": page, "license": "CC0", "kind": kind, "about": about, "tags": ["3d", "low-poly", *tags.split()], "ai": "The maker doesn't mention AI", "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius", "changes": changes}
         (out[k] / "pack.json").write_text(json.dumps(card, indent=2, ensure_ascii=False) + "\n", "utf-8"); (out[k] / "LICENSE.txt").write_text(f"{title} by Quaternius, CC0 1.0\nhttps://creativecommons.org/publicdomain/zero/1.0/\n{page}\n", "utf-8"); print(out[k].name, n, dict(c))

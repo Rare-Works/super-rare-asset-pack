@@ -1645,11 +1645,24 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 - Each animation is called after its move now, like "Walk" in place of "AnimalArmature|Walk".
 
+## Animated Guns
+
+- The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.
+- The guns have real sizes in meters now.
+- In the clip Fire, the revolver's spare bullets wait far below the gun, as Quaternius made it.
+
 ## Animated Knight
 
 - The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 - Each animation is called after its move now, like "Walk" in place of "AnimalArmature|Walk".
+
+## Animated Man
+
+- The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.
+- Two clips without a name were left out: one was empty, the other the same as Run.
+- The file of ClothedMan asked for a picture that belongs to the woman. It has the man's own picture now.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 
 ## Animated Mechs
 
@@ -1659,10 +1672,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 ## Animated Men
 
-- The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.
+- The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.
+- The man in the suit has his dark tie back. In the copy we had before, it was white.
+- The clips are called after their move, like "Walk" in place of "Man_Walk".
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
-- Each animation is called after its move now, like "Walk" in place of "Alien_Walk".
-- The tie of the man in the suit is plain white: its pattern is not in this copy.
 
 ## Animated Monsters
 
@@ -1682,11 +1695,23 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 - Each animation is called after its move now, like "Walk" in place of "AnimalArmature|Walk".
 
+## Animated Woman
+
+- The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.
+- The files asked for a picture that isn't in Quaternius' download. They have LightSkin.png from the same download.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
 ## Animated Women
 
 - The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 - Each animation is called after its move now, like "Walk" in place of "Alien_Walk".
+
+## Animated Zombie
+
+- The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.
+- The clips are called after their move, without the word Zombie in front.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 
 ## Buildings Pack
 
@@ -1732,6 +1757,17 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 
+## Furniture Pack
+
+- The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## Junk Food
+
+- The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.
+- The pink donut stood on its edge and was 2.5 times too big. It lies flat now, as big as the other donut.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
 ## Medieval Dungeon
 
 - The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
@@ -1759,11 +1795,17 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 
+## Modular Medieval Buildings
+
+- The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.
+- Banner.glb is called Flag.glb.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
 ## Modular Men
 
-- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The .glb files were made new from Quaternius' own glTF files, as kept on GitHub (osman-1002/3D-3rd-Person-Godot-Game-With-GenAI-Integration), with colors, pictures and clips inside.
+- The copies we had before had no animations. These have all 24.
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
-- These copies don't have the animations that are in the files on Quaternius' page.
 
 ## Modular Platformer
 
@@ -1790,15 +1832,31 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 ## Modular Women
 
-- The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The .glb files were made new from Quaternius' own glTF files, as kept on GitHub (osman-1002/3D-3rd-Person-Godot-Game-With-GenAI-Integration), with colors, pictures and clips inside.
+- The copies we had before had no animations. These have all 24.
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
-- These copies don't have the animations that are in the files on Quaternius' page.
 
 ## Platformer Game Kit
 
 - The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 - Each animation is called after its move now, like "Walk" in place of "AnimalArmature|Walk".
+
+## Public Transport
+
+- The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.
+- The sizes didn't fit together: one sign was 6 centimeters tall and a bicycle 69 meters long. All have real sizes in meters now.
+
+## RPG Characters
+
+- The .glb files were made new from Quaternius' own glTF files, as kept on GitHub (mertgurgenyatagi/TurkeyWars), with colors, pictures and clips inside.
+- The heroes were fully bright, also at night, because the files said to ignore the light. They take the light of your game now.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## RPG Essentials
+
+- The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 
 ## Sci-Fi Guns
 
@@ -1839,6 +1897,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## Survival Pack
 
 - The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+## Textured Fantasy Nature
+
+- The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
 
 ## Ultimate Animated Animals

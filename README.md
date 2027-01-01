@@ -1,6 +1,6 @@
 # super-rare-asset-pack
 
-Free game art, cleaned up and ready to drop into a game: 459 packs by about 303 makers, with 15,642 models, over 36,000 pictures and icons, 9,700 songs and sounds and 120 fonts, plus 572 photo textures by [cgbookcase](https://www.cgbookcase.com/textures) and 30,000 animated pixel sprites by [Pixel Grove](https://github.com/goemon-labs/pixel-grove). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
+Free game art, cleaned up and ready to drop into a game: 470 packs by about 303 makers, with 15,765 models, over 36,000 pictures and icons, 9,700 songs and sounds and 120 fonts, plus 572 photo textures by [cgbookcase](https://www.cgbookcase.com/textures) and 30,000 animated pixel sprites by [Pixel Grove](https://github.com/goemon-labs/pixel-grove). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
 
 ![One piece each from 60 of the packs: characters, monsters, houses, trees, cars, food, icons, tiles and textures.](docs/cover.jpg)
 
@@ -41,7 +41,7 @@ The art was made by the people in [CREDITS.md](CREDITS.md), not by us. They gave
 
 **A real street:** 577 German road signs, 26 whole street lamps with the parts to build more, and traffic lights, billboards and litter bins, all in real size, from the city of [Rostock](https://github.com/rostock/3DModels), are in [v1.12.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.12.0).
 
-**One style for everything:** 32 packs by [Quaternius](https://quaternius.com/), 1,514 low poly models for farms, villages, dungeons, cities, houses, nature, space and the sea, with animated animals, dinosaurs, fish and enemies, are in [v1.11.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.11.0).
+**One style for everything:** 32 packs by [Quaternius](https://quaternius.com/), 1,514 low poly models for farms, villages, dungeons, cities, houses, nature, space and the sea, with animated animals, dinosaurs, fish and enemies, are in [v1.11.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.11.0). Fourteen more came back from being broken in [v1.27.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.27.0): furniture, snacks, castle parts, traffic, RPG heroes, guns and a zombie have their colors again, and the modular men and women have their 24 animations.
 
 **3D worlds that match:** ten KayKit packs by [Kay Lousberg](https://kaylousberg.com/), 903 low poly models in one style, from dungeon and city to kitchen and space base, with nine animated characters, are in [v1.7.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.7.0). Kay sells bigger versions on [itch.io](https://kaylousberg.itch.io/).
 

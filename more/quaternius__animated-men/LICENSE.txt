@@ -10,10 +10,10 @@ No credit needed. If you want to thank the maker: Animated Men by Quaternius, ht
 The maker asks (a wish, not a rule of the license): Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius
 
 Changed for this copy:
-- The files are the plain .glb models from CodePawl's copy on Hugging Face (codepawl/quaternius-glb). Quaternius' own page has other formats.
+- The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.
+- The man in the suit has his dark tie back. In the copy we had before, it was white.
+- The clips are called after their move, like "Walk" in place of "Man_Walk".
 - The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
-- Each animation is called after its move now, like "Walk" in place of "Alien_Walk".
-- The tie of the man in the suit is plain white: its pattern is not in this copy.
 
 This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
 Your work, and you want it out? Write to alan@rare-works.com.
