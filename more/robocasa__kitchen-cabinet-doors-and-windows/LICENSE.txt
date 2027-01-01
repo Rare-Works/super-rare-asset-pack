@@ -1,0 +1,17 @@
+RoboCasa Cabinet Doors, Windows and Bar Stools
+by RoboCasa
+https://huggingface.co/datasets/codepawl/robocasa365-glb
+
+License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Credit line for your game: RoboCasa Cabinet Doors, Windows and Bar Stools (part of RoboCasa365) by the RoboCasa team (UT Austin) and Lightwheel, CC-BY 4.0, https://github.com/robocasa/robocasa, .glb by CodePawl, CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+The maker asks (a wish, not a rule of the license): Credit is needed: use the line above.
+
+Changed for this copy:
+- Each model is one mesh with one part for each material, instead of a tree of up to 60 nodes for robots. The pictures are .jpg, so the files are about 40% smaller.
+- The light switch and the power outlet were one meter tall. They are 11 cm now.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.
