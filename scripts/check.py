@@ -72,10 +72,13 @@ def picture(path):
 
 def sky(data):
     """What is wrong with an .hdr."""
-    import hdr  # needs numpy, and only skies do
-    try: w, h = hdr.size(data); hdr.light(data)
+    import hdr
+    try:
+        w, h = hdr.size(data)   # first the size, which costs nothing: a huge one would fill the memory
+        if w != 2 * h: return [f"is {w}x{h}; a sky all around is twice as wide as high"]
+        if w > 8192: return [f"is {w}x{h}; 8192 is the most a game can load"]
+        hdr.light(data); return []
     except (ValueError, IndexError) as e: return [str(e) if isinstance(e, ValueError) else "is cut off"]
-    return [f"is {w}x{h}; a sky all around is twice as wide as high"] if w != 2 * h else [f"is {w}x{h}; 8192 is the most a game can load"] if w > 8192 else []
 
 
 def sound(data, ext):

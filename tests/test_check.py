@@ -38,6 +38,11 @@ class Check(unittest.TestCase):
         self.assertEqual([float(x) for x in hdr.light(sky())[3, 5]], [2.0, 1.0, 0.5])
         self.assertIn("is cut off", self.found({"meadow.hdr": sky()[:-9]})[0])
         self.assertIn("twice as wide", self.found({"meadow.hdr": sky(h=16)})[0])
+        flat = b"#?RADIANCE\nFORMAT=32-bit_rle_rgbe\n\n-Y 2 +X 4\n" + bytes((128, 64, 32, 130)) * 8   # not packed
+        self.assertEqual(self.found({"meadow.hdr": flat}), ("", "")); self.assertEqual([float(x) for x in hdr.light(flat)[1, 3]], [2.0, 1.0, 0.5])
+        self.assertIn("cut off", self.found({"meadow.hdr": flat[:-1]})[0])
+        self.assertIn("is empty", self.found({"meadow.hdr": sky(8, 0).replace(b"+X 8", b"+X 0")})[0])
+        self.assertIn("8192 is the most", self.found({"meadow.hdr": b"#?RADIANCE\nFORMAT=32-bit_rle_rgbe\n\n-Y 8192 +X 16384\n"})[0])
         self.assertIn("not a real .hdr", self.found({"meadow.hdr": b"PNG"})[0])
 
     def test_a_good_pack(self):

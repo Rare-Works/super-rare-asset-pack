@@ -103,7 +103,7 @@ Animations need names too: `walk`, `attack`, `die`, not `Armature|Take 001`.
 
 ## 7. Check it yourself
 ```sh
-pip install pillow
+pip install pillow numpy
 python scripts/check.py packs/yourname__forest-props
 ```
 Lines with `FIX` have to be solved. Lines with `LOOK` are for a person to judge. The same check runs by itself on your pull request.

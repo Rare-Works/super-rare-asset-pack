@@ -40,9 +40,10 @@ def pack(skies, src):
             out = ROOT / "clean" / f"openhdri__{key}{'-4k' if big else ''}"; shutil.rmtree(out, ignore_errors=True); out.mkdir(parents=True)
             for n in names.split():
                 for size in ("4k",) if big else ("2k", "1k"): shutil.copyfile(src / f"{n}_{size}.hdr", out / f"{n}_{size}.hdr")
+            (out / "from the maker").mkdir(); (out / "from the maker" / "full files.txt").write_text("By Open HDRI. The full file of each sky, up to 29K:\n\n" + "".join(f"{n}: https://openhdri.org/h/{n}\n" for n in names.split()), "utf-8", newline="\n")
             card = {"title": f"HDRI{' in 4K' if big else ''}: {title}", "maker": "Open HDRI", "page": "https://openhdri.org/", "license": "CC0", "kind": "Textures and skies",
                     "about": f"{about}. Light maps to light a scene and to see behind it, {'4096x2048' if big else '2048x1024 and 1024x512'}.", "tags": ["hdri", "hdr", "sky", "skybox", "environment-map", "lighting", "panorama", *(["4k"] if big else []), *tags.split()], "ai": "The maker doesn't mention AI",
-                    "asks": "Credit isn't needed, but don't call them your own. The full file of each sky, up to 29K, is on its page: openhdri.org/h/ and the name, like https://openhdri.org/h/egg-hill-cloudy. Not meant for training AI. Open HDRI is the work of one person, and lives from support: https://ko-fi.com/openhdri",
+                    "asks": "Credit isn't needed, but don't call them your own. The full file of each sky, up to 29K, is on its page: the links are in the folder called from the maker. Not meant for training AI. Open HDRI is the work of one person, and lives from support: https://ko-fi.com/openhdri",
                     "changes": ["Open HDRI gives .exr files. These are .hdr files made from the 4K ones, because every engine reads those as a sky.", "The sun is as bright as in the original, so it throws real shadows."] + [f"{n}: a few specks were darker than black, and are black now." for n in names.split() if n in DARK]}
             (out / "pack.json").write_text(json.dumps(card, indent=2, ensure_ascii=False) + "\n", "utf-8"); print(out.name, len(list(out.glob("*.hdr"))), len(card["about"]), sum(f.stat().st_size for f in out.iterdir()) // 10**6, "MB")
 

@@ -23,7 +23,7 @@
     "photo"
   ],
   "ai": "The maker doesn't mention AI",
-  "asks": "Credit isn't needed, but don't call them your own. The full file of each sky, up to 29K, is on its page: openhdri.org/h/ and the name, like https://openhdri.org/h/egg-hill-cloudy. Not meant for training AI. Open HDRI is the work of one person, and lives from support: https://ko-fi.com/openhdri",
+  "asks": "Credit isn't needed, but don't call them your own. The full file of each sky, up to 29K, is on its page: the links are in the folder called from the maker. Not meant for training AI. Open HDRI is the work of one person, and lives from support: https://ko-fi.com/openhdri",
   "changes": [
     "Open HDRI gives .exr files. These are .hdr files made from the 4K ones, because every engine reads those as a sky.",
     "The sun is as bright as in the original, so it throws real shadows."

@@ -38,10 +38,12 @@ def from_zero(p):
 if __name__ == "__main__":
     from polygonal_mind import fix  # first: it also says where repack is
     from clean import repack
+    for pack, (models, *_) in PACKS.items():   # first everything is looked for, so that a run that fails has changed nothing
+        for src, name in models.items(): assert (FIXED / f"{src}.glb").is_file(), f"{src}.glb is missing"; assert not (ROOT / "clean" / pack / f"{name}.glb").exists(), f"{pack} has {name} already: make the pack again first"
     for pack, (models, words, left, change) in PACKS.items():
         out = ROOT / "clean" / pack; card = json.loads((out / "pack.json").read_text("utf-8"))
         for src, name in models.items():
-            to = out / f"{name}.glb"; assert not to.exists(), to
+            to = out / f"{name}.glb"
             if src.startswith(SEA): smaller(FIXED / f"{src}.glb", to)
             else: repack(FIXED / f"{src}.glb", to, 1024, change=fix(1))
         for a, b in words: assert a in card["about"], a; card["about"] = card["about"].replace(a, b, 1)
