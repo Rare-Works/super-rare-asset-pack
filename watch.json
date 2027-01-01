@@ -71,6 +71,25 @@
    "Collection of 21 unique 3D melee weapons, all offered under a CC0 public domain license"
   ]
  },
+ "ace-dent__8x8-patterns": {
+  "ai": "",
+  "files": {
+   "ace-dent/8x8.me, last change": "2026-12-16"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "Giving attribution is not required but always appreciated",
+   "Please see the LICENSE for full terms of use"
+  ]
+ },
+ "adafruit__sound-samples": {
+  "ai": "",
+  "files": {
+   "adafruit/Adafruit-Sound-Samples, last change": "2018-11-13"
+  },
+  "license": "none named",
+  "terms": []
+ },
  "ahmedamirdev__amir-low-poly-modular-characters": {
   "ai": "No generative AI was used",
   "files": {
@@ -103,6 +122,18 @@
   "terms": [
    "Creative license: CC B 4",
    "org/licenses/by/4"
+  ]
+ },
+ "amini-allight__backrooms-textures": {
+  "ai": "",
+  "files": {
+   "amini-allight/backrooms-textures, last change": "2026-11-16"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "## License",
+   "The contents of this repository are licensed under Creative Commons Zero (CC0 1",
+   "com/) based on permission granted [here](https://www"
   ]
  },
  "ankersassets__low-poly-construction-pack": {
@@ -177,6 +208,14 @@
   "license": "Creative Commons Attribution v4.0 International",
   "terms": []
  },
+ "avreference__terrabandiere": {
+  "ai": "",
+  "files": {
+   "avreference/terrabandiere, last change": "2021-06-15"
+  },
+  "license": "CC0-1.0",
+  "terms": []
+ },
  "bakudas__generic-run-n-gun": {
   "ai": "No generative AI was used",
   "files": {
@@ -219,6 +258,18 @@
    "The 20 sounds are licensed under CC BY 4",
    "The sounds are procedural DSP, not AI-generated audio; scripts and page text were AI-assisted",
    "The text and the helper script were written with AI assistance"
+  ]
+ },
+ "bitsycore__lightmask-2d": {
+  "ai": "",
+  "files": {
+   "bitsycore/lightmask-2d, last change": "2022-06-27"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "# Licence",
+   "0 Universal : [Full Licence](LICENSE",
+   "You can contribute to this repos if you want, you will be credited but the lightmask must be CC0"
   ]
  },
  "blendervoyage__psx-style-low-poly-modular-graveyard": {
@@ -463,6 +514,17 @@
   "license": "CC0 1.0 Universal",
   "terms": []
  },
+ "dphfox__accessible-textures": {
+  "ai": "",
+  "files": {
+   "dphfox/Accessible-Textures, last change": "2022-12-14"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "0/) licensing",
+   "No strings attached, no credit necessary"
+  ]
+ },
  "drillimpact__psx-first-person-arms-free": {
   "ai": "No generative AI was used",
   "files": {
@@ -634,6 +696,22 @@
    "Attribution not required",
    "License: (Creative Commons Zero, CC0)",
    "This content is free to use and modify for all projects, including commercial projects"
+  ]
+ },
+ "foxs-sake-studio__plenticons": {
+  "ai": "",
+  "files": {
+   "foxssake/plenticons, last change": "2026-04-08"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "## License",
+   "0 license](LICENSE)",
+   "And with its permissive license, *plenticons* can be used outside of the Godot",
+   "[License](https://img",
+   "com/foxssake/plenticons/blob/main/LICENSE)",
+   "io/github/license/foxssake/plenticons)](https://github",
+   "svg) Licensed as CC0 - take it and use it"
   ]
  },
  "franuka__rpg-townsfolk-pack": {
@@ -1093,6 +1171,21 @@
    "License for the Low Poly RPG Bundle Part 1:"
   ]
  },
+ "gusvex__256icons": {
+  "ai": "",
+  "files": {
+   "gusvex/256ICONS, last change": "2026-12-08"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "## License",
+   "- Free for personal and commercial use",
+   "- No attribution required",
+   "0 Universal** license",
+   "See [LICENSE](LICENSE) for details",
+   "You are free to use, modify, distribute and build upon these icons, including for commercial purposes, without asking for permission or providing attribution"
+  ]
+ },
  "halfwitsfailedcrits__sfx-pack-rolling-dice": {
   "ai": "No generative AI was used",
   "files": {
@@ -1209,6 +1302,29 @@
   "license": "Creative Commons Zero v1.0 Universal",
   "terms": [
    "The asset license, which you can learn more about by clicking on the \"More information\" tab, is set to Creative Commons Zero"
+  ]
+ },
+ "hugo-locurcio__simple-arena-items": {
+  "ai": "",
+  "files": {
+   "Calinou/quakeworld-simple-items, last change": "2020-04-24"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "## License",
+   "Files in this repository are licensed under CC0 1",
+   "md](LICENSE",
+   "see [LICENSE"
+  ]
+ },
+ "icosahunter__balmy-icons": {
+  "ai": "",
+  "files": {
+   "Icosahunter/balmy-icon-set, last change": "2025-03-22"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "Balmy is a set of simple pastel icons licensed under [CC0](https://creativecommons"
   ]
  },
  "immortal-burrito__blood-demons": {
@@ -1493,6 +1609,16 @@
    "License:"
   ]
  },
+ "linea__linea-iconset": {
+  "ai": "",
+  "files": {
+   "linea-io/Linea-Iconset, last change": "2019-05-14"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "There are acknowledgements spread throughout the source code if you look around, and you can also view a list of credits"
+  ]
+ },
  "luizmelo__evil-wizard": {
   "ai": "No generative AI was used",
   "files": {
@@ -1575,6 +1701,53 @@
    "This package can be used freely and commercially - CC0(creative commons zero)"
   ]
  },
+ "many-makers__game-fonts": {
+  "ai": "",
+  "files": {
+   "AQtun81/Ordinary16_font, last change": "2025-03-27",
+   "Battleroid/deflect-font, last change": "2026-11-06",
+   "Marcogouv/Diamond-Grotesk-Typeface, last change": "2021-06-21",
+   "froyotam/Fantasma, last change": "2022-01-29",
+   "jessechen/bubbletea, last change": "2024-08-05",
+   "nimaid/microfont, last change": "2026-11-23",
+   "plodger/technical-ev, last change": "2026-08-10",
+   "ryo-a/Open-Runway-Fonts, last change": "2023-03-21",
+   "ryo-a/TRTA-Numbers-Font, last change": "2023-03-20",
+   "samanpwbb/wilderplace-fonts, last change": "2022-03-25",
+   "sevmeyer/mno16, last change": "2019-03-21",
+   "szabadkai/c64-keyboard-font, last change": "2026-11-28",
+   "thevangelist/tie, last change": "2026-12-29"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "## AI usage",
+   "## License",
+   "- Contain at least one variant per character to sell the hand-drawn look",
+   "0 Universal](LICENSE)",
+   "0](LICENSE) — the font and the tools that",
+   "A collection of CC0 licensed fonts from [the upcoming game Wilderplace](https://store",
+   "All font files in this pack are under CC0 license and SIL Open Font License, so you can use them completely free",
+   "All fonts in this pack are under CC0 or SIL Open Font License (dual license)",
+   "Font conversion of the typeface used in Finnish traffic signs, based on the original images",
+   "I am not including the Glyphs file because it requires some fairly expensive commercial software to be useful, and the TTFs can be edited anyway, but if you do have a genuine need email the author",
+   "It also includes several weight and width variants that are not present in the original ISO 3098 or existing commercial reproductions (Isonorm)",
+   "Kerning is also based on ICAO Annex 14",
+   "License",
+   "Licensed under CC0-Universal",
+   "The X coordinate is based on the low nibble of the character code and the Y coordinate is based on the high nibble",
+   "The conversion was made using *Adobe Illustrator*, by defining the x-height, cap height, ascender height and descender height based on the following letters:",
+   "The type family was created by hand-tracing an old type specimen from the early 1980s, and is not based on any existing digital reproduction",
+   "This font is released under the [CC0 license](https://creativecommons",
+   "This project was developed in 2021 by Beatriz Lima, Marco Antunes and Mariana Braga, students of the Master Degree in Graphic Design and Editorial Projects at the Faculty of Fine Arts of Porto, in the",
+   "This variant is copyright free (CC0) and free for use for any purpose, including commercial use",
+   "Use them for anything, commercial or not, with no attribution",
+   "You also can redistribute these fonts",
+   "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission",
+   "You may use, modify, and redistribute these contributions, including commercially, without attribution",
+   "[CC0](LICENSE)",
+   "ja)）あるいは [SIL Open Font License](https://ja"
+  ]
+ },
  "markgosbell__70-free-flat-greyscale-dungeon-assets": {
   "ai": "No generative AI was used",
   "files": {
@@ -1646,6 +1819,19 @@
    "You are allowed to create Variations/DLCs of this asset pack and even sell it as your own :) (Dm me on Discord so I can advertise your games/asset packs)"
   ]
  },
+ "meritite-union__input-prompts": {
+  "ai": "",
+  "files": {
+   "meritite-union/input-prompts, last change": "2026-09-10"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "Attribution is not required, but always appreciated--publicity is the best support",
+   "Input Prompts is licensed under CC0 1",
+   "Permission is granted to use, distribute, and modify these resources",
+   "This asset pack was made by @hergergy who sometimes uses Meritite Union for games stuff"
+  ]
+ },
  "michael-games__metroidvania-forge-assets": {
   "ai": "no AI",
   "files": {
@@ -1663,6 +1849,23 @@
   "terms": [
    "0 (Free for personal, educational and commercial work)",
    "Distributed under the CC0 license http://creativecommons"
+  ]
+ },
+ "mshark1__retro-ui-sounds": {
+  "ai": "",
+  "files": {
+   "mshark1/audio-mcp-assets, last change": "2026-12-20"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "## For AI agents and test harnesses",
+   "## License",
+   "## Perception benchmark: can an AI hear these properties",
+   "** Use them for anything, no attribution needed",
+   "0 Universal](LICENSE): dedicated to the public domain",
+   "An AI agent built this pack by calling",
+   "Use them to check audio software, meters and plugins, or to test whether an AI can really perceive",
+   "an MCP server that gives AI agents audio perception and editing tools"
   ]
  },
  "n0ssyndrome__rpg-voice-pack": {
@@ -1694,6 +1897,25 @@
    "last change": "2026-05-30"
   },
   "license": "CC0 1.0 Universal",
+  "terms": []
+ },
+ "nieobie__game-icon-pack": {
+  "ai": "",
+  "files": {
+   "Nieobie/game-icon-pack, last change": "2026-08-02"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "## License",
+   "Feel free to use, modify, share, and distribute these icons for personal, commercial, educational, or any other purpose"
+  ]
+ },
+ "nolram__dev-textures": {
+  "ai": "",
+  "files": {
+   "Nolram12345/DevTextures, last change": "2024-04-22"
+  },
+  "license": "CC0-1.0",
   "terms": []
  },
  "octoshrimpy__miniworld-plus": {
@@ -1738,6 +1960,14 @@
    "No restrictions, no attribution",
    "🔓 LICENSE — CC0"
   ]
+ },
+ "paomedia__small-n-flat": {
+  "ai": "",
+  "files": {
+   "paomedia/small-n-flat, last change": "2022-08-17"
+  },
+  "license": "CC0-1.0",
+  "terms": []
  },
  "paperhatlizard__cryos-mini-gui": {
   "ai": "No generative AI was used",
@@ -1814,6 +2044,14 @@
    "You are free to use the assets for commercial projects, but please credit me if you decided to download for free"
   ]
  },
+ "purpbatboi__n64-styled-textures": {
+  "ai": "",
+  "files": {
+   "PurpBatBoi/N64-Styled-Texture-Repository, last change": "2022-06-15"
+  },
+  "license": "CC0-1.0",
+  "terms": []
+ },
  "quaternius__fantasy-props-megakit": {
   "ai": "no AI",
   "files": {
@@ -1867,6 +2105,18 @@
   "terms": [
    "(CC0 License)",
    "Free to use in personal, educational and commercial projects"
+  ]
+ },
+ "raffaele-picca__particle-textures": {
+  "ai": "",
+  "files": {
+   "RPicster/Godot-particle-and-vfx-textures, last change": "2020-12-02"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "# License",
+   "No attribution is required",
+   "The whole project is licensed as CC0, so use the information and textures how ever you please"
   ]
  },
  "rapidpunches__freshwater": {
@@ -1965,6 +2215,14 @@
   "license": "CC0 1.0 Universal",
   "terms": []
  },
+ "simone-piervergili__recorded-sound-effects": {
+  "ai": "",
+  "files": {
+   "NeoSoundFonts/SimonePiervergili-SoundEffects, last change": "2026-12-25"
+  },
+  "license": "CC0-1.0",
+  "terms": []
+ },
  "snoblin__top-down-prototype-character": {
   "ai": "no AI",
   "files": {
@@ -1986,12 +2244,44 @@
    "In short, this means you can freely download, use, and even modify the font files for both personal and commercial use"
   ]
  },
+ "stebrech__mini-flat-flags": {
+  "ai": "",
+  "files": {
+   "stebrech/MiniFlatFlags, last change": "2015-03-17"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "## License",
+   "Attribution is very welcome but not needed",
+   "The icons are free and available under the CC0 license",
+   "They are made by [@pixelstrolch](https://twitter"
+  ]
+ },
+ "still-north-media__weapon-sounds": {
+  "ai": "",
+  "files": {
+   "PanderMusubi/sound-effects-library-weapons, last change": "2015-12-17"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "## License",
+   "released into the public domain with a CC0 license"
+  ]
+ },
  "styloo__dungeon-asset-pack": {
   "ai": "No generative AI was used",
   "files": {
    "fbxdungeonassetpack.zip": "12 MB"
   },
   "license": "Creative Commons Zero v1.0 Universal",
+  "terms": []
+ },
+ "subsoap__chip-sounds": {
+  "ai": "",
+  "files": {
+   "subsoap/chip-sounds, last change": "2017-10-15"
+  },
+  "license": "CC0-1.0",
   "terms": []
  },
  "thesoundrack__swords-blades-sound-pack": {
@@ -2021,20 +2311,11 @@
  "tomasz-stamborski__pixel-art-icons": {
   "ai": "",
   "files": {
-   "pixelart-icons-2026-02.zip": "linked"
+   "tstamborski/pixelart-icons, last change": "2026-10-16"
   },
-  "license": "",
+  "license": "CC0-1.0",
   "terms": [
-   "\",\"topics\":[{\"name\":\"cc0\"},{\"name\":\"cc0-license\"},{\"name\":\"icons\"},{\"name\":\"pixel-art\"},{\"name\":\"pixelart\"},{\"name\":\"public-domain\"}],\"showInsights\":true,\"canOpenStargazersAndWatchers\":false,\"stargaze",
-   "0 license",
-   "0\",\"canEdit\":false,\"refType\":\"branch\",\"currentOid\":\"aff260c021f9a8053719de0113cd59e428c87eca\"},\"tree\":{\"items\":[{\"name\":\"aseprite\",\"path\":\"aseprite\",\"contentType\":\"directory\"},{\"name\":\"ico\",\"path\":\"ic",
-   "Copilot for businessEnterprise-grade AI features",
-   "If you want them (you can find more pretty icons here) feel free to simply take them and use in your programs - credits are not necessary",
-   "LICENSE",
-   "cc0cc0-licenseiconspixel-artpixelartpublic-domain",
-   "com%2Ftstamborski%2Fpixelart-icons\"}},{\"displayName\":\"LICENSE\",\"repoName\":\"pixelart-icons\",\"refName\":\"main\",\"path\":\"LICENSE\",\"preferredFileType\":\"license\",\"tabName\":\"CC0-1",
-   "s=60\\u0026v=4\",\"ownerId\":30195684,\"isPrivate\":false,\"isTemplate\":false,\"isFork\":false,\"isMirror\":false,\"isArchived\":false,\"visibilityLabel\":\"Public\",\"license\":{\"spdxId\":\"CC0-1",
-   "{\"props\":{\"contextRegion\":{\"crumbs\":[{\"crumb_type\":\"user\",\"label\":\"tstamborski\",\"is_root\":false,\"href\":\"/tstamborski\"},{\"crumb_type\":\"repository\",\"label\":\"pixelart-icons\",\"is_root\":false,\"href\":\"/tsta"
+   "If you want them (you can find more pretty icons here) feel free to simply take them and use in your programs - credits are not necessary"
   ]
  },
  "vairek__pbr-arming-sword": {
@@ -2213,294 +2494,153 @@
    "CC0 license"
   ]
  },
+ "wyzowl__sfx-kit": {
+  "ai": "",
+  "files": {
+   "wyzowl/sfx-kit, last change": "2026-10-20"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "## Licence",
+   "**For AI tools and agents",
+   "0 Universal](LICENSE): no rights reserved",
+   "320 original sound effects for videos, animations and interfaces, made to be as easy for AI tools to use as for",
+   "Anthropic's AI model, directed by Wyzowl, and every one was listened to and approved before release",
+   "Free for any use, commercial or not: [CC0](LICENSE), no credit required",
+   "If you'd like to give credit, though, it's welcome: \"SFX Kit by",
+   "Use the sounds and the data for anything, commercial or not, change",
+   "moment it fits, level, how far it can be adapted, tuning, and what it layers well with",
+   "them, and share them, with no need to ask or credit"
+  ]
+ },
+ "yale-omi__sample-pack-vol-1": {
+  "ai": "",
+  "files": {
+   "Yale-OMI/sample-pack-vol-1, last change": "2022-11-01"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "You are welcome to use and modify any of the sounds in your work without attribution"
+  ]
+ },
  "zuujis__aircraft": {
   "ai": "",
   "files": {
-   "zuujis-aircraft-glb.zip": "linked"
+   "zuujis-cc0/free-game-assets-aircraft, last change": "2026-11-23"
   },
-  "license": "",
+  "license": "CC0-1.0",
   "terms": [
-   "0 license",
-   "0 licenses found",
-   "CC0 terms · Credits · Report how you used them",
-   "CREDITS",
-   "Copilot for businessEnterprise-grade AI features",
    "Credit is optional",
-   "LICENSE",
-   "Public-domain CC0: use them in commercial or personal games",
-   "Public-domain \\u003cstrong\\u003eCC0\\u003c/strong\\u003e: use them in commercial or personal games",
-   "com%2Fzuujis-cc0%2Ffree-game-assets-aircraft\"}},{\"displayName\":\"LICENSE",
-   "com%2Fzuujis-cc0%2Ffree-game-assets-aircraft\"}},{\"displayName\":\"LICENSE\",\"repoName\":\"free-game-assets-aircraft\",\"refName\":\"main\",\"path\":\"LICENSE\",\"preferredFileType\":\"license\",\"tabName\":\"CC0-1",
-   "com/zuujis-cc0/free-game-assets\\\"\\u003eAll Zuujis packs\\u003c/a\\u003e\\u003c/p\\u003e\\n\\u003cp dir=\\\"auto\\\"\\u003e\\u003ca href=\\\"/zuujis-cc0/free-game-assets-aircraft/blob/main/LICENSE\\\"\\u003eCC0 terms\\u",
-   "md\",\"contentType\":\"file\"},{\"name\":\"CREDITS",
-   "md\",\"contentType\":\"file\"},{\"name\":\"LICENSE\",\"path\":\"LICENSE\",\"contentType\":\"file\"},{\"name\":\"LICENSE",
-   "md\",\"path\":\"CREDITS",
-   "s=60\\u0026v=4\",\"ownerId\":360356487,\"isPrivate\":false,\"isTemplate\":false,\"isFork\":false,\"isMirror\":false,\"isArchived\":false,\"visibilityLabel\":\"Public\",\"license\":{\"spdxId\":\"CC0-1",
-   "txt\",\"path\":\"LICENSE",
-   "txt\",\"preferredFileType\":\"license\",\"tabName\":\"CC0-1",
-   "txt\",\"repoName\":\"free-game-assets-aircraft\",\"refName\":\"main\",\"path\":\"LICENSE",
-   "{\"props\":{\"contextRegion\":{\"crumbs\":[{\"crumb_type\":\"organization\",\"label\":\"zuujis-cc0\",\"is_root\":false,\"href\":\"/zuujis-cc0\"},{\"crumb_type\":\"repository\",\"label\":\"free-game-assets-aircraft\",\"is_root\":fa"
+   "Public-domain **CC0**: use them in commercial or personal games",
+   "[CC0 terms](LICENSE) · [Credits](CREDITS"
   ]
  },
  "zuujis__arcade-space-sounds": {
   "ai": "",
   "files": {
-   "zuujis-sound-effects.zip": "linked"
+   "zuujis-cc0/free-game-assets-sounds, last change": "2026-11-30"
   },
-  "license": "",
+  "license": "CC0-1.0",
   "terms": [
-   "0 license",
-   "0 licenses found",
-   "CC0 terms · Credits · Report how you used them",
-   "CREDITS",
-   "Copilot for businessEnterprise-grade AI features",
    "Credit is optional",
-   "LICENSE",
-   "Public-domain CC0: use them in commercial or personal games",
-   "\\u003c/p\\u003e\\n\\u003cp dir=\\\"auto\\\"\\u003ePublic-domain \\u003cstrong\\u003eCC0\\u003c/strong\\u003e: use them in commercial or personal games",
-   "com%2Fzuujis-cc0%2Ffree-game-assets-sounds\"}},{\"displayName\":\"LICENSE",
-   "com%2Fzuujis-cc0%2Ffree-game-assets-sounds\"}},{\"displayName\":\"LICENSE\",\"repoName\":\"free-game-assets-sounds\",\"refName\":\"main\",\"path\":\"LICENSE\",\"preferredFileType\":\"license\",\"tabName\":\"CC0-1",
-   "com/zuujis-cc0/free-game-assets\\\"\\u003eAll Zuujis packs\\u003c/a\\u003e\\u003c/p\\u003e\\n\\u003cp dir=\\\"auto\\\"\\u003e\\u003ca href=\\\"/zuujis-cc0/free-game-assets-sounds/blob/main/LICENSE\\\"\\u003eCC0 terms\\u00",
-   "md\",\"contentType\":\"file\"},{\"name\":\"CREDITS",
-   "md\",\"contentType\":\"file\"},{\"name\":\"LICENSE\",\"path\":\"LICENSE\",\"contentType\":\"file\"},{\"name\":\"LICENSE",
-   "md\",\"path\":\"CREDITS",
-   "s=60\\u0026v=4\",\"ownerId\":360356487,\"isPrivate\":false,\"isTemplate\":false,\"isFork\":false,\"isMirror\":false,\"isArchived\":false,\"visibilityLabel\":\"Public\",\"license\":{\"spdxId\":\"CC0-1",
-   "txt\",\"path\":\"LICENSE",
-   "txt\",\"preferredFileType\":\"license\",\"tabName\":\"CC0-1",
-   "txt\",\"repoName\":\"free-game-assets-sounds\",\"refName\":\"main\",\"path\":\"LICENSE",
-   "{\"props\":{\"contextRegion\":{\"crumbs\":[{\"crumb_type\":\"organization\",\"label\":\"zuujis-cc0\",\"is_root\":false,\"href\":\"/zuujis-cc0\"},{\"crumb_type\":\"repository\",\"label\":\"free-game-assets-sounds\",\"is_root\":fals"
+   "Public-domain **CC0**: use them in commercial or personal games",
+   "[CC0 terms](LICENSE) · [Credits](CREDITS"
   ]
  },
  "zuujis__guild-hall": {
   "ai": "",
   "files": {
-   "zuujis-covenant-hall.zip": "linked"
+   "zuujis-cc0/free-game-assets-covenant-hall, last change": "2026-11-23"
   },
-  "license": "",
+  "license": "CC0-1.0",
   "terms": [
-   "0 license",
-   "0 licenses found",
-   "CC0 terms · Credits · Report how you used them",
-   "CREDITS",
-   "Copilot for businessEnterprise-grade AI features",
    "Credit is optional",
-   "LICENSE",
-   "Public-domain CC0: use them in commercial or personal games",
-   "Public-domain \\u003cstrong\\u003eCC0\\u003c/strong\\u003e: use them in commercial or personal games",
-   "com%2Fzuujis-cc0%2Ffree-game-assets-covenant-hall\"}},{\"displayName\":\"LICENSE",
-   "com%2Fzuujis-cc0%2Ffree-game-assets-covenant-hall\"}},{\"displayName\":\"LICENSE\",\"repoName\":\"free-game-assets-covenant-hall\",\"refName\":\"main\",\"path\":\"LICENSE\",\"preferredFileType\":\"license\",\"tabName\":\"CC0",
-   "com/zuujis-cc0/free-game-assets\\\"\\u003eAll Zuujis packs\\u003c/a\\u003e\\u003c/p\\u003e\\n\\u003cp dir=\\\"auto\\\"\\u003e\\u003ca href=\\\"/zuujis-cc0/free-game-assets-covenant-hall/blob/main/LICENSE\\\"\\u003eCC0 te",
-   "md\",\"contentType\":\"file\"},{\"name\":\"CREDITS",
-   "md\",\"contentType\":\"file\"},{\"name\":\"LICENSE\",\"path\":\"LICENSE\",\"contentType\":\"file\"},{\"name\":\"LICENSE",
-   "md\",\"path\":\"CREDITS",
-   "s=60\\u0026v=4\",\"ownerId\":360356487,\"isPrivate\":false,\"isTemplate\":false,\"isFork\":false,\"isMirror\":false,\"isArchived\":false,\"visibilityLabel\":\"Public\",\"license\":{\"spdxId\":\"CC0-1",
-   "txt\",\"path\":\"LICENSE",
-   "txt\",\"preferredFileType\":\"license\",\"tabName\":\"CC0-1",
-   "txt\",\"repoName\":\"free-game-assets-covenant-hall\",\"refName\":\"main\",\"path\":\"LICENSE",
-   "{\"props\":{\"contextRegion\":{\"crumbs\":[{\"crumb_type\":\"organization\",\"label\":\"zuujis-cc0\",\"is_root\":false,\"href\":\"/zuujis-cc0\"},{\"crumb_type\":\"repository\",\"label\":\"free-game-assets-covenant-hall\",\"is_roo"
+   "Public-domain **CC0**: use them in commercial or personal games",
+   "[CC0 terms](LICENSE) · [Credits](CREDITS"
   ]
  },
  "zuujis__item-icons": {
   "ai": "",
   "files": {
-   "zuujis-game-icons.zip": "linked"
+   "zuujis-cc0/free-game-assets-icons, last change": "2026-11-30"
   },
-  "license": "",
+  "license": "CC0-1.0",
   "terms": [
-   "0 license",
-   "0 licenses found",
-   "CC0 terms · Credits · Report how you used them",
-   "CREDITS",
-   "Copilot for businessEnterprise-grade AI features",
    "Credit is optional",
-   "LICENSE",
-   "Public-domain CC0: use them in commercial or personal games",
-   "\\u003c/p\\u003e\\n\\u003cp dir=\\\"auto\\\"\\u003ePublic-domain \\u003cstrong\\u003eCC0\\u003c/strong\\u003e: use them in commercial or personal games",
-   "com%2Fzuujis-cc0%2Ffree-game-assets-icons\"}},{\"displayName\":\"LICENSE",
-   "com%2Fzuujis-cc0%2Ffree-game-assets-icons\"}},{\"displayName\":\"LICENSE\",\"repoName\":\"free-game-assets-icons\",\"refName\":\"main\",\"path\":\"LICENSE\",\"preferredFileType\":\"license\",\"tabName\":\"CC0-1",
-   "com/zuujis-cc0/free-game-assets\\\"\\u003eAll Zuujis packs\\u003c/a\\u003e\\u003c/p\\u003e\\n\\u003cp dir=\\\"auto\\\"\\u003e\\u003ca href=\\\"/zuujis-cc0/free-game-assets-icons/blob/main/LICENSE\\\"\\u003eCC0 terms\\u003",
-   "md\",\"contentType\":\"file\"},{\"name\":\"CREDITS",
-   "md\",\"contentType\":\"file\"},{\"name\":\"LICENSE\",\"path\":\"LICENSE\",\"contentType\":\"file\"},{\"name\":\"LICENSE",
-   "md\",\"path\":\"CREDITS",
-   "s=60\\u0026v=4\",\"ownerId\":360356487,\"isPrivate\":false,\"isTemplate\":false,\"isFork\":false,\"isMirror\":false,\"isArchived\":false,\"visibilityLabel\":\"Public\",\"license\":{\"spdxId\":\"CC0-1",
-   "txt\",\"path\":\"LICENSE",
-   "txt\",\"preferredFileType\":\"license\",\"tabName\":\"CC0-1",
-   "txt\",\"repoName\":\"free-game-assets-icons\",\"refName\":\"main\",\"path\":\"LICENSE",
-   "{\"props\":{\"contextRegion\":{\"crumbs\":[{\"crumb_type\":\"organization\",\"label\":\"zuujis-cc0\",\"is_root\":false,\"href\":\"/zuujis-cc0\"},{\"crumb_type\":\"repository\",\"label\":\"free-game-assets-icons\",\"is_root\":false"
+   "Public-domain **CC0**: use them in commercial or personal games",
+   "[CC0 terms](LICENSE) · [Credits](CREDITS"
   ]
  },
  "zuujis__parallax-backgrounds": {
   "ai": "",
   "files": {
-   "zuujis-parallax-backgrounds.zip": "linked"
+   "zuujis-cc0/free-game-assets-backgrounds, last change": "2026-11-30"
   },
-  "license": "",
+  "license": "CC0-1.0",
   "terms": [
-   "0 license",
-   "0 licenses found",
-   "CC0 terms · Credits · Report how you used them",
-   "CREDITS",
-   "Copilot for businessEnterprise-grade AI features",
    "Credit is optional",
-   "LICENSE",
-   "Public-domain CC0: use them in commercial or personal games",
-   "\\u003c/p\\u003e\\n\\u003cp dir=\\\"auto\\\"\\u003ePublic-domain \\u003cstrong\\u003eCC0\\u003c/strong\\u003e: use them in commercial or personal games",
-   "com%2Fzuujis-cc0%2Ffree-game-assets-backgrounds\"}},{\"displayName\":\"LICENSE",
-   "com%2Fzuujis-cc0%2Ffree-game-assets-backgrounds\"}},{\"displayName\":\"LICENSE\",\"repoName\":\"free-game-assets-backgrounds\",\"refName\":\"main\",\"path\":\"LICENSE\",\"preferredFileType\":\"license\",\"tabName\":\"CC0-1",
-   "com/zuujis-cc0/free-game-assets\\\"\\u003eAll Zuujis packs\\u003c/a\\u003e\\u003c/p\\u003e\\n\\u003cp dir=\\\"auto\\\"\\u003e\\u003ca href=\\\"/zuujis-cc0/free-game-assets-backgrounds/blob/main/LICENSE\\\"\\u003eCC0 term",
-   "md\",\"contentType\":\"file\"},{\"name\":\"CREDITS",
-   "md\",\"contentType\":\"file\"},{\"name\":\"LICENSE\",\"path\":\"LICENSE\",\"contentType\":\"file\"},{\"name\":\"LICENSE",
-   "md\",\"path\":\"CREDITS",
-   "s=60\\u0026v=4\",\"ownerId\":360356487,\"isPrivate\":false,\"isTemplate\":false,\"isFork\":false,\"isMirror\":false,\"isArchived\":false,\"visibilityLabel\":\"Public\",\"license\":{\"spdxId\":\"CC0-1",
-   "txt\",\"path\":\"LICENSE",
-   "txt\",\"preferredFileType\":\"license\",\"tabName\":\"CC0-1",
-   "txt\",\"repoName\":\"free-game-assets-backgrounds\",\"refName\":\"main\",\"path\":\"LICENSE",
-   "{\"props\":{\"contextRegion\":{\"crumbs\":[{\"crumb_type\":\"organization\",\"label\":\"zuujis-cc0\",\"is_root\":false,\"href\":\"/zuujis-cc0\"},{\"crumb_type\":\"repository\",\"label\":\"free-game-assets-backgrounds\",\"is_root\""
+   "Public-domain **CC0**: use them in commercial or personal games",
+   "[CC0 terms](LICENSE) · [Credits](CREDITS"
   ]
  },
  "zuujis__pixel-effects": {
   "ai": "",
   "files": {
-   "zuujis-pixel-effects.zip": "linked"
+   "zuujis-cc0/free-game-assets-effects, last change": "2026-11-30"
   },
-  "license": "",
+  "license": "CC0-1.0",
   "terms": [
-   "0 license",
-   "0 licenses found",
-   "CC0 terms · Credits · Report how you used them",
-   "CREDITS",
-   "Copilot for businessEnterprise-grade AI features",
    "Credit is optional",
-   "LICENSE",
-   "Public-domain CC0: use them in commercial or personal games",
-   "\\u003c/p\\u003e\\n\\u003cp dir=\\\"auto\\\"\\u003ePublic-domain \\u003cstrong\\u003eCC0\\u003c/strong\\u003e: use them in commercial or personal games",
-   "com%2Fzuujis-cc0%2Ffree-game-assets-effects\"}},{\"displayName\":\"LICENSE",
-   "com%2Fzuujis-cc0%2Ffree-game-assets-effects\"}},{\"displayName\":\"LICENSE\",\"repoName\":\"free-game-assets-effects\",\"refName\":\"main\",\"path\":\"LICENSE\",\"preferredFileType\":\"license\",\"tabName\":\"CC0-1",
-   "com/zuujis-cc0/free-game-assets\\\"\\u003eAll Zuujis packs\\u003c/a\\u003e\\u003c/p\\u003e\\n\\u003cp dir=\\\"auto\\\"\\u003e\\u003ca href=\\\"/zuujis-cc0/free-game-assets-effects/blob/main/LICENSE\\\"\\u003eCC0 terms\\u0",
-   "md\",\"contentType\":\"file\"},{\"name\":\"CREDITS",
-   "md\",\"contentType\":\"file\"},{\"name\":\"LICENSE\",\"path\":\"LICENSE\",\"contentType\":\"file\"},{\"name\":\"LICENSE",
-   "md\",\"path\":\"CREDITS",
-   "s=60\\u0026v=4\",\"ownerId\":360356487,\"isPrivate\":false,\"isTemplate\":false,\"isFork\":false,\"isMirror\":false,\"isArchived\":false,\"visibilityLabel\":\"Public\",\"license\":{\"spdxId\":\"CC0-1",
-   "txt\",\"path\":\"LICENSE",
-   "txt\",\"preferredFileType\":\"license\",\"tabName\":\"CC0-1",
-   "txt\",\"repoName\":\"free-game-assets-effects\",\"refName\":\"main\",\"path\":\"LICENSE",
-   "{\"props\":{\"contextRegion\":{\"crumbs\":[{\"crumb_type\":\"organization\",\"label\":\"zuujis-cc0\",\"is_root\":false,\"href\":\"/zuujis-cc0\"},{\"crumb_type\":\"repository\",\"label\":\"free-game-assets-effects\",\"is_root\":fal"
+   "Public-domain **CC0**: use them in commercial or personal games",
+   "[CC0 terms](LICENSE) · [Credits](CREDITS"
   ]
  },
  "zuujis__pixel-sheets": {
   "ai": "",
   "files": {
-   "zuujis-game-pieces.zip": "linked"
+   "zuujis-cc0/free-game-assets-game-pieces, last change": "2026-11-30"
   },
-  "license": "",
+  "license": "CC0-1.0",
   "terms": [
-   "0 license",
-   "0 licenses found",
-   "CC0 terms · Credits · Report how you used them",
-   "CREDITS",
-   "Copilot for businessEnterprise-grade AI features",
    "Credit is optional",
-   "LICENSE",
-   "Public-domain CC0: use them in commercial or personal games",
-   "\\u003c/p\\u003e\\n\\u003cp dir=\\\"auto\\\"\\u003ePublic-domain \\u003cstrong\\u003eCC0\\u003c/strong\\u003e: use them in commercial or personal games",
-   "com%2Fzuujis-cc0%2Ffree-game-assets-game-pieces\"}},{\"displayName\":\"LICENSE",
-   "com%2Fzuujis-cc0%2Ffree-game-assets-game-pieces\"}},{\"displayName\":\"LICENSE\",\"repoName\":\"free-game-assets-game-pieces\",\"refName\":\"main\",\"path\":\"LICENSE\",\"preferredFileType\":\"license\",\"tabName\":\"CC0-1",
-   "com/zuujis-cc0/free-game-assets\\\"\\u003eAll Zuujis packs\\u003c/a\\u003e\\u003c/p\\u003e\\n\\u003cp dir=\\\"auto\\\"\\u003e\\u003ca href=\\\"/zuujis-cc0/free-game-assets-game-pieces/blob/main/LICENSE\\\"\\u003eCC0 term",
-   "md\",\"contentType\":\"file\"},{\"name\":\"CREDITS",
-   "md\",\"contentType\":\"file\"},{\"name\":\"LICENSE\",\"path\":\"LICENSE\",\"contentType\":\"file\"},{\"name\":\"LICENSE",
-   "md\",\"path\":\"CREDITS",
-   "s=60\\u0026v=4\",\"ownerId\":360356487,\"isPrivate\":false,\"isTemplate\":false,\"isFork\":false,\"isMirror\":false,\"isArchived\":false,\"visibilityLabel\":\"Public\",\"license\":{\"spdxId\":\"CC0-1",
-   "txt\",\"path\":\"LICENSE",
-   "txt\",\"preferredFileType\":\"license\",\"tabName\":\"CC0-1",
-   "txt\",\"repoName\":\"free-game-assets-game-pieces\",\"refName\":\"main\",\"path\":\"LICENSE",
-   "{\"props\":{\"contextRegion\":{\"crumbs\":[{\"crumb_type\":\"organization\",\"label\":\"zuujis-cc0\",\"is_root\":false,\"href\":\"/zuujis-cc0\"},{\"crumb_type\":\"repository\",\"label\":\"free-game-assets-game-pieces\",\"is_root\""
+   "Public-domain **CC0**: use them in commercial or personal games",
+   "[CC0 terms](LICENSE) · [Credits](CREDITS"
   ]
  },
  "zuujis__racing-cars": {
   "ai": "",
   "files": {
-   "zuujis-cars-and-vehicles.zip": "linked"
+   "zuujis-cc0/free-game-assets-cars, last change": "2026-11-30"
   },
-  "license": "",
+  "license": "CC0-1.0",
   "terms": [
-   "0 license",
-   "0 licenses found",
-   "CC0 terms · Credits · Report how you used them",
-   "CREDITS",
-   "Copilot for businessEnterprise-grade AI features",
    "Credit is optional",
-   "LICENSE",
-   "Public-domain CC0: use them in commercial or personal games",
-   "\\u003c/p\\u003e\\n\\u003cp dir=\\\"auto\\\"\\u003ePublic-domain \\u003cstrong\\u003eCC0\\u003c/strong\\u003e: use them in commercial or personal games",
-   "com%2Fzuujis-cc0%2Ffree-game-assets-cars\"}},{\"displayName\":\"LICENSE",
-   "com%2Fzuujis-cc0%2Ffree-game-assets-cars\"}},{\"displayName\":\"LICENSE\",\"repoName\":\"free-game-assets-cars\",\"refName\":\"main\",\"path\":\"LICENSE\",\"preferredFileType\":\"license\",\"tabName\":\"CC0-1",
-   "com/zuujis-cc0/free-game-assets\\\"\\u003eAll Zuujis packs\\u003c/a\\u003e\\u003c/p\\u003e\\n\\u003cp dir=\\\"auto\\\"\\u003e\\u003ca href=\\\"/zuujis-cc0/free-game-assets-cars/blob/main/LICENSE\\\"\\u003eCC0 terms\\u003c",
-   "md\",\"contentType\":\"file\"},{\"name\":\"CREDITS",
-   "md\",\"contentType\":\"file\"},{\"name\":\"LICENSE\",\"path\":\"LICENSE\",\"contentType\":\"file\"},{\"name\":\"LICENSE",
-   "md\",\"path\":\"CREDITS",
-   "s=60\\u0026v=4\",\"ownerId\":360356487,\"isPrivate\":false,\"isTemplate\":false,\"isFork\":false,\"isMirror\":false,\"isArchived\":false,\"visibilityLabel\":\"Public\",\"license\":{\"spdxId\":\"CC0-1",
-   "txt\",\"path\":\"LICENSE",
-   "txt\",\"preferredFileType\":\"license\",\"tabName\":\"CC0-1",
-   "txt\",\"repoName\":\"free-game-assets-cars\",\"refName\":\"main\",\"path\":\"LICENSE",
-   "{\"props\":{\"contextRegion\":{\"crumbs\":[{\"crumb_type\":\"organization\",\"label\":\"zuujis-cc0\",\"is_root\":false,\"href\":\"/zuujis-cc0\"},{\"crumb_type\":\"repository\",\"label\":\"free-game-assets-cars\",\"is_root\":false,"
+   "Public-domain **CC0**: use them in commercial or personal games",
+   "[CC0 terms](LICENSE) · [Credits](CREDITS"
   ]
  },
  "zuujis__space-battle": {
   "ai": "",
   "files": {
-   "zuujis-space-and-sci-fi.zip": "linked"
+   "zuujis-cc0/free-game-assets-space, last change": "2026-11-30"
   },
-  "license": "",
+  "license": "CC0-1.0",
   "terms": [
-   "0 license",
-   "0 licenses found",
-   "CC0 terms · Credits · Report how you used them",
-   "CREDITS",
-   "Copilot for businessEnterprise-grade AI features",
    "Credit is optional",
-   "LICENSE",
-   "Public-domain CC0: use them in commercial or personal games",
-   "\\u003c/p\\u003e\\n\\u003cp dir=\\\"auto\\\"\\u003ePublic-domain \\u003cstrong\\u003eCC0\\u003c/strong\\u003e: use them in commercial or personal games",
-   "com%2Fzuujis-cc0%2Ffree-game-assets-space\"}},{\"displayName\":\"LICENSE",
-   "com%2Fzuujis-cc0%2Ffree-game-assets-space\"}},{\"displayName\":\"LICENSE\",\"repoName\":\"free-game-assets-space\",\"refName\":\"main\",\"path\":\"LICENSE\",\"preferredFileType\":\"license\",\"tabName\":\"CC0-1",
-   "com/zuujis-cc0/free-game-assets\\\"\\u003eAll Zuujis packs\\u003c/a\\u003e\\u003c/p\\u003e\\n\\u003cp dir=\\\"auto\\\"\\u003e\\u003ca href=\\\"/zuujis-cc0/free-game-assets-space/blob/main/LICENSE\\\"\\u003eCC0 terms\\u003",
-   "md\",\"contentType\":\"file\"},{\"name\":\"CREDITS",
-   "md\",\"contentType\":\"file\"},{\"name\":\"LICENSE\",\"path\":\"LICENSE\",\"contentType\":\"file\"},{\"name\":\"LICENSE",
-   "md\",\"path\":\"CREDITS",
-   "s=60\\u0026v=4\",\"ownerId\":360356487,\"isPrivate\":false,\"isTemplate\":false,\"isFork\":false,\"isMirror\":false,\"isArchived\":false,\"visibilityLabel\":\"Public\",\"license\":{\"spdxId\":\"CC0-1",
-   "txt\",\"path\":\"LICENSE",
-   "txt\",\"preferredFileType\":\"license\",\"tabName\":\"CC0-1",
-   "txt\",\"repoName\":\"free-game-assets-space\",\"refName\":\"main\",\"path\":\"LICENSE",
-   "{\"props\":{\"contextRegion\":{\"crumbs\":[{\"crumb_type\":\"organization\",\"label\":\"zuujis-cc0\",\"is_root\":false,\"href\":\"/zuujis-cc0\"},{\"crumb_type\":\"repository\",\"label\":\"free-game-assets-space\",\"is_root\":false"
+   "Public-domain **CC0**: use them in commercial or personal games",
+   "[CC0 terms](LICENSE) · [Credits](CREDITS"
   ]
  },
  "zuujis__town-builder": {
   "ai": "",
   "files": {
-   "zuujis-from-the-ground-up-2d.zip": "linked"
+   "zuujis-cc0/free-game-assets-from-the-ground-up, last change": "2026-11-23"
   },
-  "license": "",
+  "license": "CC0-1.0",
   "terms": [
-   "0 license",
-   "0 licenses found",
-   "CC0 terms · Credits · Report how you used them",
-   "CREDITS",
-   "Copilot for businessEnterprise-grade AI features",
    "Credit is optional",
-   "LICENSE",
-   "Public-domain CC0: use them in commercial or personal games",
-   "Public-domain \\u003cstrong\\u003eCC0\\u003c/strong\\u003e: use them in commercial or personal games",
-   "com%2Fzuujis-cc0%2Ffree-game-assets-from-the-ground-up\"}},{\"displayName\":\"LICENSE",
-   "com%2Fzuujis-cc0%2Ffree-game-assets-from-the-ground-up\"}},{\"displayName\":\"LICENSE\",\"repoName\":\"free-game-assets-from-the-ground-up\",\"refName\":\"main\",\"path\":\"LICENSE\",\"preferredFileType\":\"license\",\"tab",
-   "com/zuujis-cc0/free-game-assets\\\"\\u003eAll Zuujis packs\\u003c/a\\u003e\\u003c/p\\u003e\\n\\u003cp dir=\\\"auto\\\"\\u003e\\u003ca href=\\\"/zuujis-cc0/free-game-assets-from-the-ground-up/blob/main/LICENSE\\\"\\u003eC",
-   "md\",\"contentType\":\"file\"},{\"name\":\"CREDITS",
-   "md\",\"contentType\":\"file\"},{\"name\":\"LICENSE\",\"path\":\"LICENSE\",\"contentType\":\"file\"},{\"name\":\"LICENSE",
-   "md\",\"path\":\"CREDITS",
-   "s=60\\u0026v=4\",\"ownerId\":360356487,\"isPrivate\":false,\"isTemplate\":false,\"isFork\":false,\"isMirror\":false,\"isArchived\":false,\"visibilityLabel\":\"Public\",\"license\":{\"spdxId\":\"CC0-1",
-   "txt\",\"path\":\"LICENSE",
-   "txt\",\"preferredFileType\":\"license\",\"tabName\":\"CC0-1",
-   "txt\",\"repoName\":\"free-game-assets-from-the-ground-up\",\"refName\":\"main\",\"path\":\"LICENSE",
-   "{\"props\":{\"contextRegion\":{\"crumbs\":[{\"crumb_type\":\"organization\",\"label\":\"zuujis-cc0\",\"is_root\":false,\"href\":\"/zuujis-cc0\"},{\"crumb_type\":\"repository\",\"label\":\"free-game-assets-from-the-ground-up\",\"i"
+   "Public-domain **CC0**: use them in commercial or personal games",
+   "[CC0 terms](LICENSE) · [Credits](CREDITS"
   ]
  }
 }

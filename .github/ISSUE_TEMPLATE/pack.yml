@@ -42,7 +42,7 @@ body:
     id: ai
     attributes:
       label: Was AI used to make the art?
-      description: Both are welcome. We write it down, because some stores ask for it.
+      description: Both are welcome. We write it down, because some stores ask for it. We take your word for it. If it turns out not to be true, you get an email and 30 days to correct it, or the pack is taken out until it is corrected. [The rule](https://github.com/Rare-Works/super-rare-asset-pack/blob/main/CONTRIBUTING.md#1-it-has-to-be-yours-to-give)
       options:
         - "No"
         - "Yes"

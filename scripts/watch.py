@@ -2,7 +2,7 @@
 
 python scripts/watch.py               says what is new
 python scripts/watch.py --seen x y    keeps what the pages of these packs say now, after you dealt with it (--seen alone: of all packs)"""
-import html, json, re, sys, time, urllib.error, urllib.parse, urllib.request
+import functools, html, json, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -18,8 +18,34 @@ def said(text):
     return sorted({m[0].strip()[:200] for m in TERMS.finditer(plain(re.sub(r"<iframe.*?</iframe>", "", text, flags=re.S)))})
 
 
+@functools.cache
+def key():
+    """Yours, when GitHub's own program is signed in on this computer: without one GitHub answers 60 questions an hour."""
+    try: return subprocess.run(["gh", "auth", "token"], capture_output=True, text=True).stdout.strip()
+    except OSError: return ""
+
+
+def github(pages):
+    """Repos: when each changed last, its license, and what its readme says about it."""
+    files, licenses, terms = {}, set(), set()
+    for repo in sorted({"/".join(p.split("/")[3:5]) for p in pages}):
+        def ask(what, kind):
+            head = {"User-Agent": NAME, "Accept": f"application/vnd.github.{kind}+json"} | ({"Authorization": f"Bearer {key()}"} if key() else {})
+            with urllib.request.urlopen(urllib.request.Request(f"https://api.github.com/repos/{repo}{what}", headers=head), timeout=30) as r: return r.read().decode("utf-8", "replace")
+        try: a = json.loads(ask("", "v3"))
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410, 451): return {"gone": f"the repo {repo} is gone ({e.code})"}
+            raise
+        try: terms |= set(said(ask("/readme", "raw")))
+        except urllib.error.HTTPError as e:
+            if e.code != 404: raise
+        files[f"{repo}, last change"] = a["pushed_at"][:10]; licenses.add((a["license"] or {}).get("spdx_id", "none named"))
+    return {"files": files, "license": ", ".join(sorted(licenses)), "ai": "", "terms": sorted(terms)}
+
+
 def read(url):
     """What the page says that matters to us. {"gone": why} when it isn't there."""
+    if url.startswith("https://github.com/"): return github([url])
     store = url.startswith("https://store.godotengine.org/asset/")
     if store: url = url.replace("/asset/", "/api/v1/assets/")  # the store's own way for programs
     try:
@@ -65,7 +91,7 @@ def textures():
 def spritefetch(packs):
     """The pieces we have from Spritefetch, with their permission: is each one still public there, unchanged, and CC0? Their list of CC0 pieces answers it in a few calls.
     What they took away or put under another license has to leave our packs and the release files too."""
-    ours = {p["via"]: f"{name}/{f}" for name, pack in packs.items() for f, p in pack.get("pieces", {}).items()}
+    ours = {p["via"]: f"{name}/{f}" for name, pack in packs.items() for f, p in pack.get("pieces", {}).items() if p["via"].startswith("https://spritefetch.com/")}
     if not ours: return []
     def get(path):
         with urllib.request.urlopen(urllib.request.Request("https://api.spritefetch.dev" + path, headers={"User-Agent": NAME}), timeout=60) as r: return json.loads(r.read())
@@ -93,9 +119,11 @@ def main():
     if unknown := set(asked) - set(packs): raise SystemExit(f"no such pack: {', '.join(unknown)}")
     known = {k: v for k, v in known.items() if k in packs}; news = failed = 0
     for name, pack in packs.items():
-        if asked and name not in asked or pack.get("pieces"): continue  # those are asked about in spritefetch()
+        if asked and name not in asked : continue
+        there = [p["from"] for p in pack.get("pieces", {}).values() if not p["via"].startswith("https://spritefetch.com/")]
+        if pack.get("pieces") and not there: continue  # those are asked about in spritefetch()
         try:
-            now = read(pack["page"])
+            now = github(there) if there else read(pack["page"])
         except (OSError, ValueError) as e:
             failed += 1; print(f"COULD NOT READ {name}: {e} {pack['page']}", flush=True); continue
         finally:

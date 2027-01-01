@@ -10,6 +10,7 @@ These rules aren't there to be strict. Most of them come from what we ran into w
 - **Nothing in it from others that can't be passed on.** Mixamo animations are the usual one: you may use them in a game, not share them as files. The same goes for paid textures, sound libraries and fonts.
 - **Nothing from a known game, film or brand**, also not redrawn: no characters, logos or names.
 - **Made with AI?** That's fine, but say so in `pack.json`. People can choose to leave it out.
+- **We take your word for it.** When you say "No AI", we believe you and tell everyone so in your name. If it turns out that something you told us about your pack isn't true, we send you an email, and you have 30 days to correct it. If it isn't corrected by then, the pack is taken out until it is corrected in full. Give us an email address we can reach you at; without one, we write under your submission. Art that turns out to be someone else's doesn't get the 30 days: it comes out right away.
 - You can't take back a license from people who have the files already. We do take your pack out when you ask.
 
 ## 2. One folder, one pack
