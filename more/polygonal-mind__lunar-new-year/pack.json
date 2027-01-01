@@ -1,0 +1,32 @@
+{
+  "title": "Lunar New Year",
+  "maker": "Polygonal Mind",
+  "page": "https://github.com/ToxSam/cc0-models-Polygonal-Mind",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "52 models for a Lunar New Year feast: temple building and its parts, red gates, fences and columns, paper lanterns, banners, drum, gong bell, altar, tables, cushion, stone lamp and a long golden dragon.",
+  "tags": [
+    "lunar",
+    "new year",
+    "chinese",
+    "temple",
+    "lantern",
+    "dragon",
+    "gate",
+    "banner",
+    "drum",
+    "bell",
+    "altar",
+    "festival",
+    "asia",
+    "red",
+    "room",
+    "low poly"
+  ],
+  "ai": "The maker doesn't mention AI; the models are from 2018 to 2023",
+  "changes": [
+    "Plain names that say what each model is.",
+    "Pictures inside the models are 1024 pixels at most."
+  ],
+  "asks": "Credit isn't needed. ToxSam turned the models into .glb files."
+}
