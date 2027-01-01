@@ -12,9 +12,9 @@ MOVES = "Each has 24 clips, like walk, run, roll, punch, kick, wave, shoot and s
 # folder: page, title, kind, how many models, repo, about, tags, what else was changed
 PACKS = {
     "animated-guns": ("animatedguns", "Animated Guns", MODEL, 6, BEEP, "Six guns with clips to fire and reload: a P90, a pistol, a revolver, a rifle, a shotgun and a sniper rifle.", "gun weapon pistol revolver rifle shotgun sniper shooter fps reload animated", ["The guns have real sizes in meters now.", "In the clip Fire, the revolver's spare bullets wait far below the gun, as Quaternius made it."]),
-    "animated-man": ("animatedman", "Animated Man", PEOPLE, 2, BEEP, "A man in a T-shirt, in two versions, with 7 clips: walk, run, jump, idle, punch, work and die. Six more pictures change his skin and clothes.", "character man person humanoid rigged animated npc villager", ["Two clips without a name were left out: one was empty, the other the same as Run.", "The file of ClothedMan asked for a picture that belongs to the woman. It has the man's own picture now."]),
+    "animated-man": ("animatedman", "Animated Man", PEOPLE, 2, BEEP, "A man in a T-shirt, in two versions, with 7 clips: walk, run, jump, idle, punch, work and die. Four more pictures change his skin and clothes.", "character man person humanoid rigged animated npc villager", ["Two clips without a name were left out: one was empty, the other the same as Run.", "The file of ClothedMan asked for a picture that belongs to the woman. It has the man's own picture now."]),
     "animated-men": ("animatedmen", "Animated Men", PEOPLE, 8, BEEP, "Four men in everyday clothes and a suit, each with hard and with smooth edges, with 12 clips like walk, run, jump, roll, punch, sit and clap.", "characters people men humanoid rigged animated npc suit casual", ["The man in the suit has his dark tie back. In the copy we had before, it was white.", 'The clips are called after their move, like "Walk" in place of "Man_Walk".']),
-    "animated-woman": ("animatedwoman", "Animated Woman", PEOPLE, 2, BEEP, "A woman in a T-shirt and jeans, with hard and with smooth edges, with 10 clips like walk, run, jump, punch, pick up and sit. Six more pictures change her skin and clothes.", "character woman person humanoid rigged animated npc villager", ["The files asked for a picture that isn't in Quaternius' download. They have LightSkin.png from the same download."]),
+    "animated-woman": ("animatedwoman", "Animated Woman", PEOPLE, 2, BEEP, "A woman in a T-shirt and jeans, with hard and with smooth edges, with 10 clips like walk, run, jump, punch, pick up and sit. Five more pictures change her skin and clothes.", "character woman person humanoid rigged animated npc villager", ["The files asked for a picture that isn't in Quaternius' download. They have LightSkin.png from the same download."]),
     "animated-zombie": ("animatedzombie", "Animated Zombie", PEOPLE, 2, BEEP, "A zombie in torn clothes, with hard and with smooth edges, with 6 clips: walk, run, crawl, bite, attack and idle.", "zombie undead monster enemy horror halloween character rigged animated", ["The clips are called after their move, without the word Zombie in front."]),
     "furniture": ("furniture", "Furniture Pack", MODEL, 23, BEEP, "23 pieces of furniture in red and dark wood: beds, sofas, chairs, tables, bookcases with and without books, closets, lamps, vases and a plant.", "furniture home house interior room bed sofa chair table bookcase lamp closet", []),
     "junk-food": ("junkfood", "Junk Food", MODEL, 16, BEEP, "16 snacks: a burger, a hot dog, pizza, donuts, cupcakes, a cake, a cookie, ice cream, a milkshake and soda.", "food snack burger pizza donut cake ice-cream soda hot-dog restaurant", ["The pink donut stood on its edge and was 2.5 times too big. It lies flat now, as big as the other donut."]),
@@ -26,7 +26,7 @@ PACKS = {
     "rpg-essentials": ("rpg", "RPG Essentials", MODEL, 13, BEEP, "13 things for a role-playing game: a sword, a dagger, a shield, three staffs, a knight's helmet, a barrel, a book, scrolls, gems and a chest that opens.", "rpg fantasy medieval sword shield staff chest gem scroll book helmet loot", []),
     "textured-fantasy-nature": ("texturedfantasynature", "Textured Fantasy Nature", MODEL, 11, BEEP, "11 plants of a fairy-tale forest in bright colors: trees and bushes with round, rolled tops, three flowers and a mushroom.", "nature fantasy tree bush flower mushroom forest fairy-tale plant colorful", []),
 }
-LONG = {"P90": .5, "Pistol": .22, "Revolver": .3, "Rifle": 1.1, "Shotgun": 1.1, "SniperRifle": 1.2, "Ambulance": 6, "Bicycle": 1.75, "SquareFrameBicycle": 1.75, "Bus": 11, "SchoolBus": 10.5, "Taxi": 4.8, "Train": 16, "TrafficCone": .75, "TrafficLight": 4, "TrafficSign1": 2.5, "TrafficSign2": 2.5, "TrafficSign3": 2.5}  # the longest side in meters
+LONG = {"P90": .5, "Pistol": .22, "Revolver": .3, "Rifle": 1.1, "Shotgun": 1.1, "SniperRifle": 1.2, "Ambulance": 6, "Bicycle": 1.75, "SquareFrameBicycle": 1.75, "Bus": 8, "SchoolBus": 7.5, "Taxi": 4.8, "Train": 12, "TrafficCone": .75, "TrafficLight": 4, "TrafficSign1": 2.5, "TrafficSign2": 2.5, "TrafficSign3": 2.5}  # the longest side in meters
 
 
 def split(b): n = struct.unpack("<I", b[12:16])[0]; return json.loads(b[20:20 + n]), b[20 + n:]
@@ -39,21 +39,21 @@ def place(n):
     return m
 
 
-def box(d):
-    """The corners of everything, as the model stands in the scene. A skinned mesh is taken as it is."""
+def box(d, blob):
+    """The smallest box around everything, as the model stands in the scene. A skinned mesh is taken as it is."""
     P = []
     def walk(i, M):
         n = d["nodes"][i]; M = M @ place(n)
         for q in d["meshes"][n["mesh"]]["primitives"] if "mesh" in n else []:
-            a = d["accessors"][q["attributes"]["POSITION"]]; c = np.array([[(a["min"], a["max"])[k >> j & 1][j] for j in range(3)] + [1] for k in range(8)]); P.extend(((np.eye(4) if "skin" in n else M) @ c.T).T[:, :3])
+            a = d["accessors"][q["attributes"]["POSITION"]]; v = d["bufferViews"][a["bufferView"]]; c = np.ndarray((a["count"], 3), "<f4", blob, v.get("byteOffset", 0) + a.get("byteOffset", 0), (v.get("byteStride", 12), 4)); M_ = np.eye(4) if "skin" in n else M; P.append(c @ M_[:3, :3].T + M_[:3, 3])
         for c in n.get("children", []): walk(c, M)
     for i in d["scenes"][d.get("scene", 0)]["nodes"]: walk(i, np.eye(4))
-    return np.min(P, 0), np.max(P, 0)
+    P = np.concatenate(P); return P.min(0), P.max(0)
 
 
 def sized(b, long):
     """A node around everything brings the model to its real size; what doesn't move also stands on the ground."""
-    d, rest = split(b); lo, hi = box(d); s = long / float(max(hi - lo)); top = {"name": "place", "scale": [s] * 3, "children": d["scenes"][d.get("scene", 0)]["nodes"]}
+    d, rest = split(b); lo, hi = box(d, rest[8:]); s = long / float(max(hi - lo)); top = {"name": "place", "scale": [s] * 3, "children": d["scenes"][d.get("scene", 0)]["nodes"]}
     if not d.get("skins"): top["translation"] = [round(float(-v * s), 6) for v in ((lo[0] + hi[0]) / 2, lo[1], (lo[2] + hi[2]) / 2)]
     d["nodes"].append(top); d["scenes"][d.get("scene", 0)]["nodes"] = [len(d["nodes"]) - 1]; t = json.dumps(d, separators=(",", ":"), ensure_ascii=False).encode(); t += b" " * (-len(t) % 4)
     return struct.pack("<4sIII4s", b"glTF", 2, 20 + len(t) + len(rest), len(t), b"JSON") + t + rest
@@ -63,7 +63,7 @@ if __name__ == "__main__":
     for name, (page, title, kind, count, repo, about, tags, more) in PACKS.items():
         src = Path(sys.argv[1]) / ("quaternius__" + name.replace("textured", "texture")); out = ROOT / "clean" / f"quaternius__{name}"; shutil.rmtree(out, ignore_errors=True); did = collections.Counter(); models = 0
         for f in sorted(src.rglob("*")):
-            if f.suffix not in (".glb", ".png"): continue
+            if f.suffix not in (".glb", ".png") or f.name in ("ClothedLightSkin2.png", "ClothedDarkSkin1.png", "LightSkin.png"): continue  # these are inside the models
             to = out / f.relative_to(src).with_name("Flag.glb" if f.name == "Banner.glb" else f.name); to.parent.mkdir(parents=True, exist_ok=True)
             if f.suffix == ".png": shutil.copyfile(f, to); continue
             b = clean(f.read_bytes(), did); models += 1; to.write_bytes(sized(b, LONG[f.stem]) if f.stem in LONG else b)
