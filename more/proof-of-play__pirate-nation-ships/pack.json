@@ -1,0 +1,38 @@
+{
+  "title": "Pirate Nation Ships",
+  "maker": "Proof of Play",
+  "page": "https://github.com/proofofplay/piratenation-art",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "244 sailing ships in up to five sizes, from a rowing boat with a cannon to a three-masted warship, in more than 50 looks: pirate, royal navy, viking, ghostly, golden, steampunk, riverboat, disco and many more. Most rock on the waves and wave their flags.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "voxel",
+    "stylized",
+    "ships",
+    "boat",
+    "pirate",
+    "sailing",
+    "galleon",
+    "frigate",
+    "sloop",
+    "rowboat",
+    "navy",
+    "viking",
+    "steampunk",
+    "vehicles",
+    "sea",
+    "animated"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "They looked backward; now the bow points forward.",
+    "Height zero is the surface of the water.",
+    "All of it has one size now: 16 of the maker's blocks are 1 meter and people are about 1.5 meters tall, so that people, ships and houses fit together. What had been built at another size was brought in line.",
+    "The files had names such as deco_4x6x4_magebuoy or just model; now each says what it is, and moves are called idle, attack, walk and so on.",
+    "Out went repeats, older versions that the maker had set aside, and everything with the logo of the game, of its tokens or of another brand.",
+    "Each model is one small .glb file; the maker's .gltf files were about four times as big."
+  ]
+}

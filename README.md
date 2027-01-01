@@ -1,6 +1,6 @@
 # super-rare-asset-pack
 
-Free game art, cleaned up and ready to drop into a game: 305 packs by about 277 makers, with 5,876 models, over 31,000 pictures and icons, 2,800 songs and sounds and 120 fonts, plus 572 photo textures by [cgbookcase](https://www.cgbookcase.com/textures) and 30,000 animated pixel sprites by [Pixel Grove](https://github.com/goemon-labs/pixel-grove). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
+Free game art, cleaned up and ready to drop into a game: 311 packs by about 278 makers, with 7,270 models, over 31,000 pictures and icons, 2,800 songs and sounds and 120 fonts, plus 572 photo textures by [cgbookcase](https://www.cgbookcase.com/textures) and 30,000 animated pixel sprites by [Pixel Grove](https://github.com/goemon-labs/pixel-grove). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
 
 ![One piece each from 60 of the packs: characters, monsters, houses, trees, cars, food, icons, tiles and textures.](docs/cover.jpg)
 
@@ -12,6 +12,8 @@ The art was made by the people in [CREDITS.md](CREDITS.md), not by us. They gave
 **One pack:** find it in [CREDITS.md](CREDITS.md), and take its zip from a release: the first 87 packs are in [v1.0.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.0.0), the 43 from Godot's Asset Store in [v1.1.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.1.0), 6 packs of 2D art by many makers in [v1.2.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.2.0), 18 more from itch.io in [v1.4.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.4.0), 29 by one maker in [v1.5.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.5.0) and [v1.6.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.6.0), and 20 from GitHub in [v1.7.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.7.0).
 
 **Cartoon characters, tilesets and menus that match:** the 29 packs of v1.5.0 and v1.6.0 are all by Zuhria Alfitra, who sells more in the same style at [GameArt2D.com](https://www.gameart2d.com/) and said yes to this copy of the free ones.
+
+**A whole pirate game in 3D:** 46 pirates and costumed people that walk, fight and dance, 25 kinds of sea monsters and seven giant bosses that idle, attack and get hit, 244 ships, an island with shops, docks, ruins and crops, 64 treasure chests, and hats, hair and clothes to dress your own pirate. 1,394 models in one blocky style and one size, by [Proof of Play](https://github.com/proofofplay/piratenation-art), who made the game Pirate Nation, are in [v1.14.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.14.0).
 
 **A whole pixel-art world in one style:** heroes, villagers, monsters and bosses that walk and fight, with their town, dungeon, icons, effects and sounds, by psy88620 from Korea (the pictures are made with AI), and five small starter kits by [Kenney](https://kenney.nl/), for a platformer, a city builder, a shooter, a racing game and a match-3 puzzle, are in [v1.13.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.13.0).
 
