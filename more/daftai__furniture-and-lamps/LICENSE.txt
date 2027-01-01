@@ -1,0 +1,19 @@
+Furniture and Lamps
+by daftAI
+https://huggingface.co/datasets/daftAI2026/lowpoly-world-assets
+
+License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Credit line for your game: "Furniture and Lamps" by daftAI / Lowpoly World (https://huggingface.co/datasets/daftAI2026/lowpoly-world-assets), CC-BY 4.0, changed by Rare Works, CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+The maker asks (a wish, not a rule of the license): Credit is needed: copy the credit line.
+
+Changed for this copy:
+- Each model is one mesh now, with one part for each material: 269 parts in place of 2,135 loose pieces, so a game draws them much faster. The shapes are the same.
+- Names are the maker's English names.
+- Glass is half see-through the plain way, which every engine can show.
+- The models that move keep their loose pieces and their clip, with a short name for it.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.
