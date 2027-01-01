@@ -75,6 +75,8 @@ def plain(doc):
 
 def finish():
     sys.path.insert(0, str(ROOT / "scripts" / "godot")); from clean import repack
+    want = {p: sum(m[0] == p for m in MODELS.values()) for p in CARDS} | {"chess": 2 * len(PIECES) - 1}; have = {p: len(list((WORK / "blend" / p).rglob("*.glb"))) for p in CARDS}
+    if want != have: sys.exit(f"Run step 2 in Blender first: {have} models are there, {want} are needed. Nothing was changed.")
     for pack, (folder, title, maker, license, about, tags, credit) in CARDS.items():
         out = ROOT / "clean" / folder; shutil.rmtree(out, ignore_errors=True); src = WORK / "blend" / pack
         for f in sorted(src.rglob("*.glb")): repack(f, out / f.relative_to(src), 1024, change=plain)
