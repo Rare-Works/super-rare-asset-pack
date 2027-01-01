@@ -1,0 +1,24 @@
+{
+  "title": "Terrabandiere",
+  "maker": "avreference",
+  "page": "https://github.com/avreference/terrabandiere",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "Tiny pixel flags of the world: countries by continent, the states of the USA, territories, and pride flags. Countries also come without an outline, and once more named by their three-letter code.",
+  "tags": [
+    "2d",
+    "pixel-art",
+    "icons",
+    "flags",
+    "countries",
+    "world",
+    "usa",
+    "pride",
+    "tiny"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI; the files are from 2021 or earlier, before AI picture makers",
+  "changes": [
+    "ania is Asia and Oceania, arch is islands and territories, as the maker named them."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Adafruit Sound Samples",
+  "maker": "Adafruit, and makers on freesound.org",
+  "page": "https://github.com/adafruit/Adafruit-Sound-Samples",
+  "license": "CC0",
+  "kind": "Sounds and voices",
+  "about": "199 sounds in two sets: drums, bass, guitar, loops, tabla and ambient tones picked for the music program Sonic Pi, and noises from the Adafruit factory, like machines, a door, an elevator, a radiator and a subway.",
+  "tags": [
+    "sound",
+    "effects",
+    "music",
+    "samples",
+    "drums",
+    "loops",
+    "ambient",
+    "factory",
+    "machine"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI; the files are from 2018 or earlier, before AI picture makers",
+  "changes": [
+    "The list of who made which Sonic Pi sound is in the folder from the maker."
+  ]
+}

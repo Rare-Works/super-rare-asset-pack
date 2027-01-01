@@ -1,0 +1,16 @@
+Terrabandiere
+by avreference
+https://github.com/avreference/terrabandiere
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Terrabandiere by avreference, https://github.com/avreference/terrabandiere, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- ania is Asia and Oceania, arch is islands and territories, as the maker named them.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

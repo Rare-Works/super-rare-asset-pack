@@ -1,0 +1,16 @@
+Weapon Sounds
+by Still North Media
+https://github.com/PanderMusubi/sound-effects-library-weapons
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Weapon Sounds by Still North Media, https://github.com/PanderMusubi/sound-effects-library-weapons, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- PanderMusubi put the two sounds on GitHub.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

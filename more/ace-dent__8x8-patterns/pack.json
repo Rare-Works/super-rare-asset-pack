@@ -1,0 +1,24 @@
+{
+  "title": "8x8 Patterns",
+  "maker": "Andrew C.E. Dent",
+  "page": "https://github.com/ace-dent/8x8.me",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "Hundreds of black and white patterns of 8 by 8 pixels that repeat without a seam: dither, dots, lines, waves, grids, checks, bricks, weaves, plants and small symbols.",
+  "tags": [
+    "2d",
+    "pixel-art",
+    "1-bit",
+    "patterns",
+    "tiles",
+    "dither",
+    "seamless",
+    "black-and-white",
+    "textures"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "Two patterns were left out: one that can be read as a swastika, and a figure from another game."
+  ]
+}

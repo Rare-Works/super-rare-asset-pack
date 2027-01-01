@@ -1,0 +1,24 @@
+{
+  "title": "Balmy Icons",
+  "maker": "Icosahunter",
+  "page": "https://github.com/Icosahunter/balmy-icon-set",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "169 simple icons in soft pastel colors, made for a desktop: actions, apps, devices, files, folders, battery, sound and wifi levels, and two faces.",
+  "tags": [
+    "2d",
+    "icons",
+    "ui",
+    "vector",
+    "pastel",
+    "flat",
+    "folders",
+    "files",
+    "devices"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Small-n-flat",
+  "maker": "Paomedia",
+  "page": "https://github.com/paomedia/small-n-flat",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "Flat, colorful icons for menus: address book, bag, bell, books, calendar, cat, cloud, folders, gamepad, gift, heart, keys, map, money, shields, skull, sun, tools, people and round signs.",
+  "tags": [
+    "2d",
+    "icons",
+    "ui",
+    "vector",
+    "flat",
+    "colorful",
+    "menu",
+    "signs"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI; the files are from 2019 or earlier, before AI picture makers",
+  "changes": [
+    "Each icon is there twice: as .svg, and as the maker's .png of 96 pixels.",
+    "The logos of social networks, and the file icons with the marks of Adobe and Microsoft programs, were left out."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Input Prompts",
+  "maker": "The Meritite Union (hergergy)",
+  "page": "https://github.com/meritite-union/input-prompts",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "Pictures of the buttons and keys a player has to press, for mouse and keyboard, PlayStation, Xbox, Nintendo Switch, Wii and a generic controller. Light and dark, plain and in color, with a border, flat, solid or bare.",
+  "tags": [
+    "2d",
+    "icons",
+    "ui",
+    "input",
+    "prompts",
+    "buttons",
+    "keys",
+    "keyboard",
+    "mouse",
+    "controller",
+    "gamepad",
+    "xbox",
+    "playstation",
+    "switch"
+  ],
+  "asks": "Credit isn't needed, but always appreciated.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "Each prompt is there twice: as .svg, and as the maker's .png of 256 pixels.",
+    "The maker's guide to the folders is in the folder from the maker. Folders that the guide calls _ were taken out of the path, and the digit 0 is called key 0."
+  ]
+}

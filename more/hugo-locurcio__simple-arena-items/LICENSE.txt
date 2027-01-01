@@ -1,0 +1,17 @@
+Simple Arena Items
+by Hugo Locurcio
+https://github.com/Calinou/quakeworld-simple-items
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Simple Arena Items by Hugo Locurcio, https://github.com/Calinou/quakeworld-simple-items, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it.
+- The short names are the maker's, from the game QuakeWorld. One sign was left out: it looks like the logo of Quake.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

@@ -1,0 +1,227 @@
+{
+  "title": "Game Fonts",
+  "maker": "Many makers",
+  "page": "https://github.com/Rare-Works/super-rare-asset-pack",
+  "license": "CC0",
+  "kind": "Fonts",
+  "about": "Thirteen small font families for games: tiny pixel fonts, drawn and glitchy capitals, a stencil for dials and score screens, technical lettering, runway and traffic sign letters, train numbers, and the keys of an old home computer.",
+  "tags": [
+    "2d",
+    "fonts",
+    "pixel-font",
+    "text",
+    "ui",
+    "hud",
+    "stencil",
+    "signs",
+    "numbers",
+    "retro",
+    "hand-drawn"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The makers don't mention AI for the letters. The repo of Deflect Stencil holds settings for Claude Code, an AI coding tool, so its code may have had help from it",
+  "changes": [
+    "Fonts of 12 makers, put together here, each in its own folder with its license.",
+    "Each font is there once, as .ttf, or as .otf where there is no .ttf."
+  ],
+  "pieces": {
+    "Ordinary16/Ordinary16.ttf": {
+      "by": "AQtun81",
+      "from": "https://github.com/AQtun81/Ordinary16_font/blob/HEAD/Ordinary16.ttf",
+      "via": "GitHub",
+      "credit": "Ordinary16 by AQtun81 (CC0)"
+    },
+    "Ordinary16/Ordinary16Pico.ttf": {
+      "by": "AQtun81",
+      "from": "https://github.com/AQtun81/Ordinary16_font/blob/HEAD/Ordinary16Pico.ttf",
+      "via": "GitHub",
+      "credit": "Ordinary16 by AQtun81 (CC0)"
+    },
+    "Deflect Stencil/DeflectStencil-Bold.ttf": {
+      "by": "Battleroid",
+      "from": "https://github.com/Battleroid/deflect-font/blob/HEAD/dist/ttf/DeflectStencil-Bold.ttf",
+      "via": "GitHub",
+      "credit": "Deflect Stencil by Battleroid (CC0)"
+    },
+    "Deflect Stencil/DeflectStencil-Regular.ttf": {
+      "by": "Battleroid",
+      "from": "https://github.com/Battleroid/deflect-font/blob/HEAD/dist/ttf/DeflectStencil-Regular.ttf",
+      "via": "GitHub",
+      "credit": "Deflect Stencil by Battleroid (CC0)"
+    },
+    "Fantasma/Fantasma-Regular.ttf": {
+      "by": "Froyo Tam",
+      "from": "https://github.com/froyotam/Fantasma/blob/HEAD/fonts/Fantasma-Regular.ttf",
+      "via": "GitHub",
+      "credit": "Fantasma by Froyo Tam (CC0)"
+    },
+    "Bubbletea/bubbletea.ttf": {
+      "by": "jessechen",
+      "from": "https://github.com/jessechen/bubbletea/blob/HEAD/bubbletea.ttf",
+      "via": "GitHub",
+      "credit": "Bubbletea by jessechen (CC0)"
+    },
+    "Diamond Grotesk/DiamondGrotesk-VF.ttf": {
+      "by": "Beatriz Lima, Marco Antunes and Mariana Braga",
+      "from": "https://github.com/Marcogouv/Diamond-Grotesk-Typeface/blob/HEAD/DiamondGrotesk-VF.ttf",
+      "via": "GitHub",
+      "credit": "Diamond Grotesk by Beatriz Lima, Marco Antunes and Mariana Braga (CC0)"
+    },
+    "3x5 Microfont/3x5-Microfont-Mono.ttf": {
+      "by": "nimaid",
+      "from": "https://github.com/nimaid/microfont/blob/HEAD/3x5-Microfont-Mono.ttf",
+      "via": "GitHub",
+      "credit": "3x5 Microfont by nimaid (CC0)"
+    },
+    "3x5 Microfont/3x5-Microfont.ttf": {
+      "by": "nimaid",
+      "from": "https://github.com/nimaid/microfont/blob/HEAD/3x5-Microfont.ttf",
+      "via": "GitHub",
+      "credit": "3x5 Microfont by nimaid (CC0)"
+    },
+    "3x5 Microfont/3x5-Microfont_1D.png": {
+      "by": "nimaid",
+      "from": "https://github.com/nimaid/microfont/blob/HEAD/3x5-Microfont_1D.png",
+      "via": "GitHub",
+      "credit": "3x5 Microfont by nimaid (CC0)"
+    },
+    "3x5 Microfont/3x5-Microfont_2D.png": {
+      "by": "nimaid",
+      "from": "https://github.com/nimaid/microfont/blob/HEAD/3x5-Microfont_2D.png",
+      "via": "GitHub",
+      "credit": "3x5 Microfont by nimaid (CC0)"
+    },
+    "Technical EV/technical_ev_bold.ttf": {
+      "by": "plodger",
+      "from": "https://github.com/plodger/technical-ev/blob/HEAD/technical_ev_bold.ttf",
+      "via": "GitHub",
+      "credit": "Technical EV by plodger (CC0)"
+    },
+    "Technical EV/technical_ev_bold_extended.ttf": {
+      "by": "plodger",
+      "from": "https://github.com/plodger/technical-ev/blob/HEAD/technical_ev_bold_extended.ttf",
+      "via": "GitHub",
+      "credit": "Technical EV by plodger (CC0)"
+    },
+    "Technical EV/technical_ev_bold_italic.ttf": {
+      "by": "plodger",
+      "from": "https://github.com/plodger/technical-ev/blob/HEAD/technical_ev_bold_italic.ttf",
+      "via": "GitHub",
+      "credit": "Technical EV by plodger (CC0)"
+    },
+    "Technical EV/technical_ev_condensed.ttf": {
+      "by": "plodger",
+      "from": "https://github.com/plodger/technical-ev/blob/HEAD/technical_ev_condensed.ttf",
+      "via": "GitHub",
+      "credit": "Technical EV by plodger (CC0)"
+    },
+    "Technical EV/technical_ev_condensed_italic.ttf": {
+      "by": "plodger",
+      "from": "https://github.com/plodger/technical-ev/blob/HEAD/technical_ev_condensed_italic.ttf",
+      "via": "GitHub",
+      "credit": "Technical EV by plodger (CC0)"
+    },
+    "Technical EV/technical_ev_italic.ttf": {
+      "by": "plodger",
+      "from": "https://github.com/plodger/technical-ev/blob/HEAD/technical_ev_italic.ttf",
+      "via": "GitHub",
+      "credit": "Technical EV by plodger (CC0)"
+    },
+    "Technical EV/technical_ev_light.ttf": {
+      "by": "plodger",
+      "from": "https://github.com/plodger/technical-ev/blob/HEAD/technical_ev_light.ttf",
+      "via": "GitHub",
+      "credit": "Technical EV by plodger (CC0)"
+    },
+    "Technical EV/technical_ev_light_italic.ttf": {
+      "by": "plodger",
+      "from": "https://github.com/plodger/technical-ev/blob/HEAD/technical_ev_light_italic.ttf",
+      "via": "GitHub",
+      "credit": "Technical EV by plodger (CC0)"
+    },
+    "Technical EV/technical_ev_regular.ttf": {
+      "by": "plodger",
+      "from": "https://github.com/plodger/technical-ev/blob/HEAD/technical_ev_regular.ttf",
+      "via": "GitHub",
+      "credit": "Technical EV by plodger (CC0)"
+    },
+    "Open Runway/OpenRunwayNumbers.ttf": {
+      "by": "Ryo Ando",
+      "from": "https://github.com/ryo-a/Open-Runway-Fonts/blob/HEAD/ttf/OpenRunwayNumbers.ttf",
+      "via": "GitHub",
+      "credit": "Open Runway by Ryo Ando (CC0)"
+    },
+    "Open Runway/OpenTaxiwayMandatorySign.ttf": {
+      "by": "Ryo Ando",
+      "from": "https://github.com/ryo-a/Open-Runway-Fonts/blob/HEAD/ttf/OpenTaxiwayMandatorySign.ttf",
+      "via": "GitHub",
+      "credit": "Open Runway by Ryo Ando (CC0)"
+    },
+    "TRTA Numbers/trta_numbers_rounded.ttf": {
+      "by": "Ryo Ando",
+      "from": "https://github.com/ryo-a/TRTA-Numbers-Font/blob/HEAD/ttf/trta_numbers_rounded.ttf",
+      "via": "GitHub",
+      "credit": "TRTA Numbers by Ryo Ando (CC0)"
+    },
+    "TRTA Numbers/trta_numbers_sharp.ttf": {
+      "by": "Ryo Ando",
+      "from": "https://github.com/ryo-a/TRTA-Numbers-Font/blob/HEAD/ttf/trta_numbers_sharp.ttf",
+      "via": "GitHub",
+      "credit": "TRTA Numbers by Ryo Ando (CC0)"
+    },
+    "Wilderplace/WilderplaceDivine-Regular.otf": {
+      "by": "Saman Bemel Benrud",
+      "from": "https://github.com/samanpwbb/wilderplace-fonts/blob/HEAD/WilderplaceDivine-Regular.otf",
+      "via": "GitHub",
+      "credit": "Wilderplace by Saman Bemel Benrud (CC0)"
+    },
+    "Wilderplace/WilderplaceGlitch-Regular.otf": {
+      "by": "Saman Bemel Benrud",
+      "from": "https://github.com/samanpwbb/wilderplace-fonts/blob/HEAD/WilderplaceGlitch-Regular.otf",
+      "via": "GitHub",
+      "credit": "Wilderplace by Saman Bemel Benrud (CC0)"
+    },
+    "Wilderplace/WilderplacePixel-Regular.otf": {
+      "by": "Saman Bemel Benrud",
+      "from": "https://github.com/samanpwbb/wilderplace-fonts/blob/HEAD/WilderplacePixel-Regular.otf",
+      "via": "GitHub",
+      "credit": "Wilderplace by Saman Bemel Benrud (CC0)"
+    },
+    "Wilderplace/WilderplaceSans-Regular.otf": {
+      "by": "Saman Bemel Benrud",
+      "from": "https://github.com/samanpwbb/wilderplace-fonts/blob/HEAD/WilderplaceSans-Regular.otf",
+      "via": "GitHub",
+      "credit": "Wilderplace by Saman Bemel Benrud (CC0)"
+    },
+    "Mno16/Mno16-1bit.png": {
+      "by": "Severin Meyer",
+      "from": "https://github.com/sevmeyer/mno16/blob/HEAD/bitmaps/Mno16-1bit.png",
+      "via": "GitHub",
+      "credit": "Mno16 by Severin Meyer (CC0)"
+    },
+    "Mno16/Mno16-4bit.png": {
+      "by": "Severin Meyer",
+      "from": "https://github.com/sevmeyer/mno16/blob/HEAD/bitmaps/Mno16-4bit.png",
+      "via": "GitHub",
+      "credit": "Mno16 by Severin Meyer (CC0)"
+    },
+    "Mno16/Mno16.ttf": {
+      "by": "Severin Meyer",
+      "from": "https://github.com/sevmeyer/mno16/blob/HEAD/fonts/Mno16.ttf",
+      "via": "GitHub",
+      "credit": "Mno16 by Severin Meyer (CC0)"
+    },
+    "C64 Keyboard/C64Keyboard-Regular.ttf": {
+      "by": "szabadkai",
+      "from": "https://github.com/szabadkai/c64-keyboard-font/blob/HEAD/fonts/C64Keyboard-Regular.ttf",
+      "via": "GitHub",
+      "credit": "C64 Keyboard by szabadkai (CC0)"
+    },
+    "Tie/Tie-Regular.otf": {
+      "by": "thevangelist",
+      "from": "https://github.com/thevangelist/tie/blob/HEAD/fonts/Tie-Regular.otf",
+      "via": "GitHub",
+      "credit": "Tie by thevangelist (CC0)"
+    }
+  }
+}

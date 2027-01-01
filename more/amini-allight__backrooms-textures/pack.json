@@ -1,0 +1,22 @@
+{
+  "title": "Backrooms Textures",
+  "maker": "Amini Allight",
+  "page": "https://github.com/amini-allight/backrooms-textures",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "The yellow wallpaper, ceiling tiles and ceiling light of the Backrooms, with normal maps, and a glow map for the light.",
+  "tags": [
+    "textures",
+    "horror",
+    "backrooms",
+    "wallpaper",
+    "ceiling",
+    "office",
+    "liminal"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The carpet was left out: it was made from a picture by someone else, and we found no clear license for that picture."
+  ]
+}

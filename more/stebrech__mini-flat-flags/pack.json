@@ -1,0 +1,23 @@
+{
+  "title": "Mini Flat Flags",
+  "maker": "stebrech (Pixelstrolch)",
+  "page": "https://github.com/stebrech/MiniFlatFlags",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "54 small, simplified flags in flat colors: the countries of Europe and some from elsewhere, like Australia, Indonesia and the United States.",
+  "tags": [
+    "2d",
+    "icons",
+    "flags",
+    "countries",
+    "europe",
+    "flat",
+    "vector",
+    "world"
+  ],
+  "asks": "Credit isn't needed, but the maker is happy with it.",
+  "ai": "The maker doesn't mention AI; the files are from 2015 or earlier, before AI picture makers",
+  "changes": [
+    "Each flag is there twice: as .svg and as .png."
+  ]
+}

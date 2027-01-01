@@ -1,0 +1,26 @@
+{
+  "title": "256ICONS",
+  "maker": "gusvex",
+  "page": "https://github.com/gusvex/256ICONS",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "318 thin line icons in dark gray for menus and apps: navigation, arrows and shapes, messages, files, media buttons, devices, shopping, weather, and tools for editing.",
+  "tags": [
+    "2d",
+    "icons",
+    "ui",
+    "vector",
+    "outline",
+    "line",
+    "menu",
+    "app",
+    "arrows",
+    "weather"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it.",
+    "The number in front of each name was taken off."
+  ]
+}

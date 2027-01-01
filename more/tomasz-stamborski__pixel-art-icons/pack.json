@@ -1,0 +1,26 @@
+{
+  "title": "Pixel-Art Icons",
+  "maker": "Tomasz Stamborski",
+  "page": "https://github.com/tstamborski/pixelart-icons",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "About 280 hand-drawn pixel icons of 16 and 32 pixels: files, arrows, tools, weather, food, potions, flags, card suits, faces, batteries, lamps, cursors, weapons, and old computers and game gear.",
+  "tags": [
+    "2d",
+    "pixel-art",
+    "icons",
+    "ui",
+    "cursors",
+    "potions",
+    "weather",
+    "food",
+    "retro",
+    "menu"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker calls the icons hand-drawn and doesn't mention AI",
+  "changes": [
+    "Logos of companies and one comic hero were left out.",
+    "The number at the end of a name is its size in pixels."
+  ]
+}

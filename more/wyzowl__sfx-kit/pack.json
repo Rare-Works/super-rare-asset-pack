@@ -1,0 +1,25 @@
+{
+  "title": "SFX Kit",
+  "maker": "Wyzowl",
+  "page": "https://github.com/wyzowl/sfx-kit",
+  "license": "CC0",
+  "kind": "Sounds and voices",
+  "about": "320 clean sounds in 29 groups: whooshes, swipes, pops, clicks, typing, notifications, phones, money, booms, impacts, cinematic hits, celebration, paper, glass, clocks, writing, machines and logo tunes. Most come soft, medium and firm.",
+  "tags": [
+    "sound",
+    "effects",
+    "ui",
+    "whoosh",
+    "click",
+    "notification",
+    "impact",
+    "cinematic",
+    "typing",
+    "money"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "Made with AI: the maker says the sounds, and the code that makes them, were created with Claude, directed by Wyzowl, and that every one was listened to before release. No recordings or samples were used",
+  "changes": [
+    "sounds.json says for each sound what it suits and how loud it is."
+  ]
+}

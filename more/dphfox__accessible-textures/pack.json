@@ -1,0 +1,19 @@
+{
+  "title": "Accessible Textures",
+  "maker": "dphfox",
+  "page": "https://github.com/dphfox/Accessible-Textures",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "Ten colors, each with its own pattern, so that players who can't tell colors apart can still see which door or button is meant. Each pattern comes in color and as a see-through layer to lay over your own.",
+  "tags": [
+    "textures",
+    "patterns",
+    "accessibility",
+    "color-blind",
+    "colors",
+    "flat"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker calls the textures handcrafted and doesn't mention AI",
+  "changes": []
+}

@@ -1,0 +1,16 @@
+Particle and VFX Textures
+by Raffaele Picca
+https://github.com/RPicster/Godot-particle-and-vfx-textures
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Particle and VFX Textures by Raffaele Picca, https://github.com/RPicster/Godot-particle-and-vfx-textures, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- The same pictures in 256 and 64 pixels were left out.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

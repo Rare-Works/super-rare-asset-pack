@@ -1,0 +1,20 @@
+{
+  "title": "Dev Textures",
+  "maker": "Nolram",
+  "page": "https://github.com/Nolram12345/DevTextures",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "Plain grid textures for the first version of a level, 4096 pixels wide: gray and orange, each also inverted, with their normal, roughness, specular and shadow maps. Plus five roughness maps of stains and splatter.",
+  "tags": [
+    "textures",
+    "grid",
+    "prototype",
+    "placeholder",
+    "level-design",
+    "pbr",
+    "roughness"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": []
+}

@@ -1,0 +1,16 @@
+Game Icon Pack
+by Nieobie
+https://github.com/Nieobie/game-icon-pack
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Game Icon Pack by Nieobie, https://github.com/Nieobie/game-icon-pack, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

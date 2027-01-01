@@ -1,0 +1,152 @@
+Game Fonts
+by Many makers
+https://github.com/Rare-Works/super-rare-asset-pack
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank a maker, the line for each file is below.
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- Fonts of 12 makers, put together here, each in its own folder with its license.
+- Each font is there once, as .ttf, or as .otf where there is no .ttf.
+
+Who made what:
+
+Ordinary16/Ordinary16.ttf
+  Ordinary16 by AQtun81 (CC0)
+  by AQtun81: https://github.com/AQtun81/Ordinary16_font/blob/HEAD/Ordinary16.ttf
+  found through GitHub
+Ordinary16/Ordinary16Pico.ttf
+  Ordinary16 by AQtun81 (CC0)
+  by AQtun81: https://github.com/AQtun81/Ordinary16_font/blob/HEAD/Ordinary16Pico.ttf
+  found through GitHub
+Deflect Stencil/DeflectStencil-Bold.ttf
+  Deflect Stencil by Battleroid (CC0)
+  by Battleroid: https://github.com/Battleroid/deflect-font/blob/HEAD/dist/ttf/DeflectStencil-Bold.ttf
+  found through GitHub
+Deflect Stencil/DeflectStencil-Regular.ttf
+  Deflect Stencil by Battleroid (CC0)
+  by Battleroid: https://github.com/Battleroid/deflect-font/blob/HEAD/dist/ttf/DeflectStencil-Regular.ttf
+  found through GitHub
+Fantasma/Fantasma-Regular.ttf
+  Fantasma by Froyo Tam (CC0)
+  by Froyo Tam: https://github.com/froyotam/Fantasma/blob/HEAD/fonts/Fantasma-Regular.ttf
+  found through GitHub
+Bubbletea/bubbletea.ttf
+  Bubbletea by jessechen (CC0)
+  by jessechen: https://github.com/jessechen/bubbletea/blob/HEAD/bubbletea.ttf
+  found through GitHub
+Diamond Grotesk/DiamondGrotesk-VF.ttf
+  Diamond Grotesk by Beatriz Lima, Marco Antunes and Mariana Braga (CC0)
+  by Beatriz Lima, Marco Antunes and Mariana Braga: https://github.com/Marcogouv/Diamond-Grotesk-Typeface/blob/HEAD/DiamondGrotesk-VF.ttf
+  found through GitHub
+3x5 Microfont/3x5-Microfont-Mono.ttf
+  3x5 Microfont by nimaid (CC0)
+  by nimaid: https://github.com/nimaid/microfont/blob/HEAD/3x5-Microfont-Mono.ttf
+  found through GitHub
+3x5 Microfont/3x5-Microfont.ttf
+  3x5 Microfont by nimaid (CC0)
+  by nimaid: https://github.com/nimaid/microfont/blob/HEAD/3x5-Microfont.ttf
+  found through GitHub
+3x5 Microfont/3x5-Microfont_1D.png
+  3x5 Microfont by nimaid (CC0)
+  by nimaid: https://github.com/nimaid/microfont/blob/HEAD/3x5-Microfont_1D.png
+  found through GitHub
+3x5 Microfont/3x5-Microfont_2D.png
+  3x5 Microfont by nimaid (CC0)
+  by nimaid: https://github.com/nimaid/microfont/blob/HEAD/3x5-Microfont_2D.png
+  found through GitHub
+Technical EV/technical_ev_bold.ttf
+  Technical EV by plodger (CC0)
+  by plodger: https://github.com/plodger/technical-ev/blob/HEAD/technical_ev_bold.ttf
+  found through GitHub
+Technical EV/technical_ev_bold_extended.ttf
+  Technical EV by plodger (CC0)
+  by plodger: https://github.com/plodger/technical-ev/blob/HEAD/technical_ev_bold_extended.ttf
+  found through GitHub
+Technical EV/technical_ev_bold_italic.ttf
+  Technical EV by plodger (CC0)
+  by plodger: https://github.com/plodger/technical-ev/blob/HEAD/technical_ev_bold_italic.ttf
+  found through GitHub
+Technical EV/technical_ev_condensed.ttf
+  Technical EV by plodger (CC0)
+  by plodger: https://github.com/plodger/technical-ev/blob/HEAD/technical_ev_condensed.ttf
+  found through GitHub
+Technical EV/technical_ev_condensed_italic.ttf
+  Technical EV by plodger (CC0)
+  by plodger: https://github.com/plodger/technical-ev/blob/HEAD/technical_ev_condensed_italic.ttf
+  found through GitHub
+Technical EV/technical_ev_italic.ttf
+  Technical EV by plodger (CC0)
+  by plodger: https://github.com/plodger/technical-ev/blob/HEAD/technical_ev_italic.ttf
+  found through GitHub
+Technical EV/technical_ev_light.ttf
+  Technical EV by plodger (CC0)
+  by plodger: https://github.com/plodger/technical-ev/blob/HEAD/technical_ev_light.ttf
+  found through GitHub
+Technical EV/technical_ev_light_italic.ttf
+  Technical EV by plodger (CC0)
+  by plodger: https://github.com/plodger/technical-ev/blob/HEAD/technical_ev_light_italic.ttf
+  found through GitHub
+Technical EV/technical_ev_regular.ttf
+  Technical EV by plodger (CC0)
+  by plodger: https://github.com/plodger/technical-ev/blob/HEAD/technical_ev_regular.ttf
+  found through GitHub
+Open Runway/OpenRunwayNumbers.ttf
+  Open Runway by Ryo Ando (CC0)
+  by Ryo Ando: https://github.com/ryo-a/Open-Runway-Fonts/blob/HEAD/ttf/OpenRunwayNumbers.ttf
+  found through GitHub
+Open Runway/OpenTaxiwayMandatorySign.ttf
+  Open Runway by Ryo Ando (CC0)
+  by Ryo Ando: https://github.com/ryo-a/Open-Runway-Fonts/blob/HEAD/ttf/OpenTaxiwayMandatorySign.ttf
+  found through GitHub
+TRTA Numbers/trta_numbers_rounded.ttf
+  TRTA Numbers by Ryo Ando (CC0)
+  by Ryo Ando: https://github.com/ryo-a/TRTA-Numbers-Font/blob/HEAD/ttf/trta_numbers_rounded.ttf
+  found through GitHub
+TRTA Numbers/trta_numbers_sharp.ttf
+  TRTA Numbers by Ryo Ando (CC0)
+  by Ryo Ando: https://github.com/ryo-a/TRTA-Numbers-Font/blob/HEAD/ttf/trta_numbers_sharp.ttf
+  found through GitHub
+Wilderplace/WilderplaceDivine-Regular.otf
+  Wilderplace by Saman Bemel Benrud (CC0)
+  by Saman Bemel Benrud: https://github.com/samanpwbb/wilderplace-fonts/blob/HEAD/WilderplaceDivine-Regular.otf
+  found through GitHub
+Wilderplace/WilderplaceGlitch-Regular.otf
+  Wilderplace by Saman Bemel Benrud (CC0)
+  by Saman Bemel Benrud: https://github.com/samanpwbb/wilderplace-fonts/blob/HEAD/WilderplaceGlitch-Regular.otf
+  found through GitHub
+Wilderplace/WilderplacePixel-Regular.otf
+  Wilderplace by Saman Bemel Benrud (CC0)
+  by Saman Bemel Benrud: https://github.com/samanpwbb/wilderplace-fonts/blob/HEAD/WilderplacePixel-Regular.otf
+  found through GitHub
+Wilderplace/WilderplaceSans-Regular.otf
+  Wilderplace by Saman Bemel Benrud (CC0)
+  by Saman Bemel Benrud: https://github.com/samanpwbb/wilderplace-fonts/blob/HEAD/WilderplaceSans-Regular.otf
+  found through GitHub
+Mno16/Mno16-1bit.png
+  Mno16 by Severin Meyer (CC0)
+  by Severin Meyer: https://github.com/sevmeyer/mno16/blob/HEAD/bitmaps/Mno16-1bit.png
+  found through GitHub
+Mno16/Mno16-4bit.png
+  Mno16 by Severin Meyer (CC0)
+  by Severin Meyer: https://github.com/sevmeyer/mno16/blob/HEAD/bitmaps/Mno16-4bit.png
+  found through GitHub
+Mno16/Mno16.ttf
+  Mno16 by Severin Meyer (CC0)
+  by Severin Meyer: https://github.com/sevmeyer/mno16/blob/HEAD/fonts/Mno16.ttf
+  found through GitHub
+C64 Keyboard/C64Keyboard-Regular.ttf
+  C64 Keyboard by szabadkai (CC0)
+  by szabadkai: https://github.com/szabadkai/c64-keyboard-font/blob/HEAD/fonts/C64Keyboard-Regular.ttf
+  found through GitHub
+Tie/Tie-Regular.otf
+  Tie by thevangelist (CC0)
+  by thevangelist: https://github.com/thevangelist/tie/blob/HEAD/fonts/Tie-Regular.otf
+  found through GitHub
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

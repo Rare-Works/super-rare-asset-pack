@@ -1,0 +1,16 @@
+Backrooms Textures
+by Amini Allight
+https://github.com/amini-allight/backrooms-textures
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Backrooms Textures by Amini Allight, https://github.com/amini-allight/backrooms-textures, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- The carpet was left out: it was made from a picture by someone else, and we found no clear license for that picture.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

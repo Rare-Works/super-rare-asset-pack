@@ -1,0 +1,23 @@
+{
+  "title": "Particle and VFX Textures",
+  "maker": "Raffaele Picca",
+  "page": "https://github.com/RPicster/Godot-particle-and-vfx-textures",
+  "license": "CC0",
+  "kind": "Effects",
+  "about": "Soft lights for glows, lens flares, spotlights and particles, 1024 pixels wide, white on black and see-through. With five sheets of small particles.",
+  "tags": [
+    "2d",
+    "effects",
+    "particles",
+    "vfx",
+    "light",
+    "glow",
+    "flare",
+    "spotlight"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI; the files are from 2020 or earlier, before AI picture makers",
+  "changes": [
+    "The same pictures in 256 and 64 pixels were left out."
+  ]
+}

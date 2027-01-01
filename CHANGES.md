@@ -29,6 +29,14 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The normal maps were drawn for DirectX; they were turned for OpenGL, which glb uses.
 - Roughness and metal went into one picture, as glb wants it. Height maps are left out.
 
+## 8x8 Patterns
+
+- Two patterns were left out: one that can be read as a swastika, and a figure from another game.
+
+## Adafruit Sound Samples
+
+- The list of who made which Sonic Pi sound is in the folder from the maker.
+
 ## Amir - Low Poly Modular Characters
 
 - Its animation clips are left out (they come from Mixamo, which doesn't allow sharing them as files).
@@ -43,6 +51,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## 100 Free Pixel Art Foods!
 
 - Left out: 1 x advert, banner, preview or screenshot.
+
+## Backrooms Textures
+
+- The carpet was left out: it was made from a picture by someone else, and we found no clear license for that picture.
 
 ## Low Poly Construction Pack
 
@@ -82,6 +94,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 5 x an animated picture of what is there as a sheet or frames.
 - Left out: 4 x advert, banner, preview or screenshot.
 - Left out: 3 x a game engine can't open it (the drawing program's own file).
+
+## Terrabandiere
+
+- ania is Asia and Oceania, arch is islands and territories, as the maker named them.
 
 ## Generic RUN n' GUN pack
 
@@ -265,6 +281,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: 33 x a game engine can't open it (the drawing program's own file).
 
+## Plenticons
+
+- Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it.
+- The logos of the studio and its projects were left out.
+
 ## RPG townsfolk pack
 
 - Left out: 2 x advert, banner, preview or screenshot.
@@ -442,6 +463,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 86 x the same model as an FBX (glb is there, with its pictures inside).
 - Left out: 1 x a picture that is inside the models already.
 
+## 256ICONS
+
+- Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it.
+- The number in front of each name was taken off.
+
 ## SFX Pack - Rolling Dice
 
 - Left out: 5 x leftover of a program (Unity, Ableton, Paint.NET and so on).
@@ -473,6 +499,15 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## 8 Directional Knight Character
 
 - Left out: 264 x an animated picture of what is there as a sheet or frames.
+
+## Simple Arena Items
+
+- Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it.
+- The short names are the maker's, from the game QuakeWorld. One sign was left out: it looks like the logo of Quake.
+
+## Balmy Icons
+
+- Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it.
 
 ## Blood Demons
 
@@ -580,6 +615,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 9 x an animated picture of what is there as a sheet or frames.
 - Left out: 1 x leftover of a program (Unity, Ableton, Paint.NET and so on).
 
+## Linea Iconset
+
+- Each icon is there twice: as .svg, and as the maker's .png of 64 pixels.
+
 ## Monsters Creatures Fantasy
 
 - The maker's three downloads are one pack here.
@@ -623,6 +662,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - isometric-asphalt-road-tiles.png: took away the solid background.
 - isometric-toon-road-tiles.png: took away the solid background.
 
+## Game Fonts
+
+- Fonts of 12 makers, put together here, each in its own folder with its license.
+- Each font is there once, as .ttf, or as .otf where there is no .ttf.
+
 ## Free 16x16 Assorted RPG Icons
 
 - Left out: 1 x advert, banner, preview or screenshot.
@@ -630,6 +674,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## Free 16x16 Puny World Tileset
 
 - Left out: 6 x leftover of a program (Unity, Ableton, Paint.NET and so on).
+
+## Input Prompts
+
+- Each prompt is there twice: as .svg, and as the maker's .png of 256 pixels.
+- The maker's guide to the folders is in the folder from the maker. Folders that the guide calls _ were taken out of the path, and the digit 0 is called key 0.
 
 ## Metroidvania Forge Assets
 
@@ -642,6 +691,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The clip of the microphone got a name.
 - Left out: 1 x everything in one scene; its pieces are there one by one.
 - Left out: 3 x advert, banner, preview or screenshot.
+
+## UI and Retro Game Sounds
+
+- The maker's test sounds for audio programs were left out.
 
 ## RPG Voice Pack
 
@@ -656,6 +709,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: a font by someone else, the maker's preview picture, and the player, which is Godot's own mascot.
 
+## Game Icon Pack
+
+- Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it.
+
 ## Coffee Mug
 
 - Left out: the Blender file.
@@ -668,6 +725,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## Paleto Vol.01: The Classics
 
 - The Aseprite files, the web previews and the color guide (PDF) are left out.
+
+## Small-n-flat
+
+- Each icon is there twice: as .svg, and as the maker's .png of 96 pixels.
+- The logos of social networks, and the file icons with the marks of Adobe and Microsoft programs, were left out.
 
 ## Cryo's Mini GUI
 
@@ -724,6 +786,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## Universal Animation Library
 
 - Left out: the same moves for Unity and Unreal, and the preview and setup pictures.
+
+## Particle and VFX Textures
+
+- The same pictures in 256 and 64 pixels were left out.
 
 ## Fresh Water Tiles and Music
 
@@ -783,6 +849,14 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 2 x a manual, not art.
 - Left out: 30 x the same font for one office program or for web pages.
 
+## Mini Flat Flags
+
+- Each flag is there twice: as .svg and as .png.
+
+## Weapon Sounds
+
+- PanderMusubi put the two sounds on GitHub.
+
 ## Dungeon Asset Pack
 
 - 73 models were turned into glb files with their pictures inside.
@@ -792,6 +866,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## Swords & Blades Sound Pack
 
 - Left out: 1 x a manual, not art.
+
+## Pixel-Art Icons
+
+- Logos of companies and one comic hero were left out.
+- The number at the end of a name is its size in pixels.
 
 ## PBR Arming Sword
 
@@ -881,6 +960,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Turned from .fbx into .glb, one thing in each file, at a likely real size.
 - The names are in English now; they were in Chinese.
 - Left out: pictures of the UV layouts, which only help when painting.
+
+## SFX Kit
+
+- sounds.json says for each sound what it suits and how loud it is.
 
 ## 24 Aircraft
 

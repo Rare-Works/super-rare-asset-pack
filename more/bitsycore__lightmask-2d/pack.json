@@ -1,0 +1,21 @@
+{
+  "title": "Lightmask 2D",
+  "maker": "bitsycore",
+  "page": "https://github.com/bitsycore/lightmask-2d",
+  "license": "CC0",
+  "kind": "Effects",
+  "about": "21 soft white shapes on black to use as lights in a 2D game: round lights, flares, spotlights, a laser and a ray.",
+  "tags": [
+    "2d",
+    "effects",
+    "light",
+    "glow",
+    "flare",
+    "spotlight",
+    "laser",
+    "mask"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI; the files are from 2020 or earlier, before AI picture makers",
+  "changes": []
+}

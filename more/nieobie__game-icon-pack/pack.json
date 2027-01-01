@@ -1,0 +1,27 @@
+{
+  "title": "Game Icon Pack",
+  "maker": "Nieobie",
+  "page": "https://github.com/Nieobie/game-icon-pack",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "815 solid black icons with fully round corners, in 12 groups: games, items, gear, nature, food, buildings, vehicles, menus, media, editing, symbols with letters and digits, and loading bars and rings.",
+  "tags": [
+    "2d",
+    "icons",
+    "ui",
+    "vector",
+    "menu",
+    "hud",
+    "items",
+    "weapons",
+    "food",
+    "vehicles",
+    "letters",
+    "loading"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it."
+  ]
+}

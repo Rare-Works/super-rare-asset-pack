@@ -1,0 +1,23 @@
+{
+  "title": "UI and Retro Game Sounds",
+  "maker": "mshark1",
+  "page": "https://github.com/mshark1/audio-mcp-assets",
+  "license": "CC0",
+  "kind": "Sounds and voices",
+  "about": "24 short sounds for menus and retro games: clicks, taps, confirm, notification, coin, hit, footstep, power-up, teleport and level complete.",
+  "tags": [
+    "sound",
+    "effects",
+    "ui",
+    "menu",
+    "retro",
+    "8-bit",
+    "coin",
+    "arcade"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "Made with AI: an AI agent built each sound from tones and noise with the maker's own sound tool. No recordings or samples were used",
+  "changes": [
+    "The maker's test sounds for audio programs were left out."
+  ]
+}

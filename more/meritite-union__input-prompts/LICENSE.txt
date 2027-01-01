@@ -1,0 +1,17 @@
+Input Prompts
+by The Meritite Union (hergergy)
+https://github.com/meritite-union/input-prompts
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Input Prompts by The Meritite Union (hergergy), https://github.com/meritite-union/input-prompts, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed, but always appreciated.
+
+Changed for this copy:
+- Each prompt is there twice: as .svg, and as the maker's .png of 256 pixels.
+- The maker's guide to the folders is in the folder from the maker. Folders that the guide calls _ were taken out of the path, and the digit 0 is called key 0.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

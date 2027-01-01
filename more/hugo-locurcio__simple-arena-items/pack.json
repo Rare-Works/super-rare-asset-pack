@@ -1,0 +1,26 @@
+{
+  "title": "Simple Arena Items",
+  "maker": "Hugo Locurcio",
+  "page": "https://github.com/Calinou/quakeworld-simple-items",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "23 clean signs for the pickups of an arena shooter: health, armor, rockets, nails, batteries, weapons and power-ups, in bright colors with a dark outline.",
+  "tags": [
+    "2d",
+    "icons",
+    "vector",
+    "items",
+    "pickups",
+    "shooter",
+    "arena",
+    "health",
+    "ammo",
+    "armor"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI; the files are from 2020 or earlier, before AI picture makers",
+  "changes": [
+    "Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it.",
+    "The short names are the maker's, from the game QuakeWorld. One sign was left out: it looks like the logo of Quake."
+  ]
+}

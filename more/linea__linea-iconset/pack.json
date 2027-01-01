@@ -1,0 +1,26 @@
+{
+  "title": "Linea Iconset",
+  "maker": "Dario Ferrando and Benjamin Sigidi",
+  "page": "https://github.com/linea-io/Linea-Iconset",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "715 thin line icons: arrows, everyday things, cards, files and folders with small signs, money and shopping, music, software tools, weather, moon phases and zodiac signs.",
+  "tags": [
+    "2d",
+    "icons",
+    "ui",
+    "vector",
+    "outline",
+    "line",
+    "arrows",
+    "weather",
+    "music",
+    "shopping",
+    "zodiac"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI; the files are from 2019 or earlier, before AI picture makers",
+  "changes": [
+    "Each icon is there twice: as .svg, and as the maker's .png of 64 pixels."
+  ]
+}

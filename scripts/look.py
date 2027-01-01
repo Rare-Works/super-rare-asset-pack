@@ -1,6 +1,6 @@
 """Draws look.jpg, one picture with up to 24 pieces of a pack, for packs whose files are only in a release. Needs Blender for models.
-uv run --with pillow python -X utf8 scripts/look.py "C:/path/to/blender.exe" clean/<pack> ...     (-> more/<pack>/look.jpg)"""
-import math, subprocess, sys, tempfile
+uv run --with pillow,fonttools python -X utf8 scripts/look.py "C:/path/to/blender.exe" clean/<pack> ...     (-> more/<pack>/look.jpg)"""
+import json, math, subprocess, sys, tempfile
 from pathlib import Path
 
 
@@ -22,8 +22,24 @@ def render(out, files):
         s.render.filepath = f"{out}/{i:02}.png"; bpy.ops.render.render(write_still=True)
 
 
+def letters(pack):
+    """Fonts: a line in each, out of the letters it has."""
+    from fontTools.ttLib import TTFont
+    from PIL import Image, ImageDraw, ImageFont
+    fonts = sorted(f for f in pack.rglob("*") if f.suffix in (".ttf", ".otf")); some = [fonts[i * len(fonts) // min(24, len(fonts))] for i in range(min(24, len(fonts)))]
+    across = 1 if len(some) < 4 else 2 if len(some) < 13 else 3; im = Image.new("RGB", (across * 368, -(-len(some) // across) * 92), (38, 44, 58)); ink = ImageDraw.Draw(im)
+    for i, f in enumerate(some):
+        has = TTFont(f).getBestCmap(); line = "".join(c for c in "Play Again 123" if ord(c) in has).strip(); line = line if len(line) > 5 else "".join(map(chr, sorted(c for c in has if c > 32)[:10]))
+        x, y = i % across * 368, i // across * 92; size = 48
+        while size > 8 and ImageFont.truetype(f, size).getlength(line) > 340: size -= 1
+        ink.text((x + 14, y + 36), line, font=ImageFont.truetype(f, size), fill="white", anchor="lm"); ink.text((x + 14, y + 74), f.stem[:50], fill=(160, 175, 200))
+    return im
+
+
 def sheet(blender, pack):
     from PIL import Image, ImageDraw
+    to = Path(__file__).resolve().parent.parent / "more" / pack.name; to.mkdir(parents=True, exist_ok=True)
+    if json.loads((pack / "pack.json").read_text("utf-8"))["kind"] == "Fonts": letters(pack).save(to / "look.jpg", quality=90); return print(pack.name)
     models, pictures = sorted(pack.rglob("*.glb")), [f for f in sorted(pack.rglob("*.png")) if "textures" not in f.parts]
     some = models or pictures; some = [some[i * len(some) // min(24, len(some))] for i in range(min(24, len(some)))]
     if not some: return print("nothing to draw", pack.name)
@@ -36,7 +52,7 @@ def sheet(blender, pack):
             a = Image.open(d).convert("RGBA")
             if max(a.size) <= 90: a = a.resize([s * (180 // max(a.size)) for s in a.size], Image.NEAREST)
             a.thumbnail((180, 180)); x, y = i % across * 184, i // across * 200; im.paste(a, (x + 2 + (180 - a.width) // 2, y + 2 + (180 - a.height) // 2), a); text.text((x + 4, y + 184), f.stem[:30], fill="white" if not models else "black")
-    to = Path(__file__).resolve().parent.parent / "more" / pack.name; to.mkdir(parents=True, exist_ok=True); im.save(to / "look.jpg", quality=86); print(pack.name, len(some))
+    im.save(to / "look.jpg", quality=86); print(pack.name, len(some))
 
 
 if __name__ == "__main__":
