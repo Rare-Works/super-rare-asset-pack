@@ -1,0 +1,27 @@
+{
+  "title": "Match-3 Kit",
+  "maker": "Kenney",
+  "page": "https://github.com/KenneyNL/Starter-Kit-Match-3",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "Three tiles for a match-3 puzzle, a gem, grass and spikes, with a background, an open and a closed hand as cursors, a sparkle, and sounds for swapping, landing and matching.",
+  "tags": [
+    "2d",
+    "puzzle",
+    "match-3",
+    "tiles",
+    "gem",
+    "cursor",
+    "hand",
+    "background",
+    "sparkle",
+    "sounds",
+    "kenney"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "Two tiles were left out: they show the logos of Godot and Kenney.",
+    "Left out: the Godot project with its code, its font, the title pictures and the screenshot. They are in the maker's repo."
+  ]
+}

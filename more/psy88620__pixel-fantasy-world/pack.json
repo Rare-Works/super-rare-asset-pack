@@ -1,0 +1,36 @@
+{
+  "title": "Pixel Fantasy World",
+  "maker": "psy88620",
+  "page": "https://github.com/psy88620/game-assets",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "A small fantasy world: 18 buildings by day and by night, ground tiles of 16 pixels for grass, roads, shores, caves and dungeons, moving water and lava, trees, signs, chests, doors and market things, and backgrounds of a forest, a cave, a village and a castle.",
+  "tags": [
+    "2d",
+    "pixel-art",
+    "32x32",
+    "fantasy",
+    "rpg",
+    "tiles",
+    "16x16",
+    "tileset",
+    "top-down",
+    "village",
+    "town",
+    "dungeon",
+    "cave",
+    "buildings",
+    "objects",
+    "trees",
+    "chest",
+    "water",
+    "background"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "Made with AI: the maker had the pictures made by AI image generators, Higgsfield and GPT Image, and then a script fitted them to the pixel grid and to one set of 32 colors. The ground tiles, the small breaking things and the backgrounds were drawn by the maker's code without AI.",
+  "changes": [
+    "The edges of the ground tiles have names in words now, such as grass-corner-top-left, in place of letters.",
+    "All five packs of this maker share one set of 32 colors, so they fit together.",
+    "The maker's pages are in Korean; the names were English already. Underscores became dashes."
+  ]
+}

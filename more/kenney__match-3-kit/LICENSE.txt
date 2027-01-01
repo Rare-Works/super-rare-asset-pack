@@ -1,0 +1,17 @@
+Match-3 Kit
+by Kenney
+https://github.com/KenneyNL/Starter-Kit-Match-3
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Match-3 Kit by Kenney, https://github.com/KenneyNL/Starter-Kit-Match-3, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- Two tiles were left out: they show the logos of Godot and Kenney.
+- Left out: the Godot project with its code, its font, the title pictures and the screenshot. They are in the maker's repo.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.
