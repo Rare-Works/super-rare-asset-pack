@@ -477,6 +477,70 @@
    "Credit appreciated, but not required"
   ]
  },
+ "codepawl__deep-sea-fish": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: Made with the fish-kit method by @nachat_dayo (https://x",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "codepawl__freshwater-fish": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: Made with the fish-kit method by @nachat_dayo (https://x",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "codepawl__ocean-fish": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: Made with the fish-kit method by @nachat_dayo (https://x",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
+ "codepawl__sharks-and-rays": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: Made with the fish-kit method by @nachat_dayo (https://x",
+   "Licence: CC0-1",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://creativecommons"
+  ]
+ },
  "coloralpha__50-menu-interface-sfx": {
   "ai": "No generative AI was used",
   "files": {
