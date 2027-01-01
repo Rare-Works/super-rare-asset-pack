@@ -1,0 +1,37 @@
+{
+  "title": "Realistic Furniture and Lamps",
+  "maker": "Eric Chadwick",
+  "page": "https://github.com/KhronosGroup/glTF-Sample-Assets",
+  "license": "CC-BY 4.0",
+  "kind": "3D models",
+  "about": "Nine realistic models for a home: a velvet sofa, a wood and leather sofa, a damask chair, a silk pouf, a copper barn lamp, a table lamp, a stained glass lamp, a broken window and a dish with olives.",
+  "tags": [
+    "realistic",
+    "pbr",
+    "furniture",
+    "sofa",
+    "couch",
+    "chair",
+    "pouf",
+    "lamp",
+    "wall lamp",
+    "table lamp",
+    "stained glass",
+    "window",
+    "broken glass",
+    "olives",
+    "living room",
+    "interior",
+    "velvet",
+    "leather"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "Each model is one .glb at a likely real size, standing on the ground, with its pictures inside at 1024 px. The repo has them larger, from 2 centimeters to 25 meters in size.",
+    "Heavy models have fewer triangles.",
+    "Glass is plain see-through, so that every engine shows it.",
+    "Models of the repo with another license or with a logo are left out."
+  ],
+  "credit": "Realistic Furniture and Lamps by Eric Chadwick, for Wayfair and Darmstadt Graphics Group, https://github.com/KhronosGroup/glTF-Sample-Assets, CC BY 4.0",
+  "asks": "Credit is needed: the makers' names and a link to the page."
+}

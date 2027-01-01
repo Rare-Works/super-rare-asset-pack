@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent.parent
 WORK, CLEAN = ROOT / "work", ROOT / "clean"
 OUT = {  # the page has CC0 or CC-BY as its license, but the maker's own words, there or inside the pack, say something else
-    "ragnapixel__pixel-piano": "the text inside says it may not be shared again",
+    "ragnapixel__pixel-piano": "the text inside says it may not be shared again; the maker said yes later, see piano.py",
     "linxuelian__charres-xxwx-murongyi": "the text inside two of its packs says not to share it from other sites",
     "bakudas__generic-dungeon-pack": "made by someone else, and the text inside doesn't allow passing its license on",
     "wizp__lowpoly-stylized-fantasy-enviroment-pack": "the text on its page says it can't be resold",

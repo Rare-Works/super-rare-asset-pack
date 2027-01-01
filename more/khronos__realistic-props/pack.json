@@ -1,0 +1,38 @@
+{
+  "title": "Realistic Props",
+  "maker": "Khronos Group and artists",
+  "page": "https://github.com/KhronosGroup/glTF-Sample-Assets",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "Twelve realistic models with detailed textures: an old flight helmet, a sci-fi helmet, a skull, a corset, a boombox, a toy car, a lantern post, a velvet chair, a teacup, vases with flowers, half an avocado and a fish.",
+  "tags": [
+    "realistic",
+    "pbr",
+    "prop",
+    "helmet",
+    "pilot",
+    "sci-fi",
+    "skull",
+    "boombox",
+    "radio",
+    "toy car",
+    "lantern",
+    "street lamp",
+    "chair",
+    "teacup",
+    "vase",
+    "flowers",
+    "avocado",
+    "fish",
+    "food",
+    "corset"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "Each model is one .glb at a likely real size, standing on the ground, with its pictures inside at 1024 px. The repo has them larger, from 2 centimeters to 25 meters in size.",
+    "Heavy models have fewer triangles.",
+    "Glass is plain see-through, so that every engine shows it.",
+    "The skull has the color of bone; it was glowing blue wax.",
+    "Models of the repo with another license or with a logo are left out."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Pixel Piano",
+  "maker": "Raphael Hatencia, RagnaPixel Studio",
+  "page": "https://ragnapixel.itch.io/pixel-piano",
+  "license": "CC-BY 4.0",
+  "kind": "Icons and interface",
+  "about": "Pixel-art piano keyboards in seven colors: whole ones with 88 keys, short ones with 8, 10 and 11 white keys, and every key on its own, up and pressed, to build a piano the player can play.",
+  "tags": [
+    "piano",
+    "keyboard",
+    "keys",
+    "music",
+    "instrument",
+    "pixel art",
+    "rhythm game",
+    "interface",
+    "2d",
+    "pressed",
+    "octave",
+    "colorful"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Names that say the color, the shape of the key and whether it is pressed; they were numbers such as Blue3 and PianoB4.",
+    "The drawing program's own file is left out; it is on the maker's page.",
+    "A strip of felt that was there twice is there once."
+  ],
+  "credit": "Pixel Piano by Raphael Hatencia, RagnaPixel Studio, https://ragnapixel.itch.io/pixel-piano",
+  "asks": "Credit is needed: the maker's name and a link to the pack's page. Raphael Hatencia agreed on January 1, 2027 that the pack is here, under CC-BY 4.0."
+}

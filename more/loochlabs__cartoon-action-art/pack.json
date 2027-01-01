@@ -1,0 +1,38 @@
+{
+  "title": "Cartoon Action Art",
+  "maker": "loochlabs",
+  "page": "https://github.com/loochlabs/vector_art",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "Hand-drawn cartoon art with thick outlines for an action game seen from above: 8 animated characters and 12 animated monsters, 25 attack effects, all as sheets with 2,189 frames, and 141 pictures of poses, skill icons, pickups and controller buttons.",
+  "tags": [
+    "cartoon",
+    "animated",
+    "character",
+    "monster",
+    "ghost",
+    "slime",
+    "boss",
+    "dog",
+    "effect",
+    "attack",
+    "skill",
+    "icon",
+    "pickup",
+    "orb",
+    "controller",
+    "button",
+    "top down",
+    "roguelike",
+    "brawler",
+    "sprite sheet"
+  ],
+  "ai": "The maker doesn't mention AI; the files are from 2018, before AI picture makers",
+  "changes": [
+    "Each character and monster is one sheet with its moves, and a frame list with their names; the repo has every frame as its own file.",
+    "Cells are 256 pixels at most.",
+    "Names that say what a picture shows, such as plant-girl-meditates in place of prognosis.",
+    "Stand-ins with a letter on them, pictures with words and the rooms, which only fit the maker's game, are left out.",
+    "The speed in the frame lists, 24 a second, is our guess."
+  ]
+}

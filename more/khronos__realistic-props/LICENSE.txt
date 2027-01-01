@@ -1,0 +1,18 @@
+Realistic Props
+by Khronos Group and artists
+https://github.com/KhronosGroup/glTF-Sample-Assets
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Realistic Props by Khronos Group and artists, https://github.com/KhronosGroup/glTF-Sample-Assets, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Each model is one .glb at a likely real size, standing on the ground, with its pictures inside at 1024 px. The repo has them larger, from 2 centimeters to 25 meters in size.
+- Heavy models have fewer triangles.
+- Glass is plain see-through, so that every engine shows it.
+- The skull has the color of bone; it was glowing blue wax.
+- Models of the repo with another license or with a logo are left out.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.
