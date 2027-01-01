@@ -1511,6 +1511,71 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 262 x the same model as an FBX (glb is there, with its pictures inside).
 - Left out: 6 x a picture that is inside the models already.
 
+## Bells, Gongs and Chimes
+
+- The names say what you hear: instrument, how it is played, note and how hard. A number at the end is another take of the same.
+- Most of the library's names give a note one octave too low. Here c4 is middle C for every instrument, checked by measuring the sounds.
+- Each instrument is louder as a whole, because many were so quiet that you would not hear them in a game; soft notes are still softer than loud ones.
+- The silence before and after each sound is gone, so it plays at once, and the big .wav files are .ogg now.
+- The short sounds of a key or string being let go stayed out; they are in the repo.
+
+## Drums and Cymbals
+
+- The names say what you hear: instrument, how it is played, note and how hard. A number at the end is another take of the same.
+- Each instrument is louder as a whole, because many were so quiet that you would not hear them in a game; soft notes are still softer than loud ones.
+- The silence before and after each sound is gone, so it plays at once, and the big .wav files are .ogg now.
+- The short sounds of a key or string being let go stayed out; they are in the repo.
+
+## Hand Percussion and Noise Makers
+
+- The names say what you hear: instrument, how it is played, note and how hard. A number at the end is another take of the same.
+- Each instrument is louder as a whole, because many were so quiet that you would not hear them in a game; soft notes are still softer than loud ones.
+- The silence before and after each sound is gone, so it plays at once, and the big .wav files are .ogg now.
+- The short sounds of a key or string being let go stayed out; they are in the repo.
+
+## Harps and Plucked Strings
+
+- The names say what you hear: instrument, how it is played, note and how hard. A number at the end is another take of the same.
+- Most of the library's names give a note one octave too low. Here c4 is middle C for every instrument, checked by measuring the sounds.
+- Each instrument is louder as a whole, because many were so quiet that you would not hear them in a game; soft notes are still softer than loud ones.
+- The silence before and after each sound is gone, so it plays at once, and the big .wav files are .ogg now.
+- The short sounds of a key or string being let go stayed out; they are in the repo.
+
+## Harpsichords and Organs
+
+- The names say what you hear: instrument, how it is played, note and how hard. A number at the end is another take of the same.
+- Most of the library's names give a note one octave too low. Here c4 is middle C for every instrument, checked by measuring the sounds.
+- Each instrument is louder as a whole, because many were so quiet that you would not hear them in a game; soft notes are still softer than loud ones.
+- The silence before and after each sound is gone, so it plays at once, and the big .wav files are .ogg now.
+- Left out: recordings that turned out to be another note than their name says (1).
+- The short sounds of a key or string being let go stayed out; they are in the repo.
+
+## Marimbas and Thumb Pianos
+
+- The names say what you hear: instrument, how it is played, note and how hard. A number at the end is another take of the same.
+- Most of the library's names give a note one octave too low. Here c4 is middle C for every instrument, checked by measuring the sounds.
+- Each instrument is louder as a whole, because many were so quiet that you would not hear them in a game; soft notes are still softer than loud ones.
+- The silence before and after each sound is gone, so it plays at once, and the big .wav files are .ogg now.
+- Left out: recordings that turned out to be another note than their name says (1).
+- The short sounds of a key or string being let go stayed out; they are in the repo.
+
+## Pianos and Electric Pianos
+
+- The names say what you hear: instrument, how it is played, note and how hard. A number at the end is another take of the same.
+- Most of the library's names give a note one octave too low. Here c4 is middle C for every instrument, checked by measuring the sounds.
+- Each instrument is louder as a whole, because many were so quiet that you would not hear them in a game; soft notes are still softer than loud ones.
+- The silence before and after each sound is gone, so it plays at once, and the big .wav files are .ogg now.
+- Left out: recordings that turned out to be another note than their name says (6).
+- The short sounds of a key or string being let go stayed out; they are in the repo.
+
+## Recorders, Saxophones and Harmonicas
+
+- The names say what you hear: instrument, how it is played, note and how hard. A number at the end is another take of the same.
+- Most of the library's names give a note one octave too low. Here c4 is middle C for every instrument, checked by measuring the sounds.
+- Each instrument is louder as a whole, because many were so quiet that you would not hear them in a game; soft notes are still softer than loud ones.
+- The silence before and after each sound is gone, so it plays at once, and the big .wav files are .ogg now.
+- The short sounds of a key or string being let go stayed out; they are in the repo.
+
 ## Assault Rifle Mark1 (CC0)
 
 - The model was turned into a glb file with its pictures inside.

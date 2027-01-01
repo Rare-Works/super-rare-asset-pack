@@ -1,0 +1,36 @@
+{
+  "title": "Pianos and Electric Pianos",
+  "maker": "Versilian Studios",
+  "page": "https://github.com/sgossner/VCSL",
+  "license": "CC0",
+  "kind": "Sounds and voices",
+  "about": "604 recorded notes: a concert grand piano with and without the pedal, two upright pianos, and three sounds of an 80s synthesizer, two electric pianos and a clavinet. About every second or third key at two or three strengths, for a game to fill the gaps.",
+  "tags": [
+    "sounds",
+    "music",
+    "instrument",
+    "samples",
+    "realistic",
+    "piano",
+    "grand-piano",
+    "upright-piano",
+    "electric-piano",
+    "keyboard",
+    "synth",
+    "80s",
+    "keys",
+    "notes",
+    "sampler",
+    "classical"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The names say what you hear: instrument, how it is played, note and how hard. A number at the end is another take of the same.",
+    "Most of the library's names give a note one octave too low. Here c4 is middle C for every instrument, checked by measuring the sounds.",
+    "Each instrument is louder as a whole, because many were so quiet that you would not hear them in a game; soft notes are still softer than loud ones.",
+    "The silence before and after each sound is gone, so it plays at once, and the big .wav files are .ogg now.",
+    "Left out: recordings that turned out to be another note than their name says (6).",
+    "The short sounds of a key or string being let go stayed out; they are in the repo."
+  ]
+}

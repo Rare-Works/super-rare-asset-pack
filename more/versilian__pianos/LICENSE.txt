@@ -1,0 +1,21 @@
+Pianos and Electric Pianos
+by Versilian Studios
+https://github.com/sgossner/VCSL
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Pianos and Electric Pianos by Versilian Studios, https://github.com/sgossner/VCSL, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- The names say what you hear: instrument, how it is played, note and how hard. A number at the end is another take of the same.
+- Most of the library's names give a note one octave too low. Here c4 is middle C for every instrument, checked by measuring the sounds.
+- Each instrument is louder as a whole, because many were so quiet that you would not hear them in a game; soft notes are still softer than loud ones.
+- The silence before and after each sound is gone, so it plays at once, and the big .wav files are .ogg now.
+- Left out: recordings that turned out to be another note than their name says (6).
+- The short sounds of a key or string being let go stayed out; they are in the repo.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.
