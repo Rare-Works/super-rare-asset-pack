@@ -1,0 +1,38 @@
+{
+  "title": "Matching Menu and Game Sounds",
+  "maker": "Bodhisatta Maiti",
+  "page": "https://huggingface.co/datasets/bodhisattamaiti/SFXAtlas-10K",
+  "license": "CC-BY 4.0",
+  "kind": "Sounds and voices",
+  "about": "1,296 short sounds in 48 matching sets, such as woodblock, glass chime, arcade, clockwork, accordion and steam valve. Each set has the same 27: menu select, back, toggle, error, success, save, item pickup, equip, unlock, checkpoint, level start and complete, pause and more.",
+  "tags": [
+    "ui",
+    "menu",
+    "interface",
+    "click",
+    "button",
+    "select",
+    "notification",
+    "error",
+    "success",
+    "pickup",
+    "unlock",
+    "level up",
+    "arcade",
+    "8-bit",
+    "wood",
+    "glass",
+    "mechanical",
+    "percussion",
+    "music box",
+    "sfx"
+  ],
+  "ai": "The maker doesn't mention AI; the sounds were made by a program from digital waves, without recordings",
+  "credit": "Sound effects from SFXAtlas-10K by Bodhisatta Maiti, CC-BY 4.0, https://huggingface.co/datasets/bodhisattamaiti/SFXAtlas-10K",
+  "asks": "Credit is needed: use the line above.",
+  "changes": [
+    "Only the original of each sound. The maker's seven other versions of each are the same sound lower, softer or shorter, and they are on the page.",
+    "The .wav files are .ogg now, and the silence after a sound is cut.",
+    "What the maker made each set for: accordion: village market; bamboo tiles: tile matching game; bass thumb: groove sequencer; bead chain: jewelry crafting; bit stairs: pixel platformer; bottle notes: potion crafting; bowl: meditation timer; brass switch: analog mixer; brush: soft editorial interface; chime: glass dashboard; clay pot: pottery studio; clockwork: clockwork puzzle; coin cabinet: token arcade; cork desk: minimal desktop; crystal: crystal puzzle; digital radio: packet terminal; dulcimer: folk adventure; felt: quiet productivity; flute cloud: weather app; frame drum: tabletop adventure; liquid cursor: fluid interface; log drum: forest puzzle; magnetic tape: tape workstation; metal brush: percussion workstation; nylon keys: cozy crafting; orbital pad: space map; pluck: handheld platformer; prism drops: reflective puzzle; pulse: classic arcade menu; ratchet wheel: workshop simulator; reed pipe: garden builder; reed zither: storybook inventory; relay panel: industrial control panel; rim duet: calm reading app; ripple: modulated arcade console; rubber pad: exercise timer; sand shaker: rhythm game; sonar desk: exploration console; steam valve: steampunk dashboard; steel spring: pinball controls; stone table: ruins exploration; talking keys: robot companion; tine box: music box puzzle; typebar: typing trainer; vector racer: vector racing game; whistle post: transit map; wire harp: celestial map; woodblock: wooden puzzle board."
+  ]
+}
