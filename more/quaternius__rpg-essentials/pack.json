@@ -1,0 +1,30 @@
+{
+  "title": "RPG Essentials",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com/packs/rpg.html",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "13 things for a role-playing game: a sword, a dagger, a shield, three staffs, a knight's helmet, a barrel, a book, scrolls, gems and a chest that opens.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "rpg",
+    "fantasy",
+    "medieval",
+    "sword",
+    "shield",
+    "staff",
+    "chest",
+    "gem",
+    "scroll",
+    "book",
+    "helmet",
+    "loot"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius",
+  "changes": [
+    "The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.",
+    "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each."
+  ]
+}

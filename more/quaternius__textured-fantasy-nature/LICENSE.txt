@@ -1,0 +1,17 @@
+Textured Fantasy Nature
+by Quaternius
+https://quaternius.com/packs/texturedfantasynature.html
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Textured Fantasy Nature by Quaternius, https://quaternius.com/packs/texturedfantasynature.html, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius
+
+Changed for this copy:
+- The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.
+- The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

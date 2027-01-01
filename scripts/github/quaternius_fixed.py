@@ -55,6 +55,7 @@ def sized(b, long):
     """A node around everything brings the model to its real size; what doesn't move also stands on the ground."""
     d, rest = split(b); lo, hi = box(d, rest[8:]); s = long / float(max(hi - lo)); top = {"name": "place", "scale": [s] * 3, "children": d["scenes"][d.get("scene", 0)]["nodes"]}
     if not d.get("skins"): top["translation"] = [round(float(-v * s), 6) for v in ((lo[0] + hi[0]) / 2, lo[1], (lo[2] + hi[2]) / 2)]
+    if long == LONG["Revolver"]: d["animations"].reverse()  # previews show the start of the first clip, and in Fire the spare bullets are far away then
     d["nodes"].append(top); d["scenes"][d.get("scene", 0)]["nodes"] = [len(d["nodes"]) - 1]; t = json.dumps(d, separators=(",", ":"), ensure_ascii=False).encode(); t += b" " * (-len(t) % 4)
     return struct.pack("<4sIII4s", b"glTF", 2, 20 + len(t) + len(rest), len(t), b"JSON") + t + rest
 

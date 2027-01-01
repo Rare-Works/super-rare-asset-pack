@@ -1,0 +1,30 @@
+{
+  "title": "Animated Guns",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com/packs/animatedguns.html",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "Six guns with clips to fire and reload: a P90, a pistol, a revolver, a rifle, a shotgun and a sniper rifle.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "gun",
+    "weapon",
+    "pistol",
+    "revolver",
+    "rifle",
+    "shotgun",
+    "sniper",
+    "shooter",
+    "fps",
+    "reload",
+    "animated"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius",
+  "changes": [
+    "The .glb files were made new from Quaternius' own .blend files, as kept on GitHub (beep2bleep/FreeAssetsByKenneyNLandQuaternius), with colors, pictures and clips inside.",
+    "The guns have real sizes in meters now.",
+    "In the clip Fire, the revolver's spare bullets wait far below the gun, as Quaternius made it."
+  ]
+}

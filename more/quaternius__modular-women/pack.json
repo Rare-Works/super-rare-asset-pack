@@ -4,7 +4,7 @@
   "page": "https://quaternius.com/packs/ultimatemodularwomen.html",
   "license": "CC0",
   "kind": "Characters and items",
-  "about": "Ten women in parts that can be swapped: adventurer, medieval, witch, punk, soldier, worker, sci-fi, suit, formal and everyday clothes.",
+  "about": "Ten women in parts that can be swapped: adventurer, medieval, witch, punk, soldier, worker, sci-fi, suit, formal and everyday clothes. Each has 24 clips, like walk, run, roll, punch, kick, wave, shoot and strike with a sword.",
   "tags": [
     "3d",
     "low-poly",
@@ -13,17 +13,18 @@
     "women",
     "humanoid",
     "rigged",
+    "animated",
     "modular",
     "witch",
     "soldier",
     "worker",
     "adventurer"
   ],
-  "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius",
   "ai": "The maker doesn't mention AI",
+  "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius",
   "changes": [
-    "The .glb files are a copy from December 2022, by Rico Trebeljahr on GitHub (trebeljahr/quaternius-showcase). Quaternius' own page may have more or newer files, and other formats.",
-    "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each.",
-    "These copies don't have the animations that are in the files on Quaternius' page."
+    "The .glb files were made new from Quaternius' own glTF files, as kept on GitHub (osman-1002/3D-3rd-Person-Godot-Game-With-GenAI-Integration), with colors, pictures and clips inside.",
+    "The copies we had before had no animations. These have all 24.",
+    "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each."
   ]
 }

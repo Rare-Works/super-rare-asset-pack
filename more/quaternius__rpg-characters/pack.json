@@ -1,0 +1,31 @@
+{
+  "title": "RPG Characters",
+  "maker": "Quaternius",
+  "page": "https://quaternius.com/packs/rpgcharacters.html",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "Six heroes with their weapons: cleric, monk, ranger, rogue, warrior and wizard, with 11 to 15 clips each, like walk, run, attack, get hit, pick up and die.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "rpg",
+    "fantasy",
+    "hero",
+    "character",
+    "cleric",
+    "monk",
+    "ranger",
+    "rogue",
+    "warrior",
+    "wizard",
+    "rigged",
+    "animated"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "asks": "Credit isn't needed. Quaternius lives from people's support: https://www.patreon.com/quaternius",
+  "changes": [
+    "The .glb files were made new from Quaternius' own glTF files, as kept on GitHub (mertgurgenyatagi/TurkeyWars), with colors, pictures and clips inside.",
+    "The heroes were fully bright, also at night, because the files said to ignore the light. They take the light of your game now.",
+    "The models have the sizes Quaternius gave them, which are not always meters. catalog.json has the size of each."
+  ]
+}
