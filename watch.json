@@ -647,6 +647,305 @@
    "You may use this pack on both commercial AND non-commercial projects, just remember to add a link to my itch page and/or X/Instagram if possible"
   ]
  },
+ "gameart2d__adventurer-girl": {
+  "ai": "",
+  "files": {
+   "adventure_girl.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "Assets License",
+   "License"
+  ]
+ },
+ "gameart2d__bubble-buttons": {
+  "ai": "",
+  "files": {
+   "bubblebuttons.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "AI",
+   "Assets License",
+   "License"
+  ]
+ },
+ "gameart2d__candy-buttons": {
+  "ai": "",
+  "files": {
+   "freecandybuttons.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "Assets License",
+   "File formats included: Adobe Illustrator AI, SVG, Transparent PNG",
+   "License"
+  ]
+ },
+ "gameart2d__casual-gui": {
+  "ai": "",
+  "files": {
+   "freegui.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "AI",
+   "Assets License",
+   "License"
+  ]
+ },
+ "gameart2d__cat-and-dog": {
+  "ai": "",
+  "files": {
+   "catndog.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "Assets License",
+   "License"
+  ]
+ },
+ "gameart2d__cute-dinosaur": {
+  "ai": "",
+  "files": {
+   "freedinosprite.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "Assets License",
+   "License"
+  ]
+ },
+ "gameart2d__cute-girl": {
+  "ai": "",
+  "files": {
+   "cutegirlfiles.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "Assets License",
+   "License"
+  ]
+ },
+ "gameart2d__desert-tileset": {
+  "ai": "",
+  "files": {
+   "deserttileset.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "AI",
+   "Assets License",
+   "License"
+  ]
+ },
+ "gameart2d__fantasy-gui": {
+  "ai": "",
+  "files": {
+   "freefantasygui.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "Assets License",
+   "License"
+  ]
+ },
+ "gameart2d__graveyard-tileset": {
+  "ai": "",
+  "files": {
+   "graveyardtilesetnew.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "AI, EPS, SVG, PNG (128×128 px)",
+   "Assets License",
+   "License"
+  ]
+ },
+ "gameart2d__hill-climb-cars": {
+  "ai": "",
+  "files": {
+   "hillclimb.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "AI, EPS, SVG, and transparent PNG",
+   "Assets License",
+   "License"
+  ]
+ },
+ "gameart2d__jack-o-lantern": {
+  "ai": "",
+  "files": {
+   "jackfree.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "Assets License",
+   "License"
+  ]
+ },
+ "gameart2d__jelly-squash": {
+  "ai": "",
+  "files": {
+   "jelly.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "AI",
+   "Assets License",
+   "License"
+  ]
+ },
+ "gameart2d__medieval-buttons": {
+  "ai": "",
+  "files": {
+   "medievalbutton.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "AI",
+   "Assets License",
+   "License"
+  ]
+ },
+ "gameart2d__ninja-boy": {
+  "ai": "",
+  "files": {
+   "ninjaadventurenew.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "Assets License",
+   "License"
+  ]
+ },
+ "gameart2d__ninja-girl": {
+  "ai": "",
+  "files": {
+   "ninjagirlnew.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "Assets License",
+   "License"
+  ]
+ },
+ "gameart2d__plane": {
+  "ai": "",
+  "files": {
+   "free_plane_sprite.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "Assets License",
+   "Fully editable vector source files (SVG and Adobe Illustrator AI)",
+   "License"
+  ]
+ },
+ "gameart2d__platformer-tileset": {
+  "ai": "",
+  "files": {
+   "freetileset.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "AI",
+   "Assets License",
+   "License"
+  ]
+ },
+ "gameart2d__sci-fi-tileset": {
+  "ai": "",
+  "files": {
+   "freescifiplatform.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "AI, EPS, SVG, PNG (128×128 px)",
+   "Assets License",
+   "License"
+  ]
+ },
+ "gameart2d__soft-round-buttons": {
+  "ai": "",
+  "files": {
+   "freegamebutton.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "AI",
+   "Assets License",
+   "License"
+  ]
+ },
+ "gameart2d__striped-buttons": {
+  "ai": "",
+  "files": {
+   "button.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "AI",
+   "Assets License",
+   "License"
+  ]
+ },
+ "gameart2d__temple-run": {
+  "ai": "",
+  "files": {
+   "templerun.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "Assets License",
+   "License"
+  ]
+ },
+ "gameart2d__the-boy": {
+  "ai": "",
+  "files": {
+   "flatboy.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "Assets License",
+   "License"
+  ]
+ },
+ "gameart2d__the-knight": {
+  "ai": "",
+  "files": {
+   "freeknight.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "Assets License",
+   "License"
+  ]
+ },
+ "gameart2d__the-robot": {
+  "ai": "",
+  "files": {
+   "robotfree.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "Assets License",
+   "License"
+  ]
+ },
+ "gameart2d__the-zombies": {
+  "ai": "",
+  "files": {
+   "zombiefiles.zip": "linked"
+  },
+  "license": "",
+  "terms": [
+   "Assets License",
+   "License"
+  ]
+ },
  "gary__polyhedraldice": {
   "ai": "no AI",
   "files": {
