@@ -284,12 +284,12 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 ## Building Parts of the World
 
-- Each model is one mesh now, with one part for each material: 1,312 parts in place of 11,377 loose pieces, so a game draws them much faster. The shapes are the same.
+- 260 of the 265 models are one mesh now, with one part for each material: 1,312 parts in place of 11,377 loose pieces, so a game draws them much faster. The shapes are the same.
 - Names are the maker's English names.
 - Glass is half see-through the plain way, which every engine can show.
 - Parts without normals have them now.
-- 123 models stood beside their own middle, or not on the ground. They stand in the middle and on the ground now.
-- The models that move keep their loose pieces and their clip, with a short name for it.
+- 126 models stood beside their own middle, or not on the ground. They stand in the middle and on the ground now.
+- The models that move keep their loose pieces, so that they can move, and their clip has a short name.
 
 ## Houses and City Buildings
 
@@ -316,10 +316,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 ## Furniture and Lamps
 
-- Each model is one mesh now, with one part for each material: 269 parts in place of 2,135 loose pieces, so a game draws them much faster. The shapes are the same.
+- 89 of the 90 models are one mesh now, with one part for each material: 269 parts in place of 2,135 loose pieces, so a game draws them much faster. The shapes are the same.
 - Names are the maker's English names.
 - Glass is half see-through the plain way, which every engine can show.
-- The models that move keep their loose pieces and their clip, with a short name for it.
+- The models that move keep their loose pieces, so that they can move, and their clip has a short name.
 
 ## Temples, Churches and Castles
 

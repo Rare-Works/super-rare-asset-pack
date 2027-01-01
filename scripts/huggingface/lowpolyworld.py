@@ -1,5 +1,5 @@
 """The 2,000 models of Lowpoly World by daftAI, CC-BY 4.0 (huggingface.co/datasets/daftAI2026/lowpoly-world-assets), as 13 packs.
-Each model is one mesh with one part for each material here; in the maker's files it is about 70 loose pieces, and each piece costs a game a draw.
+Each model that stands still is one mesh with one part for each material here; in the maker's files it is about 70 loose pieces, and each piece costs a game a draw.
 uv run --with numpy --with pillow python -X utf8 scripts/huggingface/lowpolyworld.py <folder with the .glb files by id> <the maker's list of assets as json>"""
 import collections, io, json, re, shutil, struct, sys
 from pathlib import Path
@@ -93,6 +93,15 @@ def plain(data, did):
     for m in d["meshes"]:
         for q in m["primitives"]: q["attributes"] = {k: v for k, v in q["attributes"].items() if not k.startswith("_")}
     for a in d["animations"]: a["name"] = "Open" if "Door" in a["name"] or "COVER" in a["name"] else "Turn" if "ROTOR" in a["name"] else "Fold" if "old" in a["name"].lower() else "Ride"
+    scene, P = d["scenes"][d.get("scene", 0)], []
+    def walk(i, T):
+        T = T @ matrix(d["nodes"][i])
+        for q in d["meshes"][d["nodes"][i]["mesh"]]["primitives"] if "mesh" in d["nodes"][i] else []:
+            a = d["accessors"][q["attributes"]["POSITION"]]; P.extend((T @ [*(a[("min", "max")[k >> x & 1]][x] for x in range(3)), 1])[:3] for k in range(8))
+        for c in d["nodes"][i].get("children", []): walk(c, T)
+    for i in scene["nodes"]: walk(i, np.eye(4))
+    lo, hi = np.min(P, 0), np.max(P, 0); move = -np.array([(lo[0] + hi[0]) / 2, lo[1], (lo[2] + hi[2]) / 2]); move = np.where(np.abs(move) > .02 * (hi - lo).max(), move, 0)
+    if move.any() and "skins" not in d: d["nodes"].append({"name": "place", "translation": move.tolist(), "children": scene["nodes"]}); scene["nodes"] = [len(d["nodes"]) - 1]; did["moved"] += 1
     t = json.dumps(d, separators=(",", ":"), ensure_ascii=False).encode(); t += b" " * (-len(t) % 4); rest = data[20 + n:]; did["moving"] += 1
     return struct.pack("<4sIII4s", b"glTF", 2, 20 + len(t) + len(rest), len(t), b"JSON") + t + rest
 
@@ -107,12 +116,12 @@ if __name__ == "__main__":
         data = (files / f"{a['id']}.glb").read_bytes(); moves = json.loads(data[20:20 + struct.unpack("<I", data[12:16])[0]]).get("animations"); to.write_bytes(plain(data, c) if moves else merge(data, name, size, c))
     for k, (title, about, tags) in CARDS.items():
         d = ROOT / "clean" / f"daftai__{k}"; c = did[k]; n = count[k]; credit = f'"{title}" by daftAI / Lowpoly World ({PAGE}), CC-BY 4.0, changed by Rare Works'
-        changes = [f"Each model is one mesh now, with one part for each material: {c['parts']:,} parts in place of {c['pieces']:,} loose pieces, so a game draws them much faster. The shapes are the same.", "Names are the maker's English names."]
+        still = f"{n - c['moving']} of the {n} models are" if c["moving"] else "Each model is"; changes = [f"{still} one mesh now, with one part for each material: {c['parts']:,} parts in place of {c['pieces']:,} loose pieces, so a game draws them much faster. The shapes are the same.", "Names are the maker's English names."]
         if c["resized"]: changes.append(f"{c['resized']} vehicles were 10 to 20 times too big, such as a sedan of 89 meters. They have real sizes now.")
         if c["glass"]: changes.append("Glass is half see-through the plain way, which every engine can show.")
         if c["no normals"]: changes.append("Parts without normals have them now.")
         if c["moved"]: changes.append(f"{c['moved']} models stood beside their own middle, or not on the ground. They stand in the middle and on the ground now.")
         if c["big pictures"]: changes.append("Pictures larger than 2,048 pixels were made smaller.")
-        if c["moving"]: changes.append("The models that move keep their loose pieces and their clip, with a short name for it.")
+        if c["moving"]: changes.append("The models that move keep their loose pieces, so that they can move, and their clip has a short name.")
         card = {"title": title, "maker": "daftAI", "page": PAGE, "license": "CC-BY 4.0", "credit": credit, "kind": "3D models", "about": about.format(n=n), "tags": ["low-poly", *tags], "ai": "The maker doesn't mention AI", "asks": "Credit is needed: copy the credit line.", "changes": changes}
         (d / "pack.json").write_text(json.dumps(card, indent=2, ensure_ascii=False) + "\n", "utf-8"); (d / "LICENSE.txt").write_text(f"{credit}\nhttps://creativecommons.org/licenses/by/4.0/\n", "utf-8"); print(k, n, len(card["about"]), dict(c))
