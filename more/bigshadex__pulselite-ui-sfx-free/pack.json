@@ -1,0 +1,21 @@
+{
+  "title": "PulseLite UI SFX (free version)",
+  "maker": "Bigshadex",
+  "page": "https://bigshadex.itch.io/pulselite-ui-sfx-free",
+  "license": "CC-BY 4.0",
+  "kind": "Sounds and voices",
+  "about": "20 short sounds for menus and rewards: clicks, hovers, switches, confirming, going back, errors, panels that open and close, coins and a level-up.",
+  "tags": [
+    "sounds",
+    "ui",
+    "menu",
+    "click",
+    "interface",
+    "sfx"
+  ],
+  "credit": "PulseLite UI SFX by Bigshadex (https://bigshadex.itch.io/pulselite-ui-sfx-free), CC BY 4.0",
+  "ai": "The maker says: \"The audio is procedural DSP synthesis, not generative AI.\" The script and texts of the download were made with help from AI; they are not in here",
+  "changes": [
+    "Only the 20 sounds are here; the scripts for Godot are left out, as the license covers just the sounds."
+  ]
+}

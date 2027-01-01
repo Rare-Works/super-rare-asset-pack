@@ -1,0 +1,21 @@
+{
+  "title": "Paleto Vol.01: The Classics",
+  "maker": "Paleto",
+  "page": "https://paleto.itch.io/paleto-vol01",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "Four color palettes of 16 colors for pixel art: Fantasy RPG, Horror Dark, Deep Sea and Retro 8-bit. Each is a strip with one pixel for each color and a sheet of big swatches.",
+  "tags": [
+    "palette",
+    "colors",
+    "pixel-art",
+    "fantasy",
+    "horror",
+    "sea",
+    "retro"
+  ],
+  "ai": "The maker's page says: AI assisted, graphics",
+  "changes": [
+    "The Aseprite files, the web previews and the color guide (PDF) are left out."
+  ]
+}

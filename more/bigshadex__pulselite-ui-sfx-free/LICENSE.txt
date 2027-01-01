@@ -1,0 +1,14 @@
+PulseLite UI SFX (free version)
+by Bigshadex
+https://bigshadex.itch.io/pulselite-ui-sfx-free
+
+License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Credit line for your game: PulseLite UI SFX by Bigshadex (https://bigshadex.itch.io/pulselite-ui-sfx-free), CC BY 4.0, CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+Changed for this copy:
+- Only the 20 sounds are here; the scripts for Godot are left out, as the license covers just the sounds.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

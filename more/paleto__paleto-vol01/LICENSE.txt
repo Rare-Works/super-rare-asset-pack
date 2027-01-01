@@ -1,0 +1,14 @@
+Paleto Vol.01: The Classics
+by Paleto
+https://paleto.itch.io/paleto-vol01
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Paleto Vol.01: The Classics by Paleto, https://paleto.itch.io/paleto-vol01, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- The Aseprite files, the web previews and the color guide (PDF) are left out.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

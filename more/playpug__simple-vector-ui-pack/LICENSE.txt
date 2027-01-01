@@ -1,0 +1,16 @@
+Simple Vector UI Pack (free version)
+by PlayPug
+https://playpug.itch.io/simple-vector-ui-pack
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Simple Vector UI Pack (free version) by PlayPug, https://playpug.itch.io/simple-vector-ui-pack, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed, but PlayPug appreciates it.
+
+Changed for this copy:
+- This is the free version; the full pack with more styles is for sale on the maker's page.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

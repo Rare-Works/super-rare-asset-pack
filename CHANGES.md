@@ -6,6 +6,29 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: 62 x an animated picture of what is there as a sheet or frames.
 
+## City Environment Pack
+
+- These models were on 3DModelsCC0, a site that has closed. The maker put them on itch.io.
+- Each model came as a loose FBX or OBJ file with separate pictures. Now it is one glb with its pictures inside, standing on the ground, in metres.
+- The normal maps were drawn for DirectX; they were turned for OpenGL, which glb uses.
+- Roughness and metal went into one picture, as glb wants it. Height maps are left out.
+- The camera and the street lamp were far too big; they have real sizes now.
+- The water tower is 6 metres high, as the maker made it.
+
+## Guns and Explosives Pack
+
+- These models were on 3DModelsCC0, a site that has closed. The maker put them on itch.io.
+- Each model came as a loose FBX or OBJ file with separate pictures. Now it is one glb with its pictures inside, standing on the ground, in metres.
+- The normal maps were drawn for DirectX; they were turned for OpenGL, which glb uses.
+- Roughness and metal went into one picture, as glb wants it. Height maps are left out.
+
+## Melee Weapons Pack
+
+- These models were on 3DModelsCC0, a site that has closed. The maker put them on itch.io.
+- Each model came as a loose FBX or OBJ file with separate pictures. Now it is one glb with its pictures inside, standing on the ground, in metres.
+- The normal maps were drawn for DirectX; they were turned for OpenGL, which glb uses.
+- Roughness and metal went into one picture, as glb wants it. Height maps are left out.
+
 ## Amir - Low Poly Modular Characters
 
 - Its animation clips are left out (they come from Mixamo, which doesn't allow sharing them as files).
@@ -34,6 +57,15 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 1 x the same sound in another format (wav or ogg is there).
 - Left out: 1 x the same sound in a second format (wav stays, and ogg for whole songs).
 
+## Sunny Land Music
+
+- Taken out of the Sunny Land download, so you can get the songs without the art.
+
+## Sunny Land
+
+- The Photoshop and Aseprite files, the GIFs and the previews are left out.
+- Its music is a pack of its own: Sunny Land Music.
+
 ## Fire Extinguisher
 
 - The pictures inside are saved as .jpg, so the file is lighter.
@@ -55,6 +87,15 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: 29 x left by a Mac or Windows.
 - Left out: 2 x advert, banner, preview or screenshot.
+
+## Low Poly Rigged Characters
+
+- They came as one Blender file; now each is a glb with both clips.
+- They are 1.75 metres tall now.
+
+## PulseLite UI SFX (free version)
+
+- Only the 20 sounds are here; the scripts for Godot are left out, as the license covers just the sounds.
 
 ## PSX Style Modular Low Poly Graveyard
 
@@ -233,6 +274,18 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Turned from .gltf with loose pictures into one .glb each.
 - Left out: the loose pictures that are inside the models now.
 
+## GGBotNet Fonts (CC0)
+
+- Only the TTF files are here: the OTF and web versions hold the same letters.
+- Preview pictures are left out.
+
+## PSX Style Cars
+
+- Each model came as a loose FBX or OBJ file with separate pictures. Now it is one glb with its pictures inside, standing on the ground, in metres.
+- Each color of a car is its own model.
+- The cars were about 1.4 times as big as real ones; they are 4 to 5.3 metres long now.
+- The Blender files are left out.
+
 ## FREE - "Pixel Patterns" - 16x16 + 32x32 Pixel-Art Patterns
 
 - Left out: 2 x a game engine can't open it (the drawing program's own file).
@@ -360,6 +413,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 9 x an animated picture of what is there as a sheet or frames.
 - Left out: 1 x leftover of a program (Unity, Ableton, Paint.NET and so on).
 
+## Monsters Creatures Fantasy
+
+- The maker's three downloads are one pack here.
+- The picture that shows all four together is left out.
+
 ## Pet Cats Pack
 
 - Left out: 1 x advert, banner, preview or screenshot.
@@ -440,6 +498,10 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Four names were put right: cart, question, lightning and leaf.
 - Left out: the overview picture.
 
+## Paleto Vol.01: The Classics
+
+- The Aseprite files, the web previews and the color guide (PDF) are left out.
+
 ## Cryo's Mini GUI
 
 - Left out: 4 x logos of other companies, or a sheet with a logo on it that is there without.
@@ -451,6 +513,14 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 36 x the same model in another format (glb is there).
 - Left out: 12 x the same model as an FBX (glb is there, with its pictures inside).
 - Left out: 45 x a picture that is inside the models already.
+
+## Ninja Adventure
+
+- The GIFs, the previews and the sample pictures of the interface are left out.
+
+## Simple Vector UI Pack (free version)
+
+- This is the free version; the full pack with more styles is for sale on the maker's page.
 
 ## Pixel-Art Soldier Girl Sprite pack
 

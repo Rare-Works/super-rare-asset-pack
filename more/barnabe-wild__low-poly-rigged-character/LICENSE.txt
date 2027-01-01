@@ -1,0 +1,15 @@
+Low Poly Rigged Characters
+by Barnabe Wild
+https://barnabe-wild.itch.io/low-poly-rigged-character
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Low Poly Rigged Characters by Barnabe Wild, https://barnabe-wild.itch.io/low-poly-rigged-character, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- They came as one Blender file; now each is a glb with both clips.
+- They are 1.75 metres tall now.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

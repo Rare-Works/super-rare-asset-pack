@@ -1,0 +1,23 @@
+{
+  "title": "Evil Wizard",
+  "maker": "LuizMelo",
+  "page": "https://luizmelo.itch.io/evil-wizard",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "A bent wizard with a burning staff, seen from the side, in pixel art. Strips for idle, move, attack, take hit and death.",
+  "tags": [
+    "2d",
+    "pixel-art",
+    "wizard",
+    "enemy",
+    "boss",
+    "fantasy",
+    "side-scroller",
+    "platformer",
+    "animated",
+    "sprites"
+  ],
+  "asks": "Credit isn't needed, but LuizMelo would appreciate it.",
+  "ai": "No generative AI",
+  "changes": []
+}

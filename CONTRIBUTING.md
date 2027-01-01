@@ -122,6 +122,6 @@ We may fix small things: a wrong name, a missing picture, a leftover file. We wr
 3. After the merge: `uv run --with game-assets python -X utf8 scripts/build.py`. It writes the `LICENSE.txt` files, the catalog, the credits and the zips. Commit, and put the zip in a new release.
 4. Many or big packs? The repo is nearly as big as GitHub wants it to be. Keep their files out of it: put the packs in `clean/`, draw their picture with `scripts/look.py`, and run `scripts/build.py --release <new tag> clean/<pack> ...`. Only the description, the license and the picture go into [more](more), and the art goes into the release.
 
-[scripts/itch](scripts/itch) holds what cleaned the first 87 packs from itch.io, and [scripts/godot](scripts/godot) what turned 43 packs of Godot's Asset Store into plain files: first `blend.py` in Blender, then `clean.py`. [scripts/spritefetch](scripts/spritefetch) sorted the pieces from Spritefetch, each with its own credit in `pieces`. You don't need them for a new pack.
+[scripts/itch](scripts/itch) holds what cleaned the packs from itch.io (the four `more` files: the 18 of v1.4.0), and [scripts/godot](scripts/godot) what turned 43 packs of Godot's Asset Store into plain files: first `blend.py` in Blender, then `clean.py`. [scripts/spritefetch](scripts/spritefetch) sorted the pieces from Spritefetch, each with its own credit in `pieces`. You don't need them for a new pack.
 
 Be kind to each other: [the code of conduct](CODE_OF_CONDUCT.md) is short.

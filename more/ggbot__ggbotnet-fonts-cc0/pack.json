@@ -1,0 +1,22 @@
+{
+  "title": "GGBotNet Fonts (CC0)",
+  "maker": "GGBotNet",
+  "page": "https://ggbot.itch.io/ggbotnet-fonts-cc0",
+  "license": "CC0",
+  "kind": "Fonts",
+  "about": "Dozens of fonts by one maker: pixel and screen letters, handwriting and brushes, plain text faces, and wild ones for titles and logos.",
+  "tags": [
+    "fonts",
+    "pixel",
+    "handwriting",
+    "display",
+    "retro",
+    "text",
+    "titles"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "Only the TTF files are here: the OTF and web versions hold the same letters.",
+    "Preview pictures are left out."
+  ]
+}

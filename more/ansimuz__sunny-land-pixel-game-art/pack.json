@@ -1,0 +1,27 @@
+{
+  "title": "Sunny Land",
+  "maker": "ansimuz",
+  "page": "https://ansimuz.itch.io/sunny-land-pixel-game-art",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "A bright platformer in pixel art: a fox hero with all of his moves, a frog, an eagle and an opossum to jump on, gems and cherries, tiles, sky and forest backgrounds, and houses, trees, crates and rocks.",
+  "tags": [
+    "2d",
+    "pixel-art",
+    "platformer",
+    "side-scroller",
+    "fox",
+    "animals",
+    "tileset",
+    "background",
+    "characters",
+    "animated",
+    "bright"
+  ],
+  "asks": "Credit isn't needed, but ansimuz appreciates it.",
+  "ai": "No generative AI",
+  "changes": [
+    "The Photoshop and Aseprite files, the GIFs and the previews are left out.",
+    "Its music is a pack of its own: Sunny Land Music."
+  ]
+}

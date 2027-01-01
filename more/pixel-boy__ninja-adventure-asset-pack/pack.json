@@ -1,0 +1,30 @@
+{
+  "title": "Ninja Adventure",
+  "maker": "Pixel-Boy and AAA",
+  "page": "https://pixel-boy.itch.io/ninja-adventure-asset-pack",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "Nearly everything for a top-down ninja adventure in 16x16 pixel art: over 50 people with portraits, monsters, animals, big bosses, villages, dungeons and a world map, items, effects, interface, songs and sounds.",
+  "tags": [
+    "2d",
+    "pixel-art",
+    "top-down",
+    "16x16",
+    "ninja",
+    "japan",
+    "rpg",
+    "characters",
+    "monsters",
+    "tileset",
+    "items",
+    "ui",
+    "effects",
+    "music",
+    "sounds"
+  ],
+  "asks": "If you use it, the makers would like a link to their itch.io or Patreon page.",
+  "ai": "No generative AI",
+  "changes": [
+    "The GIFs, the previews and the sample pictures of the interface are left out."
+  ]
+}

@@ -1,0 +1,17 @@
+PSX Style Cars
+by GGBotNet
+https://ggbot.itch.io/psx-style-cars
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: PSX Style Cars by GGBotNet, https://ggbot.itch.io/psx-style-cars, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- Each model came as a loose FBX or OBJ file with separate pictures. Now it is one glb with its pictures inside, standing on the ground, in metres.
+- Each color of a car is its own model.
+- The cars were about 1.4 times as big as real ones; they are 4 to 5.3 metres long now.
+- The Blender files are left out.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

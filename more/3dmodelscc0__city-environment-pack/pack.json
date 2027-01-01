@@ -1,0 +1,26 @@
+{
+  "title": "City Environment Pack",
+  "maker": "3DModelsCC0",
+  "page": "https://3dmodelscc0.itch.io/city-environment-pack",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "11 realistic city props: a mailbox, payphone, cash machine, dumpster, bench, street lamp, security camera, traffic cone, concrete barrier, air conditioner and rooftop water tower.",
+  "tags": [
+    "3d",
+    "realistic",
+    "pbr",
+    "city",
+    "street",
+    "props",
+    "urban"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "These models were on 3DModelsCC0, a site that has closed. The maker put them on itch.io.",
+    "Each model came as a loose FBX or OBJ file with separate pictures. Now it is one glb with its pictures inside, standing on the ground, in metres.",
+    "The normal maps were drawn for DirectX; they were turned for OpenGL, which glb uses.",
+    "Roughness and metal went into one picture, as glb wants it. Height maps are left out.",
+    "The camera and the street lamp were far too big; they have real sizes now.",
+    "The water tower is 6 metres high, as the maker made it."
+  ]
+}

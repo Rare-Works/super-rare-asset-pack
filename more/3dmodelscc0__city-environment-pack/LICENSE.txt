@@ -1,0 +1,19 @@
+City Environment Pack
+by 3DModelsCC0
+https://3dmodelscc0.itch.io/city-environment-pack
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: City Environment Pack by 3DModelsCC0, https://3dmodelscc0.itch.io/city-environment-pack, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- These models were on 3DModelsCC0, a site that has closed. The maker put them on itch.io.
+- Each model came as a loose FBX or OBJ file with separate pictures. Now it is one glb with its pictures inside, standing on the ground, in metres.
+- The normal maps were drawn for DirectX; they were turned for OpenGL, which glb uses.
+- Roughness and metal went into one picture, as glb wants it. Height maps are left out.
+- The camera and the street lamp were far too big; they have real sizes now.
+- The water tower is 6 metres high, as the maker made it.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

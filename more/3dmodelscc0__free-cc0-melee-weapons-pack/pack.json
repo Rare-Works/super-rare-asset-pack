@@ -1,0 +1,27 @@
+{
+  "title": "Melee Weapons Pack",
+  "maker": "3DModelsCC0",
+  "page": "https://3dmodelscc0.itch.io/free-cc0-melee-weapons-pack",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "21 realistic things to swing, stab or throw: knives, axes, tomahawks, hammers, a katana, mace, spear, crowbar, baton, pipe and a bat with nails.",
+  "tags": [
+    "3d",
+    "realistic",
+    "pbr",
+    "weapons",
+    "melee",
+    "knife",
+    "axe",
+    "hammer",
+    "sword",
+    "tools"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "These models were on 3DModelsCC0, a site that has closed. The maker put them on itch.io.",
+    "Each model came as a loose FBX or OBJ file with separate pictures. Now it is one glb with its pictures inside, standing on the ground, in metres.",
+    "The normal maps were drawn for DirectX; they were turned for OpenGL, which glb uses.",
+    "Roughness and metal went into one picture, as glb wants it. Height maps are left out."
+  ]
+}

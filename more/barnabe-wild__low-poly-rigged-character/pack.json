@@ -1,0 +1,23 @@
+{
+  "title": "Low Poly Rigged Characters",
+  "maker": "Barnabe Wild",
+  "page": "https://barnabe-wild.itch.io/low-poly-rigged-character",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "A man and a woman in the chunky low-poly look of the first PlayStation, with a skeleton and clips to stand idle and to walk.",
+  "tags": [
+    "3d",
+    "low-poly",
+    "psx",
+    "ps1",
+    "characters",
+    "people",
+    "rigged",
+    "animated"
+  ],
+  "ai": "No generative AI",
+  "changes": [
+    "They came as one Blender file; now each is a glb with both clips.",
+    "They are 1.75 metres tall now."
+  ]
+}

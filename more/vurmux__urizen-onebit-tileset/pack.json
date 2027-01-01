@@ -1,0 +1,23 @@
+{
+  "title": "Urizen 1Bit Tileset",
+  "maker": "vurmux",
+  "page": "https://vurmux.itch.io/urizen-onebit-tileset",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "Over 5,500 tiles of 12x12 pixels, each in one color on black: terrain, buildings, people, creatures, weapons, food, tools, signs and letters, for roguelikes and other tile games. A small sample sheet in two colors is in it too.",
+  "tags": [
+    "2d",
+    "pixel-art",
+    "1-bit",
+    "roguelike",
+    "tileset",
+    "12x12",
+    "characters",
+    "monsters",
+    "items",
+    "icons",
+    "retro"
+  ],
+  "ai": "No generative AI",
+  "changes": []
+}
