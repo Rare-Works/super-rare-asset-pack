@@ -41,6 +41,14 @@
    "CC0 license"
   ]
  },
+ "11d30__toy-organ": {
+  "ai": "",
+  "files": {
+   "quedayone/Bontempi-X201, last change": "2020-04-22"
+  },
+  "license": "CC0-1.0",
+  "terms": []
+ },
  "3dmodelscc0__city-environment-pack": {
   "ai": "No generative AI was used",
   "files": {
@@ -448,6 +456,84 @@
    "You can use the sounds for commercial and non-commercial projects"
   ]
  },
+ "counterplay-games__duelyst-card-game-interface": {
+  "ai": "",
+  "files": {
+   "open-duelyst/duelyst, last change": "2026-11-14"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "## License",
+   "0 Universal license",
+   "OpenDuelyst is licensed under the Creative Commons Zero v1",
+   "You can see a copy of the license [here](LICENSE)"
+  ]
+ },
+ "counterplay-games__duelyst-effects": {
+  "ai": "",
+  "files": {
+   "open-duelyst/duelyst, last change": "2026-11-14"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "## License",
+   "0 Universal license",
+   "OpenDuelyst is licensed under the Creative Commons Zero v1",
+   "You can see a copy of the license [here](LICENSE)"
+  ]
+ },
+ "counterplay-games__duelyst-fighters": {
+  "ai": "",
+  "files": {
+   "open-duelyst/duelyst, last change": "2026-11-14"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "## License",
+   "0 Universal license",
+   "OpenDuelyst is licensed under the Creative Commons Zero v1",
+   "You can see a copy of the license [here](LICENSE)"
+  ]
+ },
+ "counterplay-games__duelyst-heroes": {
+  "ai": "",
+  "files": {
+   "open-duelyst/duelyst, last change": "2026-11-14"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "## License",
+   "0 Universal license",
+   "OpenDuelyst is licensed under the Creative Commons Zero v1",
+   "You can see a copy of the license [here](LICENSE)"
+  ]
+ },
+ "counterplay-games__duelyst-painted-places": {
+  "ai": "",
+  "files": {
+   "open-duelyst/duelyst, last change": "2026-11-14"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "## License",
+   "0 Universal license",
+   "OpenDuelyst is licensed under the Creative Commons Zero v1",
+   "You can see a copy of the license [here](LICENSE)"
+  ]
+ },
+ "counterplay-games__duelyst-spell-icons": {
+  "ai": "",
+  "files": {
+   "open-duelyst/duelyst, last change": "2026-11-14"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "## License",
+   "0 Universal license",
+   "OpenDuelyst is licensed under the Creative Commons Zero v1",
+   "You can see a copy of the license [here](LICENSE)"
+  ]
+ },
  "crusenho__icons-essential-pack-free-icons": {
   "ai": "No generative AI was used",
   "files": {
@@ -507,6 +593,14 @@
   "terms": [
    "This asset pack uses the CC0 license"
   ]
+ },
+ "darriagada__decay-textures": {
+  "ai": "",
+  "files": {
+   "darriagada/Decay-Textures, last change": "2021-12-26"
+  },
+  "license": "CC0-1.0",
+  "terms": []
  },
  "datagoblin__monogram": {
   "ai": "No generative AI was used",
@@ -624,6 +718,14 @@
    "Use it in commercial projects, modify it, redistribute it",
    "🎁 License: CC0 (Public Domain)"
   ]
+ },
+ "efface-studios__royalty-free-music": {
+  "ai": "",
+  "files": {
+   "effacestudios/Royalty-Free-Music-Pack, last change": "2022-09-30"
+  },
+  "license": "CC0-1.0",
+  "terms": []
  },
  "eliseastoria__vn-fem-voice-pack": {
   "ai": "No generative AI was used",
@@ -2262,6 +2364,14 @@
    "You can use, modify and distribute them in commercial and personal projects (a written credit is appreciated but not necessary"
   ]
  },
+ "mckaudio__drum-machines": {
+  "ai": "",
+  "files": {
+   "MckAudio/MckSamplePacks, last change": "2023-02-19"
+  },
+  "license": "CC0-1.0",
+  "terms": []
+ },
  "merchant-shade__16x16-mixed-rpg-icons": {
   "ai": "No generative AI was used",
   "files": {
@@ -2662,6 +2772,16 @@
   },
   "license": "Creative Commons Attribution v4.0 International",
   "terms": []
+ },
+ "phi-labs__isometric-pixel-world": {
+  "ai": "",
+  "files": {
+   "PHI-LABS-INC/phi-objects, last change": "2024-06-04"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "0/) licence"
+  ]
  },
  "pixel-boy__ninja-adventure-asset-pack": {
   "ai": "No generative AI was used",
@@ -4014,6 +4134,21 @@
    "**WRAD ARMS** are free, CC0-licensed low poly FPS viewmodel arms inspired by the **Half-Life 1 / GoldSource** aesthetic",
    "No attribution required",
    "You are free to copy, modify, and distribute these assets, even for commercial purposes, without asking permission or providing attribution"
+  ]
+ },
+ "wriks__wrad-textures": {
+  "ai": "",
+  "files": {
+   "wwwriks/wrad-textures, last change": "2026-04-28"
+  },
+  "license": "CC0-1.0",
+  "terms": [
+   "### 150+ Free Retro-Style Textures | CC0 License",
+   "### CREDITS & THANKS",
+   "### LICENSE",
+   "* **CC0 LICENSE:** Completely free for commercial use",
+   "No attribution required",
+   "You can copy, modify, and distribute these assets, even for commercial purposes, without asking permission or providing attribution"
   ]
  },
  "wyzowl__sfx-kit": {
