@@ -85,13 +85,16 @@ if __name__ == "__main__":
     if "--release" in sys.argv:
         release, *folders = sys.argv[sys.argv.index("--release") + 1:]; folders = [Path(f).resolve() for f in folders]; assert not here & {f.name for f in folders}
         with ProcessPoolExecutor(6) as x: made = list(x.map(build, folders, [release] * len(folders)))
-        for f in folders:
-            (MORE / f.name).mkdir(parents=True, exist_ok=True)
-            for n in ("pack.json", "LICENSE.txt"): shutil.copyfile(f / n, MORE / f.name / n)
     else:
         with ProcessPoolExecutor(6) as x: made = list(x.map(build, sorted(PACKS / n for n in here)))
     packs = sorted((known | {p["id"]: p for p in made}).values(), key=lambda p: p["id"])
-    if "--release" in sys.argv and "--doubles-ok" not in sys.argv and (found := doubles(packs, {p["id"] for p in made})): sys.exit("\n".join(found) + "\nReally another pack? Put --doubles-ok before --release.")
+    if "--release" in sys.argv:
+        if "--doubles-ok" not in sys.argv and (found := doubles(packs, {p["id"] for p in made})):
+            for p in made: (DIST / p["zip"]).unlink()
+            sys.exit("\n".join(found) + "\nReally another pack? Put --doubles-ok before --release.")
+        for f in folders:
+            (MORE / f.name).mkdir(parents=True, exist_ok=True)
+            for n in ("pack.json", "LICENSE.txt"): shutil.copyfile(f / n, MORE / f.name / n)
     catalog.write_text('{"packs":[\n' + ",\n".join(json.dumps(p, separators=(",", ":"), ensure_ascii=False) for p in packs) + "\n]}\n", "utf-8", newline="\n")
     def esc(s): return s.replace("|", "\\|")
     def home(p):
