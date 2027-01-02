@@ -65,6 +65,97 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - The carpet was left out: it was made from a picture by someone else, and we found no clear license for that picture.
 
+## Pixel Animals
+
+- One sprite for each subject, out of 1.4 million by Angais. CodePawl picked them.
+- The sprites are unchanged: 16x16 pixels, see-through around them.
+- The 3D models are new. Each one is its sprite, two pixels thick, like an item you hold in a block game: 1/16 unit per pixel, standing on the ground, with about 150 triangles.
+- Sorted into 13 packs by what they are, and named after what they show.
+
+## Pixel Armor and Clothes
+
+- One sprite for each subject, out of 1.4 million by Angais. CodePawl picked them.
+- The sprites are unchanged: 16x16 pixels, see-through around them.
+- The 3D models are new. Each one is its sprite, two pixels thick, like an item you hold in a block game: 1/16 unit per pixel, standing on the ground, with about 150 triangles.
+- Sorted into 13 packs by what they are, and named after what they show.
+
+## Pixel Food and Drinks
+
+- One sprite for each subject, out of 1.4 million by Angais. CodePawl picked them.
+- The sprites are unchanged: 16x16 pixels, see-through around them.
+- The 3D models are new. Each one is its sprite, two pixels thick, like an item you hold in a block game: 1/16 unit per pixel, standing on the ground, with about 150 triangles.
+- Sorted into 13 packs by what they are, and named after what they show.
+
+## Pixel Home and Kitchen
+
+- One sprite for each subject, out of 1.4 million by Angais. CodePawl picked them.
+- The sprites are unchanged: 16x16 pixels, see-through around them.
+- The 3D models are new. Each one is its sprite, two pixels thick, like an item you hold in a block game: 1/16 unit per pixel, standing on the ground, with about 150 triangles.
+- Sorted into 13 packs by what they are, and named after what they show.
+
+## Pixel Magic and Treasure
+
+- One sprite for each subject, out of 1.4 million by Angais. CodePawl picked them.
+- The sprites are unchanged: 16x16 pixels, see-through around them.
+- The 3D models are new. Each one is its sprite, two pixels thick, like an item you hold in a block game: 1/16 unit per pixel, standing on the ground, with about 150 triangles.
+- Sorted into 13 packs by what they are, and named after what they show.
+
+## Pixel Monsters and Robots
+
+- One sprite for each subject, out of 1.4 million by Angais. CodePawl picked them.
+- The sprites are unchanged: 16x16 pixels, see-through around them.
+- The 3D models are new. Each one is its sprite, two pixels thick, like an item you hold in a block game: 1/16 unit per pixel, standing on the ground, with about 150 triangles.
+- Sorted into 13 packs by what they are, and named after what they show.
+
+## Pixel People
+
+- One sprite for each subject, out of 1.4 million by Angais. CodePawl picked them.
+- The sprites are unchanged: 16x16 pixels, see-through around them.
+- The 3D models are new. Each one is its sprite, two pixels thick, like an item you hold in a block game: 1/16 unit per pixel, standing on the ground, with about 150 triangles.
+- Sorted into 13 packs by what they are, and named after what they show.
+
+## Pixel Plants, Gems and Nature
+
+- One sprite for each subject, out of 1.4 million by Angais. CodePawl picked them.
+- The sprites are unchanged: 16x16 pixels, see-through around them.
+- The 3D models are new. Each one is its sprite, two pixels thick, like an item you hold in a block game: 1/16 unit per pixel, standing on the ground, with about 150 triangles.
+- Sorted into 13 packs by what they are, and named after what they show.
+
+## Pixel Symbols and Signs
+
+- One sprite for each subject, out of 1.4 million by Angais. CodePawl picked them.
+- The sprites are unchanged: 16x16 pixels, see-through around them.
+- The 3D models are new. Each one is its sprite, two pixels thick, like an item you hold in a block game: 1/16 unit per pixel, standing on the ground, with about 150 triangles.
+- Sorted into 13 packs by what they are, and named after what they show.
+
+## Pixel Tools, Keys and Gadgets
+
+- One sprite for each subject, out of 1.4 million by Angais. CodePawl picked them.
+- The sprites are unchanged: 16x16 pixels, see-through around them.
+- The 3D models are new. Each one is its sprite, two pixels thick, like an item you hold in a block game: 1/16 unit per pixel, standing on the ground, with about 150 triangles.
+- Sorted into 13 packs by what they are, and named after what they show.
+
+## Pixel Toys, Sports and Music
+
+- One sprite for each subject, out of 1.4 million by Angais. CodePawl picked them.
+- The sprites are unchanged: 16x16 pixels, see-through around them.
+- The 3D models are new. Each one is its sprite, two pixels thick, like an item you hold in a block game: 1/16 unit per pixel, standing on the ground, with about 150 triangles.
+- Sorted into 13 packs by what they are, and named after what they show.
+
+## Pixel Vehicles and Building Parts
+
+- One sprite for each subject, out of 1.4 million by Angais. CodePawl picked them.
+- The sprites are unchanged: 16x16 pixels, see-through around them.
+- The 3D models are new. Each one is its sprite, two pixels thick, like an item you hold in a block game: 1/16 unit per pixel, standing on the ground, with about 150 triangles.
+- Sorted into 13 packs by what they are, and named after what they show.
+
+## Pixel Weapons
+
+- One sprite for each subject, out of 1.4 million by Angais. CodePawl picked them.
+- The sprites are unchanged: 16x16 pixels, see-through around them.
+- The 3D models are new. Each one is its sprite, two pixels thick, like an item you hold in a block game: 1/16 unit per pixel, standing on the ground, with about 150 triangles.
+- Sorted into 13 packs by what they are, and named after what they show.
+
 ## Low Poly Construction Pack
 
 - 81 models were turned into glb files with their pictures inside.

@@ -1,0 +1,35 @@
+{
+  "title": "Pixel Symbols and Signs",
+  "maker": "Angais",
+  "page": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "302 symbols in 3D: hearts, stars, arrows, numbers, check marks, emoji, speech bubbles, map markers, buttons, warning signs, weather and skill icons. Each as a 16x16 sprite and as a 3D block model.",
+  "tags": [
+    "pixel art",
+    "16x16",
+    "voxel",
+    "item",
+    "icon",
+    "symbol",
+    "heart",
+    "star",
+    "arrow",
+    "emoji",
+    "number",
+    "sign",
+    "map marker",
+    "button",
+    "pickup",
+    "power-up",
+    "hud"
+  ],
+  "ai": "Made with AI: the sprites were generated with Krea 2 Turbo and an addition for pixel art. The models are made from them by a script, without AI",
+  "asks": "Credit isn't needed.",
+  "changes": [
+    "One sprite for each subject, out of 1.4 million by Angais. CodePawl picked them.",
+    "The sprites are unchanged: 16x16 pixels, see-through around them.",
+    "The 3D models are new. Each one is its sprite, two pixels thick, like an item you hold in a block game: 1/16 unit per pixel, standing on the ground, with about 150 triangles.",
+    "Sorted into 13 packs by what they are, and named after what they show."
+  ]
+}
