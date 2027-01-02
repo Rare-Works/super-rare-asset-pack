@@ -1,0 +1,32 @@
+{
+  "title": "Top Down Tiles - Dungeon Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/top-down-dungeon-pack",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "Dungeon walls and floors seen from above, 64x64: brick, concrete, dirt, glass, grass, metal, sand, stone and wood, with edges, corners and pits that fit together. 49 sheets.",
+  "tags": [
+    "2d",
+    "top-down",
+    "tileset",
+    "dungeon",
+    "wall",
+    "floor",
+    "pit",
+    "64x64",
+    "brick",
+    "stone",
+    "wood",
+    "metal",
+    "sand",
+    "roguelike",
+    "rpg"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The plain color behind the pictures is see-through now.",
+    "21 pictures that were there twice are left out.",
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Tiny Texture Pack 2",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/tiny-texture-pack-2",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "160 textures that tile, 512x512: brick, dirt, metal, plaster, stone, floor tile and wood, and fire, lava, ice, snow and water. Made for old-school and low poly games.",
+  "tags": [
+    "2d",
+    "texture",
+    "seamless",
+    "brick",
+    "dirt",
+    "metal",
+    "plaster",
+    "stone",
+    "tile",
+    "wood",
+    "fire",
+    "lava",
+    "ice",
+    "water",
+    "old-school",
+    "low-poly"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "20 pictures that only had a number are named for what they show.",
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes.",
+    "Only the largest size is here; the maker's page has smaller ones too."
+  ]
+}

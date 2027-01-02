@@ -7890,6 +7890,704 @@
    "Made by guys who care about delivering a neat experience, because they eat their own dog food"
   ]
  },
+ "screaming-brain-studios__2d-planet-pack-2": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - 2D Planet Pack 2 - Shaded 128x128.rar": "4.9 MB",
+   "SBS - 2D Planet Pack 2 - Shaded 256x256.rar": "17 MB",
+   "SBS - 2D Planet Pack 2 - Shaded 512x512.rar": "66 MB",
+   "SBS - 2D Planet Pack 2 - Unshaded 128x128.rar": "5 MB",
+   "SBS - 2D Planet Pack 2 - Unshaded 256x256.rar": "17 MB",
+   "SBS - 2D Planet Pack 2 - Unshaded 512x512.rar": "61 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "These planets are free to use in any project, commercial or non-commercial and have been released under the CC0/Public Domain license"
+  ]
+ },
+ "screaming-brain-studios__2d-word-game-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - 2D Word Game Pack.rar": "12 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "These assets have all been released under the Public Domain (CC0) license and are free to use in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__abstract-noise-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Abstract Noise Pack - 128x128.rar": "1 MB",
+   "SBS - Abstract Noise Pack - 256x256.rar": "3.3 MB",
+   "SBS - Abstract Noise Pack - 512x512.rar": "9 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__abstract-texture-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Abstract Texture Pack - 128x128.rar": "2.1 MB",
+   "SBS - Abstract Texture Pack - 256x256.rar": "6.4 MB",
+   "SBS - Abstract Texture Pack - 512x512.rar": "15 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": []
+ },
+ "screaming-brain-studios__animated-flags-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Animated Flag Pack - Individual Flags.rar": "1 MB",
+   "SBS - Animated Flags Pack - Flat.rar": "4 MB",
+   "SBS - Animated Flags Pack - Shaded.rar": "31 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__animated-transitions-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Animated Transitions Pack.rar": "909 kB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "Every asset in this pack has been released under the Public Domain (CC0) license and are free to use in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__base-material-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Base Materials Pack 128x128.rar": "3.8 MB",
+   "SBS - Base Materials Pack 256x256.rar": "13 MB",
+   "SBS - Base Materials Pack 512x512.rar": "57 MB"
+  },
+  "license": "",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license and are free to use in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__button-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Simple Interface Button Pack.rar": "211 kB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__circular-texture-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Circular Texture Pack - 128x128.rar": "6.8 MB",
+   "SBS - Circular Texture Pack - 256x256.rar": "24 MB",
+   "SBS - Circular Texture Pack - 512x512.rar": "222 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__cloudy-skyboxes-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Cloudy Skyboxes - Cubemap.rar": "21 MB",
+   "SBS - Cloudy Skyboxes - Panorama.rar": "27 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__domino-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - 2D Dominoes Pack.rar": "1.1 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__dungeon-crawler-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Cave Walls Addon.rar": "1.2 MB",
+   "SBS - Dungeon Crawler Pack.rar": "1.4 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial",
+   "These tiles are free to use in any project, commercial or non-commercial and have been released under the CC0/Public Domain license"
+  ]
+ },
+ "screaming-brain-studios__glass-letter-tiles": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Glass Letter Tiles Pack.rar": "3.4 MB"
+  },
+  "license": "",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__gradient-texture-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Gradient Texture Pack - 128x128.rar": "1.5 MB",
+   "SBS - Gradient Texture Pack - 256x256.rar": "5 MB",
+   "SBS - Gradient Texture Pack - 512x512.rar": "18 MB"
+  },
+  "license": "",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__hex-tiles-realistic": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Realistic Hex Tiles.rar": "4.5 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__hex-tiles-toon": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Hex Tiles - Toon Style.rar": "120 kB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": []
+ },
+ "screaming-brain-studios__holiday-texture-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Holiday Texture Pack - 128x128.rar": "2.2 MB",
+   "SBS - Holiday Texture Pack - 256x256.rar": "8.1 MB",
+   "SBS - Holiday Texture Pack - 512x512.rar": "50 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "These textures are free to use in any project, commercial or non-commercial, and have been released under the CC0/Public Domain license"
+  ]
+ },
+ "screaming-brain-studios__horror-texture-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Horror Texture Pack 128x128.rar": "3.9 MB",
+   "SBS - Horror Texture Pack 256x256.rar": "14 MB",
+   "SBS - Horror Texture Pack 512x512.rar": "65 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "These textures are free to use in any project, commercial or non-commercial, and have been released under the CC0/Public Domain license"
+  ]
+ },
+ "screaming-brain-studios__iso-overworld-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Isometric Overworld Pack - Large.rar": "6.8 MB",
+   "SBS - Isometric Overworld Pack - Small.rar": "1.7 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__iso-town-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Isometric Town Examples.rar": "1.9 kB",
+   "SBS - Isometric Town Pack.rar": "3.9 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__isometric-chess": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - 2D Chess Pack.rar": "19 MB",
+   "SBS - 2D Chess Pack.zip": "19 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__isometric-doorways-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Isometric Doorways - Large.rar": "8.4 MB",
+   "SBS - Isometric Doorways - Small.rar": "2.4 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": []
+ },
+ "screaming-brain-studios__isometric-floor-texture-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Isometric Textures - Floor Pack.rar": "9.5 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__isometric-grids": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Isometric Grid Pack.rar": "71 kB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__isometric-object-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Isometric Object Pack.rar": "3.7 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__isometric-pathways-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Isometric Pathways Pack - Large.rar": "22 MB",
+   "SBS - Isometric Pathways Pack - Small.rar": "6.3 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__isometric-roads-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Isometric Roads - Large.rar": "2.1 MB",
+   "SBS - Isometric Roads - Small.rar": "659 kB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__isometric-stone-soup": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Isometric Stone Soup.rar": "2.5 MB"
+  },
+  "license": "",
+  "terms": [
+   "These tiles are completely free to use in any project, commercial or non-commercial and have been released under the Public Domain (CC0) license"
+  ]
+ },
+ "screaming-brain-studios__isometric-tiles-crates-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Isometric Crate Textures - 64x64.rar": "463 kB",
+   "SBS - Isometric Crates Pack - 128x128.rar": "5.2 MB",
+   "SBS - Isometric Crates Pack - 64x64.rar": "1.4 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__isometric-wall-texture-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Isometric Textures - Wall Pack.rar": "11 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": []
+ },
+ "screaming-brain-studios__isotilepack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Isometric Floor Tiles - Large 256x128.rar": "18 MB",
+   "SBS - Isometric Floor Tiles - Small 128x64.rar": "4.9 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": []
+ },
+ "screaming-brain-studios__isowallpack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Isometric Wall Pack - Large.rar": "28 MB",
+   "SBS - Isometric Wall Pack - Small.rar": "7.8 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__mini-texture-pack-1": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Mini Texture Pack 1 - Floor Tiles 128x128.rar": "1.7 MB",
+   "SBS - Mini Texture Pack 1 - Floor Tiles 256x256.rar": "6.2 MB",
+   "SBS - Mini Texture Pack 1 - Floor Tiles 512x512.rar": "20 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "As always, the textures in this pack have been released under the Public Domain (CC0) license and are free to use however you wish"
+  ]
+ },
+ "screaming-brain-studios__mini-texture-pack-2-rooftops": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Mini Texture Pack 2 - Rooftops 128x128.rar": "1.4 MB",
+   "SBS - Mini Texture Pack 2 - Rooftops 256x256.rar": "5.3 MB",
+   "SBS - Mini Texture Pack 2 - Rooftops 512x512.rar": "27 MB"
+  },
+  "license": "",
+  "terms": [
+   "As always, the textures in this pack have been released under the Public Domain (CC0) license and are free to use however you wish"
+  ]
+ },
+ "screaming-brain-studios__mini-texture-pack-3-liquids": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Mini Texture Pack 3 - Liquids 128x128.rar": "1.6 MB",
+   "SBS - Mini Texture Pack 3 - Liquids 256x256.rar": "4.9 MB",
+   "SBS - Mini Texture Pack 3 - Liquids 512x512.rar": "19 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "As always, the textures in this pack have been released under the Public Domain (CC0) license and are free to use however you wish"
+  ]
+ },
+ "screaming-brain-studios__noise-texture-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Noise Texture Pack - 128x128.rar": "8.1 MB",
+   "SBS - Noise Texture Pack - 256x256.rar": "27 MB",
+   "SBS - Noise Texture Pack - 512x512.rar": "93 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__photorealistic-texture-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Photorealistic Texture Pack 1 - 128x128.rar": "2.8 MB",
+   "SBS - Photorealistic Texture Pack 1 - 256x256.rar": "11 MB",
+   "SBS - Photorealistic Texture Pack 1 - 512x512.rar": "45 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial",
+   "These textures are free to use in any project, commercial or non-commercial, and have been released under the CC0/Public Domain license"
+  ]
+ },
+ "screaming-brain-studios__photorealistic-texture-pack-2": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Photorealistic Texture Pack 2 - 128x128.rar": "7.5 MB",
+   "SBS - Photorealistic Texture Pack 2 - 256x256.rar": "31 MB",
+   "SBS - Photorealistic Texture Pack 2 - 512x512.rar": "124 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial",
+   "These textures are free to use in any project, commercial or non-commercial, and have been released under the CC0/Public Domain license"
+  ]
+ },
+ "screaming-brain-studios__photorealistic-texture-pack-3": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Photorealistic Texture Pack 3 - 128x128.rar": "3.3 MB",
+   "SBS - Photorealistic Texture Pack 3 - 256x256.rar": "13 MB",
+   "SBS - Photorealistic Texture Pack 3 - 512x512.rar": "52 MB"
+  },
+  "license": "",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial",
+   "These textures are free to use in any project, commercial or non-commercial, and have been released under the CC0/Public Domain license"
+  ]
+ },
+ "screaming-brain-studios__planet-surface-backgrounds": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Planet Backgrounds - 1280x720.rar": "108 MB",
+   "SBS - Planet Backgrounds - 512x384.rar": "23 MB",
+   "SBS - Planet Backgrounds - 640x480.rar": "37 MB",
+   "SBS - Planet Backgrounds - 800x600.rar": "57 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__planet-surface-backgrounds-2": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Planet Surface Backgrounds 2 - 1024x768.rar": "28 MB",
+   "SBS - Planet Surface Backgrounds 2 - 512x384.rar": "7.6 MB",
+   "SBS - Planet Surface Backgrounds 2 - 640x480.rar": "11 MB",
+   "SBS - Planet Surface Backgrounds 2 - 800x600.rar": "17 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__planet-surface-skyboxes": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Planet Surface Skyboxes - Cubemap.rar": "50 MB",
+   "SBS - Planet Surface Skyboxes - Panorama.rar": "53 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license and are free to use however you like in any project, commercial or non-commercial",
+   "These skyboxes are based on the Planet Surface themes in the Planet Surface Backgrounds 2 pack"
+  ]
+ },
+ "screaming-brain-studios__planet-texture-pack-1": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Planet Texture Pack - 1024x512.rar": "61 MB",
+   "SBS - Planet Texture Pack - 512x512.rar": "32 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "These textures are free to use in any project, commercial or non-commercial and have been released under the CC0/Public Domain license"
+  ]
+ },
+ "screaming-brain-studios__planetpack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - 2D Planet Pack - Large 512x512.rar": "108 MB",
+   "SBS - 2D Planet Pack - Medium 256x256.rar": "11 MB",
+   "SBS - 2D Planet Pack - Small 128x128.rar": "3.3 MB",
+   "SBS - 2D Planet Textures Addon.rar": "29 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__poker-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - 2D Poker Pack.rar": "351 kB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__portrait-frame-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Portrait Frame Pack - 128x128.rar": "2.3 MB",
+   "SBS - Portrait Frame Pack - 256x256.rar": "8.6 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__sbst-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Sandbox Style Terrain - Brick Pack.rar": "734 kB",
+   "SBS - Sandbox Style Terrain - Texture Pack.rar": "584 kB",
+   "SBS - Sandbox Style Terrain Pack.rar": "593 kB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__seamless-abstract-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Seamless Abstract Pack - 128x128.rar": "1 MB",
+   "SBS - Seamless Abstract Pack - 256x256.rar": "3.3 MB",
+   "SBS - Seamless Abstract Pack - 512x512.rar": "9.8 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__seamless-sky-backgrounds": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Seamless Sky Backgrounds - 1024x512.rar": "45 MB",
+   "SBS - Seamless Sky Backgrounds - 512x512.rar": "22 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__seamless-space-backgrounds": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Seamless Space Backgrounds - Large 1024x1024.rar": "24 MB",
+   "SBS - Seamless Space Backgrounds - Small 512x512.rar": "7.4 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial",
+   "These backgrounds are free to use in any project, commercial or non-commercial and have been released under the CC0/Public Domain license"
+  ]
+ },
+ "screaming-brain-studios__simple-game-button": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Rectangular Game Buttons 192x48.rar": "645 kB",
+   "SBS - Rounded Game Buttons 192x48.rar": "849 kB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__synthetic-texture-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Synthetic Texture Pack - 128x128.rar": "3.9 MB",
+   "SBS - Synthetic Texture Pack - 256x256.rar": "15 MB",
+   "SBS - Synthetic Texture Pack - 512x512.rar": "57 MB"
+  },
+  "license": "",
+  "terms": [
+   "These textures are free to use in any project, commercial or non-commercial, and have been released under the CC0/Public Domain license"
+  ]
+ },
+ "screaming-brain-studios__texture-grid-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Texture Grid Pack.rar": "68 kB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": []
+ },
+ "screaming-brain-studios__tiny-buttons-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Tiny Buttons Pack.rar": "125 kB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial",
+   "These buttons are free to use in any project, commercial or non-commercial and have been released under the CC0/Public Domain license"
+  ]
+ },
+ "screaming-brain-studios__tiny-planet-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Tiny Planet Pack.rar": "1.9 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__tiny-platformer-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Tiny Platformer Pack.rar": "2.9 MB"
+  },
+  "license": "",
+  "terms": [
+   "The assets in this pack are completely free to use in any project, commercial or non-commercial, and have been released under the Public Domain (CC0) license"
+  ]
+ },
+ "screaming-brain-studios__tiny-texture-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Tiny Texture Pack - 128x128.rar": "9.8 MB",
+   "SBS - Tiny Texture Pack - 128x128.zip": "9.8 MB",
+   "SBS - Tiny Texture Pack - 256x256.rar": "38 MB",
+   "SBS - Tiny Texture Pack - 256x256.zip": "38 MB",
+   "SBS - Tiny Texture Pack - 512x512.rar": "153 MB",
+   "SBS - Tiny Texture Pack - 512x512.zip": "153 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "These textures are free to use in any project, commercial or non-commercial and have been released under the CC0/Public Domain license"
+  ]
+ },
+ "screaming-brain-studios__tiny-texture-pack-2": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Tiny Texture Pack 2 - 128x128.rar": "5.1 MB",
+   "SBS - Tiny Texture Pack 2 - 128x128.zip": "5.1 MB",
+   "SBS - Tiny Texture Pack 2 - 256x256.rar": "18 MB",
+   "SBS - Tiny Texture Pack 2 - 256x256.zip": "18 MB",
+   "SBS - Tiny Texture Pack 2 - 512x512.rar": "73 MB",
+   "SBS - Tiny Texture Pack 2 - 512x512.zip": "73 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "These textures are free to use in any project, commercial or non-commercial and have been released under the CC0/Public Domain license"
+  ]
+ },
+ "screaming-brain-studios__tiny-texture-pack-3": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Tiny Texture Pack 3 - Large.rar": "134 MB",
+   "SBS - Tiny Texture Pack 3 - Large.zip": "134 MB",
+   "SBS - Tiny Texture Pack 3 - Medium.rar": "33 MB",
+   "SBS - Tiny Texture Pack 3 - Medium.zip": "33 MB",
+   "SBS - Tiny Texture Pack 3 - Small.rar": "9 MB",
+   "SBS - Tiny Texture Pack 3 - Small.zip": "9 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "These textures are free to use in any project, commercial or non-commercial and have been released under the CC0/Public Domain license"
+  ]
+ },
+ "screaming-brain-studios__tiny-top-down-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Tiny Top Down Pack.rar": "108 kB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__tinybreakoutpack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Tiny Breakout Pack.rar": "209 kB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "All assets in this pack have been released under the Public Domain (CC0) license, and are free to use however you like in any project, commercial or non-commercial"
+  ]
+ },
+ "screaming-brain-studios__top-down-dungeon-pack": {
+  "ai": "No generative AI was used",
+  "files": {
+   "SBS - Top Down Dungeon Pack.rar": "9.6 MB"
+  },
+  "license": "Creative Commons Zero v1.0 Universal",
+  "terms": [
+   "These tiles are free to use in any project, commercial or non-commercial and have been released under the CC0/Public Domain license"
+  ]
+ },
  "shikashipx__shikashis-fantasy-icons-pack": {
   "ai": "No generative AI was used",
   "files": {

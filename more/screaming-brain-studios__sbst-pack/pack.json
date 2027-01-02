@@ -1,0 +1,31 @@
+{
+  "title": "Sandbox Style - Terrain Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/sbst-pack",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "Isometric pixel cubes for a block-building game: grass, dirt, sand, snow, stone, ores and bricks, on 11 sheets with cubes of 128x128. The textures for the sides and tops are there too, 64x64, for cubes in 3D.",
+  "tags": [
+    "2d",
+    "isometric",
+    "pixel-art",
+    "cubes",
+    "blocks",
+    "voxel",
+    "sandbox",
+    "survival",
+    "ore",
+    "grass",
+    "dirt",
+    "snow",
+    "sand",
+    "brick",
+    "tileset"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The plain color behind the pictures is see-through now.",
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes."
+  ]
+}

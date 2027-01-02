@@ -1,0 +1,30 @@
+{
+  "title": "Base Material Texture Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/base-material-pack",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "128 plain materials that tile, 512x512: cardboard, clay, cloth, concrete, marble, metal, plaster, stone and wood. Good to build other textures on.",
+  "tags": [
+    "2d",
+    "texture",
+    "seamless",
+    "material",
+    "cardboard",
+    "clay",
+    "cloth",
+    "concrete",
+    "marble",
+    "metal",
+    "plaster",
+    "stone",
+    "wood",
+    "old-school"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes.",
+    "Only the largest size is here; the maker's page has smaller ones too."
+  ]
+}

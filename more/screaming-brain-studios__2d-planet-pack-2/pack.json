@@ -1,0 +1,29 @@
+{
+  "title": "2D Planet Pack 2",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/2d-planet-pack-2",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "267 planets seen from space, 512 pixels wide on a clear background: rocky, icy, lush, ocean, lava, desert and gas planets, moons and suns. The planets are there with a dark side and evenly lit, with two shading masks.",
+  "tags": [
+    "2d",
+    "planet",
+    "space",
+    "sci-fi",
+    "moon",
+    "sun",
+    "star",
+    "gas-giant",
+    "realistic",
+    "sprite",
+    "space-shooter",
+    "strategy",
+    "background"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes.",
+    "Only the largest size is here; the maker's page has smaller ones too."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Planet Surface Skyboxes",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/planet-surface-skyboxes",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "32 views all around on other planets (2048x1024 panoramas) with ground and sky: craters, desert, ice, islands, lava, Mars, methane, ocean, plains, rock, snow and tropics.",
+  "tags": [
+    "sky",
+    "skybox",
+    "panorama",
+    "planet",
+    "alien",
+    "space",
+    "sci-fi",
+    "landscape",
+    "mars",
+    "lava",
+    "ocean",
+    "360",
+    "equirectangular"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes."
+  ]
+}

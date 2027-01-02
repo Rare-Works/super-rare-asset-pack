@@ -1,0 +1,28 @@
+{
+  "title": "2D Word Game Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/2d-word-game-pack",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "Letter tiles for a word game: A to Z and a blank in stone and wood, flat and thick, with and without points, from above and in isometric view, with squares for the board (double letter, triple word). 291 sheets; the numbers in a file's name are the size of one tile.",
+  "tags": [
+    "2d",
+    "letters",
+    "alphabet",
+    "word-game",
+    "board-game",
+    "puzzle",
+    "tiles",
+    "isometric",
+    "top-down",
+    "wood",
+    "stone",
+    "tileset"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The plain color behind the pictures is see-through now.",
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes."
+  ]
+}

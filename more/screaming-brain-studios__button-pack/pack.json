@@ -1,0 +1,26 @@
+{
+  "title": "Simple Interface Button Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/button-pack",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "Empty buttons and tabs of 128x32, in plain colors and in wood, stone and gold, each normal and pressed. 4 sheets with 18 each.",
+  "tags": [
+    "2d",
+    "ui",
+    "button",
+    "tab",
+    "interface",
+    "menu",
+    "pressed",
+    "wood",
+    "retro",
+    "blank"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The plain color behind the pictures is see-through now.",
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes."
+  ]
+}

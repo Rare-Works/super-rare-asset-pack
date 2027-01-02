@@ -1,0 +1,31 @@
+{
+  "title": "Isometric Tiles - Pathways Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/isometric-pathways-pack",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "Isometric paths with crossings, bends and ends in 7 kinds of ground: dry earth, grass, plants, stones, rock, ice, and water and lava. 252 sheets of tiles 256x128 on a clear background, to lay over other isometric floors.",
+  "tags": [
+    "2d",
+    "isometric",
+    "tileset",
+    "path",
+    "road",
+    "trail",
+    "river",
+    "crossing",
+    "dirt",
+    "grass",
+    "stone",
+    "ice",
+    "overlay",
+    "map"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The plain color behind the pictures is see-through now.",
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes.",
+    "Only the largest size is here; the maker's page has smaller ones too."
+  ]
+}

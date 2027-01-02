@@ -2272,6 +2272,339 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The black square behind each icon is gone, so it is white on see-through: an engine can tint it in any color.
 - Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it.
 
+## 2D Planet Pack 2
+
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## 2D Word Game Pack
+
+- The plain color behind the pictures is see-through now.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## Abstract Noise Pack
+
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Abstract Texture Pack
+
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Animated Flags Pack
+
+- 26 of the still flags were whole sheets; they are one picture now.
+- The plain color behind the pictures is see-through now.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## Animated Transitions Pack
+
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## Base Material Texture Pack
+
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Simple Interface Button Pack
+
+- The plain color behind the pictures is see-through now.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## Circular Texture Pack
+
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- This is the middle size; the maker's page has 128 and 512 pixels too.
+
+## Cloudy Skyboxes
+
+- 25 pictures that only had a number are named for what they show.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## 2D Dominoes Pack
+
+- One domino showed 2-1 in the place of 2-3, three had black specks and three sat 4 pixels too low; they are mended.
+- The plain color behind the pictures is see-through now.
+- Each domino was cut out of its sheet and has a name.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## Old School Dungeon Crawler Pack
+
+- The plain color behind the pictures is see-through now.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## Glass Letter Tiles
+
+- 6 pictures that were there twice are left out.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## Gradient Texture Pack
+
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Hex Tiles - Realistic
+
+- The plain color behind the pictures is see-through now.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## Hex Tiles - Toon Style
+
+- The plain color behind the pictures is see-through now.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## Holiday Texture Pack
+
+- 10 pictures that only had a number are named for what they show.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Horror Texture Pack
+
+- 30 pictures that only had a number are named for what they show.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Isometric Tiles - Overworld Pack
+
+- The plain color behind the pictures is see-through now.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Isometric Tiles - Town Pack
+
+- The plain color behind the pictures is see-through now.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## 2D Chess Pack
+
+- The plain color behind the pictures is see-through now.
+- Each chess piece was cut out of its sheet and has a name.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## Isometric Tiles - Doorways Pack
+
+- The plain color behind the pictures is see-through now.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Isometric Floor Texture Pack
+
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## Isometric Grid Pack
+
+- The lines were on black; now they are on a clear background.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## Isometric Tiles - Object Pack
+
+- The plain color behind the pictures is see-through now.
+- A demo picture is left out.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## Isometric Tiles - Pathways Pack
+
+- The plain color behind the pictures is see-through now.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Isometric Tiles - Roads Pack
+
+- The plain color behind the pictures is see-through now.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Isometric Stone Soup
+
+- The plain color behind the pictures is see-through now.
+- A demo picture is left out.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## Isometric Tiles - Crates Pack
+
+- The plain color behind the pictures is see-through now.
+- Each crate was cut out of its sheet and has a name.
+- 1 picture that was there twice is left out.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## Isometric Wall Texture Pack
+
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## Isometric Tiles - Floor Pack
+
+- The plain color behind the pictures is see-through now.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Isometric Tiles - Wall Pack
+
+- The plain color behind the pictures is see-through now.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Mini Texture Pack 1: Tile Floors
+
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Mini Texture Pack 2: Rooftops
+
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Mini Texture Pack 3: Liquids
+
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Noise Texture Pack
+
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Photorealistic Texture Pack 1
+
+- 1 texture had a few half see-through pixels; it is solid now.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Photorealistic Texture Pack 2
+
+- 13 textures had a few half see-through pixels; they are solid now.
+- 20 pictures that only had a number are named for what they show.
+- 4 textures with real brand names and logos on them are left out.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Photorealistic Texture Pack 3
+
+- 1 texture had a few half see-through pixels; it is solid now.
+- 12 pictures that only had a number are named for what they show.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Planet Surface Backgrounds 1
+
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Planet Surface Backgrounds 2
+
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Planet Surface Skyboxes
+
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## Planet Surface Textures
+
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## 2D Planet Pack 1
+
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## 2D Poker Pack
+
+- The plain color behind the pictures is see-through now.
+- Each card and chip was cut out of its sheet and has a name.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## Portrait Frame Pack
+
+- The plain color behind the pictures is see-through now.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Sandbox Style - Terrain Pack
+
+- The plain color behind the pictures is see-through now.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## Seamless Abstract Pack
+
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Seamless Sky Backgrounds
+
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Seamless Space Backgrounds
+
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Simple Game Button Pack
+
+- The plain color behind the pictures is see-through now.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## Synthetic Texture Pack
+
+- 18 pictures that only had a number are named for what they show.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Texture Grid Pack
+
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Tiny Buttons Pack
+
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## Tiny Planet Pack
+
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## Tiny Platformer Pack
+
+- The plain color behind the pictures is see-through now.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## Tiny Texture Pack 1
+
+- 1 texture had a few half see-through pixels; it is solid now.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Tiny Texture Pack 2
+
+- 20 pictures that only had a number are named for what they show.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Tiny Texture Pack 3
+
+- 72 pictures that only had a number are named for what they show.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+## Tiny Top Down Pack
+
+- The plain color behind the pictures is see-through now.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## Tiny Breakout Pack
+
+- The plain color behind the pictures is see-through now.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
+## Top Down Tiles - Dungeon Pack
+
+- The plain color behind the pictures is see-through now.
+- 21 pictures that were there twice are left out.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+
 ## Rocks Pack
 
 - The 4096 px pictures inside are 2048 px now: from 148 MB for a rock to a few.
@@ -2456,7 +2789,6 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Most of the library's names give a note one octave too low. Here c4 is middle C for every instrument, checked by measuring the sounds.
 - Each instrument is louder as a whole, because many were so quiet that you would not hear them in a game; soft notes are still softer than loud ones.
 - The silence before and after each sound is gone, so it plays at once, and the big .wav files are .ogg now.
-- Left out: recordings that turned out to be another note than their name says (1).
 - The short sounds of a key or string being let go stayed out; they are in the repo.
 
 ## Marimbas and Thumb Pianos

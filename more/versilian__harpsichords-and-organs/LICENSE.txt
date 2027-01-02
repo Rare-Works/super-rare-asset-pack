@@ -14,7 +14,6 @@ Changed for this copy:
 - Most of the library's names give a note one octave too low. Here c4 is middle C for every instrument, checked by measuring the sounds.
 - Each instrument is louder as a whole, because many were so quiet that you would not hear them in a game; soft notes are still softer than loud ones.
 - The silence before and after each sound is gone, so it plays at once, and the big .wav files are .ogg now.
-- Left out: recordings that turned out to be another note than their name says (1).
 - The short sounds of a key or string being let go stayed out; they are in the repo.
 
 This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.

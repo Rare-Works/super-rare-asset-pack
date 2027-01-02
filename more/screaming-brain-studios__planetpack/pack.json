@@ -1,0 +1,27 @@
+{
+  "title": "2D Planet Pack 1",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/planetpack",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "101 planets seen from space, 512 pixels wide on a clear background: alpine, desert, ice, ocean, poison, rocky, tropical, volcanic, moons and gas giants, some with clouds. Also 76 of their surfaces as square textures.",
+  "tags": [
+    "2d",
+    "planet",
+    "space",
+    "sci-fi",
+    "moon",
+    "gas-giant",
+    "sprite",
+    "space-shooter",
+    "strategy",
+    "texture",
+    "clouds"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes.",
+    "Only the largest size is here; the maker's page has smaller ones too."
+  ]
+}

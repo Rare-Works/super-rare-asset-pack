@@ -1,0 +1,29 @@
+{
+  "title": "Animated Flags Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/animated-flags-pack",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "Flags of 229 countries and territories that wave in the wind, 16 frames each, flat and with shaded folds, plus each flag as one still picture. One frame is 192x136. Some countries have changed their flag since.",
+  "tags": [
+    "2d",
+    "flags",
+    "countries",
+    "world",
+    "animated",
+    "waving",
+    "language-menu",
+    "strategy",
+    "map",
+    "icons",
+    "nations",
+    "sprite-sheet"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "26 of the still flags were whole sheets; they are one picture now.",
+    "The plain color behind the pictures is see-through now.",
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes."
+  ]
+}

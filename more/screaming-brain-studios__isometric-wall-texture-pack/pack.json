@@ -1,0 +1,27 @@
+{
+  "title": "Isometric Wall Texture Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/isometric-wall-texture-pack",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "432 walls already tilted for isometric pictures, 128x128: brick, grass, roofs, stone, tile and wood, leaning left and right, with the light from either side. They tile.",
+  "tags": [
+    "2d",
+    "isometric",
+    "texture",
+    "wall",
+    "brick",
+    "roof",
+    "stone",
+    "tile",
+    "wood",
+    "seamless",
+    "skewed",
+    "building"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes."
+  ]
+}

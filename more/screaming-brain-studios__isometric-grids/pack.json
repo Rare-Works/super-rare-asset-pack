@@ -1,0 +1,27 @@
+{
+  "title": "Isometric Grid Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/isometric-grids",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "Thin white lines on a clear background that show an isometric grid of 128x64, 64x32 or 32x16, in three styles and five picture sizes, plus the single tile outlines. For planning a map or showing the grid in a game.",
+  "tags": [
+    "2d",
+    "isometric",
+    "grid",
+    "overlay",
+    "outline",
+    "template",
+    "prototype",
+    "guide",
+    "map",
+    "editor",
+    "lines"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The lines were on black; now they are on a clear background.",
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Mini Texture Pack 3: Liquids",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/mini-texture-pack-3-liquids",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "48 liquids that tile, 512x512, eight each in blue, brown, green, purple, red and yellow: water, mud, acid, slime, poison and blood.",
+  "tags": [
+    "2d",
+    "texture",
+    "seamless",
+    "liquid",
+    "water",
+    "slime",
+    "acid",
+    "blood",
+    "mud",
+    "poison",
+    "goo"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes.",
+    "Only the largest size is here; the maker's page has smaller ones too."
+  ]
+}

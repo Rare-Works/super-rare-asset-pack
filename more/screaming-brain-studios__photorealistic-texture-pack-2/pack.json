@@ -1,0 +1,35 @@
+{
+  "title": "Photorealistic Texture Pack 2",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "188 textures made from public domain photos, 512x512, that tile: ground, pebbles, plants, roofs, rust, walls, woven straw and cloth, and oddities like walnuts, seashells, fur, candy and snake skin.",
+  "tags": [
+    "2d",
+    "texture",
+    "seamless",
+    "photo",
+    "realistic",
+    "ground",
+    "pebbles",
+    "flowers",
+    "roof",
+    "rust",
+    "wall",
+    "wicker",
+    "fur",
+    "seashells",
+    "candy",
+    "scales"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "13 textures had a few half see-through pixels; they are solid now.",
+    "20 pictures that only had a number are named for what they show.",
+    "4 textures with real brand names and logos on them are left out.",
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes.",
+    "Only the largest size is here; the maker's page has smaller ones too."
+  ]
+}

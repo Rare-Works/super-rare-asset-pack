@@ -1,6 +1,6 @@
 """The Versilian Community Sample Library (CC0) as eight packs of instruments: every note and every hit as its own .ogg file, in a folder for each instrument.
 Most names in the library give a note one octave too low (middle C as c3); here c4 is middle C for all of them, measured from the sounds. Each instrument is made louder as a whole.
-Run: uv run --with soundfile --with numpy --with pillow python -X utf8 vcsl.py <folder with sgossner__VCSL.zip>"""
+Run: uv run --with soundfile --with numpy --with pillow python -X utf8 vcsl.py <folder with sgossner__VCSL.zip> [pack ...]"""
 import io, re, sys, zipfile
 from collections import Counter, defaultdict
 from concurrent.futures import ProcessPoolExecutor
@@ -44,10 +44,11 @@ PACKS = {
 "pianos": ("Pianos and Electric Pianos", "{n} recorded notes: a concert grand piano with and without the pedal, two upright pianos, and three sounds of an 80s synthesizer, two electric pianos and a clavinet. About every second or third key at two or three strengths, for a game to fill the gaps.", "piano grand-piano upright-piano electric-piano keyboard synth 80s keys notes sampler classical", {
     "Grand Piano, Steinway B": ("grand piano", 0, [("NoSus", "nopedal"), ("_Sus", "_pedal")]), "Upright Piano, Knight": ("upright piano a", 1, [("PedOff", "pedalup"), ("PedOn", "pedaldown")]), "Upright Piano, Yamaha": ("upright piano b", 1, []),
     "FM Piano": ("electric piano a", 0, []), "Piano 1": ("electric piano b", 1, [("Piano 1", "")]), "Clavisynth": ("synth clavinet", 2, [])})}
+PACKS = {k: v for k, v in PACKS.items() if k in sys.argv[2:]} or PACKS
 WORD = {"sus": "", "sus nv": "", "nv": "", "susnv": "", "susvib": "vibrato", "susvb": "vibrato", "vib": "vibrato", "stac": "short", "staccato": "short", "stcts": "short", "handvib": "hand-vibrato", "hitns": "snares-off", "hitsn": "", "rollns": "roll-snares-off", "rollsn": "roll", "xstick": "cross-stick", "rimfls": "rim-flat", "rims": "rim", "rollm": "mallet-roll", "rolls": "stick-roll", "hitm": "mallet", "hits": "stick",
     "nloop": "loop", "rel": "end", "click": "sticks", "fastrub": "rubbed-fast", "slowrub": "rubbed-slowly", "halfmuted": "half-muted", "snaresoff": "snares-off", "hardmallet": "hard-mallet", "mediummallet": "medium-mallet", "softmallet": "soft-mallet", "traditionalmallet": "traditional-mallet", "verylong": "very-long", "halflong": "half-long", "shortbow": "short-bow", "highset": "high-set", "lowset": "low-set", "nopedal": "no-pedal", "pedalup": "pedal-up", "pedaldown": "pedal-down", "bow": "bowed", "med": "medium-speed", "susp": "hanging"}
 DROP = set("main mid sum room far rode nt5 mainspirit close player hit normal pluck hb tb chimes glock medium1 cymbal tamb1 tamb2 tamb3 tambourine claves guiro flexatone slapstick sleighbells vibraslap wood snare tenor tenorh tomh toml bassdrum bdrum bdrumnew belltree windchimes triangle1 cajon darbuka anvil agogo conga cabasa1 lshaker shaker shake hihat marimba outrigger xylo vibes ethnicxylo oceandrum ballwhistle sirenwhistle didgeridoo1 altrecorder sopreciorder soprecorder tenrecorder bassrecorder ocarina stdocarina brettsaxello bretttenor hohner special20 super64 ksharp ewharp strumstick bowedpsaltery zuckermannkitharpsi harpsirh harpsi2 harpsichord harpsi4 renorgan jhpiano upright1 clavisynth fmpiano fing cymb gong flexatone1 flexatone2 ropesnare".split())
-WRONG = re.compile("Upright1_Sus_C0_(vl1|vl2|vl3_rr1)|Upright1_Sus_G5_(vl1_rr1|vl3_rr2)|Xylo_Hard_G3_pp|RenOrgan_4foot_Room_E4")  # recordings that are other notes
+WRONG = re.compile("Upright1_Sus_C0_(vl1|vl2|vl3_rr1)|Upright1_Sus_G5_(vl1_rr1|vl3_rr2)|Xylo_Hard_G3_pp")  # recordings that are other notes
 NOTE = re.compile(r"([A-Ga-g])(#?)(-?\d)")
 
 def read(stem, subs, shift):

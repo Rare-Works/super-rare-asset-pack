@@ -1,0 +1,28 @@
+{
+  "title": "Tiny Planet Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/tiny-planet-pack",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "The sun, the moon and the planets of our solar system, and five made-up ones, each in six phases of light, 64 and 128 pixels wide. 30 strips.",
+  "tags": [
+    "2d",
+    "planet",
+    "solar-system",
+    "earth",
+    "mars",
+    "saturn",
+    "jupiter",
+    "moon",
+    "sun",
+    "space",
+    "icon",
+    "sprite-sheet",
+    "phases"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes."
+  ]
+}

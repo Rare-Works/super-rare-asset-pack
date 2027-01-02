@@ -1,0 +1,27 @@
+{
+  "title": "Animated Transitions Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/animated-transitions-pack",
+  "license": "CC0",
+  "kind": "Effects",
+  "about": "70 ways to go from one picture to the next, as black and white masks of 128x128, frame by frame: wipes, circles, clocks, curtains, mosaics, blinds, melting and dissolving.",
+  "tags": [
+    "2d",
+    "transition",
+    "wipe",
+    "fade",
+    "dissolve",
+    "mask",
+    "animated",
+    "screen-effect",
+    "black-and-white",
+    "iris",
+    "mosaic",
+    "frames"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes."
+  ]
+}

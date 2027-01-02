@@ -1,0 +1,30 @@
+{
+  "title": "Hex Tiles - Realistic",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/hex-tiles-realistic",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "Hex tiles that fit together on all six sides: sand, grass, dirt, rock, forest floor, snow, lava and water, flat and with a thick edge, without outline or with a black, white or colored one. 15 sheets; the numbers in a file's name are the size of one tile.",
+  "tags": [
+    "2d",
+    "hex",
+    "hexagon",
+    "tileset",
+    "terrain",
+    "strategy",
+    "board-game",
+    "map",
+    "realistic",
+    "water",
+    "lava",
+    "sand",
+    "grass",
+    "top-down"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The plain color behind the pictures is see-through now.",
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes."
+  ]
+}

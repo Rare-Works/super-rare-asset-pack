@@ -1,0 +1,27 @@
+{
+  "title": "Gradient Texture Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/gradient-texture-pack",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "112 gray gradients of 512x512: straight, round, corners, ripples, rays, shapes and spheres, for light, fades, masks and height maps.",
+  "tags": [
+    "2d",
+    "gradient",
+    "grayscale",
+    "mask",
+    "light",
+    "fade",
+    "height-map",
+    "shader",
+    "vfx",
+    "texture",
+    "glow"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes.",
+    "Only the largest size is here; the maker's page has smaller ones too."
+  ]
+}
