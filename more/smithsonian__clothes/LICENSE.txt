@@ -1,0 +1,16 @@
+Smithsonian Historic Clothes
+by Smithsonian Institution
+https://huggingface.co/datasets/codepawl/smithsonian-3d-glb
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Smithsonian Historic Clothes by Smithsonian Institution, https://huggingface.co/datasets/codepawl/smithsonian-3d-glb, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- About 10,000 to 15,000 triangles for most of them instead of 100,000 to 150,000. The maker's normal map keeps the small detail.
+- Real size in meters: the scans came in millimeters, inches, feet or meters. Each stands on the ground.
+- Plain names instead of the museum's titles and Latin names.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

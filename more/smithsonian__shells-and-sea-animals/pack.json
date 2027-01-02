@@ -1,0 +1,38 @@
+{
+  "title": "Smithsonian Shells, Crabs and Starfish",
+  "maker": "Smithsonian Institution",
+  "page": "https://huggingface.co/datasets/codepawl/smithsonian-3d-glb",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "72 scans in real size: 29 sea snail shells such as cones, cowries, murexes and harps, 19 clams, scallops, oysters and river mussels, 14 crabs, lobsters and a prawn, 4 starfish, a sea urchin and 5 barnacles.",
+  "tags": [
+    "shell",
+    "seashell",
+    "beach",
+    "sea",
+    "ocean",
+    "crab",
+    "lobster",
+    "starfish",
+    "clam",
+    "mussel",
+    "scallop",
+    "snail",
+    "barnacle",
+    "cowrie",
+    "underwater",
+    "nature",
+    "museum",
+    "collectible",
+    "scan",
+    "realistic"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "About 10,000 to 15,000 triangles for most of them instead of 100,000 to 150,000. The maker's normal map keeps the small detail.",
+    "Real size in meters: the scans came in millimeters, inches, feet or meters. Each stands on the ground.",
+    "Plain names instead of the museum's titles and Latin names.",
+    "Some shells were listed in meters although the numbers are inches. They have their real size.",
+    "A spiny lobster lay on a black board, which is gone."
+  ]
+}

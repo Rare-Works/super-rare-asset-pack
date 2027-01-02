@@ -1,0 +1,37 @@
+{
+  "title": "Smithsonian Antiques",
+  "maker": "Smithsonian Institution",
+  "page": "https://huggingface.co/datasets/codepawl/smithsonian-3d-glb",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "49 scans of real things from the past, in real size: blue and white vases, jars and jugs, a saxophone, a school desk, an ornate chair, a stadium seat, a plow, a steel helmet, telegraph parts, early motors, a paper cutting machine, baseball bats, carved tusks and a small wooden cabin.",
+  "tags": [
+    "antique",
+    "museum",
+    "vase",
+    "jar",
+    "jug",
+    "history",
+    "props",
+    "old",
+    "scan",
+    "realistic",
+    "furniture",
+    "desk",
+    "chair",
+    "telegraph",
+    "helmet",
+    "saxophone",
+    "baseball",
+    "cabin",
+    "bronze",
+    "victorian"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "About 10,000 to 15,000 triangles for most of them instead of 100,000 to 150,000. The maker's normal map keeps the small detail.",
+    "Real size in meters: the scans came in millimeters, inches, feet or meters. Each stands on the ground.",
+    "Plain names instead of the museum's titles and Latin names.",
+    "Left out: a suitcase with the name of the woman who owned it."
+  ]
+}

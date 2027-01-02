@@ -1,0 +1,18 @@
+Smithsonian Aircraft and Spacecraft
+by Smithsonian Institution
+https://huggingface.co/datasets/codepawl/smithsonian-3d-glb
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Smithsonian Aircraft and Spacecraft by Smithsonian Institution, https://huggingface.co/datasets/codepawl/smithsonian-3d-glb, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Changed for this copy:
+- About 10,000 to 15,000 triangles for most of them instead of 100,000 to 150,000. The maker's normal map keeps the small detail.
+- Real size in meters: the scans came in millimeters, inches, feet or meters. Each stands on the ground.
+- Plain names instead of the museum's titles and Latin names.
+- About 40,000 triangles each.
+- The Wright Flyer was listed in the wrong unit, it is 12.3 meters wide like the real one.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.
