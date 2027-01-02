@@ -48,6 +48,9 @@ class Check(unittest.TestCase):
     def test_a_good_pack(self):
         self.assertEqual(self.found({"barrel.glb": glb(), "icon.png": Image.new("RGBA", (8, 8), "red"), "from the maker/readme.txt": b"For commercial and non-commercial games."}), ("", ""))
 
+    def test_both_versions_of_the_credit_license(self):
+        for v in ("CC-BY 4.0", "CC-BY 3.0"): self.assertEqual(self.found({"barrel.glb": glb()}, license=v), ("", ""))
+
     def test_a_word_inside_a_name_is_fine(self):
         self.assertEqual(self.found({"social housing blocks.glb": glb()}), ("", ""))
 

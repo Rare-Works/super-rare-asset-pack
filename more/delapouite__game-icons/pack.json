@@ -1,0 +1,39 @@
+{
+  "title": "Game Icons by Delapouite",
+  "maker": "Delapouite",
+  "page": "https://game-icons.net",
+  "license": "CC-BY 3.0",
+  "credit": "Icons made by Delapouite from https://game-icons.net, changed by Rare Works",
+  "kind": "Icons and interface",
+  "about": "2052 white icons for nearly everything: weapons, armor, food, animals, people, buildings, vehicles, sports, dice, cards, board games, countries, landmarks, nature, tools and menu signs. 58 of them are round badges.",
+  "tags": [
+    "icon",
+    "icons",
+    "item",
+    "food",
+    "animal",
+    "building",
+    "vehicle",
+    "sport",
+    "dice",
+    "board-game",
+    "map",
+    "country",
+    "armor",
+    "weapon",
+    "menu",
+    "inventory",
+    "hud",
+    "ui",
+    "vector",
+    "2d"
+  ],
+  "asks": "Credit is needed: use the line above.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The black square behind each icon is gone, so it is white on see-through: an engine can tint it in any color.",
+    "Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it.",
+    "Left out: 28 icons that show a character, a thing or a sign from a known game, film or brand.",
+    "19 icons have a plainer name than on the site: they borrowed one from a game, film or brand, or had a slip in it."
+  ]
+}

@@ -10,7 +10,7 @@ from PIL import Image
 Image.MAX_IMAGE_PIXELS = None
 ROOT = Path(__file__).resolve().parent.parent
 NOTES = "from the maker"  # the folder for the maker's own texts
-LICENSES = ("CC0", "CC-BY 4.0")
+LICENSES = ("CC0", "CC-BY 4.0", "CC-BY 3.0")
 KINDS = ("3D models", "Characters and items", "Tilesets and backgrounds", "Icons and interface", "Textures and skies", "Effects", "Music", "Sounds and voices", "Fonts")
 ART = {".glb", ".png", ".jpg", ".webp", ".svg", ".hdr", ".wav", ".ogg", ".mp3", ".ttf", ".otf", ".json"}
 TEXT = {".txt", ".md", ".pdf"}
