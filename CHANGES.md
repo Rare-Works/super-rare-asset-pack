@@ -2137,6 +2137,58 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The 4096 px pictures inside are 2048 px now: from 148 MB for a rock to a few.
 - Left out: a file with all three rocks at once.
 
+## Smithsonian Aircraft and Spacecraft
+
+- Real size in meters: the scans came in millimeters, inches, feet or meters. Each stands on the ground.
+- Plain names instead of the museum's titles and Latin names.
+- About 40,000 triangles each instead of 100,000 to 480,000.
+- The Wright Flyer was listed in the wrong unit, it is 12.3 meters wide like the real one.
+
+## Smithsonian Antiques
+
+- About 10,000 to 15,000 triangles for most of them instead of 100,000 to 150,000. The maker's normal map keeps the small detail.
+- Real size in meters: the scans came in millimeters, inches, feet or meters. Each stands on the ground.
+- Plain names instead of the museum's titles and Latin names.
+- Left out: a suitcase with the name of the woman who owned it.
+
+## Smithsonian Bones, Skulls and Fossils
+
+- About 10,000 to 15,000 triangles for most of them instead of 100,000 to 150,000. The maker's normal map keeps the small detail.
+- Real size in meters: the scans came in millimeters, inches, feet or meters. Each stands on the ground.
+- Plain names instead of the museum's titles and Latin names.
+- Three monkey skulls have no picture, so they have one plain bone color.
+- One saber-tooth skull was scrambled in the collected set. It comes straight from the museum instead, the right way up.
+- The triceratops has 30,000 triangles, the monkey skulls 25,000.
+- A tortoise, a cactus and a jaw had a size that can't be right, they have a normal one.
+
+## Smithsonian Historic Clothes
+
+- About 10,000 to 15,000 triangles for most of them instead of 100,000 to 150,000. The maker's normal map keeps the small detail.
+- Real size in meters: the scans came in millimeters, inches, feet or meters. Each stands on the ground.
+- Plain names instead of the museum's titles and Latin names.
+
+## Smithsonian Corals
+
+- About 10,000 to 15,000 triangles for most of them instead of 100,000 to 150,000. The maker's normal map keeps the small detail.
+- Real size in meters: the scans came in millimeters, inches, feet or meters. Each stands on the ground.
+- Plain names instead of the museum's titles and Latin names.
+- Two corals were glued on black museum blocks, which are gone.
+
+## Smithsonian Shells, Crabs and Starfish
+
+- About 10,000 to 15,000 triangles for most of them instead of 100,000 to 150,000. The maker's normal map keeps the small detail.
+- Real size in meters: the scans came in millimeters, inches, feet or meters. Each stands on the ground.
+- Plain names instead of the museum's titles and Latin names.
+- Some shells were listed in meters although the numbers are inches. They have their real size.
+- A spiny lobster lay on a black board, which is gone.
+
+## Smithsonian Statues and Reliefs
+
+- About 10,000 to 15,000 triangles for most of them instead of 100,000 to 150,000. The maker's normal map keeps the small detail.
+- Real size in meters: the scans came in millimeters, inches, feet or meters. Each stands on the ground.
+- Plain names instead of the museum's titles and Latin names.
+- One bust looked backwards, it is turned around.
+
 ## Typeface: Dicier
 
 - Left out: 24 x left by a Mac or Windows.

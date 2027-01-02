@@ -1,0 +1,40 @@
+{
+  "title": "Smithsonian Bones, Skulls and Fossils",
+  "maker": "Smithsonian Institution",
+  "page": "https://huggingface.co/datasets/codepawl/smithsonian-3d-glb",
+  "license": "CC0",
+  "kind": "3D models",
+  "about": "62 scans in real size: skull, spine and ribs of a triceratops, a small horned dinosaur, an archaeopteryx in its slab, skulls of a dire wolf, early cats and monkeys, a megalodon tooth, a saber-tooth fang, ammonites, leaves in stone, a shark jaw, dried fish and cacti, and a stuffed pigeon.",
+  "tags": [
+    "fossil",
+    "bones",
+    "skull",
+    "dinosaur",
+    "skeleton",
+    "triceratops",
+    "archaeopteryx",
+    "megalodon",
+    "tooth",
+    "ammonite",
+    "saber-tooth",
+    "dire wolf",
+    "shark jaw",
+    "prehistoric",
+    "museum",
+    "cave",
+    "nature",
+    "scan",
+    "realistic",
+    "archaeology"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "About 10,000 to 15,000 triangles for most of them instead of 100,000 to 150,000. The maker's normal map keeps the small detail.",
+    "Real size in meters: the scans came in millimeters, inches, feet or meters. Each stands on the ground.",
+    "Plain names instead of the museum's titles and Latin names.",
+    "Three monkey skulls have no picture, so they have one plain bone color.",
+    "One saber-tooth skull was scrambled in the collected set. It comes straight from the museum instead, the right way up.",
+    "The triceratops has 30,000 triangles, the monkey skulls 25,000.",
+    "A tortoise, a cactus and a jaw had a size that can't be right, they have a normal one."
+  ]
+}

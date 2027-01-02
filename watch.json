@@ -7612,6 +7612,132 @@
   "license": "CC0-1.0",
   "terms": []
  },
+ "smithsonian__aircraft-and-spacecraft": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CC0 covers copyright only: the Smithsonian name and logo, and any third-party trademarks, publicity or privacy rights in an object, are not licensed here (see the Smithsonian Terms of Use)",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: Smithsonian Institution, Smithsonian Open Access (https://www",
+   "Licence: CC0-1",
+   "The 3D models are Smithsonian Open Access content marked CC0, credited to the Smithsonian Institution and its museums; this pack is CodePawl's repackaging",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://www"
+  ]
+ },
+ "smithsonian__antiques": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CC0 covers copyright only: the Smithsonian name and logo, and any third-party trademarks, publicity or privacy rights in an object, are not licensed here (see the Smithsonian Terms of Use)",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: Smithsonian Institution, Smithsonian Open Access (https://www",
+   "Licence: CC0-1",
+   "The 3D models are Smithsonian Open Access content marked CC0, credited to the Smithsonian Institution and its museums; this pack is CodePawl's repackaging",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://www"
+  ]
+ },
+ "smithsonian__bones-and-fossils": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CC0 covers copyright only: the Smithsonian name and logo, and any third-party trademarks, publicity or privacy rights in an object, are not licensed here (see the Smithsonian Terms of Use)",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: Smithsonian Institution, Smithsonian Open Access (https://www",
+   "Licence: CC0-1",
+   "The 3D models are Smithsonian Open Access content marked CC0, credited to the Smithsonian Institution and its museums; this pack is CodePawl's repackaging",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://www"
+  ]
+ },
+ "smithsonian__clothes": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CC0 covers copyright only: the Smithsonian name and logo, and any third-party trademarks, publicity or privacy rights in an object, are not licensed here (see the Smithsonian Terms of Use)",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: Smithsonian Institution, Smithsonian Open Access (https://www",
+   "Licence: CC0-1",
+   "The 3D models are Smithsonian Open Access content marked CC0, credited to the Smithsonian Institution and its museums; this pack is CodePawl's repackaging",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://www"
+  ]
+ },
+ "smithsonian__corals": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CC0 covers copyright only: the Smithsonian name and logo, and any third-party trademarks, publicity or privacy rights in an object, are not licensed here (see the Smithsonian Terms of Use)",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: Smithsonian Institution, Smithsonian Open Access (https://www",
+   "Licence: CC0-1",
+   "The 3D models are Smithsonian Open Access content marked CC0, credited to the Smithsonian Institution and its museums; this pack is CodePawl's repackaging",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://www"
+  ]
+ },
+ "smithsonian__shells-and-sea-animals": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CC0 covers copyright only: the Smithsonian name and logo, and any third-party trademarks, publicity or privacy rights in an object, are not licensed here (see the Smithsonian Terms of Use)",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: Smithsonian Institution, Smithsonian Open Access (https://www",
+   "Licence: CC0-1",
+   "The 3D models are Smithsonian Open Access content marked CC0, credited to the Smithsonian Institution and its museums; this pack is CodePawl's repackaging",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://www"
+  ]
+ },
+ "smithsonian__statues": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc0-1.0",
+  "terms": [
+   "## Licence and credit",
+   "CC0 covers copyright only: the Smithsonian name and logo, and any third-party trademarks, publicity or privacy rights in an object, are not licensed here (see the Smithsonian Terms of Use)",
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "Credit: Smithsonian Institution, Smithsonian Open Access (https://www",
+   "Licence: CC0-1",
+   "The 3D models are Smithsonian Open Access content marked CC0, credited to the Smithsonian Institution and its museums; this pack is CodePawl's repackaging",
+   "jsonl` has one line per item: title, kind, licence, authors, triangle count and the path and size of every tier",
+   "license: cc0-1",
+   "license_link: https://www"
+  ]
+ },
  "snoblin__top-down-prototype-character": {
   "ai": "no AI",
   "files": {
