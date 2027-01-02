@@ -1,0 +1,18 @@
+Google Scans: Hats, Tools and Household Things
+by Google Research
+https://huggingface.co/datasets/codepawl/scanned-objects-glb
+
+License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Credit line for your game: Google Scans: Hats, Tools and Household Things, from Google Scanned Objects by Google Research (Copyright 2020 Google LLC), CC-BY 4.0, https://huggingface.co/datasets/codepawl/scanned-objects-glb, changed by Rare Works, CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+The maker asks (a wish, not a rule of the license): Credit is needed: use the line above.
+
+Changed for this copy:
+- Price stickers, shop stamps and makers' names are painted over, mostly under the bottom. Everything that is mainly a brand, such as packages, shoes and toys, was left out.
+- Two to four times fewer triangles for most of them. They look the same.
+- Plain names instead of the shop's product names. Each stands on the ground at its middle.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

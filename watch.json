@@ -1850,6 +1850,45 @@
   "license": "Creative Commons Attribution v4.0 International",
   "terms": []
  },
+ "google-research__garden-pots": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc-by-4.0",
+  "terms": [
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "If you use these files, credit Google Research and link the source",
+   "Scans by Google Research, licensed CC BY 4",
+   "license: cc-by-4"
+  ]
+ },
+ "google-research__household-things": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc-by-4.0",
+  "terms": [
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "If you use these files, credit Google Research and link the source",
+   "Scans by Google Research, licensed CC BY 4",
+   "license: cc-by-4"
+  ]
+ },
+ "google-research__kitchen-things": {
+  "ai": "",
+  "files": {
+   "last change": "2026-12-25"
+  },
+  "license": "cc-by-4.0",
+  "terms": [
+   "CodePawl open-source tools and datasets stay free under permissive licenses",
+   "If you use these files, credit Google Research and link the source",
+   "Scans by Google Research, licensed CC BY 4",
+   "license: cc-by-4"
+  ]
+ },
  "grafxkid__seasonal-tilesets": {
   "ai": "No generative AI was used",
   "files": {
