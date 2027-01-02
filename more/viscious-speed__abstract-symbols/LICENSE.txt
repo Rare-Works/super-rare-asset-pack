@@ -1,0 +1,18 @@
+Abstract Symbols and Two Hearts
+by Viscious Speed and Zeromancer
+https://game-icons.net
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Abstract Symbols and Two Hearts by Viscious Speed and Zeromancer, https://game-icons.net, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- The black square behind each icon is gone, so it is white on see-through: an engine can tint it in any color.
+- Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it.
+- The 121 symbols had only numbers. Each has a name now that says what it looks like.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

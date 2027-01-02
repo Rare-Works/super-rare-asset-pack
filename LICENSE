@@ -2,10 +2,12 @@ This repo has no single license, because the art in it was made by many people,
 and only its maker can say what may be done with it.
 
 THE ART, in packs/ and, described in more/, in the releases
-    Each pack has its own license: CC0 1.0 or CC-BY 4.0. It is stated in the
+    Each pack has its own license: CC0 1.0, CC-BY 4.0 or its older
+    version CC-BY 3.0. It is stated in the
     pack's LICENSE.txt and pack.json, and for all packs in CREDITS.md.
     - CC0 1.0:    use it for anything, no credit needed.  LICENSES/CC0-1.0.txt
     - CC-BY 4.0:  use it for anything, name the maker.    LICENSES/CC-BY-4.0.txt
+    - CC-BY 3.0:  the same.                               LICENSES/CC-BY-3.0.txt
     The zips in the releases hold the same files under the same licenses.
     What we changed is written in each pack's LICENSE.txt and in CHANGES.md.
     We claim no rights over those changes.

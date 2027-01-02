@@ -5,7 +5,7 @@ Check each new line of `catalog.json` against its own `files`, and report:
 - `about` names something that no file shows, leaves out a large part of the pack, or gives a number that doesn't match. Also text that reads like an advert: it should say what is there, in plain words.
 - `tags` that don't fit the files, or an obvious word people would search for that is missing. At most 20.
 - `kind` that doesn't fit: 3D models, Characters and items, Tilesets and backgrounds, Icons and interface, Textures and skies, Effects, Music, Sounds and voices, Fonts.
-- `license` other than "CC0" or "CC-BY 4.0". A CC-BY pack needs a `credit` line, and `asks` must say that credit is needed.
+- `license` other than "CC0", "CC-BY 4.0" or "CC-BY 3.0" (older work, such as game-icons.net; both ask for the same: credit). A CC-BY pack needs a `credit` line, and `asks` must say that credit is needed.
 - `ai` that claims more than the maker said. No statement from the maker means "The maker doesn't mention AI".
 - File names that point to a known game, film, brand or company logo, to previews, banners and screenshots, or that say nothing.
 - Counts in `README.md` that don't match the catalog. An icon that is there as `.svg` and `.png` counts once.

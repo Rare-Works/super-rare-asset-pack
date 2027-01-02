@@ -1,0 +1,39 @@
+{
+  "title": "Game Icons by Lorc",
+  "maker": "Lorc",
+  "page": "https://game-icons.net",
+  "license": "CC-BY 3.0",
+  "credit": "Icons made by Lorc from https://game-icons.net, changed by Rare Works",
+  "kind": "Icons and interface",
+  "about": "1427 white icons for skills, spells, items and monsters: swords, axes, arrows, shields, fire, ice, lightning, potions, skulls, dragons, claws, wounds, auras, gems, tools, plants and animals. Drawn for role-playing games, and good at any size.",
+  "tags": [
+    "icon",
+    "icons",
+    "spell",
+    "skill",
+    "ability",
+    "item",
+    "weapon",
+    "sword",
+    "shield",
+    "potion",
+    "skull",
+    "magic",
+    "fantasy",
+    "rpg",
+    "monster",
+    "inventory",
+    "hud",
+    "ui",
+    "vector",
+    "2d"
+  ],
+  "asks": "Credit is needed: use the line above.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The black square behind each icon is gone, so it is white on see-through: an engine can tint it in any color.",
+    "Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it.",
+    "Left out: 2 icons that show a character, a thing or a sign from a known game, film or brand.",
+    "24 icons have a plainer name than on the site: they borrowed one from a game, film or brand, or had a slip in it."
+  ]
+}

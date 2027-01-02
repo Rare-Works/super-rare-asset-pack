@@ -6,7 +6,7 @@ These rules aren't there to be strict. Most of them come from what we ran into w
 
 ## 1. It has to be yours to give
 - **You made it**, or everyone who did agrees. Don't send someone else's pack, also not when it is CC0: ask them to send it, or send us the link and we'll look at their page.
-- **License: CC0 or CC-BY 4.0.** Nothing with NC (non-commercial), SA (share-alike) or ND (no changes), and no terms of your own such as "don't share again".
+- **License: CC0 or CC-BY 4.0.** Is your art out under CC-BY 3.0 already? That is fine too. Nothing with NC (non-commercial), SA (share-alike) or ND (no changes), and no terms of your own such as "don't share again".
 - **Nothing in it from others that can't be passed on.** Mixamo animations are the usual one: you may use them in a game, not share them as files. The same goes for paid textures, sound libraries and fonts.
 - **Nothing from a known game, film or brand**, also not redrawn: no characters, logos or names.
 - **Made with AI?** That's fine, but say so in `pack.json`. People can choose to leave it out.
@@ -43,7 +43,7 @@ The folder is called `yourname__name-of-the-pack`: small letters, digits and das
 | `title` | The name of the pack |
 | `maker` | Your name as it should stand in a game's credits. It is public |
 | `page` | Where people find you: the pack's page, your site or your profile |
-| `license` | `CC0` or `CC-BY 4.0` |
+| `license` | `CC0`, `CC-BY 4.0` or `CC-BY 3.0` |
 | `kind` | `3D models`, `Characters and items`, `Tilesets and backgrounds`, `Icons and interface`, `Textures and skies`, `Effects`, `Music`, `Sounds and voices` or `Fonts` |
 | `about` | One or two sentences, 15 to 300 characters: **what is in it, how many, which style.** "24 low poly trees, rocks and logs" is found. "My best pack yet!!" isn't |
 | `tags` | Up to 20 words people would type, in small letters: the style, the view (`top-down`, `side-scroller`), the size (`16x16`), the things in it |

@@ -1,0 +1,19 @@
+Game Icons by 28 More Artists
+by Artists of game-icons.net
+https://game-icons.net
+
+License: Creative Commons Attribution 3.0 Unported (CC-BY 3.0)
+https://creativecommons.org/licenses/by/3.0/
+
+Credit line for your game: Icons made by Andy Meneely, Aussiesim, Carl Olsen, Cathelineau, Catsu, DarkZaitzev, Faithtoken, Felbrigg, GeneralAce135, Guard13007, HeavenlyDog, Irongamer, John Colburn, John Redman, Kier Heyl, Lord Berandas, Lucas, Pepijn Poolman, Pierre Leducq, PriorBlue, Quoting, Rihlsul, SeregaCthtuf, Sparker, SpencerDub, Starseeker, Willdabeast and Zajkonur from https://game-icons.net, changed by Rare Works, CC-BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+
+Credit is needed: use the line above. Do you use icons of only a few of them? Then name just those; the folder says whose it is.
+
+Changed for this copy:
+- The black square behind each icon is gone, so it is white on see-through: an engine can tint it in any color.
+- Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it.
+- Each artist has a folder. The two in various-artists are in the public domain.
+- 1 icons have a plainer name than on the site: they borrowed one from a game, film or brand, or had a slip in it.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

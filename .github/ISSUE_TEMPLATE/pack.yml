@@ -27,6 +27,7 @@ body:
       options:
         - CC0 (free for everything, no credit needed)
         - CC-BY 4.0 (free for everything, with credit)
+        - CC-BY 3.0 (the older version, for art that is out under it already)
         - Not sure yet
     validations:
       required: true

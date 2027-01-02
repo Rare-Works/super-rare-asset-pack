@@ -256,6 +256,11 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 - Left out: 1 x a game engine can't open it (the drawing program's own file).
 
+## Game Icons by Caro Asercion
+
+- The black square behind each icon is gone, so it is white on see-through: an engine can tint it in any color.
+- Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it.
+
 ## 3D Retro Plumbing, Wiring & Machinery
 
 - 14 models were turned into glb files with their pictures inside.
@@ -483,6 +488,13 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 18 x the same model as an FBX (glb is there, with its pictures inside).
 - Left out: 1 x a picture that is inside the models already.
 
+## Game Icons by Delapouite
+
+- The black square behind each icon is gone, so it is white on see-through: an engine can tint it in any color.
+- Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it.
+- Left out: 28 icons that show a character, a thing or a sign from a known game, film or brand.
+- 20 icons have a plainer name than on the site: they borrowed one from a game, film or brand, or had a slip in it.
+
 ## Low Poly Dice Pack
 
 - 10 models were turned into glb files with their pictures inside.
@@ -599,6 +611,13 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The sound is the site's own, unchanged. Covers and old tags inside the files are gone, and each file says its title and maker.
 - songs.json gives the length, style and mood of each song, from the site's own list.
 - Songs whose maker asks for credit on their own site are not in this pack.
+
+## Game Icons by 28 More Artists
+
+- The black square behind each icon is gone, so it is white on see-through: an engine can tint it in any color.
+- Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it.
+- Each artist has a folder. The two in various-artists are in the public domain.
+- 1 icons have a plainer name than on the site: they borrowed one from a game, film or brand, or had a slip in it.
 
 ## Adventurer Girl
 
@@ -1322,6 +1341,13 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Names that say what a picture shows, such as plant-girl-meditates in place of prognosis.
 - Stand-ins with a letter on them, pictures with words and the rooms, which only fit the maker's game, are left out.
 - The speed in the frame lists, 24 a second, is our guess.
+
+## Game Icons by Lorc
+
+- The black square behind each icon is gone, so it is white on see-through: an engine can tint it in any color.
+- Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it.
+- Left out: 2 icons that show a character, a thing or a sign from a known game, film or brand.
+- 24 icons have a plainer name than on the site: they borrowed one from a game, film or brand, or had a slip in it.
 
 ## Monsters Creatures Fantasy
 
@@ -2241,10 +2267,20 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 1 x everything in one scene; its pieces are there one by one.
 - Left out: 1 x a picture that is inside the models already.
 
+## Game Icons by Sbed
+
+- The black square behind each icon is gone, so it is white on see-through: an engine can tint it in any color.
+- Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it.
+
 ## Rocks Pack
 
 - The 4096 px pictures inside are 2048 px now: from 148 MB for a rock to a few.
 - Left out: a file with all three rocks at once.
+
+## Game Icons by Skoll
+
+- The black square behind each icon is gone, so it is white on see-through: an engine can tint it in any color.
+- Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it.
 
 ## Smithsonian Aircraft and Spacecraft
 
@@ -2459,6 +2495,12 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 ## Retro Lines
 
 - Left out: the same three sheets on a colored background.
+
+## Abstract Symbols and Two Hearts
+
+- The black square behind each icon is gone, so it is white on see-through: an engine can tint it in any color.
+- Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it.
+- The 121 symbols had only numbers. Each has a name now that says what it looks like.
 
 ## Glitch Kit
 

@@ -1,6 +1,6 @@
 # super-rare-asset-pack
 
-Free game art, cleaned up and ready to drop into a game: 506 packs by about 308 makers, with 23,969 models, 66 skies, over 42,000 pictures and icons, 9,700 songs and sounds and 120 fonts, plus 580 photo textures by [cgbookcase](https://www.cgbookcase.com/textures) and 30,000 animated pixel sprites by [Pixel Grove](https://github.com/goemon-labs/pixel-grove). Everything is **CC0** or **CC-BY 4.0**, so you can use it in any game, also one you sell.
+Free game art, cleaned up and ready to drop into a game: 513 packs by about 315 makers, with 23,969 models, 66 skies, over 46,000 pictures and icons, 9,700 songs and sounds and 120 fonts, plus 580 photo textures by [cgbookcase](https://www.cgbookcase.com/textures) and 30,000 animated pixel sprites by [Pixel Grove](https://github.com/goemon-labs/pixel-grove). Everything is **CC0** or **CC-BY** (4.0, or its older version 3.0), so you can use it in any game, also one you sell.
 
 ![One piece each from 60 of the packs: characters, monsters, houses, trees, cars, food, icons, tiles and textures.](docs/cover.jpg)
 
@@ -53,6 +53,8 @@ The art was made by the people in [CREDITS.md](CREDITS.md), not by us. They gave
 
 **A city, building parts, characters and a horror hospital:** the 14 packs of [v1.10.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.10.0) are mostly 3D: 207 models for a city builder, parts that snap together for a warehouse, a house and a space station, eight blocky characters with ten animations each, and 142 props in the look of early PlayStation games. HoaKit's sounds, textures, icons, effects and backgrounds in the same release go with them. Jony of Kalponic Studio said yes to having the 2D effects here.
 
+**4,208 icons in one style:** swords, potions, spells, skulls, animals, food, buildings, vehicles, dice, tarot and playing cards, guns and menu signs, from [game-icons.net](https://game-icons.net), by Lorc, Delapouite, Skoll, Sbed, Caro Asercion, Viscious Speed, Zeromancer and 28 more artists. They were white on a black square. The square is gone, so you can tint them in any color, and each icon is there as `.svg` and as `.png`. Nearly all are CC-BY 3.0, so credit the artist, just as with 4.0: the line to copy is in each pack. In [v1.32.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.32.0).
+
 **151 things from a real house, in real size:** flower pots, saucers, bowls, plates, mugs, a teapot, pans, towels, hats, gloves, tools, baskets, desk things, an old alarm clock and a plate of salad, from [Google Scanned Objects](https://research.google/blog/scanned-objects-by-google-research-a-dataset-of-3d-scanned-common-household-items/) by Google Research, made ready for the web by [CodePawl](https://huggingface.co/datasets/codepawl/scanned-objects-glb). Most of the 1,033 scans show a brand, so we took the plain ones, painted over every price sticker and shop name, and made them more than three times lighter. CC-BY 4.0: the line to copy is in each pack. In [v1.31.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.31.0).
 
 **Real things from the Smithsonian:** 284 scans from the museums' open 3D collection are in [v1.30.0](https://github.com/Rare-Works/super-rare-asset-pack/releases/tag/v1.30.0): vases, a saxophone, telegraphs, statues, the Apollo 11 command module, the Space Shuttle, old dresses, shells, crabs, corals, skulls and dinosaur bones. The [originals](https://3d.si.edu) have up to 480,000 triangles and come in five different units; here most have 10,000 to 15,000 and all are in meters. [CodePawl](https://huggingface.co/datasets/codepawl/smithsonian-3d-glb) collected them. The Smithsonian has no part in this pack and doesn't endorse it.
@@ -94,6 +96,7 @@ cgbookcase.com has bigger ones, up to 8K for some. `galvanized-steel-02` is only
 |---|---|---|
 | [CC0](LICENSES/CC0-1.0.txt) | Yes | Not needed |
 | [CC-BY 4.0](LICENSES/CC-BY-4.0.txt) | Yes | Needed: name the maker in your game |
+| [CC-BY 3.0](LICENSES/CC-BY-3.0.txt), its older version | Yes | Needed, the same way |
 
 Each pack has its own license. It is in the pack's `LICENSE.txt`, with the credit line to copy. There is no single license for the whole repo, because the art isn't ours: only its maker can say what may be done with it. The scripts and texts by us are under the [MIT license](LICENSES/MIT.txt). The [LICENSE](LICENSE) file says it in full.
 

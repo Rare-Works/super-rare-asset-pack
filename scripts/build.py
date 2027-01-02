@@ -13,8 +13,8 @@ Image.MAX_IMAGE_PIXELS = None
 ROOT = Path(__file__).resolve().parent.parent
 PACKS, MORE, DIST = ROOT / "packs", ROOT / "more", ROOT / "dist"
 RELEASE = "https://github.com/Rare-Works/super-rare-asset-pack/releases/download"
-URL = {"CC0": "https://creativecommons.org/publicdomain/zero/1.0/", "CC-BY 4.0": "https://creativecommons.org/licenses/by/4.0/"}
-FULL = {"CC0": "Creative Commons Zero v1.0 Universal (CC0)", "CC-BY 4.0": "Creative Commons Attribution 4.0 International (CC-BY 4.0)"}
+URL = {"CC0": "https://creativecommons.org/publicdomain/zero/1.0/", "CC-BY 3.0": "https://creativecommons.org/licenses/by/3.0/", "CC-BY 4.0": "https://creativecommons.org/licenses/by/4.0/"}
+FULL = {"CC0": "Creative Commons Zero v1.0 Universal (CC0)", "CC-BY 3.0": "Creative Commons Attribution 3.0 Unported (CC-BY 3.0)", "CC-BY 4.0": "Creative Commons Attribution 4.0 International (CC-BY 4.0)"}
 
 def seconds(f):
     b = f.read_bytes()
@@ -54,7 +54,7 @@ def build(folder, release="v1.0.0"):
     line = f"{d['credit'] if 'credit' in d else ', '.join((d['title'] + ' by ' + d['maker'], d['page']))}, {lic} ({URL[lic]})"  # the maker's own words, if they gave any
     text = [d["title"], f"by {d['maker']}", d["page"], "", f"License: {FULL[lic]}", URL[lic], "",
             f"Credit line for your game: {line}" if lic != "CC0" else "No credit needed. If you want to thank a maker, the line for each file is below." if pieces else f"No credit needed. If you want to thank the maker: {line}", ""]
-    if d.get("asks"): text += [f"The maker asks (a wish, not a rule of the license): {d['asks']}", ""]
+    if d.get("asks"): text += [d["asks"] if d["asks"].startswith("Credit is needed") else f"The maker asks (a wish, not a rule of the license): {d['asks']}", ""]
     if d.get("changes"): text += ["Changed for this copy:", *("- " + c for c in d["changes"]), ""]
     if pieces: text += ["Who made what:", "", *(f"{f}\n  {p['credit']}\n  by {p['by']}: {p['from']}\n  found through {p['via']}" for f, p in pieces.items()), ""]
     text += ["This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.", "Your work, and you want it out? Write to alan@rare-works.com."]
@@ -110,7 +110,7 @@ if __name__ == "__main__":
         if p["id"] in here: return f"[open](packs/{p['id']})"
         return f"[zip]({p['url']})" + (f", [look](more/{p['id']}/look.jpg)" if (MORE / p["id"] / "look.jpg").exists() else "")
     lines = ["# Credits", "", f"{len(packs)} packs by {len({p["maker"].split(", http")[0].lower() for p in packs if not many(p)} | {f["by"].lower() for p in packs if many(p) for f in p["files"].values()})} makers, plus the textures of one more and the pixel sprites of another. Each of them put their work out for everyone to use. Thank you.", "",
-             "- **CC0**: no credit needed.", "- **CC-BY 4.0**: name the maker in your game. The line to copy is in the pack's LICENSE.txt.", "",
+             "- **CC0**: no credit needed.", "- **CC-BY 4.0 and CC-BY 3.0**: name the maker in your game. The line to copy is in the pack's LICENSE.txt.", "",
              "Your work, and you want it out, or your name written another way? Write to alan@rare-works.com.", "", "| Pack | Maker | License | Files |", "|---|---|---|---|"]
     t = json.loads((ROOT / "textures" / "textures.json").read_text("utf-8")); every = t["textures"].values()
     lines += [f"| [{len(every)} textures]({t['page']}) | [{t['maker']}]({t['support']}) | [{t['license']}]({URL[t['license']]}) | [look](textures/looks) |",

@@ -1,0 +1,37 @@
+{
+  "title": "Game Icons by Skoll",
+  "maker": "Skoll",
+  "page": "https://game-icons.net",
+  "license": "CC-BY 3.0",
+  "credit": "Icons made by Skoll from https://game-icons.net, changed by Rare Works",
+  "kind": "Icons and interface",
+  "about": "172 white icons, many of them about war and survival: pistols, rifles, grenades, knives, helmets, tanks and planes of the world wars, and also chess pieces, dice, card suits, zombies, animals and gems.",
+  "tags": [
+    "icon",
+    "icons",
+    "gun",
+    "pistol",
+    "rifle",
+    "weapon",
+    "grenade",
+    "ww2",
+    "war",
+    "military",
+    "tank",
+    "helmet",
+    "chess",
+    "dice",
+    "survival",
+    "inventory",
+    "hud",
+    "ui",
+    "vector",
+    "2d"
+  ],
+  "asks": "Credit is needed: use the line above.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The black square behind each icon is gone, so it is white on see-through: an engine can tint it in any color.",
+    "Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Game Icons by 28 More Artists",
+  "maker": "Artists of game-icons.net",
+  "page": "https://game-icons.net",
+  "license": "CC-BY 3.0",
+  "credit": "Icons made by Andy Meneely, Aussiesim, Carl Olsen, Cathelineau, Catsu, DarkZaitzev, Faithtoken, Felbrigg, GeneralAce135, Guard13007, HeavenlyDog, Irongamer, John Colburn, John Redman, Kier Heyl, Lord Berandas, Lucas, Pepijn Poolman, Pierre Leducq, PriorBlue, Quoting, Rihlsul, SeregaCthtuf, Sparker, SpencerDub, Starseeker, Willdabeast and Zajkonur from https://game-icons.net, changed by Rare Works",
+  "kind": "Icons and interface",
+  "about": "212 white icons, a folder for each artist: a deck of 52 playing cards, ninja and shuriken, helmets, battleships, sailboats, biplane, bunker and field gun, battery levels, clothes, rock, paper and scissors, dwarf and elf heads, and melee moves.",
+  "tags": [
+    "icon",
+    "icons",
+    "playing-cards",
+    "ninja",
+    "ship",
+    "helmet",
+    "battery",
+    "clothes",
+    "weapon",
+    "armor",
+    "fantasy",
+    "item",
+    "inventory",
+    "hud",
+    "ui",
+    "vector",
+    "2d"
+  ],
+  "asks": "Credit is needed: use the line above. Do you use icons of only a few of them? Then name just those; the folder says whose it is.",
+  "ai": "The maker doesn't mention AI",
+  "changes": [
+    "The black square behind each icon is gone, so it is white on see-through: an engine can tint it in any color.",
+    "Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it.",
+    "Each artist has a folder. The two in various-artists are in the public domain.",
+    "1 icons have a plainer name than on the site: they borrowed one from a game, film or brand, or had a slip in it."
+  ]
+}
