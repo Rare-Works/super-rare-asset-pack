@@ -1,0 +1,30 @@
+{
+  "title": "Isometric Tiles - Object Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/isometric-object-pack",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "Isometric building parts: stairs in brick, stone and wood with side walls and rails, stone edges, low walls and pillars, crates in wood and metal, and a small temple kit. 25 sheets; the numbers in a file's name are the size of one tile.",
+  "tags": [
+    "2d",
+    "isometric",
+    "tileset",
+    "stairs",
+    "crates",
+    "boxes",
+    "pillars",
+    "wall",
+    "temple",
+    "stone",
+    "wood",
+    "brick",
+    "objects"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "No generative AI",
+  "changes": [
+    "The plain color behind the pictures is see-through now.",
+    "A demo picture is left out.",
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes."
+  ]
+}

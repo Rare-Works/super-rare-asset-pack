@@ -1,0 +1,25 @@
+{
+  "title": "Seamless Abstract Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/seamless-abstract-pack",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "50 colorful made-up patterns that tile, 512x512: silk, waves, streaks, lava-like blobs and blocks for backgrounds and menus.",
+  "tags": [
+    "2d",
+    "abstract",
+    "seamless",
+    "pattern",
+    "colorful",
+    "background",
+    "texture",
+    "menu",
+    "waves"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "No generative AI",
+  "changes": [
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes.",
+    "Only the largest size is here; the maker's page has smaller ones too."
+  ]
+}

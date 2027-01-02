@@ -1,0 +1,28 @@
+{
+  "title": "2D Dominoes Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/domino-pack",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "A full double-six set of dominoes in white stone, each on its own clear background: seen from above, lying and standing, and in isometric view to the left and to the right, with the backs.",
+  "tags": [
+    "2d",
+    "domino",
+    "dominoes",
+    "board-game",
+    "tabletop",
+    "isometric",
+    "top-down",
+    "pieces",
+    "casual",
+    "puzzle"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "No generative AI",
+  "changes": [
+    "One domino showed 2-1 in the place of 2-3, three had black specks and three sat 4 pixels too low; they are mended.",
+    "The plain color behind the pictures is see-through now.",
+    "Each domino was cut out of its sheet and has a name.",
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes."
+  ]
+}

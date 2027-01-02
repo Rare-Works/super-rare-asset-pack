@@ -1,0 +1,30 @@
+{
+  "title": "Portrait Frame Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/portrait-frame-pack",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "150 square picture frames of 256x256 with a clear middle, in wood, stone, marble, metal and plastic, six shapes each, for portraits, items or paintings.",
+  "tags": [
+    "2d",
+    "ui",
+    "frame",
+    "portrait",
+    "border",
+    "picture-frame",
+    "wood",
+    "stone",
+    "marble",
+    "metal",
+    "inventory",
+    "visual-novel",
+    "rpg"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "No generative AI",
+  "changes": [
+    "The plain color behind the pictures is see-through now.",
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes.",
+    "Only the largest size is here; the maker's page has smaller ones too."
+  ]
+}

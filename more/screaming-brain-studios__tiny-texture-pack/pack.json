@@ -1,0 +1,29 @@
+{
+  "title": "Tiny Texture Pack 1",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/tiny-texture-pack",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "125 textures that tile, 512x512: brick, grass, roof, floor tile and wood, 25 of each. Made for old-school and low poly games.",
+  "tags": [
+    "2d",
+    "texture",
+    "seamless",
+    "brick",
+    "grass",
+    "roof",
+    "tile",
+    "wood",
+    "old-school",
+    "low-poly",
+    "ps1",
+    "retro"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "No generative AI",
+  "changes": [
+    "1 texture had a few half see-through pixels; it is solid now.",
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes.",
+    "Only the largest size is here; the maker's page has smaller ones too."
+  ]
+}

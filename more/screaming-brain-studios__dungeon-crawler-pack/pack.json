@@ -1,0 +1,29 @@
+{
+  "title": "Old School Dungeon Crawler Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/dungeon-crawler-pack",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "Walls, floors and ceilings for an old-school first-person dungeon, in two depths: three kinds of brick with doors and windows, and nine kinds of cave. Put left, right, center, top and bottom together to get a corridor.",
+  "tags": [
+    "2d",
+    "dungeon-crawler",
+    "first-person",
+    "dungeon",
+    "cave",
+    "brick",
+    "wall",
+    "door",
+    "window",
+    "retro",
+    "rpg",
+    "grid-based",
+    "corridor"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "No generative AI",
+  "changes": [
+    "The plain color behind the pictures is see-through now.",
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes."
+  ]
+}

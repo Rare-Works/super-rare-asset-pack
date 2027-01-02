@@ -1,0 +1,31 @@
+{
+  "title": "Holiday Texture Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/holiday-texture-pack",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "60 Christmas and winter textures, 512x512: gift wrap, fabric, stained glass, foil and gold, ice, snow, bark and pine needles. Falling snow and lights to lay over a picture too, some on a clear background, some on black.",
+  "tags": [
+    "2d",
+    "texture",
+    "christmas",
+    "holiday",
+    "winter",
+    "snow",
+    "ice",
+    "gift-wrap",
+    "gold",
+    "foil",
+    "pine",
+    "bark",
+    "overlay",
+    "glass"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "No generative AI",
+  "changes": [
+    "10 pictures that only had a number are named for what they show.",
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes.",
+    "Only the largest size is here; the maker's page has smaller ones too."
+  ]
+}

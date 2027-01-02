@@ -1,0 +1,29 @@
+{
+  "title": "2D Poker Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/poker-pack",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "All 52 playing cards with red and blue backs and whole decks, and poker chips in ten colors, whole and half, with and without outline. Each card and chip is a picture of its own, from above and in isometric view, lying and standing.",
+  "tags": [
+    "2d",
+    "cards",
+    "playing-cards",
+    "poker",
+    "chips",
+    "casino",
+    "deck",
+    "card-game",
+    "isometric",
+    "top-down",
+    "pixel-art",
+    "gambling"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "No generative AI",
+  "changes": [
+    "The plain color behind the pictures is see-through now.",
+    "Each card and chip was cut out of its sheet and has a name.",
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes."
+  ]
+}

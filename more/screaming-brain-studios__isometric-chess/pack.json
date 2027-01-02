@@ -1,0 +1,31 @@
+{
+  "title": "2D Chess Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/isometric-chess",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "Chess pieces in marble, plastic, rusty metal and wood, black and white, from above and in isometric view, each on its own clear background. With finished boards, their tops and bases, and the single squares as tiles.",
+  "tags": [
+    "2d",
+    "chess",
+    "board-game",
+    "pieces",
+    "isometric",
+    "top-down",
+    "king",
+    "queen",
+    "knight",
+    "board",
+    "tabletop",
+    "marble",
+    "wood",
+    "strategy"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "No generative AI",
+  "changes": [
+    "The plain color behind the pictures is see-through now.",
+    "Each chess piece was cut out of its sheet and has a name.",
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes."
+  ]
+}

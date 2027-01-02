@@ -1,0 +1,27 @@
+{
+  "title": "Abstract Noise Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/abstract-noise-pack",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "100 gray patterns that tile, 512x512: waves, weaves, zigzags, mazes and folds. Useful as height maps, masks, for shaders and effects.",
+  "tags": [
+    "2d",
+    "noise",
+    "abstract",
+    "pattern",
+    "seamless",
+    "grayscale",
+    "height-map",
+    "mask",
+    "shader",
+    "vfx",
+    "texture"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "No generative AI",
+  "changes": [
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes.",
+    "Only the largest size is here; the maker's page has smaller ones too."
+  ]
+}

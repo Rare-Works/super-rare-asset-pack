@@ -4,7 +4,7 @@
   "page": "https://github.com/sgossner/VCSL",
   "license": "CC0",
   "kind": "Sounds and voices",
-  "about": "378 recorded notes of old keyboards: five harpsichords, two of them in two sounds, a church organ played loud and quiet with its deep foot pedals and the hum of its blower, and a small Renaissance organ in three sounds.",
+  "about": "379 recorded notes of old keyboards: five harpsichords, two of them in two sounds, a church organ played loud and quiet with its deep foot pedals and the hum of its blower, and a small Renaissance organ in three sounds.",
   "tags": [
     "sounds",
     "music",
@@ -31,7 +31,6 @@
     "Most of the library's names give a note one octave too low. Here c4 is middle C for every instrument, checked by measuring the sounds.",
     "Each instrument is louder as a whole, because many were so quiet that you would not hear them in a game; soft notes are still softer than loud ones.",
     "The silence before and after each sound is gone, so it plays at once, and the big .wav files are .ogg now.",
-    "Left out: recordings that turned out to be another note than their name says (1).",
     "The short sounds of a key or string being let go stayed out; they are in the repo."
   ]
 }

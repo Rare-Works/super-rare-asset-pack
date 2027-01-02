@@ -1,0 +1,30 @@
+{
+  "title": "Synthetic Texture Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/synthetic-texture-pack",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "123 textures of 512x512 that tile: fabric, ground, leather, metal, stone, bark and wood, and animal fur, lava, water, pebbles and a circuit board.",
+  "tags": [
+    "2d",
+    "texture",
+    "seamless",
+    "fabric",
+    "ground",
+    "leather",
+    "metal",
+    "stone",
+    "bark",
+    "wood",
+    "fur",
+    "lava",
+    "old-school"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "No generative AI",
+  "changes": [
+    "18 pictures that only had a number are named for what they show.",
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes.",
+    "Only the largest size is here; the maker's page has smaller ones too."
+  ]
+}

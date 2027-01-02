@@ -1,0 +1,27 @@
+{
+  "title": "Mini Texture Pack 2: Rooftops",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/mini-texture-pack-2-rooftops",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "52 roofs that tile, 512x512: shingles, slate and curved clay tiles in blue, brown, gray, red, white and yellow, and thatch.",
+  "tags": [
+    "2d",
+    "texture",
+    "seamless",
+    "roof",
+    "shingles",
+    "slate",
+    "clay-tiles",
+    "thatch",
+    "house",
+    "building",
+    "rooftop"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "No generative AI",
+  "changes": [
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes.",
+    "Only the largest size is here; the maker's page has smaller ones too."
+  ]
+}

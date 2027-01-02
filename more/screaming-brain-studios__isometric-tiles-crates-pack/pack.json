@@ -1,0 +1,30 @@
+{
+  "title": "Isometric Tiles - Crates Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/isometric-tiles-crates-pack",
+  "license": "CC0",
+  "kind": "Characters and items",
+  "about": "96 crates and boxes in isometric view, 128 pixels: 48 of wood and 48 of metal, each lit from the left and from the right, one picture per crate. 47 of the textures they are made of are there too, 64x64, for boxes in 3D.",
+  "tags": [
+    "2d",
+    "isometric",
+    "crate",
+    "box",
+    "cargo",
+    "container",
+    "wood",
+    "metal",
+    "rusty",
+    "warehouse",
+    "props",
+    "texture"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "No generative AI",
+  "changes": [
+    "The plain color behind the pictures is see-through now.",
+    "Each crate was cut out of its sheet and has a name.",
+    "1 picture that was there twice is left out.",
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Mini Texture Pack 1: Tile Floors",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/mini-texture-pack-1",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "72 marble and stone floors that tile, 512x512: checkers, diamonds and rectangles in black, white and tan.",
+  "tags": [
+    "2d",
+    "texture",
+    "seamless",
+    "floor",
+    "tile",
+    "marble",
+    "checkerboard",
+    "diamond",
+    "bathroom",
+    "kitchen",
+    "palace",
+    "interior"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "No generative AI",
+  "changes": [
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes.",
+    "Only the largest size is here; the maker's page has smaller ones too."
+  ]
+}

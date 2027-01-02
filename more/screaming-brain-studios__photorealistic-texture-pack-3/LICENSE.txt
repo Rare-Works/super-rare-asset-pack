@@ -1,0 +1,19 @@
+Photorealistic Texture Pack 3
+by Screaming Brain Studios
+https://screamingbrainstudios.itch.io/photorealistic-texture-pack-3
+
+License: Creative Commons Zero v1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+No credit needed. If you want to thank the maker: Photorealistic Texture Pack 3 by Screaming Brain Studios, https://screamingbrainstudios.itch.io/photorealistic-texture-pack-3, CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+The maker asks (a wish, not a rule of the license): Credit isn't needed.
+
+Changed for this copy:
+- 1 texture had a few half see-through pixels; it is solid now.
+- 12 pictures that only had a number are named for what they show.
+- File names say the size only where it is the size of one tile, or where a picture comes in more sizes.
+- Only the largest size is here; the maker's page has smaller ones too.
+
+This copy is part of https://github.com/Rare-Works/super-rare-asset-pack.
+Your work, and you want it out? Write to alan@rare-works.com.

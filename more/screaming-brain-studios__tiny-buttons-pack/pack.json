@@ -1,0 +1,26 @@
+{
+  "title": "Tiny Buttons Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/tiny-buttons-pack",
+  "license": "CC0",
+  "kind": "Icons and interface",
+  "about": "Tiny round and square buttons in nine colors, 16x16 and 24x24, four looks each, for lamps, switches, radio buttons and bullet points. 6 sheets.",
+  "tags": [
+    "2d",
+    "ui",
+    "button",
+    "tiny",
+    "radio-button",
+    "bullet",
+    "lamp",
+    "indicator",
+    "round",
+    "square",
+    "icons"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "No generative AI",
+  "changes": [
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes."
+  ]
+}

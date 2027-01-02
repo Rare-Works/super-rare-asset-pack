@@ -1,0 +1,27 @@
+{
+  "title": "Planet Surface Textures",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/planet-texture-pack-1",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "75 maps to wrap around a 3D globe, 1024x512: dry, barren, dusty, grassy, jungle, marsh, Mars-like, methane, sandy, snowy and tundra planets, and 20 gas giants.",
+  "tags": [
+    "texture",
+    "planet",
+    "globe",
+    "sphere",
+    "map",
+    "space",
+    "sci-fi",
+    "gas-giant",
+    "equirectangular",
+    "3d-planet",
+    "mars"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "No generative AI",
+  "changes": [
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes.",
+    "Only the largest size is here; the maker's page has smaller ones too."
+  ]
+}

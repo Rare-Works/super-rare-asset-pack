@@ -1,0 +1,29 @@
+{
+  "title": "Circular Texture Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/circular-texture-pack",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "Brick, roof, floor tile and wood bent into rings, 256x256, for round floors, tower roofs, tables and arenas. 200 pictures: each one cut out as a disc and as a full square.",
+  "tags": [
+    "2d",
+    "texture",
+    "round",
+    "circle",
+    "disc",
+    "brick",
+    "roof",
+    "tile",
+    "wood",
+    "tower",
+    "arena",
+    "floor",
+    "top-down"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "No generative AI",
+  "changes": [
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes.",
+    "This is the middle size; the maker's page has 128 and 512 pixels too."
+  ]
+}

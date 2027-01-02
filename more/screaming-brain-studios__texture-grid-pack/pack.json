@@ -1,0 +1,25 @@
+{
+  "title": "Texture Grid Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/texture-grid-pack",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "70 plain grids and checkers in seven bright colors, 512x512, to put on models and levels while you build and see whether sizes are right.",
+  "tags": [
+    "2d",
+    "texture",
+    "grid",
+    "checkerboard",
+    "prototype",
+    "greybox",
+    "placeholder",
+    "level-design",
+    "scale"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "No generative AI",
+  "changes": [
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes.",
+    "Only the largest size is here; the maker's page has smaller ones too."
+  ]
+}

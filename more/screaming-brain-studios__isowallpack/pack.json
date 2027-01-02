@@ -1,0 +1,30 @@
+{
+  "title": "Isometric Tiles - Wall Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/isowallpack",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "Isometric walls in brick, stone and wood, for both directions: whole, with windows, flat and thick, with columns for the corners. 42 sheets; the numbers in a file's name are the size of one tile.",
+  "tags": [
+    "2d",
+    "isometric",
+    "tileset",
+    "wall",
+    "window",
+    "column",
+    "brick",
+    "stone",
+    "wood",
+    "house",
+    "building",
+    "interior",
+    "dungeon"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "No generative AI",
+  "changes": [
+    "The plain color behind the pictures is see-through now.",
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes.",
+    "Only the largest size is here; the maker's page has smaller ones too."
+  ]
+}

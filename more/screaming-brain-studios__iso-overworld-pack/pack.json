@@ -1,0 +1,31 @@
+{
+  "title": "Isometric Tiles - Overworld Pack",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/iso-overworld-pack",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "Isometric ground for a large map: forest, grass, earth, sand, rock, snow and water, flat and with a thick edge. 10 sheets with 18 tiles of 256 pixels wide.",
+  "tags": [
+    "2d",
+    "isometric",
+    "tileset",
+    "overworld",
+    "terrain",
+    "map",
+    "forest",
+    "grass",
+    "sand",
+    "rock",
+    "snow",
+    "water",
+    "strategy",
+    "realistic"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "No generative AI",
+  "changes": [
+    "The plain color behind the pictures is see-through now.",
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes.",
+    "Only the largest size is here; the maker's page has smaller ones too."
+  ]
+}

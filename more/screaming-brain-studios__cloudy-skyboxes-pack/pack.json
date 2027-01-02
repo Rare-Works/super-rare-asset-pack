@@ -1,0 +1,28 @@
+{
+  "title": "Cloudy Skyboxes",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/cloudy-skyboxes-pack",
+  "license": "CC0",
+  "kind": "Textures and skies",
+  "about": "25 skies all around (2048x1024 panoramas): blue days, sunsets, storms, nights, and green, red and purple skies of other planets. Below the horizon the sky is mirrored, like calm water.",
+  "tags": [
+    "sky",
+    "skybox",
+    "panorama",
+    "clouds",
+    "sunset",
+    "night",
+    "storm",
+    "day",
+    "alien",
+    "360",
+    "equirectangular",
+    "background"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "No generative AI",
+  "changes": [
+    "25 pictures that only had a number are named for what they show.",
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes."
+  ]
+}

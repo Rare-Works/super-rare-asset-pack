@@ -1,0 +1,30 @@
+{
+  "title": "Planet Surface Backgrounds 1",
+  "maker": "Screaming Brain Studios",
+  "page": "https://screamingbrainstudios.itch.io/planet-surface-backgrounds",
+  "license": "CC0",
+  "kind": "Tilesets and backgrounds",
+  "about": "23 landscapes of other planets seen from the air, 1280x720, most of them dry and with water: alpine, desert, ice, ocean, poison, red, rocky, tropical and volcanic.",
+  "tags": [
+    "2d",
+    "background",
+    "planet",
+    "landscape",
+    "alien",
+    "space",
+    "sci-fi",
+    "terrain",
+    "desert",
+    "ice",
+    "ocean",
+    "volcanic",
+    "aerial",
+    "realistic"
+  ],
+  "asks": "Credit isn't needed.",
+  "ai": "No generative AI",
+  "changes": [
+    "File names say the size only where it is the size of one tile, or where a picture comes in more sizes.",
+    "Only the largest size is here; the maker's page has smaller ones too."
+  ]
+}
