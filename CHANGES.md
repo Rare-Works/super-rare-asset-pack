@@ -2139,10 +2139,9 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 
 ## Smithsonian Aircraft and Spacecraft
 
-- About 10,000 to 15,000 triangles for most of them instead of 100,000 to 150,000. The maker's normal map keeps the small detail.
 - Real size in meters: the scans came in millimeters, inches, feet or meters. Each stands on the ground.
 - Plain names instead of the museum's titles and Latin names.
-- About 40,000 triangles each.
+- About 40,000 triangles each instead of 100,000 to 480,000.
 - The Wright Flyer was listed in the wrong unit, it is 12.3 meters wide like the real one.
 
 ## Smithsonian Antiques

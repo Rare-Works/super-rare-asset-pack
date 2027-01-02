@@ -127,5 +127,5 @@ if __name__ == "__main__":
     print(len(done), "models", sum(d[4] for d in done) >> 20, "MB"); assert only or len(done) == 284 == len({j[1] for j in jobs})
     for g, (title, about, tags, changes) in ({} if only else cards.CARDS).items():
         d = to / f"smithsonian__{g}"; n = len(list(d.rglob("*.glb")))
-        card = {"title": title, "maker": "Smithsonian Institution", "page": cards.PAGE, "license": "CC0", "kind": "3D models", "about": about.format(n=n), "tags": tags, "ai": "The maker doesn't mention AI", "changes": cards.CHANGES + changes}
+        card = {"title": title, "maker": "Smithsonian Institution", "page": cards.PAGE, "license": "CC0", "kind": "3D models", "about": about.format(n=n), "tags": tags, "ai": "The maker doesn't mention AI", "changes": (cards.CHANGES[1:] if g in cards.TRIANGLES and cards.TRIANGLES[g] > 15000 else cards.CHANGES) + changes}
         (d / "pack.json").write_text(json.dumps(card, indent=2, ensure_ascii=False) + "\n", "utf-8"); (d / "LICENSE.txt").write_text(f"{title}, CC0 1.0\nhttps://creativecommons.org/publicdomain/zero/1.0/\n{cards.PAGE}\nScans by the museums of the Smithsonian Institution, which has no part in this pack and doesn't endorse it. The originals: {cards.MUSEUM}. Collected by CodePawl.\n", "utf-8"); print(g, n, len(card["about"]))
