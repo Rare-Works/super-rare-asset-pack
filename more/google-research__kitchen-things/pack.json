@@ -1,0 +1,39 @@
+{
+  "title": "Google Scans: Kitchen Things",
+  "maker": "Google Research",
+  "page": "https://huggingface.co/datasets/codepawl/scanned-objects-glb",
+  "home": "https://research.google/blog/scanned-objects-by-google-research-a-dataset-of-3d-scanned-common-household-items/",
+  "license": "CC-BY 4.0",
+  "kind": "3D models",
+  "about": "50 scans of real things in real size: bowls, plates, mugs, a teapot, a pitcher, a butter dish, a frying pan, cake pans, an oven dish, spatulas, a can opener, a lime squeezer, dish racks, a lunch cooler, 13 folded towels and mats, and a plate of salad.",
+  "tags": [
+    "kitchen",
+    "bowl",
+    "plate",
+    "mug",
+    "cup",
+    "teapot",
+    "pitcher",
+    "frying pan",
+    "tableware",
+    "towel",
+    "spatula",
+    "can opener",
+    "dish rack",
+    "salad",
+    "cooking",
+    "interior",
+    "house",
+    "props",
+    "scan",
+    "realistic"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "credit": "Google Scans: Kitchen Things, from Google Scanned Objects by Google Research (Copyright 2020 Google LLC), CC-BY 4.0, https://huggingface.co/datasets/codepawl/scanned-objects-glb, changed by Rare Works",
+  "asks": "Credit is needed: use the line above.",
+  "changes": [
+    "Price stickers, shop stamps and makers' names are painted over, mostly under the bottom. Everything that is mainly a brand, such as packages, shoes and toys, was left out.",
+    "Two to four times fewer triangles for most of them. They look the same.",
+    "Plain names instead of the shop's product names. Each stands on the ground at its middle."
+  ]
+}

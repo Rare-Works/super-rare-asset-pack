@@ -1,0 +1,39 @@
+{
+  "title": "Google Scans: Hats, Tools and Household Things",
+  "maker": "Google Research",
+  "page": "https://huggingface.co/datasets/codepawl/scanned-objects-glb",
+  "home": "https://research.google/blog/scanned-objects-by-google-research-a-dataset-of-3d-scanned-common-household-items/",
+  "license": "CC-BY 4.0",
+  "kind": "3D models",
+  "about": "45 scans of real things in real size: 6 hats, 4 pairs of gloves, a rubber mallet, a clamp, a flashlight, scissors, tape, a hand bell, an old alarm clock, a keyboard, desk organizers, 9 baskets and bins, a dustpan, a sponge, washcloths and 3 dog bowls.",
+  "tags": [
+    "household",
+    "hat",
+    "gloves",
+    "tools",
+    "mallet",
+    "clamp",
+    "flashlight",
+    "scissors",
+    "tape",
+    "alarm clock",
+    "keyboard",
+    "basket",
+    "cleaning",
+    "dustpan",
+    "dog bowl",
+    "interior",
+    "house",
+    "props",
+    "scan",
+    "realistic"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "credit": "Google Scans: Hats, Tools and Household Things, from Google Scanned Objects by Google Research (Copyright 2020 Google LLC), CC-BY 4.0, https://huggingface.co/datasets/codepawl/scanned-objects-glb, changed by Rare Works",
+  "asks": "Credit is needed: use the line above.",
+  "changes": [
+    "Price stickers, shop stamps and makers' names are painted over, mostly under the bottom. Everything that is mainly a brand, such as packages, shoes and toys, was left out.",
+    "Two to four times fewer triangles for most of them. They look the same.",
+    "Plain names instead of the shop's product names. Each stands on the ground at its middle."
+  ]
+}

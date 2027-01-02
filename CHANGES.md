@@ -761,6 +761,24 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - Left out: 12 x the same model as an FBX (glb is there, with its pictures inside).
 - Left out: 1 x a picture that is inside the models already.
 
+## Google Scans: Garden Pots
+
+- Price stickers, shop stamps and makers' names are painted over, mostly under the bottom. Everything that is mainly a brand, such as packages, shoes and toys, was left out.
+- Two to four times fewer triangles for most of them. They look the same.
+- Plain names instead of the shop's product names. Each stands on the ground at its middle.
+
+## Google Scans: Hats, Tools and Household Things
+
+- Price stickers, shop stamps and makers' names are painted over, mostly under the bottom. Everything that is mainly a brand, such as packages, shoes and toys, was left out.
+- Two to four times fewer triangles for most of them. They look the same.
+- Plain names instead of the shop's product names. Each stands on the ground at its middle.
+
+## Google Scans: Kitchen Things
+
+- Price stickers, shop stamps and makers' names are painted over, mostly under the bottom. Everything that is mainly a brand, such as packages, shoes and toys, was left out.
+- Two to four times fewer triangles for most of them. They look the same.
+- Plain names instead of the shop's product names. Each stands on the ground at its middle.
+
 ## Open Kit Ages and Dynasties
 
 - The cut-outs had a thin line of their pink backdrop at the edges; that is gone, except from a few that are purple themselves.

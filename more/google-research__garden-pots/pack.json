@@ -1,0 +1,36 @@
+{
+  "title": "Google Scans: Garden Pots",
+  "maker": "Google Research",
+  "page": "https://huggingface.co/datasets/codepawl/scanned-objects-glb",
+  "home": "https://research.google/blog/scanned-objects-by-google-research-a-dataset-of-3d-scanned-common-household-items/",
+  "license": "CC-BY 4.0",
+  "kind": "3D models",
+  "about": "56 scans of real pots in real size: 28 round and clay pots, 9 to 32 cm wide, 7 square pots, 3 orchid pots with holes, 17 saucers and a clay ring, in brown, sand, red, yellow, green, turquoise, blue and black. All are empty, so you can put any plant in them.",
+  "tags": [
+    "flower pot",
+    "plant pot",
+    "planter",
+    "garden",
+    "saucer",
+    "clay",
+    "terracotta",
+    "ceramic",
+    "orchid pot",
+    "balcony",
+    "greenhouse",
+    "shop",
+    "interior",
+    "house",
+    "props",
+    "scan",
+    "realistic"
+  ],
+  "ai": "The maker doesn't mention AI",
+  "credit": "Google Scans: Garden Pots, from Google Scanned Objects by Google Research (Copyright 2020 Google LLC), CC-BY 4.0, https://huggingface.co/datasets/codepawl/scanned-objects-glb, changed by Rare Works",
+  "asks": "Credit is needed: use the line above.",
+  "changes": [
+    "Price stickers, shop stamps and makers' names are painted over, mostly under the bottom. Everything that is mainly a brand, such as packages, shoes and toys, was left out.",
+    "Two to four times fewer triangles for most of them. They look the same.",
+    "Plain names instead of the shop's product names. Each stands on the ground at its middle."
+  ]
+}
