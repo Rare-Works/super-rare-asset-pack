@@ -18,7 +18,7 @@ lorc/miracle-medecine=miracle-medicine lorc/spoted-flower=spotted-flower lorc/st
 delapouite/wolverine-claws=crossed-claw-marks delapouite/boulder-dash=boulder-chase delapouite/deku-tree=tree-with-a-face delapouite/hobbit-door=round-door delapouite/hobbit-dwelling=round-door-hill-house
 delapouite/light-sabers=crossed-energy-swords delapouite/rupee=long-hexagon-gem delapouite/sonic-shoes=speed-shoes delapouite/spock-hand=split-finger-salute delapouite/van-damme-split=splits-between-tables
 delapouite/warp-pipe=wide-pipe delapouite/moncler-jacket=puffer-jacket delapouite/converse-shoe=high-top-shoe delapouite/cadillac-helm=wide-brim-helmet delapouite/kenku-head=hooded-bird-head
-delapouite/coliseum=colosseum delapouite/raddish=radish delapouite/sushis=sushi delapouite/rolling-dices=rolling-dice pierre-leducq/shooner-sailboat=schooner-sailboat""".split())
+delapouite/cigale=cicada delapouite/coliseum=colosseum delapouite/raddish=radish delapouite/sushis=sushi delapouite/rolling-dices=rolling-dice pierre-leducq/shooner-sailboat=schooner-sailboat""".split())
 # The site only numbers them; named here after what each one looks like.
 ABSTRACT = """butterfly-wings half-sun-disc rocket-totem three-towers folded-gem two-orbs-over-waves star-of-stars horned-sun three-prongs sun-wheel corner-flowers
 circuit-key spiked-rings swirling-pair ray-cross cog-with-gem two-combs three-capsules sun-mask four-loop-knot round-hatch twin-towers

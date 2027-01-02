@@ -493,7 +493,7 @@ The makers' own files are on their pages. These copies are cleaned up for use in
 - The black square behind each icon is gone, so it is white on see-through: an engine can tint it in any color.
 - Each icon is there twice: as .svg, and as a .png of 256 pixels that we drew from it.
 - Left out: 28 icons that show a character, a thing or a sign from a known game, film or brand.
-- 19 icons have a plainer name than on the site: they borrowed one from a game, film or brand, or had a slip in it.
+- 20 icons have a plainer name than on the site: they borrowed one from a game, film or brand, or had a slip in it.
 
 ## Low Poly Dice Pack
 
