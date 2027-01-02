@@ -262,7 +262,7 @@ def pack(args):
     if count["demo"]: ch.append("A demo picture is left out.")
     ch.append("File names say the size only where it is the size of one tile, or where a picture comes in more sizes.")
     if any(re.search(r"512|256x256|1024|1280|Large", d) for d in dirs) or slug == "texture-grid-pack": ch.append("Only the largest size is here; the maker's page has smaller ones too." if slug != "circular-texture-pack" else "This is the middle size; the maker's page has 128 and 512 pixels too.")
-    card = {"title": title, "maker": "Screaming Brain Studios", "page": PAGE + slug, "license": "CC0", "kind": kind, "about": about.replace("{n}", str(count["n"])), "tags": tags.split(), "asks": "Credit isn't needed.", "ai": "The maker doesn't mention AI", "changes": ch}
+    card = {"title": title, "maker": "Screaming Brain Studios", "page": PAGE + slug, "license": "CC0", "kind": kind, "about": about.replace("{n}", str(count["n"])), "tags": tags.split(), "asks": "Credit isn't needed.", "ai": "No generative AI", "changes": ch}
     assert len(card["tags"]) <= 20, slug
     (to / "pack.json").write_text(json.dumps(card, indent=2, ensure_ascii=False) + "\n", "utf-8", newline="\n")
     return slug, dict(count)
